@@ -16,7 +16,7 @@
 @version=0.0.13
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-10-15T16:27:17Z
+@dateWritten=2026-11-10T18:32:45Z
 
 259	Direction (at own phrase level). All the generations from the previous clause is assumed in this and the next clause.
 269	Direction (at own phrase level)

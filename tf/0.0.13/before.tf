@@ -1,7 +1,7 @@
 @node
 @author=Evangelists and apostles
 @convertedToTextFabricBy=Saulo de Oliveira Cantanhêde
-@converterVersion=0.0.13 (October 15, 2026)
+@converterVersion=0.0.13 (November 10, 2026)
 @dataSource=UBSGNT5
 @dataSourceFormat=Emdros database
 @dataSourceVersion=5
@@ -16,7 +16,7 @@
 @version=0.0.13
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-10-15T16:27:15Z
+@dateWritten=2026-11-10T18:32:42Z
 
 909	[
 1196	[

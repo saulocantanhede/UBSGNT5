@@ -4,15 +4,15 @@
 @version=0.0.13
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-10-15T16:27:18Z
+@dateWritten=2026-11-10T18:32:45Z
 
 1-138013	word
 138014-138040	book
 138041-138300	chapter
 138301-139168	section
 139169-147109	verse
-147110-189393	clause
-189394-198338	group
-198339-267274	phrase
-267275-275285	sentence
-275286-391330	subphrase
+147110-189388	clause
+189389-198327	group
+198328-267260	phrase
+267261-275272	sentence
+275273-391303	subphrase
