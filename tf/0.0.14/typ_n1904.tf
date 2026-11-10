@@ -1,0 +1,51688 @@
+@node
+@author=Evangelists and apostles
+@converterVersion=0.0.14 (November 10, 2026)
+@converters=Saulo de Oliveira Cantanhêde, Tony Jurg, Dirk Roorda
+@dataSource=MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/tree/main/Nestle1904/lowfat
+@dataSourceFormat=XML lowfat tree data
+@datasetName=Nestle 1904 GNT Text-Fabric
+@datasetSource=https://github.com/CenterBLC/N1904
+@datasetVersion=1.0.0
+@description=syntactical type (on sentence, group, clause or phrase) (imported from N1904)
+@editors=Eberhart Nestle (1904)
+@institute=ETCBC (Eep Talstra Centre for Bible and Computer) at Vrije Universiteit Amsterdam, CBLC (Center of Biblical Languages and Computing) at Andrews University
+@valueType=str
+@version=0.0.14
+@writtenBy=Text-Fabric
+@dateWritten=2026-11-10T20:05:17Z
+
+147174	Voct
+147238	Voct
+147511	Voct
+147516	Voct
+147896	Voct
+148153	Voct
+148731	Voct
+148967	Voct
+149405	Voct
+149418	Voct
+149426	Voct
+149830	Voct
+149875	Voct
+150061	Voct
+150704	Voct
+150867	Voct
+150874	Voct
+151158	Voct
+151418	Voct
+151428	Voct
+151436	Voct
+151446	Voct
+151481	Voct
+151490	Voct
+151495	Voct
+151505	Voct
+151515	Voct
+151533	Voct
+151551	Voct
+151634	Voct
+151980	Voct
+152204	Voct
+152714	Voct
+152884	Voct
+153060	Voct
+153457	Voct
+153827	Voct
+154143	Voct
+154494	Voct
+154497	Voct
+154936	Voct
+155279	Voct
+155376	Voct
+155675	Voct
+155851	Voct
+155953	Voct
+156278	Voct
+156602	Voct
+156988	Voct
+157277	Voct
+157688	Voct
+158156	Voct
+158161	Voct
+158725	Voct
+158778	Voct
+158841	Voct
+159344	Voct
+159548	Voct
+160389	Voct
+160592	Voct
+161191	Voct
+161240	Voct
+161696	Voct
+162127	Voct
+162298	Voct
+163090	Voct
+163510	Voct
+163544	Voct
+164341	Voct
+164845	Voct
+165066	Voct
+165200	Voct
+165912	Voct
+166840	Voct
+167060	Voct
+167069	Voct
+167109	Voct
+167152	Voct
+167223	Voct
+168097	Voct
+168334	Voct
+168421	Voct
+168755	Voct
+168827	Voct
+168871	Voct
+169162	Voct
+169320	Voct
+169468	Voct
+169653	Voct
+169828	Voct
+169860	Voct
+169908	Voct
+169948	Voct
+170280	Voct
+171087	Voct
+171125	Voct
+171569	Voct
+171857	Voct
+171961	Voct
+172863	Voct
+173573	Voct
+173590	Voct
+173607	Voct
+173691	Voct
+173736	Voct
+174338	Voct
+174406	Voct
+174408	Voct
+174411	Voct
+174414	Voct
+174996	Voct
+175025	Voct
+175093	Voct
+175385	Voct
+175800	Voct
+175859	Voct
+175918	Voct
+175927	Voct
+176158	Voct
+176652	Voct
+176785	Voct
+177161	Voct
+179357	Voct
+179636	Voct
+180054	Voct
+180060	Voct
+180144	Voct
+180204	Voct
+180215	Voct
+180244	Voct
+180250	Voct
+180624	Voct
+180788	Voct
+181324	Voct
+181344	Voct
+182432	Voct
+183474	Voct
+184823	Voct
+184950	Voct
+185126	Voct
+185129	Voct
+185378	Voct
+185709	Voct
+186078	Voct
+186689	Voct
+186914	Voct
+186995	Voct
+187042	Voct
+187104	Voct
+187165	Voct
+187274	Voct
+187336	Voct
+187530	Voct
+187573	Voct
+188087	Voct
+188180	Voct
+188498	Voct
+188555	Voct
+188571	Voct
+188737	Voct
+188820	Voct
+188841	Voct
+188867	Voct
+188873	Voct
+188924	Voct
+189181	Voct
+189388	Voct
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+189510	conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+191974	conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+apposition
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+apposition
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+conjuncted
+NP
+198331	NP
+198334	NP
+198341	PP
+198344	NP
+198347	NP
+198350	NP
+198353	NP
+198356	NP
+198359	NP
+PP
+198363	NP
+PP
+198367	NP
+198373	NP
+PP
+198377	NP
+198380	NP
+198383	NP
+198386	NP
+198389	NP
+198392	NP
+198395	NP
+198398	NP
+198401	NP
+198404	NP
+198407	NP
+198410	NP
+198414	PP
+PP
+198418	NP
+198421	NP
+198424	NP
+198427	NP
+198430	NP
+198433	NP
+198436	NP
+198439	NP
+198442	NP
+198445	NP
+198448	NP
+198452	PP
+198457	NP
+NP
+198460	NP
+198462	NP
+NP
+198468	NP
+198472	PP
+198474	PP
+198489	NP
+PP
+198498	NP
+PP
+198501	PP
+198506	NP
+198510	NP
+PP
+NP
+198516	PP
+PP
+198519	NP
+PP
+198525	NP
+198527	VP
+PP
+NP
+198531	NP
+PP
+198536	NP
+198538	NP
+198542	PP
+198547	NP
+198549	NP
+198551	PP
+PP
+198554	PP
+198556	PP
+198560	NP
+198563	NP
+PP
+198571	NP
+PP
+198574	NP
+198576	PP
+198578	NP
+198583	PP
+198586	PP
+198591	PP
+PP
+198602	NP
+198604	PP
+NP
+198609	PP
+198614	PP
+198624	NP
+198626	NP
+198629	PP
+198634	PP
+198637	NP
+198639	NP
+198641	NP
+198644	PP
+198646	NP
+198651	NP
+198656	PP
+198659	PP
+PP
+198662	PP
+198665	NP
+198667	PP
+NP
+198674	PP
+198682	NP
+198691	PP
+198694	PP
+198697	PP
+PP
+198700	PP
+198702	NP
+198707	PP
+198712	NP
+PP
+198716	PP
+198720	PP
+198723	PP
+198727	NP
+198734	NP
+NP
+198737	PP
+NP
+PP
+198745	PP
+198748	NP
+198754	PP
+198758	NP
+PP
+198764	PP
+198766	PP
+198769	PP
+198774	PP
+198777	PP
+198781	PP
+198785	NP
+198789	PP
+198791	NP
+198793	PP
+198795	NP
+198798	NP
+NP
+198801	NP
+PP
+NP
+PP
+NP
+198810	PP
+198813	PP
+PP
+198816	NP
+198818	NP
+198820	PP
+198827	PP
+198830	NP
+198834	PP
+198837	NP
+198841	NP
+PP
+198845	NP
+198847	NP
+PP
+198850	NP
+198853	NP
+198855	PP
+198860	PP
+PP
+PP
+198871	NP
+198876	PP
+NP
+PP
+198880	NP
+198882	NP
+PP
+NP
+198886	NP
+198889	NP
+PP
+PP
+PP
+198894	PP
+198902	PP
+198906	PP
+198908	NP
+198918	NP
+198923	NP
+198926	PP
+198928	NP
+198930	NP
+198932	PP
+198934	PP
+198936	PP
+198941	PP
+198944	NP
+198946	PP
+PP
+198949	PP
+198958	NP
+198961	NP
+198969	PP
+198971	NP
+PP
+198974	PP
+198978	NP
+PP
+198982	PP
+198985	NP
+198991	NP
+198993	PP
+PP
+198999	PP
+NP
+199003	NP
+199012	NP
+PP
+199019	NP
+199028	NP
+199033	NP
+199038	NP
+199047	PP
+199049	NP
+199052	PP
+199055	PP
+199059	PP
+NP
+199063	PP
+199067	PP
+199069	NP
+199074	NP
+199076	PP
+199083	PP
+199089	PP
+199092	NP
+199096	NP
+199103	PP
+PP
+199106	NP
+199116	PP
+199119	PP
+199121	NP
+199124	PP
+199126	NP
+PP
+199133	NP
+199141	NP
+199143	NP
+199145	PP
+199150	NP
+199152	NP
+199157	NP
+199160	NP
+199166	NP
+199169	NP
+199171	NP
+199175	NP
+199179	NP
+199181	NP
+199184	NP
+199186	NP
+199190	PP
+199193	NP
+199200	NP
+PP
+199203	PP
+199206	NP
+199208	PP
+199214	NP
+NP
+199217	PP
+199219	PP
+199226	PP
+199229	NP
+199234	PP
+199240	PP
+PP
+199243	NP
+199246	NP
+PP
+199249	NP
+199265	AdvP
+199267	PP
+199272	NP
+199275	NP
+199278	PP
+199285	PP
+199290	NP
+199292	NP
+AdvP
+199295	PP
+199298	NP
+199305	NP
+199309	NP
+199311	NP
+199314	NP
+199317	NP
+199320	NP
+199325	PP
+199327	NP
+PP
+199331	NP
+199334	PP
+199337	NP
+PP
+199342	NP
+199346	NP
+NP
+199349	PP
+199352	PP
+PP
+199358	NP
+NP
+NP
+NP
+PP
+199366	AdvP
+199370	NP
+199378	NP
+199381	PP
+199387	PP
+NP
+199394	PP
+199398	NP
+199400	NP
+199402	PP
+NP
+199409	PP
+199413	NP
+199415	NP
+PP
+199421	NP
+199428	NP
+199430	NP
+PP
+199442	NP
+199446	NP
+NP
+199454	PP
+NP
+199457	PP
+NP
+199460	PP
+NP
+199463	PP
+199467	NP
+199471	NP
+199476	NP
+PP
+199482	PP
+199484	PP
+199490	NP
+199494	PP
+199497	NP
+199501	NP
+199505	NP
+199509	NP
+199511	PP
+199517	PP
+199524	NP
+199526	NP
+199531	NP
+199533	PP
+199537	NP
+NP
+199540	PP
+199542	PP
+199546	NP
+199548	NP
+NP
+199552	NP
+199554	NP
+199556	NP
+NP
+199562	NP
+199566	NP
+199569	PP
+PP
+199577	PP
+199582	PP
+NP
+199587	PP
+199591	NP
+199597	NP
+199600	NP
+199602	NP
+PP
+199606	PP
+199612	PP
+199618	NP
+199622	NP
+199626	PP
+199628	NP
+199633	PP
+199639	NP
+199641	PP
+199647	NP
+NP
+199650	PP
+199658	NP
+199660	NP
+199662	NP
+PP
+PP
+NP
+199671	NP
+NP
+199674	NP
+199677	PP
+199680	PP
+199682	NP
+NP
+199685	NP
+NP
+199689	NP
+199691	NP
+199693	NP
+199697	NP
+199700	NP
+199702	NP
+199707	NP
+199711	NP
+NP
+199715	NP
+199720	PP
+199727	PP
+199736	PP
+199745	NP
+199748	NP
+NP
+199751	NP
+199753	NP
+199755	NP
+199758	NP
+199761	NP
+199767	NP
+199771	NP
+199773	NP
+199775	NP
+199779	NP
+199786	PP
+199791	NP
+199796	NP
+199799	NP
+199802	NP
+NP
+NP
+199806	PP
+199811	PP
+NP
+199819	NP
+199823	PP
+NP
+PP
+199829	NP
+199839	PP
+199841	NP
+NP
+199846	PP
+199848	NP
+199851	AdjP
+199863	NP
+NP
+199867	NP
+199869	NP
+199873	NP
+199878	PP
+NP
+199883	NP
+NP
+199888	PP
+199891	PP
+199898	NP
+199903	NP
+199906	NP
+PP
+NP
+PP
+199912	PP
+NP
+199917	NP
+PP
+199921	NP
+NP
+199924	NP
+PP
+199929	PP
+199941	NP
+199948	NP
+199950	PP
+199953	NP
+199958	NP
+199967	NP
+199969	NP
+AdvP
+199980	NP
+199982	NP
+199989	PP
+199991	NP
+199995	PP
+199999	PP
+200001	NP
+200005	PP
+200011	PP
+200014	PP
+PP
+200018	NP
+PP
+200023	PP
+200025	PP
+200028	NP
+NP
+200031	NP
+NP
+200036	NP
+NP
+200039	NP
+NP
+200042	NP
+200045	NP
+200047	PP
+200049	PP
+200052	NP
+200056	PP
+200058	NP
+200062	PP
+NP
+200065	NP
+200068	NP
+NP
+200078	PP
+200080	NP
+NP
+200084	NP
+200090	NP
+PP
+200093	NP
+200095	NP
+200097	NP
+200099	NP
+200103	PP
+NP
+200106	NP
+200113	NP
+PP
+200116	NP
+200118	NP
+200120	NP
+200122	NP
+200125	NP
+200129	NP
+NP
+200132	NP
+PP
+200137	NP
+200140	PP
+200143	NP
+200154	NP
+200162	NP
+200165	NP
+200172	NP
+200174	NP
+200178	PP
+200181	PP
+200188	NP
+200190	PP
+200201	NP
+200206	PP
+200212	NP
+NP
+NP
+200217	PP
+200226	NP
+200231	NP
+200237	PP
+NP
+PP
+200244	PP
+200247	PP
+PP
+NP
+200251	PP
+200256	NP
+NP
+200263	NP
+PP
+200266	NP
+PP
+200269	NP
+200271	NP
+200274	NP
+200282	NP
+200285	NP
+200287	NP
+200293	PP
+200296	NP
+200298	NP
+200301	NP
+200303	PP
+200306	PP
+200308	NP
+200317	NP
+NP
+200321	NP
+200323	NP
+200327	NP
+200329	NP
+200337	NP
+NP
+200344	NP
+200346	NP
+200349	PP
+200352	NP
+NP
+200355	PP
+NP
+200358	PP
+200377	NP
+NP
+200389	PP
+PP
+200393	NP
+200395	PP
+200401	PP
+200408	PP
+200413	PP
+NP
+200416	NP
+200424	PP
+200431	PP
+200433	NP
+PP
+PP
+200437	PP
+200441	PP
+200445	NP
+200447	PP
+200452	PP
+200454	PP
+200457	PP
+200460	NP
+PP
+200464	NP
+NP
+200467	NP
+200470	NP
+NP
+200473	PP
+200477	NP
+NP
+200480	PP
+200483	PP
+200489	NP
+200496	NP
+PP
+200502	NP
+200505	NP
+200507	PP
+200510	PP
+200512	NP
+200517	NP
+NP
+200520	NP
+200523	NP
+200525	PP
+200538	PP
+NP
+200544	NP
+200546	NP
+PP
+PP
+200550	NP
+200555	NP
+200575	NP
+200577	PP
+200580	NP
+200585	NP
+200587	NP
+200589	PP
+200591	PP
+200593	NP
+200597	PP
+NP
+200603	NP
+PP
+200606	NP
+PP
+NP
+200611	NP
+PP
+200615	NP
+NP
+200618	NP
+200621	NP
+PP
+200629	NP
+200634	NP
+200639	NP
+PP
+200643	NP
+200646	NP
+NP
+200649	NP
+200653	NP
+200655	PP
+200658	NP
+200660	NP
+200666	NP
+200670	NP
+PP
+200673	NP
+PP
+200676	NP
+NP
+200682	NP
+200687	NP
+200690	NP
+200692	NP
+200694	NP
+PP
+200698	NP
+200700	NP
+200706	PP
+200709	NP
+200712	NP
+200721	NP
+200723	PP
+200727	NP
+200730	NP
+200739	PP
+200744	NP
+200747	NP
+200749	NP
+200751	NP
+200756	PP
+NP
+200759	PP
+200761	NP
+200763	NP
+200767	PP
+200769	NP
+200773	NP
+200775	PP
+NP
+200782	NP
+200784	NP
+200786	NP
+200789	NP
+200792	PP
+200794	NP
+200797	NP
+200802	NP
+200813	NP
+200815	NP
+200819	PP
+200822	PP
+200827	PP
+200833	NP
+200849	PP
+200853	NP
+NP
+PP
+200859	PP
+200866	PP
+200870	NP
+200873	NP
+PP
+200878	NP
+PP
+200886	NP
+200888	PP
+200890	NP
+200895	NP
+PP
+NP
+200902	PP
+200905	NP
+200907	NP
+200909	PP
+200912	PP
+PP
+200916	PP
+200918	PP
+PP
+200929	PP
+200935	NP
+200937	PP
+200941	PP
+200946	PP
+200949	PP
+PP
+200952	PP
+200957	PP
+200959	PP
+200962	AdvP
+200964	NP
+200966	NP
+200970	PP
+200972	PP
+200974	NP
+200976	PP
+NP
+PP
+NP
+200982	AdvP
+NP
+201000	PP
+201002	PP
+201004	PP
+201007	PP
+201010	PP
+201012	NP
+NP
+201022	PP
+NP
+201026	NP
+201029	PP
+PP
+NP
+201034	NP
+201037	NP
+201039	PP
+PP
+201043	PP
+PP
+201048	PP
+201052	PP
+201058	PP
+201067	PP
+201069	PP
+201071	PP
+NP
+NP
+201076	PP
+201083	PP
+201091	NP
+201093	PP
+201099	NP
+201103	NP
+PP
+201118	PP
+NP
+201123	PP
+NP
+201128	NP
+NP
+201131	PP
+201134	AdvP
+201136	NP
+201139	NP
+201141	NP
+201144	PP
+NP
+201147	PP
+NP
+201150	PP
+201159	NP
+201183	PP
+201187	NP
+201189	NP
+PP
+201193	PP
+201195	NP
+PP
+201201	NP
+PP
+201204	NP
+201206	PP
+201213	AdjP
+201216	PP
+201220	NP
+PP
+201224	NP
+PP
+201230	PP
+AdjP
+NP
+201237	NP
+201242	NP
+PP
+201257	NP
+201261	PP
+201264	NP
+201279	NP
+201286	NP
+PP
+201291	NP
+PP
+201294	NP
+201301	PP
+201305	PP
+201307	PP
+201314	PP
+201317	PP
+201319	PP
+201321	PP
+201325	PP
+201327	PP
+201330	NP
+201333	PP
+201335	PP
+201337	NP
+201343	PP
+201350	PP
+201354	PP
+201357	NP
+201359	NP
+NP
+201367	NP
+201370	PP
+201377	NP
+PP
+201380	PP
+201383	NP
+201386	NP
+NP
+201389	NP
+201392	PP
+201394	NP
+NP
+PP
+NP
+201403	NP
+201407	NP
+201413	PP
+201422	NP
+201424	PP
+NP
+201431	NP
+201433	NP
+201436	PP
+NP
+NP
+PP
+NP
+201446	AdjP
+201458	NP
+NP
+201461	NP
+201465	PP
+201467	NP
+201475	NP
+201484	PP
+201487	NP
+201490	NP
+PP
+201500	NP
+201505	NP
+201507	NP
+201511	NP
+201513	NP
+201516	PP
+201519	NP
+201527	NP
+201536	PP
+201544	NP
+201546	NP
+PP
+201549	NP
+201556	PP
+NP
+NP
+201562	NP
+201567	PP
+NP
+NP
+201575	NP
+201579	NP
+201581	NP
+201585	NP
+NP
+201592	NP
+201594	PP
+201596	NP
+201599	NP
+201601	PP
+201603	NP
+201605	PP
+201608	NP
+NP
+201611	PP
+201615	NP
+201617	PP
+201619	NP
+NP
+PP
+201623	PP
+201625	NP
+201627	PP
+201630	NP
+201632	PP
+NP
+201638	PP
+NP
+201644	NP
+201646	NP
+201650	PP
+PP
+201655	PP
+201657	PP
+201660	NP
+201662	NP
+NP
+201669	PP
+201674	PP
+201681	NP
+201683	NP
+201686	NP
+201688	NP
+201690	PP
+NP
+201699	PP
+NP
+201702	NP
+PP
+201706	NP
+PP
+201714	NP
+201716	PP
+201718	PP
+PP
+201721	PP
+201726	NP
+201729	PP
+201744	NP
+201747	PP
+201751	NP
+PP
+201756	PP
+PP
+201761	PP
+AdjP
+201764	NP
+201766	PP
+PP
+201771	PP
+201773	NP
+AdjP
+201776	NP
+201778	PP
+201780	PP
+201787	PP
+201800	PP
+NP
+201806	NP
+201808	NP
+201811	NP
+201815	NP
+201838	NP
+201841	NP
+201843	NP
+PP
+201850	NP
+201852	NP
+201854	PP
+201856	NP
+NP
+201859	PP
+201861	PP
+NP
+201864	PP
+201867	NP
+PP
+201873	PP
+201878	PP
+201883	PP
+201885	NP
+201890	PP
+201894	NP
+201897	PP
+201900	NP
+201904	PP
+201911	PP
+201913	NP
+201918	PP
+201931	NP
+201934	PP
+PP
+201944	NP
+201956	NP
+201960	PP
+PP
+PP
+201976	AdvP
+201980	AdvP
+201983	NP
+NP
+201987	NP
+201991	NP
+NP
+201994	NP
+201999	NP
+202002	NP
+202006	NP
+202020	NP
+202024	NP
+202028	NP
+202031	PP
+202034	PP
+202036	PP
+202040	NP
+202043	PP
+202049	PP
+202054	PP
+202057	PP
+202061	NP
+202065	NP
+202068	PP
+202072	NP
+202084	NP
+202089	NP
+NP
+202092	NP
+PP
+PP
+202096	NP
+202098	NP
+202101	PP
+202104	NP
+202109	NP
+202111	NP
+202114	NP
+202116	PP
+202123	NP
+202126	NP
+202138	NP
+202140	PP
+NP
+202145	PP
+PP
+202148	NP
+202151	NP
+202154	PP
+PP
+202158	NP
+202160	PP
+NP
+202167	NP
+202172	PP
+202176	NP
+202179	NP
+202184	NP
+202186	PP
+NP
+202192	NP
+202197	PP
+PP
+202202	NP
+202204	NP
+PP
+NP
+PP
+202213	PP
+202216	PP
+NP
+202220	PP
+202223	NP
+202225	PP
+202228	NP
+202232	NP
+202237	NP
+202239	NP
+NP
+202242	NP
+202245	NP
+NP
+202248	NP
+202253	NP
+NP
+NP
+202257	NP
+202261	NP
+202266	PP
+202268	NP
+NP
+202271	PP
+NP
+202274	NP
+202277	PP
+202282	NP
+202284	NP
+PP
+202291	NP
+202293	PP
+202298	PP
+202304	NP
+202308	NP
+NP
+202311	NP
+202313	NP
+202316	NP
+202324	NP
+202326	PP
+PP
+202332	PP
+202335	NP
+PP
+NP
+202342	PP
+202344	NP
+202346	NP
+PP
+202350	PP
+202355	NP
+202361	PP
+NP
+202364	NP
+202369	PP
+202373	NP
+NP
+202378	PP
+202381	PP
+202390	NP
+NP
+202394	NP
+202397	PP
+202401	NP
+202403	PP
+NP
+202416	NP
+PP
+PP
+202421	NP
+202423	NP
+202429	PP
+PP
+NP
+202433	PP
+NP
+202436	NP
+202438	PP
+202440	PP
+202442	NP
+202453	NP
+PP
+202457	NP
+202460	NP
+PP
+202463	NP
+PP
+202472	PP
+202477	PP
+NP
+202480	NP
+PP
+202488	PP
+202490	NP
+PP
+202493	NP
+202495	NP
+202497	NP
+202499	NP
+202504	NP
+202506	NP
+202509	PP
+PP
+PP
+202513	NP
+202517	PP
+202520	NP
+202522	PP
+202524	NP
+202529	NP
+202533	NP
+NP
+202538	NP
+202540	PP
+202544	NP
+202570	NP
+202572	PP
+202576	PP
+202580	NP
+NP
+NP
+NP
+202592	NP
+PP
+202596	NP
+202598	PP
+202601	PP
+PP
+202605	NP
+202607	NP
+202609	PP
+PP
+202617	NP
+202619	NP
+PP
+202623	PP
+202626	NP
+NP
+202629	PP
+202631	PP
+NP
+202635	PP
+202641	PP
+202645	NP
+202655	NP
+202662	PP
+PP
+202668	PP
+202671	PP
+202673	PP
+202675	NP
+202684	NP
+202686	NP
+202691	PP
+202695	PP
+202697	NP
+NP
+202703	NP
+202707	PP
+PP
+202711	NP
+202713	PP
+202716	NP
+202723	NP
+202729	NP
+PP
+202733	PP
+NP
+202736	NP
+202739	NP
+202746	PP
+NP
+202749	NP
+PP
+NP
+202766	PP
+202768	AdvP
+202772	NP
+PP
+202776	PP
+202779	NP
+NP
+202783	NP
+202786	PP
+202792	NP
+202794	NP
+202800	PP
+202802	NP
+202804	PP
+202807	NP
+202810	NP
+202814	NP
+202816	NP
+202821	NP
+202825	NP
+202829	NP
+202835	PP
+202838	NP
+202843	NP
+202847	NP
+202851	NP
+202853	PP
+PP
+202856	PP
+202859	PP
+PP
+202864	NP
+PP
+202871	NP
+NP
+202876	NP
+202879	NP
+202881	PP
+NP
+PP
+202889	NP
+202898	NP
+202905	PP
+202912	PP
+202928	NP
+202930	NP
+202933	NP
+202935	PP
+202937	PP
+202940	NP
+202944	NP
+202949	NP
+PP
+202953	NP
+202955	PP
+202957	PP
+202962	NP
+202964	PP
+202968	PP
+202971	NP
+202984	NP
+NP
+202987	NP
+202990	PP
+202992	NP
+203000	NP
+203005	PP
+203008	NP
+203011	PP
+NP
+203014	NP
+203017	NP
+NP
+203024	NP
+203026	PP
+203032	NP
+NP
+NP
+203043	NP
+PP
+203046	NP
+203048	PP
+203050	PP
+203052	NP
+203056	NP
+203068	NP
+203074	NP
+NP
+203078	NP
+203089	NP
+203094	NP
+PP
+203099	NP
+203102	PP
+203105	PP
+203111	NP
+203115	PP
+203123	NP
+NP
+203126	NP
+NP
+203133	PP
+203137	PP
+203142	PP
+PP
+203145	NP
+PP
+203148	NP
+203152	NP
+203154	NP
+203179	NP
+203195	PP
+203197	NP
+NP
+203204	NP
+203207	PP
+PP
+203211	PP
+PP
+203215	NP
+203220	NP
+PP
+203225	NP
+203228	PP
+203232	PP
+203234	NP
+203238	NP
+203245	AdvP
+203252	NP
+203254	PP
+NP
+203258	NP
+NP
+203261	NP
+203263	NP
+203266	PP
+203271	NP
+203276	NP
+203282	NP
+PP
+203289	NP
+203291	NP
+203296	NP
+203298	NP
+203300	PP
+PP
+203305	PP
+203312	AdvP
+203316	NP
+203318	PP
+PP
+203321	NP
+203325	PP
+PP
+203328	PP
+203330	NP
+PP
+NP
+203335	PP
+203340	PP
+203342	NP
+203344	NP
+203353	NP
+203363	NP
+203367	PP
+203372	PP
+203377	NP
+203379	PP
+203383	NP
+203391	NP
+203395	NP
+203398	PP
+203401	NP
+203405	NP
+PP
+203408	NP
+PP
+203413	NP
+203416	NP
+203438	PP
+203443	NP
+203446	PP
+203449	NP
+PP
+203454	PP
+203462	NP
+203468	PP
+203470	PP
+203473	NP
+203479	NP
+203482	PP
+PP
+203485	PP
+203494	NP
+203496	PP
+NP
+203499	NP
+PP
+203503	NP
+NP
+PP
+203507	PP
+203516	PP
+203520	NP
+203522	NP
+203532	PP
+203535	NP
+203538	NP
+203540	PP
+203543	NP
+203549	PP
+203551	NP
+203553	NP
+203555	NP
+203560	PP
+203563	NP
+203568	NP
+PP
+203574	PP
+203577	NP
+203580	NP
+203585	PP
+203588	NP
+203592	NP
+203599	PP
+PP
+203602	NP
+NP
+203608	PP
+203613	PP
+203620	PP
+AdvP
+203623	PP
+203627	PP
+203630	NP
+PP
+203634	NP
+PP
+203640	NP
+203642	PP
+203646	NP
+PP
+203649	PP
+203651	NP
+PP
+203655	NP
+203657	NP
+PP
+NP
+203667	PP
+203672	PP
+203677	PP
+NP
+203684	PP
+203689	PP
+203691	NP
+203694	PP
+203697	NP
+203700	NP
+PP
+PP
+203704	NP
+203709	NP
+NP
+203712	NP
+203714	NP
+PP
+203725	PP
+203727	PP
+203734	PP
+203736	NP
+203738	NP
+203742	PP
+203746	NP
+203750	PP
+NP
+PP
+203754	NP
+203758	NP
+NP
+203763	PP
+203768	PP
+PP
+203772	PP
+PP
+203777	NP
+203779	PP
+PP
+203785	PP
+203788	PP
+203791	PP
+203794	NP
+203799	PP
+NP
+203803	PP
+203806	NP
+203810	PP
+PP
+PP
+203814	NP
+203820	PP
+203833	NP
+203839	NP
+203844	PP
+203849	NP
+203852	NP
+203856	NP
+203861	NP
+203870	NP
+203875	PP
+203884	PP
+203888	NP
+203894	NP
+NP
+203900	NP
+203903	NP
+203909	NP
+203911	NP
+203916	NP
+203919	NP
+PP
+203923	NP
+203926	NP
+203932	NP
+PP
+203936	NP
+NP
+203939	PP
+203941	PP
+203944	NP
+203956	NP
+PP
+203963	PP
+203968	PP
+203973	NP
+203975	NP
+PP
+203979	NP
+203981	NP
+203992	NP
+203997	PP
+204001	NP
+PP
+204010	NP
+PP
+204017	NP
+204020	NP
+204030	NP
+204035	PP
+204041	PP
+204046	PP
+204054	NP
+204058	NP
+204061	NP
+204064	NP
+204069	PP
+NP
+204072	NP
+204074	NP
+204082	NP
+204085	NP
+204092	PP
+204095	NP
+204097	PP
+204100	NP
+204104	NP
+204117	NP
+204121	NP
+NP
+204129	NP
+204135	NP
+204141	PP
+204146	NP
+NP
+204150	NP
+NP
+204153	NP
+204159	PP
+204166	PP
+204170	PP
+204172	NP
+204180	NP
+204183	PP
+204187	PP
+204192	NP
+204203	NP
+204210	PP
+204212	NP
+PP
+204215	NP
+PP
+204218	NP
+NP
+204223	PP
+204226	NP
+204228	NP
+204235	NP
+204238	PP
+204241	PP
+204243	PP
+PP
+NP
+204248	PP
+204250	PP
+204252	NP
+204254	PP
+204259	NP
+PP
+204270	PP
+204273	PP
+204283	NP
+204293	NP
+PP
+204298	NP
+NP
+204301	NP
+204303	NP
+204305	PP
+PP
+204308	NP
+204313	NP
+204318	NP
+NP
+204322	PP
+204324	NP
+NP
+204335	NP
+204344	NP
+204347	NP
+204349	NP
+204355	PP
+NP
+204364	NP
+204366	NP
+204370	PP
+204372	NP
+PP
+PP
+204378	PP
+NP
+204381	NP
+204384	PP
+204387	NP
+PP
+204392	NP
+204397	NP
+PP
+204402	PP
+204412	NP
+204414	PP
+204416	PP
+PP
+204419	NP
+204427	NP
+204438	NP
+204449	PP
+204451	NP
+204453	PP
+NP
+204459	NP
+204462	NP
+204467	PP
+204470	PP
+204474	NP
+204477	PP
+204481	NP
+NP
+204488	NP
+NP
+204492	PP
+204495	NP
+NP
+204498	PP
+204506	NP
+204517	NP
+204528	NP
+204530	NP
+204532	NP
+204538	PP
+204540	PP
+PP
+204545	NP
+204549	PP
+204555	PP
+204564	NP
+NP
+204574	PP
+204577	NP
+NP
+204585	NP
+204589	NP
+204593	PP
+NP
+204596	PP
+NP
+204599	NP
+PP
+204604	PP
+204606	PP
+204614	NP
+204617	PP
+204619	PP
+204622	PP
+204624	NP
+204629	NP
+204636	PP
+204638	NP
+PP
+204643	NP
+204647	NP
+NP
+204653	NP
+204657	PP
+204666	PP
+204669	NP
+204677	NP
+204682	PP
+204689	PP
+PP
+204695	PP
+204698	NP
+204700	PP
+204703	PP
+204710	PP
+204713	PP
+204716	NP
+204718	NP
+204724	NP
+204726	NP
+204736	NP
+204738	NP
+204742	PP
+204744	NP
+204747	PP
+204752	PP
+204758	PP
+204764	NP
+204766	NP
+204772	NP
+204779	PP
+204785	PP
+PP
+204789	PP
+204792	PP
+204795	PP
+204800	PP
+204802	NP
+204804	PP
+204806	NP
+204808	NP
+204814	NP
+204819	PP
+204827	NP
+204829	NP
+204834	PP
+204844	NP
+204853	NP
+204855	NP
+204857	NP
+204860	NP
+204866	PP
+204869	PP
+PP
+204884	NP
+204896	PP
+204905	NP
+204907	NP
+PP
+204910	NP
+204912	NP
+NP
+204922	NP
+204928	PP
+NP
+204932	NP
+NP
+204935	NP
+204937	PP
+204940	NP
+204945	NP
+204949	PP
+204952	NP
+204955	NP
+204961	NP
+204963	NP
+204967	NP
+PP
+204971	NP
+204974	PP
+204980	PP
+PP
+204986	PP
+PP
+204991	PP
+NP
+204994	NP
+204996	NP
+204998	PP
+205006	NP
+205008	PP
+205014	NP
+PP
+205019	NP
+205022	PP
+205026	NP
+205031	NP
+205033	NP
+205036	PP
+205042	NP
+205046	NP
+205053	PP
+205059	PP
+205061	PP
+NP
+205064	NP
+NP
+205068	NP
+205070	NP
+NP
+205075	NP
+205077	NP
+205085	PP
+205089	PP
+205091	NP
+PP
+205098	NP
+205101	NP
+205106	NP
+205109	NP
+205117	NP
+205121	NP
+205123	NP
+205125	NP
+205128	PP
+205139	NP
+205144	PP
+205147	NP
+PP
+205153	NP
+PP
+205159	PP
+205162	PP
+205174	NP
+NP
+205182	NP
+205197	NP
+205199	NP
+NP
+205206	PP
+205209	NP
+205225	NP
+NP
+205229	NP
+205231	PP
+NP
+NP
+205240	NP
+NP
+205244	PP
+NP
+205247	NP
+PP
+NP
+205255	NP
+205261	NP
+NP
+PP
+PP
+205266	PP
+205270	PP
+205276	NP
+205279	NP
+205281	PP
+NP
+205285	NP
+205287	PP
+205293	NP
+205302	NP
+205307	NP
+205309	PP
+NP
+205312	NP
+205314	NP
+205317	NP
+205322	PP
+NP
+205327	NP
+205332	PP
+205339	NP
+205341	PP
+205343	NP
+PP
+205350	NP
+205359	PP
+205364	NP
+205368	PP
+205371	NP
+205375	PP
+205382	NP
+205384	PP
+205386	NP
+205391	NP
+205393	PP
+205395	NP
+205397	NP
+205399	NP
+205403	PP
+205411	NP
+NP
+205415	NP
+205418	PP
+205421	NP
+205425	NP
+205428	NP
+205430	NP
+205442	NP
+PP
+205460	NP
+205466	PP
+205471	PP
+205476	NP
+205479	NP
+205482	PP
+205487	PP
+205491	NP
+205494	NP
+205496	PP
+205500	PP
+205506	PP
+205510	PP
+205524	NP
+NP
+205530	NP
+205533	PP
+205536	NP
+205538	NP
+205552	NP
+205556	NP
+205565	NP
+205567	NP
+205570	PP
+205573	NP
+PP
+205577	NP
+205580	NP
+205583	NP
+205586	PP
+PP
+205590	PP
+205592	PP
+PP
+205595	PP
+205599	PP
+NP
+205602	PP
+205606	PP
+205610	NP
+PP
+205613	NP
+205616	PP
+205620	NP
+NP
+205624	NP
+PP
+205630	NP
+205633	AdvP
+205636	PP
+205640	PP
+205642	NP
+PP
+205646	NP
+205649	NP
+205655	NP
+205658	AdvP
+205661	PP
+205667	PP
+205670	NP
+PP
+205679	NP
+205681	NP
+205690	PP
+205694	NP
+205706	NP
+205709	PP
+205711	PP
+205714	PP
+NP
+NP
+205720	PP
+205723	PP
+PP
+205732	NP
+205736	PP
+205738	NP
+205740	NP
+205742	PP
+205746	NP
+PP
+PP
+NP
+205752	NP
+205756	PP
+205758	PP
+205762	NP
+205764	PP
+NP
+205769	NP
+NP
+205775	NP
+205778	PP
+205781	PP
+205785	NP
+205793	AdvP
+205797	NP
+205800	NP
+PP
+205803	NP
+205809	NP
+205819	NP
+205824	PP
+205829	PP
+205832	NP
+205834	PP
+205836	PP
+205839	NP
+205842	NP
+205845	NP
+205847	PP
+NP
+205850	NP
+205853	NP
+NP
+205856	PP
+NP
+205861	NP
+PP
+205865	NP
+205867	NP
+205869	PP
+PP
+205872	NP
+PP
+205875	NP
+PP
+205878	PP
+205880	NP
+205882	NP
+205885	NP
+205889	NP
+205894	NP
+205898	PP
+205901	AdvP
+205903	NP
+NP
+205908	NP
+AdvP
+205911	PP
+205917	NP
+205919	NP
+205922	NP
+PP
+PP
+NP
+205928	PP
+205932	NP
+205937	NP
+205941	PP
+205948	PP
+205956	NP
+NP
+205962	NP
+NP
+NP
+205970	NP
+PP
+NP
+205978	NP
+205984	NP
+PP
+205988	NP
+PP
+205993	NP
+205999	PP
+206004	NP
+PP
+206007	NP
+206010	NP
+PP
+206014	NP
+206024	NP
+PP
+206032	NP
+NP
+206036	NP
+206038	PP
+NP
+206044	NP
+206046	NP
+206049	PP
+206051	NP
+206054	PP
+PP
+206057	NP
+206061	NP
+206065	NP
+206067	PP
+206070	NP
+206072	NP
+NP
+NP
+206078	PP
+NP
+206082	NP
+206085	AdvP
+206090	PP
+206098	NP
+NP
+206101	PP
+PP
+206104	NP
+206107	NP
+206126	NP
+206129	NP
+206133	NP
+206139	PP
+206143	NP
+206146	PP
+206148	NP
+206150	NP
+206152	NP
+NP
+206159	NP
+PP
+206162	NP
+206165	PP
+206167	NP
+206170	NP
+206172	NP
+206175	NP
+206179	NP
+206181	PP
+206184	PP
+206188	PP
+206190	NP
+NP
+206193	NP
+206196	NP
+206200	NP
+206202	PP
+206205	PP
+206209	PP
+206211	NP
+NP
+206217	NP
+206230	NP
+PP
+206233	NP
+206235	NP
+206250	NP
+NP
+206255	NP
+PP
+206258	PP
+NP
+206262	NP
+NP
+206269	NP
+206273	PP
+NP
+206276	PP
+206281	NP
+PP
+NP
+PP
+206287	PP
+206289	PP
+NP
+206293	PP
+NP
+206296	NP
+PP
+206299	NP
+PP
+NP
+PP
+206305	NP
+NP
+206310	NP
+206313	PP
+206331	PP
+206334	PP
+206338	NP
+206357	PP
+206359	NP
+206364	PP
+206367	NP
+206372	NP
+206374	PP
+206376	PP
+206402	NP
+206418	PP
+206422	NP
+206428	PP
+NP
+PP
+206433	NP
+NP
+206436	NP
+206438	PP
+NP
+206441	NP
+206443	PP
+206448	PP
+206452	NP
+206458	PP
+206462	PP
+NP
+206470	NP
+206472	PP
+206476	NP
+206479	PP
+NP
+206488	NP
+206494	NP
+NP
+206497	PP
+206499	NP
+206501	PP
+206508	NP
+PP
+PP
+206518	NP
+PP
+206521	NP
+206525	PP
+206531	PP
+206544	NP
+PP
+206550	NP
+206552	NP
+NP
+206560	NP
+206564	PP
+PP
+206568	NP
+206570	NP
+206573	PP
+206575	NP
+PP
+206578	NP
+206581	NP
+206583	NP
+206587	PP
+206593	NP
+206601	NP
+206608	PP
+NP
+PP
+206614	NP
+206617	PP
+206619	PP
+NP
+206627	NP
+206642	NP
+206647	NP
+206653	NP
+206661	PP
+206666	PP
+206668	PP
+206671	AdvP
+206673	PP
+PP
+PP
+206678	PP
+206680	PP
+206683	PP
+206687	NP
+NP
+206690	PP
+PP
+206694	NP
+206696	NP
+PP
+206702	PP
+206704	NP
+206709	PP
+206715	NP
+206718	PP
+206726	NP
+206729	PP
+206731	AdvP
+206735	NP
+206739	PP
+NP
+PP
+206745	NP
+206748	PP
+206763	NP
+PP
+206768	PP
+206772	PP
+206776	PP
+NP
+206782	PP
+206787	NP
+206791	NP
+206793	PP
+206798	PP
+NP
+206801	NP
+206804	PP
+206816	NP
+206822	NP
+206828	PP
+NP
+206834	PP
+206841	NP
+NP
+206844	PP
+206855	PP
+NP
+206871	NP
+206876	NP
+206879	PP
+206884	NP
+PP
+206888	NP
+206890	NP
+206892	NP
+206894	NP
+206896	NP
+206900	NP
+206902	NP
+PP
+NP
+206907	PP
+206913	NP
+206917	AdjP
+206920	NP
+206924	PP
+206926	NP
+NP
+PP
+206930	PP
+206933	PP
+PP
+206940	NP
+206943	NP
+206945	NP
+206950	NP
+206952	PP
+206956	NP
+206959	PP
+PP
+206964	PP
+206966	NP
+206970	PP
+206975	NP
+206985	NP
+PP
+206989	NP
+206998	NP
+207000	NP
+207005	PP
+207014	NP
+207019	PP
+207021	NP
+207023	PP
+207025	PP
+207027	NP
+207029	NP
+207034	NP
+207038	NP
+207050	PP
+207062	NP
+207065	PP
+207068	NP
+207070	NP
+207072	PP
+207075	PP
+207082	PP
+207087	NP
+207090	PP
+207093	PP
+207096	NP
+PP
+207101	NP
+207103	NP
+PP
+207106	NP
+207116	NP
+207121	NP
+NP
+207137	NP
+PP
+207154	NP
+NP
+207159	NP
+207163	PP
+207167	NP
+PP
+207172	NP
+207174	NP
+207180	PP
+NP
+207186	PP
+NP
+PP
+207190	NP
+NP
+PP
+207196	PP
+207203	PP
+207206	PP
+207210	NP
+207212	PP
+207215	NP
+207219	NP
+NP
+207224	PP
+207227	PP
+207233	NP
+207242	PP
+207244	NP
+207246	PP
+207248	NP
+207250	NP
+NP
+207256	NP
+207263	NP
+207272	PP
+207277	PP
+207279	PP
+NP
+207287	PP
+PP
+207291	NP
+207293	NP
+NP
+207297	NP
+207300	NP
+207306	NP
+207309	NP
+207320	NP
+207328	NP
+207337	NP
+PP
+207342	PP
+207346	NP
+207348	NP
+207353	NP
+NP
+207359	NP
+207361	NP
+PP
+207364	PP
+NP
+207368	NP
+207373	PP
+207375	PP
+207377	PP
+207379	PP
+207385	PP
+207387	NP
+207389	PP
+207394	NP
+207397	NP
+207400	PP
+207404	NP
+207410	NP
+207412	PP
+207415	VP
+NP
+207420	NP
+PP
+207430	NP
+207438	PP
+NP
+207446	PP
+NP
+207449	PP
+207451	PP
+207456	NP
+207459	NP
+PP
+207464	NP
+207467	PP
+207469	NP
+207471	PP
+207479	NP
+207483	PP
+207485	PP
+207487	PP
+207493	NP
+207495	NP
+NP
+207498	PP
+207501	PP
+207504	PP
+PP
+PP
+207508	NP
+NP
+207515	PP
+207518	NP
+207529	NP
+207538	NP
+207546	NP
+207549	NP
+207551	NP
+NP
+207555	PP
+NP
+207558	NP
+207560	NP
+207562	NP
+207566	PP
+PP
+207569	PP
+207573	PP
+207575	NP
+207583	NP
+207588	PP
+207592	NP
+PP
+207596	PP
+207606	NP
+207609	NP
+207611	NP
+207613	NP
+207617	NP
+NP
+207621	PP
+207624	PP
+207627	PP
+207629	NP
+NP
+207634	PP
+207637	PP
+207640	PP
+207643	NP
+207647	PP
+207651	NP
+PP
+207655	NP
+207659	NP
+207661	PP
+207663	NP
+207665	NP
+207668	NP
+207677	NP
+207679	NP
+PP
+PP
+207683	PP
+207687	NP
+NP
+207690	NP
+207692	PP
+207695	NP
+207697	PP
+207699	NP
+PP
+NP
+207703	PP
+PP
+207708	PP
+207710	NP
+207712	NP
+207727	NP
+207733	NP
+207735	PP
+207738	PP
+207746	PP
+PP
+207750	NP
+207759	NP
+207765	NP
+207770	NP
+207772	PP
+207778	NP
+207780	PP
+207782	NP
+NP
+207786	PP
+207789	NP
+207791	NP
+207794	NP
+207803	PP
+207815	NP
+PP
+PP
+NP
+207820	PP
+PP
+207825	NP
+207832	NP
+207838	NP
+207841	NP
+207844	PP
+207852	PP
+207854	NP
+PP
+NP
+207858	PP
+207860	NP
+PP
+207864	NP
+NP
+207867	PP
+207869	NP
+207872	NP
+207876	PP
+207878	NP
+207880	PP
+207883	PP
+PP
+207886	NP
+207888	NP
+207890	NP
+NP
+PP
+207898	NP
+PP
+207906	NP
+207914	NP
+207916	PP
+207919	PP
+207921	PP
+PP
+207925	PP
+207928	NP
+NP
+PP
+207932	PP
+207935	PP
+207939	PP
+207942	NP
+207945	PP
+207947	PP
+NP
+207950	PP
+207952	PP
+NP
+207956	PP
+207958	NP
+207960	NP
+PP
+207963	NP
+207966	NP
+207968	NP
+207971	PP
+207973	PP
+207977	PP
+207982	NP
+207984	PP
+207988	NP
+207991	NP
+207999	PP
+208001	NP
+208007	PP
+PP
+208010	PP
+208012	PP
+208014	NP
+208016	PP
+208019	PP
+208023	NP
+208026	PP
+NP
+208039	NP
+208042	NP
+208045	PP
+208048	NP
+208050	NP
+208052	PP
+208061	NP
+NP
+208067	NP
+208070	PP
+208072	PP
+208075	PP
+PP
+NP
+208083	PP
+208088	NP
+208091	NP
+208098	NP
+208100	PP
+NP
+208105	NP
+PP
+208108	NP
+208111	NP
+NP
+208117	NP
+208121	AdjP
+208125	PP
+208142	PP
+208144	AdvP
+208146	PP
+208150	PP
+PP
+NP
+208155	PP
+208168	NP
+208176	PP
+NP
+208193	NP
+208195	PP
+208199	PP
+208206	NP
+208211	PP
+208214	PP
+208217	PP
+208221	PP
+PP
+208224	PP
+208230	NP
+208233	NP
+208236	PP
+NP
+208239	PP
+208244	PP
+208246	NP
+208251	NP
+208253	NP
+208256	NP
+NP
+208259	NP
+208261	NP
+208263	NP
+208267	PP
+208281	NP
+NP
+208285	PP
+208291	PP
+208296	NP
+208298	NP
+208302	NP
+208307	NP
+208310	PP
+208312	NP
+208317	NP
+208319	PP
+208323	NP
+208325	PP
+208329	NP
+208336	PP
+NP
+208339	PP
+208346	PP
+208357	PP
+NP
+208365	NP
+208368	PP
+208370	NP
+PP
+208374	NP
+208378	NP
+208391	PP
+208394	NP
+208399	NP
+208401	NP
+PP
+208404	NP
+PP
+208408	NP
+208410	NP
+PP
+208418	PP
+NP
+208422	PP
+208424	NP
+208426	PP
+208429	NP
+PP
+NP
+208435	NP
+PP
+208439	NP
+NP
+NP
+208443	NP
+NP
+PP
+208448	PP
+208450	PP
+NP
+208456	NP
+NP
+208462	NP
+208478	PP
+PP
+NP
+208487	NP
+208489	NP
+PP
+208494	NP
+PP
+208498	NP
+PP
+NP
+208502	NP
+208505	PP
+208508	NP
+208511	NP
+208514	NP
+208521	NP
+208524	PP
+208528	NP
+208539	PP
+208541	PP
+208543	NP
+208545	NP
+208548	NP
+208550	NP
+208552	PP
+208555	PP
+208558	NP
+PP
+208561	PP
+NP
+208565	NP
+208570	PP
+208572	NP
+208576	PP
+208589	NP
+208598	NP
+208607	PP
+208613	PP
+208617	PP
+208624	NP
+208626	NP
+208629	NP
+208636	NP
+208643	PP
+208646	NP
+208654	NP
+208661	PP
+208666	PP
+208668	NP
+208671	PP
+208680	PP
+208685	NP
+208687	PP
+208691	NP
+208693	NP
+208695	PP
+208704	PP
+208706	NP
+208710	NP
+208713	NP
+208719	NP
+208724	PP
+208728	PP
+208731	NP
+208733	NP
+208740	PP
+208744	PP
+208759	PP
+208767	NP
+208774	PP
+208776	PP
+NP
+208779	PP
+208782	PP
+NP
+208788	PP
+208792	PP
+208798	PP
+208802	PP
+208804	NP
+208809	PP
+208813	NP
+208816	PP
+208819	NP
+208821	NP
+208823	PP
+208830	PP
+208832	NP
+208840	PP
+208852	PP
+208855	NP
+PP
+NP
+208861	NP
+208863	NP
+PP
+NP
+208883	NP
+208885	NP
+208888	NP
+208892	NP
+208895	NP
+208899	NP
+208903	PP
+208905	PP
+208909	NP
+208911	PP
+208917	PP
+208923	PP
+208928	PP
+208932	NP
+208937	NP
+208941	PP
+208945	NP
+208952	NP
+PP
+208955	PP
+PP
+208960	NP
+208966	PP
+208977	PP
+208990	NP
+208994	PP
+208998	NP
+209001	NP
+PP
+209004	NP
+209009	NP
+209018	PP
+209020	NP
+209023	NP
+209025	NP
+209029	NP
+PP
+209033	PP
+209036	PP
+209039	NP
+209044	NP
+209046	NP
+209048	PP
+NP
+209051	NP
+209054	NP
+209057	PP
+209061	PP
+NP
+209067	PP
+209071	PP
+209073	NP
+209077	PP
+NP
+209080	PP
+209082	NP
+NP
+209085	PP
+209088	NP
+209091	PP
+PP
+209103	NP
+209105	NP
+209109	NP
+209111	NP
+209121	NP
+209123	PP
+209131	PP
+PP
+209135	PP
+209139	PP
+209141	NP
+209143	PP
+NP
+209150	PP
+209156	PP
+NP
+NP
+209164	PP
+209171	NP
+PP
+209177	NP
+209183	NP
+209190	PP
+209194	NP
+209198	NP
+209207	PP
+209210	PP
+NP
+209218	PP
+PP
+209224	NP
+209226	PP
+209228	NP
+PP
+PP
+NP
+209233	PP
+209245	PP
+209253	NP
+209261	PP
+209266	PP
+209269	PP
+209273	PP
+209280	PP
+PP
+209285	NP
+209293	PP
+209297	NP
+209301	NP
+PP
+209304	PP
+209306	NP
+PP
+209309	PP
+209311	NP
+209317	PP
+209322	NP
+209327	NP
+209332	PP
+209335	NP
+209338	NP
+209340	PP
+NP
+209344	PP
+209346	NP
+209350	PP
+209353	NP
+209355	PP
+209358	NP
+209361	NP
+209365	NP
+209367	NP
+209369	PP
+209371	NP
+209373	PP
+NP
+209377	PP
+209380	NP
+209384	NP
+209386	NP
+209397	NP
+209407	NP
+209411	NP
+209415	PP
+209418	PP
+209423	PP
+209425	NP
+209430	NP
+NP
+209433	NP
+209436	NP
+209444	PP
+209449	PP
+209457	NP
+209471	NP
+209473	NP
+209478	VP
+209484	NP
+209487	NP
+209490	NP
+209504	PP
+209507	NP
+209512	PP
+NP
+209525	NP
+PP
+209532	NP
+209534	PP
+209536	PP
+209539	NP
+209550	NP
+209552	NP
+209554	NP
+209557	PP
+209559	NP
+209563	NP
+209570	NP
+209575	PP
+209584	PP
+209590	NP
+209595	PP
+209600	NP
+209610	PP
+209614	NP
+209618	NP
+209624	NP
+209629	PP
+PP
+209632	NP
+PP
+209641	NP
+209643	NP
+209650	NP
+209653	NP
+209656	PP
+PP
+209661	NP
+NP
+209667	NP
+NP
+209676	NP
+209678	NP
+209681	NP
+209692	NP
+209694	NP
+209699	NP
+209705	NP
+NP
+209719	PP
+209722	NP
+209727	NP
+209731	PP
+PP
+209739	PP
+NP
+209743	NP
+PP
+209752	NP
+209756	NP
+209760	PP
+209762	NP
+PP
+209766	NP
+NP
+209770	NP
+209772	NP
+209775	NP
+209778	PP
+209780	NP
+PP
+209784	NP
+209792	NP
+PP
+PP
+209806	PP
+PP
+PP
+209815	PP
+209822	NP
+209824	PP
+209826	PP
+209840	NP
+209844	NP
+209851	PP
+209868	NP
+209875	NP
+209887	PP
+209894	PP
+209897	NP
+209899	NP
+209902	NP
+209910	PP
+209913	NP
+NP
+209917	NP
+209919	PP
+209921	PP
+PP
+209925	NP
+209929	PP
+209934	NP
+PP
+209938	PP
+209942	PP
+209945	NP
+209948	PP
+209950	PP
+209952	PP
+209959	PP
+209972	PP
+209981	PP
+PP
+209984	NP
+209986	PP
+PP
+209990	PP
+NP
+209993	PP
+209995	PP
+209999	PP
+210004	NP
+210006	PP
+210014	PP
+210020	NP
+210027	PP
+210030	PP
+210032	NP
+210037	NP
+210042	NP
+210046	NP
+PP
+210058	NP
+210062	PP
+210065	NP
+PP
+NP
+210069	NP
+210076	PP
+210078	NP
+NP
+210082	NP
+210085	PP
+210091	NP
+210093	NP
+210095	NP
+210100	NP
+NP
+210120	PP
+210129	NP
+210132	NP
+210136	NP
+210146	PP
+210151	PP
+210155	NP
+210157	PP
+PP
+210161	NP
+NP
+210166	NP
+210171	NP
+210174	PP
+210180	PP
+PP
+PP
+210185	NP
+210187	PP
+210191	NP
+210193	NP
+210195	NP
+210199	NP
+210203	PP
+210205	PP
+210214	PP
+NP
+210217	NP
+210220	PP
+NP
+210225	NP
+210228	NP
+210230	PP
+210236	NP
+210241	NP
+NP
+210248	NP
+PP
+210251	PP
+210254	PP
+210257	PP
+NP
+210260	PP
+210262	NP
+210264	PP
+NP
+210269	PP
+210271	PP
+PP
+PP
+210281	NP
+210284	PP
+PP
+210287	NP
+PP
+210291	NP
+210293	PP
+210303	NP
+210305	NP
+210316	AdvP
+210325	NP
+210330	PP
+210332	NP
+210339	NP
+210343	PP
+210345	NP
+210353	NP
+PP
+210356	PP
+NP
+PP
+210362	NP
+210370	PP
+210373	NP
+210379	NP
+210381	PP
+210383	NP
+210387	NP
+210390	NP
+210392	NP
+210396	NP
+210403	NP
+210408	PP
+PP
+210411	PP
+210413	NP
+210418	PP
+210420	PP
+210424	NP
+210427	NP
+210433	NP
+210440	PP
+210445	NP
+210448	PP
+PP
+210455	PP
+210457	PP
+210472	NP
+210483	NP
+210485	PP
+NP
+210491	NP
+PP
+NP
+210502	PP
+210511	NP
+210514	PP
+210516	PP
+210518	NP
+210527	NP
+PP
+210534	NP
+PP
+210543	PP
+210546	PP
+210550	PP
+PP
+210553	NP
+210559	NP
+210569	NP
+210579	NP
+210584	NP
+210589	PP
+210594	NP
+210598	PP
+210600	PP
+210603	NP
+210606	NP
+210614	NP
+210619	PP
+210621	NP
+NP
+210624	NP
+PP
+210630	PP
+210635	NP
+210640	NP
+210646	NP
+PP
+210654	NP
+210656	NP
+210660	NP
+210664	PP
+NP
+210669	PP
+PP
+210679	AdvP
+210683	NP
+210685	PP
+PP
+210688	NP
+210692	PP
+PP
+210696	PP
+NP
+210699	AdjP
+210702	NP
+210710	PP
+NP
+210713	NP
+210715	NP
+210722	NP
+210741	PP
+210752	NP
+210754	PP
+210757	PP
+210764	NP
+PP
+210767	NP
+210769	PP
+210773	PP
+210780	NP
+210795	PP
+210801	NP
+210808	PP
+210810	PP
+210812	NP
+PP
+210816	PP
+210818	NP
+210829	PP
+210832	NP
+210834	NP
+PP
+210837	NP
+210845	NP
+210848	NP
+210857	PP
+PP
+210860	PP
+210865	PP
+210868	PP
+210871	NP
+210876	PP
+210880	NP
+NP
+210888	PP
+210890	PP
+210893	PP
+210901	PP
+NP
+210911	NP
+210915	NP
+210917	NP
+210921	NP
+210928	PP
+210931	PP
+210937	PP
+NP
+210941	NP
+210943	NP
+210949	PP
+NP
+PP
+210962	NP
+PP
+210967	PP
+210971	PP
+210977	NP
+210980	NP
+210982	PP
+210986	PP
+210990	NP
+210995	PP
+PP
+211001	PP
+211005	PP
+211007	PP
+211012	NP
+211025	PP
+211031	NP
+211033	PP
+211046	NP
+211049	PP
+211057	NP
+211067	PP
+211075	PP
+PP
+211081	NP
+PP
+211087	AdvP
+211089	NP
+211092	NP
+211099	NP
+PP
+211102	PP
+211105	NP
+211113	PP
+NP
+211118	NP
+211127	PP
+211129	NP
+211132	PP
+NP
+211143	PP
+NP
+211147	PP
+211149	NP
+211152	NP
+211159	NP
+NP
+211163	PP
+211167	PP
+211170	PP
+211178	PP
+211205	NP
+211208	NP
+211211	PP
+211214	NP
+PP
+211219	PP
+211224	NP
+PP
+211228	NP
+211230	NP
+211235	PP
+211237	NP
+PP
+211245	NP
+211249	PP
+211252	NP
+211261	NP
+211265	NP
+211270	NP
+211272	PP
+211276	NP
+211278	NP
+211284	NP
+211286	AdvP
+211288	PP
+211293	NP
+PP
+211297	PP
+211306	NP
+211308	NP
+211319	NP
+211336	NP
+211338	PP
+NP
+211354	NP
+211357	PP
+211363	PP
+211366	NP
+211368	NP
+211370	NP
+AdvP
+NP
+211374	PP
+211376	NP
+211378	PP
+NP
+211384	AdjP
+211386	PP
+211391	PP
+211394	PP
+211400	PP
+211406	NP
+211408	PP
+211411	PP
+211414	PP
+211417	NP
+211425	NP
+211438	PP
+PP
+PP
+211442	NP
+NP
+211446	NP
+211449	PP
+211451	PP
+211453	NP
+211459	NP
+211467	PP
+NP
+211476	NP
+211484	PP
+211511	PP
+211513	PP
+211515	PP
+NP
+211525	NP
+211529	NP
+211538	NP
+211541	NP
+211546	NP
+211560	NP
+211563	PP
+211566	NP
+211572	NP
+211575	NP
+211580	PP
+211585	PP
+211587	NP
+211590	PP
+211594	NP
+NP
+211601	NP
+NP
+211604	PP
+211607	PP
+211611	PP
+211625	AdjP
+211630	NP
+211635	NP
+211644	NP
+211647	PP
+211650	NP
+211656	NP
+211660	NP
+211664	NP
+211671	PP
+211673	PP
+PP
+PP
+211677	NP
+211681	PP
+211684	PP
+211687	PP
+NP
+211701	NP
+NP
+211713	PP
+211715	PP
+211718	NP
+211726	NP
+211731	NP
+211735	NP
+PP
+211739	NP
+211741	PP
+211743	NP
+211745	PP
+211749	PP
+211756	PP
+211758	NP
+211761	PP
+211763	PP
+PP
+211770	NP
+211772	PP
+PP
+NP
+211777	PP
+211781	PP
+211787	PP
+211789	PP
+211794	NP
+211802	PP
+PP
+211808	NP
+211810	PP
+211812	PP
+211815	NP
+211820	NP
+211827	PP
+211832	NP
+NP
+211835	NP
+211839	NP
+211848	NP
+211850	PP
+211854	PP
+211858	NP
+211860	PP
+211862	NP
+211865	NP
+211870	NP
+211874	NP
+211879	NP
+211882	PP
+211884	PP
+211891	PP
+211904	PP
+NP
+211908	NP
+211911	PP
+PP
+211916	PP
+211920	PP
+211926	NP
+211929	NP
+211934	NP
+211939	PP
+211943	PP
+211945	PP
+211949	PP
+211952	PP
+211954	PP
+211959	PP
+211961	NP
+211964	NP
+211969	NP
+211973	NP
+211980	PP
+211985	PP
+212002	PP
+NP
+212005	PP
+212007	PP
+212015	PP
+NP
+212029	NP
+212034	PP
+212037	NP
+NP
+PP
+212043	NP
+212049	NP
+212055	PP
+212058	NP
+212061	NP
+212063	NP
+212066	NP
+212073	PP
+PP
+212079	PP
+212084	NP
+212086	PP
+NP
+212093	PP
+NP
+212107	PP
+212109	PP
+PP
+NP
+212123	NP
+212143	NP
+212146	NP
+212149	NP
+NP
+212152	PP
+212154	PP
+212166	NP
+212174	NP
+NP
+212178	NP
+NP
+212181	NP
+212188	NP
+212195	NP
+212197	NP
+212201	NP
+NP
+212204	PP
+212206	NP
+212208	NP
+212214	NP
+PP
+212219	NP
+NP
+PP
+212226	PP
+PP
+212231	PP
+PP
+212235	NP
+212240	NP
+212245	NP
+212257	NP
+212259	NP
+212264	NP
+212272	NP
+212276	NP
+212281	NP
+212283	PP
+212290	PP
+212296	NP
+212300	NP
+NP
+212311	PP
+212318	NP
+212321	PP
+212324	NP
+NP
+NP
+212328	NP
+212330	PP
+212333	NP
+212335	PP
+212337	NP
+PP
+NP
+212344	NP
+212346	NP
+212350	PP
+212353	PP
+212355	PP
+212359	NP
+212365	NP
+212367	PP
+212370	NP
+212373	PP
+NP
+212378	NP
+212384	NP
+212391	NP
+212394	PP
+212396	PP
+212401	PP
+212408	PP
+212411	NP
+212414	NP
+212418	NP
+AdvP
+212421	PP
+212423	AdvP
+212427	PP
+PP
+212431	PP
+212439	NP
+212441	NP
+212443	NP
+212453	PP
+212466	NP
+212469	PP
+212471	PP
+212474	PP
+212477	NP
+212484	PP
+PP
+212487	PP
+212489	PP
+PP
+PP
+212495	NP
+212505	PP
+212511	NP
+212515	PP
+212520	PP
+212523	PP
+PP
+212526	PP
+212530	NP
+212538	NP
+212540	PP
+NP
+212547	PP
+NP
+212551	PP
+212553	NP
+212556	PP
+212559	PP
+212565	NP
+212573	NP
+AdvP
+212579	NP
+212582	NP
+PP
+212587	NP
+212593	NP
+212602	PP
+212605	NP
+212611	PP
+PP
+NP
+212615	NP
+212618	NP
+NP
+PP
+212625	NP
+212627	PP
+PP
+212631	NP
+212633	NP
+PP
+212636	PP
+212638	NP
+212640	NP
+212644	NP
+212647	NP
+212650	NP
+212657	PP
+212660	AdvP
+212662	NP
+PP
+212665	NP
+212669	NP
+212672	PP
+212678	NP
+212684	NP
+212686	NP
+212688	NP
+212690	NP
+NP
+212693	NP
+NP
+212701	NP
+212717	PP
+212722	PP
+212727	PP
+212730	NP
+212733	PP
+PP
+212740	NP
+212742	NP
+212744	NP
+212746	PP
+PP
+NP
+212751	NP
+212753	PP
+212755	NP
+212758	NP
+212766	NP
+212768	PP
+212770	NP
+212772	PP
+212787	NP
+PP
+212793	NP
+PP
+NP
+212800	PP
+212803	PP
+212819	NP
+NP
+212824	NP
+212830	NP
+212832	NP
+212836	PP
+212839	NP
+NP
+212847	NP
+NP
+212852	NP
+212854	NP
+PP
+212860	NP
+212866	NP
+212868	PP
+212873	NP
+212877	PP
+212879	NP
+212887	PP
+212892	NP
+212899	PP
+PP
+NP
+212904	PP
+212906	PP
+NP
+212913	NP
+212926	NP
+212933	PP
+212941	PP
+212945	AdvP
+212947	PP
+PP
+212952	PP
+212955	PP
+212958	NP
+212963	NP
+NP
+212966	PP
+212971	PP
+NP
+212975	NP
+212981	NP
+212986	NP
+213000	AdvP
+213004	NP
+213007	PP
+NP
+213011	NP
+213017	PP
+213025	NP
+PP
+213033	PP
+213038	PP
+NP
+213045	NP
+PP
+213057	NP
+213061	NP
+213067	PP
+NP
+213070	NP
+213075	NP
+213082	NP
+213089	NP
+213093	NP
+213097	NP
+213099	NP
+PP
+213112	PP
+NP
+PP
+213138	NP
+213145	NP
+213147	NP
+213149	NP
+213151	NP
+213154	PP
+213156	PP
+213159	PP
+213161	PP
+PP
+213168	NP
+213173	NP
+213178	PP
+213183	NP
+213187	NP
+PP
+213190	NP
+NP
+PP
+213195	PP
+PP
+213198	PP
+213201	PP
+213203	PP
+213210	PP
+213212	NP
+213218	PP
+213227	PP
+NP
+213234	NP
+213236	NP
+PP
+213239	NP
+213254	NP
+213262	NP
+213267	NP
+PP
+213271	PP
+NP
+213274	NP
+213278	NP
+213281	NP
+213285	NP
+213297	NP
+213303	NP
+213308	NP
+213310	PP
+213312	NP
+213314	NP
+213319	NP
+PP
+213332	PP
+NP
+213341	PP
+213346	PP
+213350	NP
+213352	PP
+213354	NP
+213365	PP
+213369	NP
+NP
+213373	NP
+213387	NP
+PP
+213390	NP
+213396	NP
+213399	NP
+213408	NP
+213410	NP
+213421	NP
+213426	NP
+PP
+213434	PP
+213436	PP
+213440	NP
+213445	NP
+213452	NP
+213454	PP
+213457	NP
+NP
+213460	NP
+213462	NP
+213465	NP
+213474	NP
+213480	NP
+213483	NP
+213490	NP
+213492	NP
+NP
+213497	NP
+213499	NP
+213502	NP
+213505	PP
+213510	NP
+213517	NP
+213523	NP
+213528	NP
+213535	NP
+213538	NP
+213547	PP
+213549	NP
+213552	PP
+213554	VP
+NP
+213558	NP
+213566	NP
+213569	PP
+213574	NP
+213577	NP
+PP
+213580	NP
+213582	PP
+213584	PP
+213589	NP
+213592	NP
+213594	PP
+213598	PP
+213600	NP
+213602	PP
+PP
+213614	PP
+213618	PP
+213622	NP
+213625	PP
+PP
+NP
+213629	NP
+NP
+213634	VP
+PP
+213638	NP
+213660	NP
+213662	NP
+213664	NP
+213666	PP
+213671	PP
+213676	NP
+NP
+213680	NP
+PP
+213683	PP
+213687	PP
+213694	PP
+213704	NP
+213707	PP
+213709	NP
+NP
+213715	NP
+213721	PP
+213723	NP
+NP
+213730	NP
+213733	PP
+213735	PP
+213738	PP
+213744	NP
+213752	NP
+213754	PP
+213756	NP
+213758	PP
+213762	NP
+PP
+213767	NP
+213769	AdjP
+213771	PP
+213775	PP
+213777	NP
+213792	NP
+213801	PP
+213809	PP
+213817	NP
+213819	NP
+213822	PP
+NP
+213826	PP
+NP
+213830	NP
+213833	PP
+213835	NP
+213839	PP
+213847	PP
+213849	PP
+NP
+213853	PP
+213855	PP
+213859	NP
+213865	NP
+213877	PP
+213879	NP
+NP
+213886	NP
+213889	PP
+213892	NP
+213896	NP
+213898	AdvP
+213901	PP
+213907	PP
+213911	PP
+213913	PP
+213918	NP
+213920	NP
+213922	PP
+213928	PP
+213930	PP
+213933	PP
+213936	NP
+213947	NP
+PP
+213951	PP
+213954	PP
+213957	PP
+NP
+213963	PP
+213965	PP
+213972	NP
+213975	PP
+213977	PP
+213980	PP
+PP
+PP
+213986	PP
+NP
+213989	NP
+213992	NP
+213994	PP
+214000	PP
+214002	PP
+NP
+214007	NP
+214013	NP
+214019	PP
+214023	PP
+214025	AdvP
+214027	NP
+214029	PP
+NP
+214032	PP
+214035	PP
+PP
+214038	NP
+PP
+214041	PP
+214044	NP
+214048	PP
+PP
+214055	NP
+214057	PP
+214059	NP
+214066	PP
+214069	PP
+214078	PP
+NP
+214082	PP
+214088	PP
+NP
+NP
+214092	PP
+214094	PP
+214104	PP
+214111	NP
+214113	PP
+PP
+214119	NP
+214125	PP
+214129	NP
+PP
+PP
+214134	PP
+PP
+214139	PP
+214141	NP
+214145	NP
+214148	PP
+214152	NP
+PP
+214155	PP
+214160	NP
+214162	NP
+214168	PP
+214170	PP
+214174	NP
+214179	NP
+214184	NP
+214186	PP
+PP
+NP
+214194	PP
+214202	NP
+214205	NP
+214207	PP
+NP
+214211	NP
+214214	NP
+NP
+214218	PP
+214220	NP
+214227	PP
+NP
+214232	NP
+214235	PP
+214237	PP
+NP
+214241	PP
+214243	PP
+PP
+PP
+214247	PP
+214249	NP
+214252	NP
+NP
+214255	NP
+PP
+214258	NP
+NP
+214261	NP
+214265	PP
+214267	NP
+214272	NP
+PP
+214275	NP
+PP
+214278	PP
+NP
+PP
+214287	PP
+214291	NP
+NP
+214294	NP
+PP
+214297	PP
+PP
+214301	NP
+214305	NP
+214307	NP
+NP
+PP
+214314	PP
+214317	NP
+214320	PP
+214334	PP
+214336	PP
+214339	PP
+NP
+214342	PP
+NP
+214345	NP
+214354	NP
+PP
+214359	PP
+214362	NP
+214365	PP
+214368	NP
+214374	PP
+214376	PP
+214379	NP
+214381	NP
+214392	NP
+214396	NP
+214398	NP
+214401	NP
+214403	PP
+214407	PP
+214409	NP
+214411	NP
+214413	PP
+214416	NP
+214418	NP
+214420	PP
+214423	NP
+214431	NP
+214433	NP
+214435	PP
+214437	PP
+214444	PP
+214449	PP
+214453	PP
+214457	PP
+PP
+NP
+NP
+NP
+214464	PP
+214466	NP
+214468	NP
+NP
+PP
+PP
+PP
+214476	PP
+214478	PP
+214481	NP
+PP
+NP
+214488	PP
+PP
+214491	PP
+214494	PP
+214496	NP
+214498	NP
+214501	NP
+214507	PP
+214509	NP
+214514	PP
+214517	PP
+214519	PP
+214525	PP
+214530	NP
+214534	NP
+214539	PP
+214544	PP
+214547	PP
+214550	NP
+PP
+NP
+214555	NP
+214559	NP
+214562	NP
+214569	NP
+214576	PP
+214584	PP
+214587	PP
+NP
+214590	NP
+214593	PP
+214595	PP
+214597	PP
+214600	PP
+PP
+NP
+NP
+214605	PP
+214607	PP
+214611	NP
+214618	NP
+214620	PP
+214623	PP
+214626	PP
+NP
+214630	PP
+214632	PP
+PP
+NP
+NP
+214639	PP
+214641	NP
+NP
+PP
+214646	PP
+214648	NP
+214652	NP
+214655	PP
+PP
+214659	PP
+214661	NP
+PP
+214665	PP
+214667	NP
+214669	PP
+NP
+214674	NP
+214678	PP
+214680	PP
+214684	PP
+214688	NP
+214691	NP
+NP
+214694	PP
+214696	PP
+214701	NP
+214703	PP
+PP
+PP
+214707	NP
+214711	PP
+214713	PP
+NP
+214717	PP
+214719	NP
+214723	NP
+PP
+PP
+214727	NP
+214731	PP
+214733	PP
+214735	PP
+214740	PP
+214745	NP
+214749	PP
+214752	NP
+214755	PP
+214757	PP
+NP
+PP
+214762	PP
+214766	NP
+214770	NP
+214773	NP
+214775	PP
+NP
+214778	NP
+214780	NP
+214783	NP
+214788	NP
+214790	PP
+214792	NP
+PP
+PP
+NP
+214797	NP
+214800	PP
+214802	NP
+PP
+214808	PP
+214811	NP
+214815	PP
+214817	NP
+214820	PP
+214824	PP
+214828	PP
+214832	PP
+214834	PP
+214840	NP
+214843	PP
+214848	PP
+NP
+214859	PP
+214865	PP
+214872	NP
+214877	PP
+214879	PP
+214881	NP
+214883	NP
+PP
+214887	PP
+PP
+214892	NP
+214894	NP
+214898	NP
+214900	NP
+214902	PP
+214904	NP
+PP
+PP
+214908	PP
+214910	NP
+214912	PP
+NP
+214915	PP
+214917	NP
+214920	NP
+NP
+214923	NP
+214926	NP
+PP
+NP
+PP
+214931	NP
+NP
+214934	NP
+214937	PP
+214942	PP
+214945	NP
+214949	PP
+214952	NP
+214956	NP
+PP
+214960	NP
+214962	NP
+PP
+214965	NP
+214968	NP
+214970	PP
+214974	NP
+214982	NP
+214991	NP
+214994	PP
+214999	PP
+NP
+PP
+215007	NP
+215012	NP
+215019	NP
+215021	NP
+215024	PP
+PP
+215029	NP
+215033	NP
+215045	NP
+215049	PP
+NP
+PP
+215053	NP
+215055	NP
+PP
+NP
+215059	NP
+215063	NP
+215066	PP
+215070	NP
+215072	NP
+PP
+215075	NP
+PP
+215078	PP
+215080	NP
+NP
+215085	NP
+215087	NP
+NP
+PP
+PP
+215092	PP
+215097	PP
+215099	NP
+NP
+215102	NP
+215105	AdjP
+215107	PP
+215109	PP
+PP
+NP
+215113	PP
+215117	PP
+215123	NP
+NP
+215127	NP
+215131	PP
+NP
+215135	PP
+215137	NP
+215142	NP
+PP
+215146	NP
+215158	PP
+215163	NP
+215169	NP
+215173	PP
+215175	PP
+215178	NP
+215185	NP
+215187	PP
+215190	PP
+215195	PP
+NP
+215200	NP
+215206	NP
+NP
+215209	PP
+PP
+215212	NP
+PP
+PP
+215217	PP
+PP
+215221	PP
+215223	PP
+215225	PP
+215228	PP
+215231	PP
+PP
+215237	NP
+215239	NP
+215241	NP
+215243	NP
+PP
+PP
+215259	PP
+215261	NP
+215263	NP
+215265	NP
+215267	NP
+215271	PP
+215274	NP
+PP
+215280	PP
+215282	PP
+215284	NP
+215288	PP
+215292	NP
+215298	PP
+215300	AdvP
+PP
+215305	NP
+215308	PP
+PP
+215312	NP
+215314	PP
+PP
+215318	NP
+PP
+215322	NP
+PP
+PP
+215328	PP
+PP
+NP
+215332	PP
+PP
+NP
+215339	NP
+215346	PP
+215349	PP
+PP
+NP
+215357	PP
+215360	PP
+215362	PP
+215364	PP
+PP
+215367	NP
+PP
+215370	NP
+215372	NP
+215374	NP
+215384	NP
+215387	NP
+215391	PP
+215394	NP
+PP
+215397	PP
+215403	PP
+215405	PP
+215408	NP
+PP
+215411	NP
+215414	NP
+PP
+215417	PP
+215419	PP
+NP
+NP
+215424	PP
+215426	PP
+215428	NP
+215436	NP
+NP
+215441	NP
+215444	PP
+215446	NP
+NP
+215452	NP
+PP
+215458	NP
+215465	NP
+215472	PP
+NP
+215477	PP
+215482	PP
+215485	PP
+NP
+215490	NP
+PP
+215493	PP
+215495	PP
+NP
+215500	NP
+215502	PP
+215504	NP
+215506	PP
+NP
+PP
+215511	NP
+215513	PP
+215519	PP
+215523	PP
+215525	NP
+215529	PP
+215531	PP
+215533	NP
+PP
+215538	PP
+215542	PP
+215544	NP
+215548	NP
+215550	NP
+215552	NP
+215558	NP
+215564	NP
+215567	PP
+NP
+215573	PP
+215577	NP
+215581	NP
+215583	PP
+NP
+215587	PP
+215590	NP
+PP
+215597	PP
+215600	PP
+215602	NP
+215604	NP
+215606	PP
+215615	NP
+215622	NP
+215624	PP
+215633	NP
+215635	PP
+215638	PP
+215641	NP
+215643	NP
+215646	PP
+215648	PP
+215651	PP
+215654	PP
+NP
+215657	PP
+215662	PP
+215668	PP
+215674	PP
+215676	PP
+PP
+215680	PP
+PP
+PP
+215684	NP
+215688	NP
+215703	NP
+215705	NP
+NP
+215709	PP
+215712	PP
+215719	NP
+215724	NP
+215727	PP
+215736	NP
+215738	PP
+215741	PP
+215743	PP
+215746	PP
+215748	NP
+215753	NP
+215760	PP
+215763	NP
+215767	PP
+215778	NP
+215781	PP
+215783	NP
+215785	PP
+215788	PP
+215790	PP
+PP
+215793	NP
+215795	PP
+215797	NP
+215806	PP
+215809	PP
+NP
+215816	NP
+NP
+NP
+215820	PP
+215822	NP
+PP
+215825	NP
+PP
+215833	PP
+NP
+215837	PP
+215839	NP
+PP
+215843	PP
+215846	PP
+215848	NP
+215850	NP
+215856	NP
+PP
+215860	NP
+NP
+215864	NP
+215866	NP
+PP
+215875	NP
+215879	PP
+215882	PP
+NP
+NP
+215886	NP
+NP
+215894	NP
+215896	PP
+215898	NP
+215906	PP
+215909	PP
+NP
+215914	NP
+215920	NP
+215923	NP
+215925	NP
+215927	PP
+215930	PP
+215935	NP
+215941	PP
+215948	NP
+215953	NP
+215956	PP
+215960	NP
+PP
+215965	NP
+215972	NP
+215976	NP
+215980	NP
+215985	PP
+215988	NP
+215990	PP
+215993	PP
+215995	PP
+215999	NP
+216001	PP
+216004	NP
+216016	PP
+216018	PP
+216025	PP
+216027	PP
+216029	NP
+216034	PP
+216040	NP
+PP
+216044	NP
+216047	NP
+216060	NP
+216065	NP
+216067	PP
+216069	PP
+216071	NP
+216073	PP
+PP
+216076	NP
+NP
+216081	NP
+216094	NP
+PP
+216097	NP
+NP
+216103	NP
+216112	PP
+216117	PP
+216119	NP
+PP
+216122	NP
+NP
+216126	NP
+216130	PP
+216132	NP
+216138	NP
+216145	NP
+216148	NP
+216156	NP
+216159	NP
+NP
+216163	PP
+216167	NP
+216170	NP
+216174	NP
+216176	NP
+216182	NP
+216185	NP
+216189	PP
+216192	NP
+216197	AdvP
+216201	AdvP
+216208	NP
+216213	PP
+NP
+216219	NP
+216226	PP
+216231	PP
+NP
+216235	PP
+216245	NP
+216250	NP
+216255	NP
+PP
+216262	NP
+NP
+216265	NP
+216267	NP
+NP
+PP
+216272	PP
+216275	PP
+216278	NP
+PP
+216281	NP
+NP
+PP
+216285	NP
+PP
+216288	NP
+216297	PP
+216299	NP
+216316	PP
+216320	NP
+NP
+216326	PP
+216335	NP
+216338	PP
+PP
+216342	NP
+216346	NP
+216349	NP
+PP
+216352	PP
+NP
+216363	PP
+216365	PP
+NP
+216371	NP
+216374	PP
+216385	NP
+NP
+216390	NP
+216392	PP
+216395	AdvP
+216397	PP
+216400	NP
+216408	PP
+216413	PP
+216418	NP
+NP
+NP
+216422	PP
+216425	PP
+216434	NP
+216440	NP
+216444	NP
+216451	PP
+NP
+216455	PP
+216458	NP
+216461	PP
+216463	PP
+216470	NP
+216472	NP
+216477	NP
+216479	PP
+216482	NP
+216484	PP
+216491	NP
+216499	NP
+216504	NP
+216509	NP
+216511	NP
+216513	PP
+216515	NP
+NP
+216518	NP
+PP
+216522	NP
+PP
+216525	NP
+NP
+216528	PP
+216536	PP
+NP
+216542	PP
+216549	PP
+216552	PP
+NP
+216580	PP
+216582	NP
+216585	PP
+PP
+216589	PP
+216591	NP
+PP
+216597	NP
+PP
+216600	NP
+216603	PP
+216611	AdjP
+216614	PP
+216617	NP
+PP
+216621	NP
+PP
+216626	PP
+216630	NP
+216637	NP
+216639	NP
+216641	NP
+216643	PP
+216646	PP
+216649	NP
+216655	PP
+216679	NP
+216686	NP
+PP
+216689	NP
+216692	PP
+216694	PP
+216699	PP
+216703	PP
+216705	NP
+216708	PP
+216710	NP
+216713	NP
+NP
+216717	NP
+216719	NP
+216725	PP
+216732	NP
+216739	NP
+216741	PP
+216749	NP
+216751	NP
+NP
+216754	NP
+NP
+216763	NP
+216772	NP
+216780	PP
+NP
+216784	NP
+216786	PP
+216789	PP
+216793	NP
+216795	NP
+NP
+216803	PP
+216809	NP
+216811	NP
+216817	NP
+PP
+216822	NP
+216833	NP
+216837	PP
+216842	NP
+216845	PP
+NP
+216850	PP
+216852	PP
+216855	PP
+NP
+216858	PP
+216860	PP
+216863	PP
+NP
+216869	PP
+216873	NP
+NP
+216876	PP
+216878	PP
+216882	NP
+PP
+216889	PP
+216891	NP
+216896	PP
+216899	PP
+216905	PP
+216907	NP
+216912	PP
+216915	NP
+216925	NP
+216927	NP
+216934	NP
+NP
+PP
+216945	NP
+NP
+216948	NP
+NP
+216954	NP
+216956	NP
+PP
+216961	NP
+216964	PP
+216966	NP
+216972	PP
+216974	PP
+216976	PP
+216981	PP
+216989	PP
+216991	NP
+216994	PP
+217001	PP
+217003	PP
+217007	NP
+217015	AdvP
+217017	PP
+217029	NP
+217034	PP
+217036	PP
+217042	PP
+217054	PP
+217057	NP
+217059	PP
+217062	PP
+NP
+217065	PP
+217067	PP
+217073	NP
+PP
+217092	NP
+217096	PP
+217105	PP
+217108	PP
+217111	PP
+217113	NP
+217116	NP
+217120	PP
+217123	PP
+217125	NP
+217129	NP
+217139	NP
+217141	PP
+NP
+217149	NP
+217151	PP
+PP
+217155	NP
+217164	NP
+PP
+217171	PP
+217175	NP
+217177	PP
+217182	PP
+217187	NP
+PP
+217190	PP
+217192	NP
+PP
+PP
+217206	PP
+217209	PP
+NP
+217214	PP
+217224	NP
+217226	PP
+NP
+217231	PP
+217235	NP
+PP
+217238	NP
+217240	PP
+217245	PP
+217250	NP
+217252	PP
+217257	NP
+PP
+217260	NP
+217263	NP
+217271	NP
+217274	PP
+217278	PP
+NP
+217284	PP
+217287	NP
+217291	PP
+PP
+217296	PP
+217301	NP
+217304	NP
+217306	NP
+217313	NP
+NP
+217318	NP
+217327	PP
+217329	NP
+217336	PP
+217340	PP
+217347	NP
+217351	PP
+217357	PP
+217360	NP
+217363	NP
+NP
+217374	PP
+217379	PP
+217396	NP
+217401	NP
+217409	NP
+217417	NP
+217427	NP
+217430	PP
+217433	PP
+217438	PP
+217440	PP
+217451	PP
+NP
+PP
+217455	PP
+217458	PP
+217462	NP
+217465	PP
+217467	PP
+217470	PP
+PP
+217484	PP
+217491	NP
+217499	PP
+PP
+217503	NP
+217511	PP
+NP
+217515	NP
+217519	NP
+217523	NP
+217525	PP
+217530	PP
+217533	PP
+217548	PP
+217551	AdjP
+217554	PP
+217557	NP
+217565	PP
+217570	NP
+217572	NP
+217581	PP
+217583	PP
+217586	NP
+217593	NP
+217603	NP
+217615	NP
+217625	NP
+217629	PP
+217631	NP
+217634	PP
+217637	PP
+217642	NP
+PP
+217648	NP
+217654	NP
+PP
+217663	NP
+217669	NP
+217672	PP
+217680	AdvP
+217684	NP
+217686	PP
+NP
+217691	PP
+217694	PP
+217697	NP
+217699	NP
+217702	NP
+217710	PP
+217715	PP
+217724	PP
+217727	PP
+217729	NP
+PP
+217737	NP
+217756	PP
+217759	PP
+217762	PP
+217770	PP
+217772	NP
+217780	PP
+NP
+217785	NP
+217788	PP
+217791	NP
+NP
+217798	PP
+217809	PP
+217812	PP
+217816	NP
+217822	NP
+217825	PP
+217827	PP
+217832	NP
+217838	NP
+217841	NP
+NP
+217844	NP
+217847	NP
+217850	PP
+217853	PP
+217857	PP
+217860	PP
+NP
+NP
+217865	PP
+217868	NP
+PP
+217876	PP
+217879	PP
+NP
+217883	NP
+217885	NP
+217890	PP
+217895	NP
+PP
+217906	PP
+217912	NP
+217916	PP
+217923	PP
+217925	PP
+217932	PP
+PP
+217936	PP
+217938	NP
+217940	NP
+217943	PP
+217946	PP
+217949	PP
+217955	NP
+PP
+217964	PP
+217971	PP
+217974	PP
+217977	PP
+217984	NP
+NP
+217988	NP
+217990	NP
+217994	NP
+217997	PP
+218007	NP
+218011	NP
+218013	NP
+218017	NP
+218019	NP
+218026	NP
+218028	PP
+NP
+218032	NP
+PP
+218035	PP
+218038	NP
+PP
+218041	NP
+NP
+218045	PP
+PP
+PP
+218053	PP
+218055	NP
+218057	NP
+218060	NP
+218063	PP
+218068	PP
+218077	PP
+218079	PP
+218084	NP
+218087	NP
+218089	PP
+NP
+218092	PP
+218094	PP
+218096	NP
+218098	NP
+NP
+218103	PP
+218111	NP
+218115	PP
+NP
+PP
+218123	PP
+218125	NP
+218128	PP
+PP
+218135	NP
+218139	PP
+218142	NP
+218147	PP
+218151	PP
+218153	PP
+218159	PP
+218162	PP
+218164	PP
+218180	NP
+PP
+218183	NP
+218186	PP
+218190	NP
+218192	PP
+218196	NP
+218201	AdvP
+218203	PP
+218206	NP
+218210	NP
+218212	PP
+PP
+218215	NP
+218221	PP
+218228	PP
+218232	PP
+218237	NP
+218239	NP
+218242	NP
+218247	NP
+218250	PP
+PP
+218260	NP
+218273	NP
+218280	NP
+218284	PP
+PP
+218296	NP
+218310	PP
+218313	NP
+218315	NP
+218317	NP
+218331	PP
+NP
+218334	PP
+218339	NP
+PP
+218344	NP
+218347	PP
+218352	NP
+218357	PP
+218360	PP
+218363	PP
+218366	NP
+NP
+218374	PP
+218379	NP
+NP
+218385	PP
+218389	NP
+PP
+218393	NP
+218398	PP
+218403	PP
+NP
+218416	PP
+218418	NP
+NP
+218421	PP
+218427	NP
+NP
+218438	NP
+PP
+NP
+218443	NP
+218450	PP
+218452	PP
+218455	NP
+PP
+218460	NP
+218462	NP
+218468	NP
+218470	NP
+NP
+218474	NP
+218477	NP
+NP
+218480	NP
+218486	PP
+218488	PP
+218490	NP
+218494	PP
+218500	NP
+NP
+218503	PP
+PP
+218519	NP
+218521	NP
+PP
+PP
+218537	PP
+218539	NP
+PP
+218557	NP
+218566	NP
+218568	PP
+218582	NP
+218584	NP
+AdvP
+218588	NP
+218596	NP
+218599	NP
+218601	NP
+NP
+218604	PP
+218606	NP
+218609	NP
+218611	PP
+218614	NP
+218617	NP
+PP
+218622	PP
+218624	NP
+PP
+218629	NP
+218631	PP
+218634	NP
+218636	PP
+218638	NP
+NP
+PP
+218642	PP
+218644	NP
+218646	PP
+218649	NP
+218651	PP
+NP
+NP
+218656	NP
+PP
+218659	NP
+218661	AdjP
+218665	NP
+218667	PP
+218669	NP
+218673	PP
+PP
+218678	PP
+218680	NP
+218682	PP
+218684	PP
+218691	PP
+218701	NP
+218706	NP
+218708	NP
+218710	PP
+218715	NP
+218728	NP
+218730	NP
+218732	NP
+218736	NP
+NP
+218746	NP
+218749	NP
+218753	NP
+NP
+NP
+218757	PP
+PP
+218762	PP
+218764	NP
+AdjP
+218769	PP
+PP
+218774	PP
+AdjP
+218780	PP
+218782	PP
+PP
+218785	NP
+218787	NP
+218789	NP
+NP
+218793	NP
+218798	NP
+218804	NP
+218808	NP
+218810	AdjP
+NP
+NP
+218815	PP
+218821	PP
+218824	NP
+218830	PP
+218832	NP
+PP
+218836	NP
+218838	NP
+218842	NP
+NP
+218871	PP
+218878	NP
+218883	NP
+218887	NP
+218890	NP
+NP
+218893	NP
+218896	NP
+218900	NP
+NP
+218907	NP
+218913	PP
+NP
+218917	PP
+218919	PP
+218923	PP
+PP
+218927	PP
+218931	PP
+218935	NP
+218950	PP
+218955	PP
+PP
+218958	NP
+218963	PP
+218967	PP
+218981	PP
+218984	PP
+218986	PP
+218989	PP
+218991	PP
+218993	PP
+218998	PP
+219000	NP
+PP
+219004	NP
+219011	PP
+219016	PP
+219021	NP
+219023	NP
+NP
+219026	PP
+NP
+219031	NP
+219037	PP
+PP
+NP
+219041	PP
+PP
+219045	PP
+219047	PP
+219051	PP
+219054	PP
+219060	PP
+219069	NP
+219072	PP
+219077	NP
+219080	NP
+219082	PP
+NP
+219090	NP
+219092	PP
+219095	PP
+219097	PP
+219100	NP
+219102	PP
+219107	PP
+219109	NP
+219112	PP
+219120	NP
+219125	NP
+219130	NP
+219132	NP
+219134	NP
+219136	PP
+219143	NP
+NP
+NP
+219147	PP
+219156	PP
+219159	PP
+PP
+219165	NP
+219168	NP
+219171	NP
+219174	NP
+NP
+NP
+219178	NP
+219185	NP
+219188	AdvP
+219191	NP
+NP
+219195	PP
+219202	PP
+219205	NP
+219215	PP
+219217	NP
+NP
+219222	PP
+219224	NP
+219227	AdvP
+219229	NP
+219238	NP
+NP
+219241	NP
+219246	NP
+219253	NP
+219256	NP
+219258	NP
+219275	NP
+219277	NP
+219280	NP
+219282	NP
+219286	NP
+219288	NP
+219291	PP
+219300	NP
+219321	NP
+NP
+NP
+219328	NP
+NP
+219332	NP
+219335	NP
+219338	NP
+PP
+NP
+219343	PP
+219345	NP
+219348	NP
+219351	NP
+PP
+219354	PP
+NP
+219359	NP
+219366	PP
+219371	NP
+PP
+219374	NP
+219380	NP
+219390	NP
+PP
+219395	NP
+219397	PP
+219403	AdjP
+219411	PP
+219421	PP
+219431	PP
+219438	PP
+219443	PP
+NP
+219446	PP
+219448	PP
+219451	PP
+219453	PP
+219455	PP
+219457	PP
+219459	PP
+219461	PP
+219463	NP
+219467	PP
+219480	NP
+219483	NP
+219488	PP
+219491	NP
+219493	PP
+PP
+PP
+219499	PP
+219503	PP
+NP
+219507	NP
+NP
+219511	PP
+219514	AdvP
+219517	NP
+219521	PP
+219524	PP
+NP
+219528	PP
+219533	NP
+219535	PP
+219547	PP
+219549	NP
+219556	PP
+219567	NP
+219572	PP
+219576	PP
+219580	PP
+219582	NP
+PP
+219588	PP
+219593	PP
+NP
+219602	NP
+PP
+219606	PP
+219611	PP
+219616	PP
+PP
+NP
+219626	PP
+219629	NP
+219634	NP
+219637	NP
+219641	NP
+219643	NP
+219645	NP
+219647	NP
+219649	NP
+NP
+219652	PP
+219655	PP
+219659	NP
+219662	NP
+219664	NP
+NP
+219668	PP
+219671	NP
+219675	NP
+219677	NP
+219681	PP
+NP
+219687	NP
+219690	NP
+219692	PP
+219694	PP
+219699	NP
+219709	PP
+219712	PP
+NP
+219715	PP
+219720	NP
+219727	PP
+PP
+219733	PP
+219737	PP
+219745	PP
+219748	PP
+219756	PP
+219759	NP
+219761	NP
+219766	NP
+219782	PP
+219784	PP
+219794	PP
+219800	PP
+219807	PP
+219816	PP
+219818	NP
+219830	NP
+219836	NP
+219847	PP
+219849	NP
+219852	PP
+219856	NP
+NP
+219859	NP
+PP
+219865	NP
+219868	AdvP
+219875	PP
+219877	PP
+219880	PP
+219886	NP
+219888	PP
+219890	NP
+219892	PP
+219895	NP
+219904	PP
+219906	NP
+PP
+219912	PP
+219916	PP
+219918	PP
+219923	NP
+219926	PP
+219928	PP
+PP
+219932	PP
+219934	AdjP
+PP
+219946	PP
+NP
+219952	PP
+219964	PP
+219967	NP
+219975	NP
+219984	NP
+220002	PP
+220004	NP
+220013	PP
+220017	NP
+220019	NP
+220023	NP
+NP
+220032	PP
+220035	NP
+220052	NP
+220066	PP
+220071	NP
+220073	NP
+220077	NP
+220079	NP
+220082	PP
+NP
+220087	NP
+220095	NP
+PP
+220098	PP
+220102	NP
+220105	NP
+220108	NP
+220111	NP
+220114	PP
+220117	PP
+220124	NP
+220128	NP
+220130	PP
+220134	NP
+NP
+220142	NP
+220144	PP
+220152	NP
+220158	NP
+220164	NP
+220166	NP
+220168	PP
+220174	PP
+220176	PP
+220178	PP
+220187	NP
+220192	NP
+220196	NP
+220198	NP
+NP
+220201	PP
+220214	NP
+220226	PP
+NP
+220230	NP
+220232	NP
+220234	NP
+PP
+220237	PP
+220243	PP
+220246	PP
+220260	PP
+220262	PP
+220264	PP
+220267	NP
+220269	NP
+220272	NP
+220276	NP
+220279	PP
+220284	NP
+220289	NP
+220297	PP
+PP
+220301	NP
+220303	NP
+220305	NP
+NP
+220309	NP
+220314	NP
+PP
+220318	NP
+220320	PP
+220323	NP
+220330	NP
+PP
+220337	NP
+220340	PP
+220345	PP
+220348	NP
+220352	PP
+220355	NP
+220364	PP
+220373	NP
+220376	NP
+220379	PP
+220386	NP
+220390	PP
+220394	NP
+220402	NP
+220404	NP
+PP
+220408	NP
+220413	PP
+220415	PP
+220417	NP
+220421	NP
+220429	NP
+PP
+220433	NP
+220437	NP
+220445	NP
+220448	NP
+NP
+220457	NP
+220464	NP
+NP
+220469	NP
+220475	PP
+220479	NP
+PP
+220484	NP
+220490	PP
+220492	NP
+220498	NP
+220505	PP
+NP
+220516	NP
+220525	PP
+220527	NP
+220533	PP
+NP
+220537	NP
+220539	NP
+PP
+220550	PP
+220553	PP
+220555	NP
+220557	NP
+220560	NP
+220563	NP
+220568	NP
+220581	NP
+220585	NP
+220589	NP
+NP
+220593	NP
+220595	PP
+PP
+220604	PP
+220608	PP
+NP
+PP
+220613	NP
+PP
+220617	PP
+220621	NP
+220625	PP
+220629	NP
+220633	NP
+220635	NP
+220637	NP
+220639	NP
+220643	NP
+220651	NP
+NP
+220663	PP
+NP
+220666	NP
+NP
+220669	PP
+220671	PP
+PP
+NP
+220676	PP
+220682	NP
+220684	NP
+220686	NP
+220691	PP
+220694	NP
+220700	PP
+220702	NP
+220706	PP
+220710	PP
+220712	PP
+NP
+220716	NP
+220719	NP
+220722	PP
+PP
+220725	NP
+220727	PP
+220729	NP
+220731	PP
+220734	PP
+NP
+220744	NP
+220747	NP
+220749	PP
+220754	NP
+PP
+220758	NP
+220764	PP
+PP
+NP
+220771	PP
+220775	PP
+220782	PP
+220784	NP
+220788	NP
+220790	PP
+220800	PP
+220802	PP
+220811	PP
+220815	PP
+220818	NP
+220822	PP
+220826	NP
+220828	PP
+220830	PP
+220832	NP
+220836	NP
+220843	NP
+220845	PP
+220848	PP
+220854	NP
+NP
+220860	NP
+220862	NP
+220864	NP
+220867	PP
+220870	NP
+220876	PP
+220893	PP
+220897	NP
+220901	NP
+220903	NP
+220907	NP
+220914	PP
+220916	PP
+220919	PP
+220922	PP
+220924	NP
+220940	NP
+220942	PP
+220946	NP
+220950	PP
+220952	NP
+220954	PP
+PP
+220962	NP
+220964	NP
+220966	NP
+220973	NP
+220975	NP
+220980	NP
+220984	PP
+220987	NP
+220993	NP
+PP
+220998	NP
+PP
+221002	PP
+221007	NP
+221020	NP
+221026	NP
+PP
+221034	PP
+221036	PP
+221039	PP
+221044	PP
+NP
+221048	PP
+221050	NP
+221055	PP
+221062	NP
+221065	PP
+221068	PP
+221071	PP
+221073	NP
+NP
+221076	PP
+221079	PP
+NP
+PP
+221086	NP
+221090	PP
+221092	NP
+221095	NP
+221105	NP
+221108	PP
+NP
+221111	NP
+221114	PP
+NP
+221117	NP
+221127	NP
+221129	NP
+221134	PP
+221142	NP
+221144	PP
+NP
+221153	PP
+221155	PP
+221159	PP
+221162	PP
+PP
+221165	PP
+NP
+221171	PP
+221175	NP
+221179	PP
+221184	NP
+221187	NP
+221189	NP
+221191	NP
+221196	PP
+221200	NP
+PP
+NP
+221205	NP
+PP
+221208	PP
+221210	PP
+221214	NP
+NP
+NP
+221218	PP
+221220	NP
+221222	NP
+221224	NP
+221226	PP
+221233	NP
+221235	NP
+221238	NP
+221240	NP
+221243	NP
+221249	NP
+221251	PP
+221253	NP
+221262	PP
+PP
+NP
+221273	NP
+221277	NP
+221280	NP
+221285	NP
+221287	PP
+221291	NP
+221293	NP
+221299	NP
+221301	AdvP
+221303	PP
+221305	NP
+221310	NP
+221314	NP
+221323	NP
+221337	NP
+221339	PP
+221341	NP
+221348	NP
+221356	PP
+221370	NP
+221372	AdvP
+NP
+221375	PP
+221380	PP
+221383	PP
+221392	NP
+221394	PP
+221397	NP
+221400	NP
+221413	PP
+221419	PP
+PP
+221422	NP
+221424	NP
+221426	PP
+221428	PP
+221430	NP
+221432	PP
+NP
+221435	NP
+221442	NP
+221445	NP
+221448	NP
+221450	PP
+221455	PP
+221458	PP
+NP
+221461	PP
+221483	AdjP
+221488	NP
+221492	PP
+221504	NP
+221508	NP
+221516	NP
+NP
+221521	NP
+221524	NP
+NP
+221536	NP
+221541	PP
+NP
+221546	PP
+221548	PP
+221555	PP
+221557	NP
+221559	PP
+221563	PP
+221576	PP
+221582	PP
+NP
+221585	NP
+221593	PP
+NP
+221597	NP
+221599	NP
+NP
+221603	NP
+221611	PP
+PP
+221619	NP
+221622	NP
+221624	PP
+221630	NP
+221633	NP
+221635	PP
+221637	PP
+221640	NP
+221645	PP
+221651	PP
+221653	PP
+221657	NP
+221663	NP
+221668	NP
+221670	NP
+NP
+221676	PP
+221682	PP
+221684	NP
+221686	NP
+221688	NP
+221690	NP
+NP
+PP
+221694	NP
+221701	PP
+221704	NP
+221716	PP
+221721	NP
+221731	PP
+221734	NP
+PP
+221738	PP
+221744	PP
+NP
+221747	NP
+221752	NP
+221755	NP
+221758	PP
+221761	NP
+221770	PP
+221775	PP
+221781	PP
+221784	PP
+PP
+221789	NP
+221792	PP
+PP
+221797	PP
+NP
+221807	PP
+221811	NP
+NP
+221821	NP
+221823	NP
+PP
+221827	NP
+221830	NP
+NP
+221835	PP
+221837	NP
+PP
+221840	NP
+221844	NP
+PP
+221849	PP
+221851	NP
+221854	NP
+NP
+PP
+221863	PP
+PP
+221867	PP
+NP
+221870	PP
+221872	NP
+221879	NP
+221883	NP
+221885	PP
+221888	PP
+NP
+NP
+221893	PP
+221896	PP
+221898	NP
+221911	PP
+PP
+PP
+221917	NP
+221919	PP
+221927	NP
+NP
+221932	NP
+NP
+PP
+221939	NP
+221944	NP
+221949	PP
+221952	NP
+PP
+221957	PP
+221960	PP
+221963	PP
+221970	NP
+221973	PP
+221980	NP
+PP
+221983	PP
+221986	PP
+221989	PP
+221991	PP
+221996	PP
+NP
+222007	NP
+222014	PP
+222018	PP
+222020	NP
+222028	NP
+222031	PP
+222033	PP
+222036	NP
+222042	NP
+222052	NP
+222056	NP
+222066	NP
+222068	PP
+222072	NP
+222077	NP
+222080	PP
+222085	NP
+222088	NP
+222090	NP
+222102	NP
+222109	PP
+NP
+222112	PP
+222114	PP
+222121	PP
+NP
+PP
+222125	NP
+222127	PP
+222129	NP
+222132	NP
+222138	NP
+222149	PP
+NP
+222159	NP
+222161	PP
+222165	NP
+222172	PP
+222174	NP
+222176	NP
+NP
+222181	NP
+PP
+222184	PP
+222198	NP
+222206	NP
+NP
+222210	NP
+NP
+222213	NP
+222222	NP
+222228	NP
+222230	NP
+PP
+NP
+222234	NP
+222240	NP
+NP
+222243	NP
+222252	NP
+222254	NP
+222257	NP
+NP
+222260	PP
+222263	NP
+222273	NP
+222283	PP
+222286	NP
+222288	NP
+NP
+222291	PP
+222294	NP
+222296	PP
+222298	NP
+NP
+222305	NP
+222308	NP
+222310	NP
+222312	PP
+222315	PP
+222320	NP
+222326	NP
+222329	NP
+222331	PP
+NP
+222334	NP
+222337	NP
+222343	AdjP
+222345	NP
+PP
+222350	PP
+222352	PP
+NP
+222359	PP
+222367	PP
+222370	PP
+222381	NP
+222392	PP
+222396	NP
+222400	PP
+222411	NP
+222417	PP
+222419	PP
+222424	PP
+222426	PP
+NP
+222430	PP
+222432	PP
+PP
+222436	PP
+222438	PP
+222450	NP
+222454	PP
+222456	PP
+PP
+PP
+222460	PP
+AdvP
+222463	PP
+222465	NP
+222468	PP
+222473	NP
+222475	NP
+222477	PP
+NP
+222480	NP
+222483	PP
+NP
+222488	NP
+222492	PP
+222495	PP
+222497	NP
+PP
+222500	NP
+222502	NP
+222504	PP
+222506	PP
+PP
+222510	NP
+222513	PP
+PP
+NP
+PP
+222519	PP
+222521	NP
+NP
+222526	NP
+222528	PP
+PP
+222535	NP
+222537	NP
+222546	PP
+222550	NP
+222553	NP
+222560	NP
+222563	AdvP
+222565	NP
+222570	NP
+AdvP
+222577	NP
+PP
+222580	PP
+222582	NP
+222585	PP
+222587	PP
+222589	PP
+222597	PP
+NP
+PP
+NP
+222603	PP
+222606	NP
+222608	PP
+PP
+222622	NP
+222625	PP
+222629	PP
+222632	NP
+222647	PP
+222650	NP
+222654	NP
+222661	NP
+222674	PP
+222677	NP
+NP
+222682	PP
+PP
+222686	NP
+222689	NP
+222692	NP
+222694	NP
+PP
+222700	NP
+222709	NP
+222711	NP
+222713	NP
+PP
+222716	PP
+222719	NP
+222721	PP
+PP
+222728	AdvP
+222731	PP
+222734	PP
+222742	PP
+222745	AdvP
+222747	PP
+PP
+PP
+222751	NP
+222763	PP
+222767	PP
+NP
+222770	PP
+222774	NP
+PP
+222777	NP
+222780	PP
+PP
+NP
+PP
+222787	PP
+222792	PP
+222795	PP
+222800	NP
+PP
+NP
+222809	NP
+222819	NP
+222821	PP
+222823	PP
+222832	PP
+222834	PP
+222839	PP
+PP
+222846	NP
+222848	PP
+PP
+222851	PP
+NP
+222854	NP
+222858	NP
+222861	PP
+222864	NP
+222869	NP
+222873	PP
+222894	PP
+222907	NP
+222911	NP
+222920	PP
+PP
+222923	NP
+222938	PP
+PP
+222942	NP
+222944	PP
+222950	PP
+222953	PP
+NP
+222956	NP
+222961	NP
+PP
+NP
+NP
+222969	PP
+222973	PP
+222977	NP
+PP
+222980	PP
+222982	PP
+222984	PP
+222988	PP
+222997	PP
+223009	NP
+223016	NP
+223019	NP
+223023	PP
+223026	NP
+223028	NP
+223030	NP
+223033	PP
+223035	NP
+223040	PP
+223042	PP
+PP
+223045	PP
+PP
+223049	PP
+PP
+223053	NP
+PP
+223062	PP
+NP
+223068	PP
+223071	NP
+NP
+223075	NP
+223077	PP
+223081	NP
+PP
+223090	PP
+223095	NP
+PP
+223098	NP
+223103	NP
+NP
+223107	PP
+NP
+PP
+223111	NP
+223114	NP
+223126	NP
+223128	NP
+223130	NP
+NP
+223159	NP
+223162	PP
+223169	PP
+223173	NP
+223180	AdvP
+223183	AdvP
+223185	PP
+NP
+PP
+223192	NP
+223194	PP
+223205	NP
+223208	PP
+223210	NP
+223213	PP
+223222	NP
+223231	NP
+223237	NP
+223244	NP
+223246	PP
+223250	PP
+223255	NP
+223257	PP
+223264	NP
+223268	PP
+223272	PP
+223274	NP
+PP
+PP
+NP
+223279	NP
+223282	PP
+223285	PP
+223287	PP
+223289	NP
+223291	PP
+223295	PP
+223307	NP
+PP
+223311	NP
+223314	NP
+223318	PP
+PP
+223321	PP
+223323	PP
+223328	PP
+223331	NP
+223333	NP
+223335	PP
+223339	PP
+NP
+223343	PP
+223348	PP
+NP
+223361	NP
+223363	PP
+223365	PP
+PP
+223368	NP
+223373	NP
+223383	PP
+NP
+223387	NP
+223389	PP
+223395	NP
+223400	NP
+223404	NP
+223406	PP
+223408	PP
+223411	NP
+223413	NP
+223417	NP
+223419	PP
+223422	NP
+223424	PP
+223427	NP
+223431	PP
+223436	PP
+PP
+223439	PP
+223441	PP
+223454	NP
+223456	PP
+NP
+223460	PP
+223463	PP
+223467	NP
+PP
+223471	PP
+223478	PP
+223480	PP
+NP
+223490	NP
+223494	NP
+223497	NP
+223508	NP
+223516	NP
+223520	NP
+PP
+NP
+223524	NP
+223530	NP
+223534	NP
+223541	NP
+PP
+223546	AdjP
+223551	NP
+223557	PP
+223563	PP
+223565	PP
+223568	NP
+223571	PP
+PP
+NP
+223576	NP
+223579	NP
+NP
+223582	PP
+223584	NP
+223589	NP
+223592	NP
+223595	NP
+223598	NP
+223600	PP
+223604	NP
+223608	PP
+223611	PP
+223620	NP
+223623	NP
+223626	NP
+223628	NP
+223635	PP
+223640	NP
+223645	NP
+223647	PP
+223652	NP
+223656	NP
+223658	PP
+NP
+NP
+PP
+223667	NP
+223669	PP
+223673	NP
+223675	PP
+223678	PP
+NP
+223682	PP
+223688	NP
+PP
+223691	PP
+223695	PP
+223704	PP
+223706	NP
+223709	PP
+223711	NP
+223714	NP
+223716	PP
+223718	NP
+223723	PP
+223726	PP
+PP
+NP
+223731	NP
+223734	PP
+223737	NP
+223740	PP
+223743	NP
+PP
+PP
+223747	NP
+PP
+223754	PP
+PP
+223758	PP
+223762	NP
+223766	NP
+223772	PP
+223776	PP
+223781	NP
+223785	PP
+223793	PP
+PP
+223805	PP
+223810	PP
+223819	NP
+PP
+NP
+223823	PP
+223827	NP
+223832	PP
+223835	NP
+223838	NP
+223845	NP
+PP
+223849	NP
+223856	PP
+223858	PP
+223861	NP
+223865	NP
+223867	PP
+223872	PP
+NP
+223875	PP
+223886	PP
+PP
+223891	NP
+223894	PP
+223896	PP
+223899	PP
+223901	NP
+223906	NP
+223913	PP
+223915	PP
+NP
+PP
+223920	PP
+223923	NP
+223925	NP
+223927	PP
+223934	NP
+223942	PP
+223948	PP
+223962	PP
+223965	PP
+223989	PP
+223994	NP
+223999	NP
+224001	PP
+224004	PP
+224006	NP
+224009	PP
+224012	PP
+224015	NP
+224017	PP
+PP
+224021	NP
+224023	NP
+224029	NP
+224031	PP
+NP
+224034	PP
+NP
+PP
+224038	PP
+224040	NP
+224043	NP
+PP
+224047	PP
+PP
+224051	PP
+224055	PP
+224057	NP
+224061	PP
+224066	PP
+224068	PP
+224073	PP
+PP
+PP
+PP
+NP
+PP
+224080	NP
+NP
+224083	PP
+224086	NP
+224089	PP
+PP
+224092	PP
+224094	PP
+224099	PP
+224102	NP
+224104	NP
+NP
+PP
+224108	NP
+224113	NP
+224115	PP
+224121	PP
+224123	PP
+224126	PP
+224129	NP
+224131	PP
+224134	NP
+PP
+PP
+224138	NP
+PP
+224141	NP
+224145	PP
+224147	NP
+224156	NP
+224159	PP
+224163	NP
+224167	PP
+224169	NP
+224172	PP
+224179	PP
+224181	PP
+224186	PP
+NP
+224189	NP
+PP
+NP
+PP
+224195	PP
+224202	PP
+224207	NP
+224209	PP
+NP
+PP
+224225	NP
+224235	NP
+224250	PP
+224253	NP
+224255	PP
+224257	NP
+224262	PP
+224275	NP
+224279	PP
+NP
+224287	PP
+224295	NP
+224297	PP
+224299	PP
+224301	NP
+NP
+224304	NP
+224306	PP
+224311	NP
+224314	PP
+224317	PP
+224320	PP
+224330	NP
+PP
+224334	PP
+224340	NP
+224342	PP
+PP
+224345	PP
+224353	PP
+224357	PP
+224359	NP
+PP
+224364	PP
+224370	NP
+NP
+224376	NP
+224380	NP
+224382	NP
+224386	NP
+224388	NP
+224412	PP
+224414	NP
+224417	PP
+224420	NP
+224422	PP
+224432	NP
+224434	VP
+224438	PP
+224441	NP
+224451	NP
+224454	PP
+224459	NP
+224463	NP
+224467	NP
+224473	PP
+NP
+224480	PP
+224482	NP
+224486	NP
+224491	NP
+224493	PP
+224495	PP
+224497	PP
+224511	PP
+224516	PP
+224524	NP
+224526	NP
+224536	PP
+224538	AdjP
+224545	NP
+224547	NP
+PP
+NP
+224552	PP
+224554	NP
+224557	NP
+PP
+224562	NP
+PP
+224569	NP
+224574	NP
+224576	NP
+NP
+224583	NP
+224585	PP
+224588	NP
+224590	NP
+224594	PP
+224600	NP
+224604	NP
+224615	NP
+224617	NP
+NP
+224621	NP
+224623	NP
+224626	NP
+224629	NP
+PP
+NP
+224633	NP
+PP
+224636	NP
+224638	PP
+NP
+PP
+224642	PP
+224646	NP
+224649	NP
+224651	PP
+NP
+224654	PP
+224661	PP
+224664	PP
+224666	NP
+224668	NP
+224670	NP
+224678	NP
+NP
+224681	NP
+NP
+224686	NP
+224689	NP
+224699	NP
+PP
+224704	NP
+NP
+224707	NP
+224709	PP
+224714	PP
+224716	PP
+224718	NP
+224725	NP
+224727	PP
+PP
+PP
+224732	PP
+224734	NP
+224737	NP
+224742	PP
+224751	PP
+224756	PP
+224764	PP
+224769	PP
+224780	NP
+PP
+224795	NP
+224797	PP
+NP
+224806	PP
+224817	PP
+224821	PP
+224823	PP
+224827	PP
+224838	NP
+224842	NP
+224852	NP
+224854	PP
+224869	NP
+224881	NP
+224884	NP
+224892	NP
+224896	PP
+224899	PP
+224903	NP
+PP
+224908	NP
+NP
+224911	PP
+224913	NP
+224916	NP
+NP
+NP
+224920	NP
+224922	PP
+224926	NP
+224928	NP
+NP
+PP
+224932	NP
+224934	NP
+PP
+224937	PP
+224946	PP
+224949	NP
+NP
+224952	PP
+224954	NP
+224956	NP
+NP
+224959	NP
+224961	NP
+224965	NP
+224968	PP
+224971	NP
+224973	NP
+224975	PP
+224977	NP
+PP
+PP
+224982	PP
+224985	PP
+224987	NP
+PP
+PP
+224997	PP
+225001	PP
+PP
+PP
+225005	PP
+225010	PP
+PP
+225019	PP
+225030	PP
+NP
+225038	NP
+PP
+225041	NP
+225050	PP
+NP
+225060	PP
+225063	PP
+PP
+225066	PP
+225068	PP
+225070	PP
+225075	NP
+225079	NP
+225081	NP
+225086	NP
+NP
+225090	PP
+225092	NP
+NP
+225095	NP
+225098	PP
+225100	PP
+225102	NP
+225104	NP
+225108	NP
+225110	PP
+225112	NP
+225114	NP
+225116	NP
+225118	NP
+225121	NP
+225123	NP
+225126	PP
+225130	PP
+225132	PP
+225141	NP
+NP
+225144	PP
+225147	PP
+225150	PP
+225152	NP
+225157	NP
+225161	NP
+225163	PP
+225170	NP
+225173	PP
+225200	NP
+225207	NP
+225220	NP
+225222	PP
+225229	NP
+225231	PP
+225236	PP
+225241	AdvP
+225243	PP
+NP
+225249	PP
+NP
+225252	PP
+225254	PP
+NP
+225258	NP
+225268	NP
+225272	NP
+225279	NP
+225285	NP
+225292	NP
+225298	NP
+225303	NP
+PP
+225308	PP
+225310	NP
+225316	NP
+225323	NP
+225333	NP
+PP
+225340	NP
+225342	NP
+PP
+225345	NP
+225351	NP
+225353	PP
+225358	NP
+225371	NP
+225376	PP
+225378	NP
+225380	PP
+225388	PP
+225390	NP
+NP
+225393	PP
+225395	NP
+225401	NP
+225406	NP
+225408	PP
+225410	PP
+PP
+225414	NP
+225429	NP
+PP
+225437	NP
+NP
+225441	NP
+225445	NP
+225451	NP
+225456	NP
+225458	NP
+225461	PP
+225468	PP
+225474	PP
+NP
+225494	PP
+225496	PP
+NP
+225499	PP
+PP
+225504	NP
+225508	PP
+NP
+225513	PP
+225516	NP
+AdjP
+225519	PP
+NP
+225523	PP
+225531	NP
+PP
+225535	PP
+NP
+225539	PP
+225544	PP
+225547	NP
+NP
+225552	PP
+PP
+NP
+225556	PP
+225559	PP
+225562	NP
+225565	NP
+NP
+225568	PP
+225575	PP
+225579	NP
+225583	NP
+PP
+225588	AdvP
+225591	PP
+NP
+225595	NP
+225598	NP
+225600	NP
+225603	NP
+NP
+225608	NP
+225613	NP
+225617	NP
+225620	NP
+PP
+PP
+225628	NP
+225631	NP
+225633	NP
+NP
+PP
+225638	NP
+NP
+225643	NP
+225646	NP
+225649	PP
+225651	NP
+225654	PP
+225656	PP
+PP
+NP
+225662	NP
+225664	PP
+225666	NP
+225669	NP
+225671	NP
+225673	PP
+225676	NP
+225679	NP
+225694	NP
+225697	PP
+PP
+225703	PP
+225707	NP
+225710	NP
+225715	NP
+225717	NP
+225721	PP
+225723	NP
+225731	NP
+225742	NP
+225758	NP
+225762	PP
+PP
+225766	NP
+PP
+225775	NP
+225779	NP
+225781	NP
+225787	PP
+225789	NP
+NP
+225793	PP
+225797	NP
+PP
+225802	PP
+225806	NP
+225810	NP
+NP
+225813	NP
+225817	NP
+225819	NP
+225826	NP
+225828	PP
+225833	NP
+225839	NP
+225842	NP
+225844	NP
+NP
+225851	NP
+225856	NP
+225858	NP
+225861	NP
+225865	NP
+225868	NP
+225870	NP
+225873	NP
+225875	NP
+225878	NP
+225886	NP
+225892	NP
+PP
+225897	PP
+PP
+225905	NP
+225907	NP
+225910	NP
+225913	PP
+225915	NP
+225919	PP
+225925	NP
+225931	PP
+NP
+225934	NP
+225936	NP
+225938	PP
+NP
+225941	PP
+225946	PP
+225950	NP
+225954	NP
+NP
+225960	PP
+NP
+225968	PP
+225972	NP
+225975	PP
+225978	PP
+225980	NP
+225983	PP
+NP
+225998	PP
+PP
+226007	NP
+226013	PP
+NP
+226021	PP
+NP
+226025	NP
+226027	NP
+226030	PP
+226040	NP
+226043	PP
+NP
+226049	PP
+226053	PP
+226057	PP
+226062	NP
+226065	PP
+226068	PP
+226074	PP
+226082	PP
+226092	PP
+226096	PP
+226103	PP
+226106	NP
+226110	NP
+226112	PP
+226114	NP
+PP
+226118	NP
+226120	NP
+226123	PP
+226126	PP
+226130	PP
+226135	NP
+NP
+226138	NP
+226140	PP
+226142	PP
+226159	NP
+NP
+226165	NP
+226179	PP
+226181	NP
+226183	NP
+226186	NP
+PP
+226189	NP
+NP
+NP
+226193	NP
+NP
+226199	PP
+226204	NP
+226206	NP
+226213	NP
+226215	PP
+226219	NP
+226229	PP
+NP
+226240	PP
+226244	NP
+PP
+226247	PP
+226249	PP
+PP
+226256	PP
+NP
+NP
+NP
+226263	NP
+226265	NP
+226267	PP
+PP
+226281	PP
+226284	NP
+PP
+PP
+226288	NP
+226291	PP
+226293	NP
+226300	NP
+NP
+PP
+226304	NP
+226308	PP
+PP
+226312	NP
+226314	NP
+226316	NP
+226321	NP
+226324	PP
+226326	PP
+226328	NP
+226331	PP
+226339	NP
+226348	PP
+226354	PP
+226356	NP
+226363	PP
+226367	NP
+226374	NP
+226376	PP
+226382	NP
+226390	NP
+NP
+226393	PP
+NP
+226400	NP
+226407	NP
+NP
+226411	NP
+NP
+226415	PP
+226418	NP
+226420	PP
+226424	NP
+226427	NP
+226430	NP
+226432	PP
+AdvP
+226436	PP
+AdvP
+226446	NP
+226450	NP
+PP
+226454	PP
+AdvP
+226459	PP
+226461	NP
+NP
+226467	NP
+226475	PP
+226478	PP
+226481	NP
+NP
+226484	NP
+226486	PP
+226488	NP
+226492	PP
+226494	NP
+PP
+226501	PP
+226512	PP
+226520	PP
+226524	PP
+226534	PP
+PP
+226538	NP
+NP
+226541	PP
+226544	PP
+NP
+226549	PP
+226552	NP
+226557	NP
+226560	NP
+NP
+226563	PP
+NP
+226569	PP
+226572	PP
+226580	PP
+226584	PP
+226586	PP
+NP
+226591	NP
+226593	PP
+226595	PP
+NP
+226603	NP
+226607	NP
+226611	NP
+226613	NP
+226617	PP
+226619	NP
+226621	NP
+226623	NP
+226627	NP
+NP
+NP
+226631	NP
+NP
+226635	NP
+226637	NP
+PP
+226641	PP
+226644	NP
+226648	PP
+226653	PP
+226657	PP
+226660	NP
+226663	NP
+226665	PP
+226668	PP
+226670	PP
+NP
+226676	NP
+226682	NP
+PP
+226685	PP
+NP
+226693	NP
+226697	NP
+NP
+226701	NP
+226705	NP
+226719	PP
+NP
+226730	PP
+226736	PP
+226739	PP
+PP
+NP
+226743	PP
+226745	PP
+226748	NP
+NP
+NP
+226756	PP
+226758	NP
+226765	NP
+226768	NP
+226772	NP
+226776	NP
+226781	NP
+PP
+226784	NP
+PP
+226788	PP
+226792	NP
+226798	PP
+NP
+226803	PP
+NP
+226811	PP
+226815	PP
+226821	NP
+226823	NP
+226825	PP
+226828	NP
+NP
+226832	NP
+226838	NP
+226845	PP
+NP
+226851	PP
+226855	PP
+NP
+226863	PP
+226865	NP
+PP
+226868	NP
+226871	NP
+226874	PP
+226879	NP
+226882	PP
+226891	NP
+226895	PP
+PP
+226898	NP
+226902	PP
+226905	NP
+226917	NP
+226925	NP
+226928	PP
+226930	PP
+226933	PP
+226935	PP
+226937	NP
+226940	NP
+226947	PP
+226953	NP
+NP
+226956	NP
+226962	NP
+226973	NP
+226977	PP
+226981	NP
+PP
+226984	PP
+PP
+226991	PP
+226994	NP
+226997	NP
+227000	PP
+227002	PP
+NP
+227006	NP
+227020	NP
+227023	NP
+227034	PP
+227036	NP
+227043	PP
+227057	PP
+227067	PP
+NP
+227071	NP
+PP
+227075	PP
+227078	NP
+227084	NP
+NP
+227087	PP
+227095	NP
+227097	NP
+PP
+227101	PP
+227116	NP
+PP
+227126	PP
+227130	NP
+227146	PP
+227148	NP
+227154	PP
+227157	PP
+227159	NP
+NP
+PP
+227166	PP
+227171	PP
+227178	PP
+227180	NP
+227185	NP
+227190	NP
+227193	PP
+NP
+227196	NP
+227203	NP
+227206	PP
+PP
+NP
+227214	PP
+NP
+227217	NP
+PP
+227222	PP
+227227	NP
+227234	NP
+NP
+227237	NP
+227239	PP
+PP
+227244	NP
+227249	PP
+227251	PP
+227253	NP
+227255	NP
+227257	NP
+227261	PP
+227268	NP
+PP
+227273	PP
+227279	PP
+227282	PP
+227286	PP
+NP
+227289	PP
+227295	NP
+PP
+227300	PP
+227303	NP
+227307	PP
+227311	NP
+227323	NP
+227326	NP
+227328	PP
+227334	PP
+NP
+227337	PP
+227339	NP
+227343	PP
+227347	NP
+227349	PP
+227352	NP
+PP
+227356	NP
+227368	NP
+227379	NP
+227383	NP
+227386	AdvP
+227388	PP
+227390	NP
+227393	NP
+227395	PP
+227397	NP
+227407	PP
+227410	NP
+227424	PP
+227433	NP
+227442	PP
+227444	NP
+227450	PP
+227452	PP
+NP
+227460	NP
+227466	NP
+227469	NP
+227471	NP
+227473	PP
+227475	PP
+227481	NP
+227489	PP
+227499	NP
+227513	PP
+227516	PP
+227519	PP
+227524	PP
+227528	PP
+227534	PP
+227542	NP
+NP
+227550	PP
+227558	PP
+227561	PP
+227564	NP
+227568	NP
+227570	NP
+227575	PP
+227580	NP
+227585	PP
+227592	NP
+227600	PP
+227602	NP
+PP
+227608	PP
+227610	NP
+227613	NP
+NP
+227618	PP
+NP
+227631	NP
+227634	NP
+227636	NP
+NP
+227639	NP
+227642	PP
+PP
+NP
+227646	PP
+NP
+227654	NP
+227659	NP
+227662	PP
+227666	PP
+227668	NP
+227671	PP
+227676	NP
+227681	NP
+NP
+227684	NP
+227691	NP
+227696	PP
+227703	NP
+227707	PP
+227714	NP
+NP
+NP
+227721	PP
+227724	PP
+227729	PP
+NP
+227736	NP
+227738	PP
+227740	NP
+227746	PP
+PP
+227753	PP
+227755	NP
+PP
+227760	NP
+NP
+227766	NP
+227769	PP
+227772	PP
+227778	PP
+NP
+227781	PP
+227785	PP
+227789	NP
+227807	NP
+227814	NP
+227821	NP
+227824	AdvP
+227826	PP
+227829	NP
+227836	NP
+227840	NP
+227842	AdvP
+227845	PP
+227851	NP
+227861	NP
+227865	NP
+227871	NP
+227884	NP
+227887	NP
+227892	NP
+227896	NP
+PP
+NP
+227915	PP
+227919	PP
+227922	NP
+227925	NP
+227936	NP
+227938	NP
+PP
+227943	NP
+227953	PP
+227955	NP
+227963	PP
+227965	NP
+PP
+227971	PP
+227982	NP
+228008	NP
+228017	NP
+228021	PP
+228035	NP
+PP
+228039	PP
+NP
+NP
+228043	NP
+228045	NP
+228049	NP
+228057	PP
+228061	NP
+228064	NP
+PP
+NP
+228073	NP
+NP
+228078	PP
+228080	NP
+228085	PP
+228087	NP
+228094	NP
+PP
+228099	PP
+228102	NP
+228118	NP
+228123	NP
+228133	NP
+228142	PP
+228146	NP
+228148	NP
+228151	NP
+228158	PP
+NP
+228166	NP
+PP
+228175	NP
+228178	NP
+228200	NP
+228212	NP
+228214	NP
+228220	NP
+228223	NP
+228229	NP
+228236	NP
+228239	PP
+NP
+228248	NP
+228251	NP
+228257	NP
+228261	PP
+228266	NP
+228271	PP
+228279	PP
+228299	PP
+228306	PP
+228309	NP
+228313	PP
+228322	NP
+PP
+228325	PP
+228336	PP
+228340	NP
+228345	NP
+228354	NP
+228359	PP
+PP
+228368	PP
+NP
+228372	NP
+228374	NP
+NP
+228377	NP
+228379	PP
+228382	NP
+228384	PP
+228386	NP
+228390	NP
+228392	AdvP
+228395	PP
+228398	NP
+NP
+228402	NP
+228413	NP
+228418	NP
+NP
+228422	PP
+228429	NP
+228432	NP
+PP
+228441	NP
+228455	NP
+NP
+NP
+228459	PP
+228466	NP
+228469	NP
+228472	NP
+228474	NP
+228483	PP
+228486	NP
+228488	NP
+228491	NP
+228494	NP
+228497	NP
+NP
+228500	PP
+NP
+228506	PP
+228511	NP
+228515	PP
+228517	NP
+228521	NP
+228528	PP
+228532	PP
+228542	NP
+228544	PP
+228548	PP
+PP
+228551	NP
+228560	NP
+228566	NP
+228570	NP
+PP
+228575	NP
+PP
+PP
+228580	NP
+228583	PP
+NP
+228588	NP
+228594	NP
+228602	PP
+228605	PP
+228611	PP
+NP
+NP
+228623	NP
+AdvP
+228626	PP
+228631	PP
+228641	PP
+228648	NP
+228653	NP
+NP
+228657	PP
+PP
+228663	NP
+PP
+228668	PP
+228677	NP
+PP
+228686	PP
+NP
+228692	NP
+228694	NP
+228697	PP
+228702	NP
+228706	NP
+228714	NP
+228718	PP
+NP
+228721	PP
+228727	PP
+228730	PP
+PP
+228734	NP
+228739	PP
+228742	NP
+228744	NP
+228748	PP
+228753	PP
+228756	NP
+228761	NP
+228764	NP
+NP
+228769	NP
+PP
+228776	NP
+228778	NP
+228781	PP
+PP
+228784	NP
+PP
+228787	NP
+228793	PP
+228796	NP
+228798	PP
+228800	NP
+228802	PP
+228806	NP
+228811	NP
+228817	NP
+228819	NP
+228822	PP
+228825	NP
+228829	PP
+228831	NP
+228834	PP
+228837	PP
+228846	NP
+228851	NP
+PP
+228855	PP
+228860	NP
+228865	PP
+228871	PP
+228876	NP
+228878	NP
+228880	PP
+228882	NP
+228885	NP
+228888	PP
+228891	PP
+PP
+NP
+228895	PP
+228898	PP
+NP
+228906	PP
+228909	NP
+PP
+228915	NP
+228921	NP
+228924	NP
+228927	NP
+228929	NP
+228932	NP
+228935	PP
+PP
+228939	NP
+228944	PP
+228947	NP
+228950	PP
+AdvP
+228953	PP
+228963	PP
+228972	NP
+228981	PP
+228983	NP
+PP
+228987	PP
+228991	NP
+228994	PP
+PP
+228999	NP
+229007	PP
+229010	NP
+229018	PP
+229024	NP
+229029	NP
+229034	NP
+229046	NP
+229048	NP
+229052	NP
+229055	NP
+229057	NP
+229059	NP
+229065	PP
+229067	PP
+229072	PP
+229074	NP
+229076	NP
+229087	NP
+229092	NP
+229094	NP
+NP
+229097	NP
+229109	PP
+229118	NP
+229127	NP
+229132	NP
+229140	PP
+229145	PP
+NP
+229148	PP
+229160	NP
+NP
+229168	PP
+229170	NP
+229172	NP
+229176	NP
+229186	NP
+229188	PP
+229190	NP
+229193	PP
+229198	NP
+229203	PP
+PP
+229206	NP
+229209	PP
+PP
+229214	NP
+229218	PP
+229221	PP
+PP
+229227	PP
+229230	NP
+229233	PP
+PP
+PP
+229239	NP
+229241	PP
+PP
+229247	AdvP
+229249	PP
+229260	NP
+PP
+229263	PP
+229268	PP
+229274	NP
+229276	NP
+NP
+229280	PP
+NP
+229283	NP
+229285	NP
+229287	NP
+NP
+NP
+229291	PP
+229297	PP
+NP
+229301	NP
+229307	PP
+229312	NP
+229317	NP
+229320	PP
+229323	NP
+229326	PP
+229332	NP
+229337	PP
+229340	NP
+229344	PP
+229346	NP
+NP
+229349	NP
+PP
+229353	PP
+NP
+229357	PP
+229361	PP
+229363	NP
+229365	PP
+229370	PP
+229372	NP
+229375	PP
+229378	NP
+229381	PP
+229385	NP
+NP
+229392	PP
+229399	PP
+NP
+229402	PP
+229405	PP
+PP
+229410	NP
+229414	NP
+NP
+229417	PP
+229422	NP
+PP
+229426	NP
+PP
+229430	PP
+229438	NP
+229441	NP
+229443	NP
+229447	NP
+NP
+229453	NP
+229455	NP
+229459	NP
+229461	PP
+229467	NP
+229470	NP
+229474	NP
+PP
+PP
+229488	NP
+229495	NP
+229497	NP
+229503	PP
+PP
+229506	PP
+229508	NP
+229511	PP
+229531	PP
+NP
+229534	PP
+229536	NP
+229539	NP
+229544	PP
+229547	PP
+229551	NP
+229556	NP
+229559	PP
+NP
+229562	PP
+229568	NP
+229571	NP
+229574	NP
+229576	NP
+NP
+PP
+229581	NP
+229588	PP
+229593	NP
+229596	PP
+NP
+229604	PP
+NP
+229608	PP
+229611	PP
+NP
+229618	NP
+NP
+229622	PP
+229630	NP
+229632	NP
+229634	NP
+229636	NP
+229644	NP
+229646	PP
+229648	NP
+229650	PP
+PP
+229658	NP
+229660	NP
+229665	PP
+229668	PP
+PP
+229679	PP
+229681	NP
+229683	PP
+PP
+229688	NP
+229698	NP
+229700	NP
+229705	NP
+229714	PP
+229716	PP
+229730	NP
+NP
+229738	NP
+229741	PP
+229743	NP
+229745	NP
+229747	PP
+PP
+229751	PP
+229756	NP
+229759	PP
+229762	NP
+229767	NP
+PP
+PP
+229771	PP
+229774	PP
+229776	NP
+229784	PP
+229787	NP
+229789	NP
+229792	PP
+229796	NP
+229810	PP
+229814	AdvP
+229816	NP
+PP
+229827	PP
+229831	NP
+229833	NP
+229842	NP
+229855	PP
+229862	NP
+229864	NP
+229881	NP
+NP
+229884	NP
+229892	NP
+229900	NP
+229912	PP
+229918	NP
+229921	NP
+229923	PP
+NP
+PP
+229928	PP
+229950	NP
+229955	NP
+229959	PP
+NP
+229962	PP
+229964	NP
+PP
+229968	NP
+229975	PP
+229980	PP
+229986	NP
+229991	NP
+229995	NP
+229998	NP
+PP
+230002	PP
+NP
+230012	NP
+230015	PP
+230020	NP
+230027	NP
+230029	PP
+NP
+230034	NP
+230045	NP
+NP
+230048	PP
+NP
+230051	PP
+NP
+230055	PP
+230061	PP
+230066	NP
+230074	NP
+230077	NP
+230084	NP
+230087	PP
+230090	NP
+230094	PP
+230114	PP
+230120	NP
+PP
+230125	NP
+PP
+230130	AdvP
+230133	PP
+230140	NP
+230142	PP
+PP
+230145	PP
+NP
+230163	PP
+230167	NP
+230173	NP
+230183	NP
+230192	PP
+230194	PP
+230197	NP
+PP
+230207	NP
+230212	NP
+NP
+PP
+230222	NP
+230228	NP
+230232	PP
+NP
+PP
+230236	NP
+230241	PP
+230244	NP
+PP
+230248	NP
+230252	PP
+NP
+PP
+230256	PP
+230261	PP
+NP
+230268	AdjP
+230271	PP
+230275	PP
+230279	NP
+PP
+230284	PP
+230289	NP
+230293	NP
+NP
+230297	PP
+PP
+230301	NP
+230312	PP
+230314	PP
+230321	PP
+AdvP
+NP
+230332	NP
+230334	PP
+230338	PP
+230340	PP
+230342	PP
+230344	NP
+230354	PP
+230363	NP
+230365	NP
+230373	NP
+230381	NP
+230383	NP
+230386	PP
+230389	PP
+230394	NP
+230397	NP
+230403	NP
+230409	PP
+230413	NP
+PP
+230421	NP
+230429	NP
+230432	NP
+230439	NP
+230447	PP
+230452	PP
+NP
+230466	PP
+230468	NP
+PP
+230474	NP
+230476	NP
+230479	NP
+230487	NP
+NP
+NP
+230500	NP
+230506	PP
+230511	PP
+230513	PP
+NP
+230519	PP
+230522	PP
+230527	PP
+230531	NP
+230533	NP
+230535	PP
+230537	PP
+230540	NP
+PP
+230549	PP
+230552	NP
+230556	PP
+230560	PP
+NP
+PP
+230569	PP
+230571	NP
+NP
+230575	NP
+230578	NP
+230583	PP
+NP
+230587	PP
+230589	NP
+230592	PP
+230596	NP
+PP
+230599	NP
+230603	NP
+230608	NP
+230612	NP
+230614	PP
+230616	NP
+230627	NP
+230632	NP
+230636	NP
+230639	PP
+230654	NP
+230658	NP
+PP
+230667	NP
+230672	AdjP
+230674	PP
+230676	NP
+NP
+230679	PP
+230685	PP
+PP
+230689	NP
+230691	NP
+230700	NP
+230703	NP
+230705	NP
+230707	NP
+230709	NP
+230711	PP
+PP
+230728	PP
+230731	NP
+230733	NP
+230736	PP
+230738	NP
+230747	PP
+230758	PP
+230760	PP
+230764	PP
+NP
+230767	PP
+PP
+230780	NP
+230786	NP
+230791	NP
+230797	NP
+230805	PP
+230808	PP
+230812	PP
+230815	NP
+230823	NP
+230825	NP
+230827	NP
+230836	NP
+230839	PP
+230843	PP
+230847	NP
+230849	PP
+230852	PP
+PP
+PP
+230859	PP
+NP
+230875	PP
+230877	PP
+230887	PP
+230891	NP
+230894	NP
+230897	PP
+230899	PP
+230912	PP
+PP
+230929	PP
+230947	PP
+230949	PP
+230964	NP
+230968	NP
+PP
+230971	NP
+230976	NP
+230978	NP
+230981	NP
+PP
+230985	PP
+NP
+230994	NP
+NP
+230998	PP
+PP
+231008	NP
+PP
+231012	PP
+231016	PP
+231019	NP
+231021	PP
+231026	PP
+231030	PP
+231033	PP
+PP
+231041	NP
+PP
+NP
+231051	PP
+231054	PP
+231056	PP
+231059	NP
+231061	PP
+231063	NP
+231065	PP
+231080	PP
+231082	PP
+231094	PP
+231101	NP
+PP
+231107	PP
+231110	PP
+231116	NP
+231121	NP
+PP
+231125	NP
+231127	NP
+NP
+231134	NP
+231140	NP
+231143	NP
+231151	PP
+NP
+231162	PP
+NP
+231166	PP
+NP
+231169	PP
+231171	NP
+NP
+231176	PP
+231182	NP
+231186	NP
+231190	PP
+231192	NP
+231202	PP
+231209	PP
+231211	PP
+231213	PP
+231219	NP
+231222	NP
+231225	PP
+231228	PP
+231230	PP
+231233	PP
+231237	PP
+231245	PP
+231249	PP
+231254	NP
+231257	NP
+NP
+231261	PP
+231265	PP
+231267	NP
+231269	PP
+231273	NP
+NP
+231279	PP
+231283	PP
+231287	PP
+231290	PP
+PP
+231297	PP
+231300	PP
+NP
+231306	PP
+231310	PP
+PP
+231315	NP
+PP
+PP
+231321	PP
+231323	PP
+PP
+231329	PP
+231331	PP
+NP
+PP
+231335	NP
+231341	NP
+231352	PP
+231354	PP
+PP
+231357	NP
+231374	PP
+231376	NP
+231382	PP
+NP
+231397	NP
+231399	NP
+231403	PP
+231406	PP
+231411	PP
+PP
+231415	PP
+231419	NP
+231422	NP
+231427	PP
+NP
+231433	PP
+231436	NP
+231438	PP
+231452	NP
+231455	PP
+231461	PP
+231484	NP
+231492	NP
+231499	NP
+231501	NP
+231504	NP
+231507	NP
+NP
+231510	NP
+PP
+231515	NP
+231520	NP
+231524	PP
+231527	NP
+231530	NP
+231534	NP
+231536	NP
+231538	PP
+231540	NP
+231542	NP
+231545	NP
+231547	NP
+PP
+NP
+231551	PP
+231556	NP
+231558	NP
+231560	NP
+231562	NP
+PP
+231576	NP
+PP
+NP
+231580	NP
+231588	NP
+231594	NP
+231596	PP
+231615	NP
+231619	NP
+231623	NP
+231630	PP
+231637	NP
+231639	PP
+231643	NP
+PP
+231652	NP
+NP
+231658	NP
+231662	PP
+PP
+231671	NP
+PP
+PP
+231679	PP
+231683	NP
+231685	NP
+231687	PP
+231689	NP
+231703	NP
+231707	PP
+231712	NP
+231718	NP
+231723	NP
+231728	PP
+NP
+231731	NP
+231736	NP
+231739	PP
+231746	PP
+231748	NP
+231760	NP
+231763	PP
+PP
+231766	NP
+NP
+231771	NP
+231773	NP
+231779	NP
+231784	NP
+231790	PP
+231792	PP
+231794	PP
+231796	NP
+NP
+231799	PP
+231801	NP
+231804	NP
+231812	PP
+231818	PP
+231826	PP
+231830	NP
+231836	NP
+231838	NP
+231842	NP
+NP
+231845	NP
+231848	PP
+231850	NP
+NP
+231855	PP
+231864	NP
+231872	NP
+231874	PP
+231876	NP
+231883	NP
+231893	NP
+231901	PP
+231905	NP
+231909	PP
+231912	NP
+231916	NP
+NP
+231921	PP
+231924	NP
+231928	NP
+231935	NP
+231951	NP
+PP
+231956	PP
+231960	NP
+231962	PP
+NP
+231967	NP
+231974	NP
+NP
+231980	NP
+NP
+231983	NP
+231986	NP
+231988	PP
+PP
+231995	NP
+231998	PP
+232000	NP
+232002	NP
+232011	NP
+NP
+232015	NP
+232027	NP
+232030	NP
+232032	PP
+232041	PP
+NP
+232045	NP
+232047	NP
+NP
+232050	PP
+NP
+NP
+232054	PP
+232056	NP
+232059	NP
+232062	NP
+NP
+232068	NP
+232071	NP
+232075	NP
+232077	NP
+232079	NP
+232081	NP
+NP
+232084	NP
+232086	NP
+232088	PP
+232090	PP
+232092	PP
+232097	PP
+232100	NP
+232103	NP
+232105	PP
+232108	NP
+232112	PP
+232121	NP
+232123	NP
+232126	NP
+232128	NP
+PP
+232131	NP
+232133	PP
+PP
+232136	NP
+232141	NP
+232144	NP
+232146	NP
+232150	NP
+232152	NP
+NP
+232157	NP
+232159	NP
+NP
+232165	PP
+NP
+PP
+232170	NP
+232172	NP
+232174	NP
+232177	NP
+NP
+232182	PP
+232189	NP
+NP
+232192	NP
+232200	NP
+232206	NP
+232210	NP
+232212	NP
+232216	NP
+232219	PP
+232222	PP
+232224	NP
+NP
+232227	NP
+232229	PP
+232231	NP
+232233	NP
+232236	NP
+232238	NP
+232240	PP
+232242	NP
+232244	NP
+NP
+232247	NP
+232251	PP
+232254	NP
+232257	PP
+232261	PP
+PP
+232266	PP
+232269	NP
+232271	NP
+NP
+232279	PP
+232281	NP
+232283	PP
+232289	NP
+232293	NP
+PP
+232303	PP
+232305	NP
+232307	NP
+232310	NP
+232313	PP
+232317	NP
+232321	NP
+232325	PP
+232327	NP
+232331	PP
+PP
+232336	PP
+232339	NP
+232342	PP
+232347	NP
+232350	PP
+232354	PP
+NP
+232358	PP
+232363	PP
+232365	NP
+232368	PP
+232370	PP
+232373	NP
+232382	NP
+232391	PP
+232393	NP
+232408	NP
+232441	PP
+232443	PP
+232447	PP
+232451	NP
+232453	NP
+232460	NP
+232464	NP
+PP
+232467	NP
+232469	PP
+232480	NP
+232482	NP
+232485	NP
+232491	NP
+232501	NP
+NP
+232514	PP
+232519	NP
+232521	NP
+232527	PP
+NP
+232530	NP
+PP
+232533	NP
+PP
+AdvP
+232537	PP
+232541	NP
+232543	PP
+232545	NP
+NP
+232549	PP
+232555	NP
+232557	NP
+232560	NP
+232562	NP
+232564	PP
+232574	NP
+232582	NP
+232584	NP
+PP
+232588	PP
+232598	PP
+PP
+232604	NP
+PP
+232621	NP
+PP
+232625	PP
+PP
+232634	PP
+232637	NP
+232643	NP
+232652	PP
+NP
+232660	PP
+232664	NP
+NP
+NP
+232670	NP
+232672	NP
+232678	PP
+NP
+NP
+232684	PP
+PP
+232687	NP
+232689	PP
+232699	NP
+232701	PP
+232708	NP
+PP
+AdjP
+232715	NP
+232718	NP
+232721	NP
+232729	NP
+232734	NP
+232737	NP
+232743	NP
+232745	PP
+232748	NP
+NP
+232752	AdjP
+232762	NP
+232778	NP
+232781	NP
+232785	NP
+232788	NP
+232804	NP
+232816	NP
+232827	NP
+232829	NP
+232837	NP
+232839	NP
+232842	NP
+232847	PP
+PP
+232856	NP
+232858	NP
+232863	NP
+232869	PP
+232874	NP
+PP
+NP
+232881	NP
+232889	PP
+232894	PP
+232899	NP
+232902	NP
+232905	NP
+232908	PP
+232910	NP
+232913	NP
+232915	NP
+232917	PP
+232920	NP
+PP
+NP
+232924	NP
+PP
+232934	PP
+232937	PP
+PP
+232942	NP
+232946	PP
+232950	NP
+232958	PP
+232960	PP
+232966	PP
+232968	NP
+NP
+232971	PP
+232977	NP
+232979	PP
+232983	NP
+PP
+232986	NP
+232996	PP
+PP
+233000	NP
+233003	PP
+233010	PP
+233013	PP
+PP
+233017	NP
+233021	PP
+233024	PP
+PP
+233030	PP
+NP
+233034	PP
+233038	NP
+233040	NP
+233042	PP
+233045	PP
+233048	NP
+PP
+233052	NP
+233055	NP
+PP
+PP
+233062	PP
+233064	NP
+233068	PP
+233074	NP
+233077	NP
+233081	NP
+NP
+233085	NP
+233087	PP
+233089	NP
+233094	PP
+NP
+233101	PP
+233103	PP
+233106	PP
+PP
+233110	PP
+NP
+PP
+233114	NP
+233128	PP
+233130	NP
+PP
+233135	PP
+233140	NP
+PP
+233143	PP
+PP
+233146	NP
+233150	PP
+233153	PP
+233156	NP
+233165	PP
+233168	NP
+233171	NP
+NP
+233176	PP
+233179	NP
+233181	NP
+233184	NP
+NP
+233191	NP
+233199	PP
+233208	NP
+NP
+233213	NP
+233224	NP
+PP
+233227	NP
+233237	NP
+233243	NP
+233247	PP
+233249	PP
+233251	NP
+233253	PP
+PP
+233257	NP
+233260	NP
+233263	PP
+PP
+233266	PP
+233270	PP
+233273	PP
+233276	NP
+233278	PP
+NP
+PP
+233282	NP
+233284	NP
+233287	NP
+233290	NP
+233292	PP
+PP
+233296	PP
+NP
+PP
+233301	NP
+233303	PP
+233307	NP
+233310	NP
+233316	PP
+233319	PP
+233321	NP
+PP
+PP
+PP
+233328	PP
+233330	NP
+233332	NP
+233334	NP
+233336	PP
+233339	NP
+PP
+233342	NP
+233347	NP
+233351	PP
+233354	PP
+PP
+PP
+NP
+233359	PP
+PP
+233367	NP
+PP
+233370	PP
+233373	PP
+233375	PP
+NP
+233379	NP
+233381	NP
+233383	NP
+233386	NP
+233388	NP
+233390	PP
+233397	PP
+233402	NP
+233404	PP
+233406	NP
+NP
+233410	NP
+233414	NP
+233420	NP
+233422	PP
+233426	PP
+233429	NP
+PP
+PP
+233433	NP
+233436	NP
+233441	NP
+233447	PP
+233449	NP
+233452	PP
+NP
+233456	NP
+233458	NP
+PP
+233461	NP
+233463	PP
+233475	PP
+233478	PP
+233480	PP
+233484	PP
+233486	NP
+233489	PP
+NP
+233493	PP
+PP
+233497	PP
+PP
+NP
+233501	PP
+233506	PP
+PP
+233512	PP
+233514	PP
+233520	PP
+233526	PP
+PP
+233530	PP
+233536	PP
+233549	PP
+233553	NP
+233563	PP
+PP
+233569	NP
+233571	NP
+233575	NP
+233580	PP
+233582	PP
+233585	PP
+233592	NP
+PP
+PP
+233599	NP
+233601	PP
+233604	PP
+233608	NP
+233618	PP
+233623	NP
+233629	NP
+233632	NP
+233634	PP
+233639	PP
+233642	NP
+233646	NP
+PP
+233650	PP
+233652	NP
+NP
+233656	PP
+233658	NP
+233661	PP
+233663	NP
+233665	NP
+PP
+233674	PP
+233677	NP
+PP
+233685	PP
+233689	PP
+233692	PP
+233694	NP
+233698	NP
+233700	PP
+NP
+233706	NP
+233709	NP
+233712	NP
+PP
+233715	PP
+PP
+233718	NP
+233722	NP
+NP
+233728	PP
+233731	PP
+233734	PP
+233739	PP
+233742	NP
+233744	PP
+233748	NP
+233750	PP
+PP
+233755	NP
+233757	NP
+233760	NP
+PP
+233763	PP
+233765	NP
+PP
+233770	PP
+233773	PP
+233782	NP
+233784	PP
+233788	PP
+PP
+233795	PP
+233800	NP
+233802	PP
+PP
+233806	PP
+233812	PP
+233814	PP
+233817	PP
+NP
+233821	PP
+233823	PP
+PP
+233829	NP
+233831	NP
+233837	PP
+233841	PP
+233849	PP
+233852	PP
+233856	NP
+NP
+233859	PP
+NP
+233868	PP
+233870	PP
+233875	PP
+NP
+233882	PP
+NP
+233886	PP
+233889	PP
+233893	NP
+233910	PP
+233913	NP
+PP
+233916	NP
+233918	PP
+233920	NP
+233923	PP
+233926	PP
+233934	PP
+233940	NP
+PP
+NP
+233944	PP
+233951	NP
+NP
+233954	PP
+233957	PP
+PP
+PP
+233963	PP
+233969	AdvP
+233971	PP
+233973	NP
+PP
+233976	NP
+PP
+NP
+233981	PP
+233984	PP
+233988	PP
+233991	NP
+233993	NP
+PP
+NP
+234000	NP
+234010	NP
+234012	NP
+NP
+NP
+234016	PP
+234018	NP
+234020	PP
+234022	NP
+234026	NP
+234029	PP
+234037	PP
+234039	VP
+NP
+234046	NP
+234048	PP
+NP
+234052	PP
+234056	PP
+234058	NP
+234060	NP
+PP
+234064	NP
+PP
+234067	NP
+NP
+234071	NP
+234073	PP
+234078	PP
+234082	PP
+NP
+234086	NP
+234088	NP
+NP
+234093	NP
+PP
+234097	NP
+234103	NP
+NP
+234110	PP
+234115	NP
+234120	NP
+PP
+234126	NP
+NP
+234129	NP
+PP
+234135	PP
+234138	NP
+234144	PP
+234146	NP
+234150	PP
+234152	NP
+PP
+234157	PP
+NP
+234164	NP
+234168	NP
+NP
+PP
+234172	NP
+234174	PP
+234177	NP
+234179	NP
+234181	NP
+234184	PP
+NP
+234190	NP
+234194	NP
+PP
+234198	PP
+NP
+PP
+234202	NP
+234209	PP
+NP
+NP
+234214	PP
+PP
+234222	PP
+234225	NP
+234230	PP
+234234	NP
+234237	PP
+NP
+234240	PP
+234246	NP
+234249	PP
+234257	NP
+234260	PP
+PP
+234263	NP
+234266	NP
+PP
+234271	PP
+234273	NP
+234278	PP
+234281	NP
+234288	PP
+234290	NP
+NP
+234294	PP
+NP
+234304	NP
+234310	PP
+234312	NP
+234315	NP
+234318	NP
+NP
+234322	NP
+234325	NP
+234341	NP
+234344	PP
+234347	PP
+234351	PP
+234360	NP
+234363	NP
+234369	PP
+PP
+234373	PP
+234376	PP
+234379	NP
+234384	AdvP
+234388	PP
+234392	PP
+234395	PP
+234402	NP
+234407	NP
+234412	PP
+234417	PP
+234419	PP
+234421	NP
+234427	NP
+234429	PP
+234431	NP
+234433	NP
+PP
+234436	PP
+NP
+234439	NP
+NP
+234447	NP
+234454	PP
+234459	NP
+PP
+234464	PP
+234468	NP
+NP
+234472	NP
+PP
+234475	NP
+234477	NP
+234479	AdjP
+234481	NP
+PP
+234484	NP
+234488	NP
+234497	NP
+234502	NP
+PP
+234510	PP
+234512	NP
+234514	NP
+234519	PP
+234523	NP
+234525	NP
+234527	NP
+234533	PP
+NP
+234536	PP
+234538	NP
+NP
+234541	NP
+234548	NP
+234552	PP
+234555	PP
+234557	PP
+234559	PP
+234561	PP
+234567	PP
+234569	PP
+234571	PP
+234573	NP
+234576	PP
+PP
+234585	PP
+NP
+234590	PP
+234592	NP
+234599	NP
+234601	NP
+234603	PP
+234605	NP
+NP
+234611	NP
+234613	PP
+234617	PP
+234620	NP
+234623	NP
+234626	NP
+234628	NP
+234630	NP
+NP
+234633	NP
+234635	PP
+234637	NP
+PP
+234641	PP
+234645	PP
+234649	PP
+234652	PP
+NP
+234657	NP
+234662	PP
+234664	NP
+234666	PP
+234669	NP
+234672	NP
+NP
+234678	PP
+234681	PP
+234685	PP
+234687	PP
+234691	NP
+PP
+PP
+234695	NP
+234698	NP
+NP
+NP
+PP
+PP
+234705	PP
+234709	NP
+234712	NP
+234714	NP
+234716	NP
+234718	PP
+234721	PP
+234726	NP
+234729	NP
+PP
+234735	NP
+234739	PP
+234742	NP
+234745	PP
+234748	NP
+234750	PP
+234761	NP
+234764	NP
+NP
+PP
+234773	NP
+234780	PP
+234784	PP
+234788	NP
+234795	NP
+234800	NP
+234803	NP
+234806	PP
+234809	PP
+234812	NP
+234814	NP
+234817	PP
+234819	PP
+NP
+234823	NP
+234828	NP
+234839	NP
+234841	NP
+NP
+PP
+234845	NP
+234849	NP
+NP
+234859	PP
+234868	NP
+234871	PP
+234874	PP
+234881	NP
+234886	NP
+234890	NP
+PP
+234896	PP
+PP
+PP
+234901	PP
+234904	NP
+234913	NP
+234916	PP
+PP
+234919	NP
+234928	PP
+234935	PP
+234938	NP
+234940	PP
+234942	NP
+234946	NP
+234948	PP
+234952	NP
+234961	PP
+NP
+234964	NP
+PP
+234968	NP
+234971	PP
+234978	NP
+PP
+PP
+234983	NP
+PP
+PP
+234989	PP
+234993	NP
+234999	NP
+PP
+235002	NP
+235004	NP
+235007	NP
+NP
+NP
+235015	NP
+NP
+235018	NP
+235021	NP
+235023	NP
+NP
+NP
+235028	NP
+235031	PP
+235039	NP
+PP
+235046	NP
+235048	NP
+PP
+235052	NP
+235054	PP
+235059	PP
+235062	NP
+235064	NP
+PP
+235068	NP
+235070	NP
+235073	PP
+235075	PP
+235077	NP
+235079	NP
+PP
+235084	NP
+235088	NP
+235090	NP
+235092	NP
+235096	NP
+235101	NP
+235103	PP
+NP
+PP
+235108	PP
+PP
+235111	NP
+NP
+235114	NP
+PP
+235118	NP
+PP
+235124	PP
+235128	NP
+235131	PP
+235134	NP
+235136	NP
+235138	PP
+235140	PP
+235144	NP
+235148	NP
+235150	NP
+235152	NP
+235156	NP
+PP
+NP
+235162	PP
+235165	NP
+235168	NP
+235172	NP
+235181	PP
+NP
+NP
+235187	NP
+235189	PP
+235192	NP
+235195	NP
+235201	NP
+235203	NP
+NP
+235206	PP
+235210	PP
+235212	NP
+235214	PP
+235216	PP
+235219	NP
+PP
+235222	NP
+235224	NP
+PP
+235227	NP
+235234	NP
+235237	NP
+235239	NP
+235242	PP
+NP
+PP
+235246	PP
+NP
+235249	PP
+235255	PP
+NP
+235260	PP
+235262	PP
+235264	NP
+235267	NP
+PP
+235273	NP
+235277	PP
+PP
+NP
+235281	PP
+235285	NP
+235287	PP
+NP
+235290	NP
+235292	PP
+235296	PP
+PP
+235307	PP
+235311	PP
+235313	PP
+235317	NP
+NP
+235321	NP
+235323	NP
+235341	NP
+235344	PP
+NP
+235351	PP
+235354	PP
+235361	NP
+PP
+NP
+235365	NP
+235369	PP
+NP
+235372	NP
+NP
+235377	PP
+NP
+235383	NP
+NP
+235386	PP
+235389	NP
+235391	PP
+235393	PP
+235395	NP
+235404	NP
+235407	PP
+235412	PP
+NP
+235415	NP
+235420	NP
+235422	NP
+235426	PP
+235429	NP
+PP
+235433	PP
+NP
+235438	PP
+235440	NP
+235442	PP
+NP
+235446	NP
+235450	PP
+PP
+235456	NP
+235461	PP
+235463	PP
+235482	PP
+235497	NP
+235502	PP
+235504	NP
+235510	PP
+NP
+235515	NP
+PP
+235520	PP
+PP
+NP
+235527	NP
+PP
+235531	PP
+235535	PP
+NP
+235541	NP
+235552	PP
+PP
+NP
+NP
+235557	PP
+235560	NP
+235562	NP
+235564	NP
+235566	PP
+NP
+235569	NP
+235574	NP
+PP
+235582	PP
+235587	PP
+235589	PP
+NP
+235597	PP
+235602	NP
+235605	PP
+235614	PP
+NP
+235617	PP
+235619	NP
+235622	NP
+235624	NP
+235630	PP
+235632	NP
+235634	PP
+235639	PP
+235646	PP
+235650	NP
+235652	NP
+235654	NP
+235658	NP
+NP
+235661	NP
+235666	NP
+235668	PP
+235672	PP
+235674	PP
+235677	NP
+235689	PP
+235693	PP
+235695	NP
+235699	PP
+235701	PP
+PP
+PP
+235705	PP
+PP
+235712	NP
+235715	PP
+235718	PP
+NP
+PP
+235730	PP
+235732	PP
+235739	PP
+235741	PP
+235747	NP
+235758	NP
+235763	PP
+PP
+NP
+235778	PP
+235784	PP
+PP
+235788	NP
+235792	PP
+235794	NP
+PP
+235800	PP
+235808	PP
+235811	NP
+235816	PP
+235818	NP
+235822	NP
+235824	NP
+235827	PP
+235832	NP
+235834	NP
+235848	PP
+235851	PP
+235853	NP
+235855	PP
+PP
+NP
+235863	NP
+PP
+235866	NP
+NP
+235869	NP
+PP
+235872	PP
+235874	PP
+NP
+235877	PP
+235892	PP
+PP
+235897	PP
+235904	PP
+235908	PP
+235922	PP
+AdvP
+235926	NP
+235930	PP
+235932	PP
+235940	PP
+235943	NP
+235946	NP
+NP
+NP
+235950	PP
+PP
+235953	NP
+235956	PP
+235958	NP
+235963	NP
+235966	PP
+PP
+235969	NP
+235976	PP
+235979	NP
+PP
+PP
+235983	NP
+235986	NP
+235991	PP
+235993	NP
+235995	PP
+236003	NP
+236005	PP
+236007	NP
+NP
+236014	PP
+236022	PP
+236029	NP
+PP
+236036	NP
+236038	PP
+236040	PP
+236043	PP
+236046	PP
+236050	AdvP
+236053	PP
+NP
+236057	AdvP
+236059	PP
+NP
+236066	NP
+236069	NP
+236071	PP
+236073	NP
+236078	NP
+236088	PP
+236094	NP
+236097	NP
+236099	NP
+236107	NP
+236110	NP
+236113	NP
+PP
+236117	PP
+PP
+236121	NP
+NP
+236124	PP
+236126	PP
+236133	PP
+PP
+236137	PP
+236143	NP
+PP
+236147	NP
+236150	PP
+236153	NP
+236155	PP
+236159	NP
+PP
+236168	NP
+236171	NP
+236174	PP
+236177	NP
+236182	PP
+236184	PP
+PP
+236191	NP
+236197	NP
+236199	PP
+NP
+236202	PP
+236204	NP
+236212	PP
+236214	NP
+236216	PP
+236223	PP
+236226	PP
+236229	PP
+236233	NP
+236237	NP
+236239	PP
+236242	NP
+236244	NP
+236246	PP
+NP
+236249	PP
+236252	NP
+NP
+236255	NP
+PP
+236258	NP
+236262	NP
+PP
+NP
+236271	NP
+236275	NP
+236282	NP
+236284	NP
+236287	PP
+236293	NP
+236297	PP
+NP
+236300	NP
+236303	PP
+236305	PP
+NP
+236309	PP
+236321	PP
+236323	PP
+236326	NP
+NP
+NP
+236330	PP
+236332	PP
+PP
+236349	PP
+236352	PP
+PP
+236355	NP
+236362	PP
+236366	PP
+236368	NP
+236370	PP
+PP
+236374	PP
+PP
+236377	NP
+236384	PP
+NP
+236387	PP
+236391	NP
+PP
+236396	PP
+236403	PP
+PP
+236407	PP
+236412	NP
+PP
+PP
+PP
+236417	NP
+236425	PP
+NP
+236429	NP
+NP
+236432	PP
+236437	NP
+236442	NP
+236444	NP
+NP
+NP
+236449	PP
+236451	PP
+236453	PP
+236456	NP
+236461	NP
+236465	PP
+236467	PP
+236471	NP
+PP
+236476	PP
+236478	NP
+PP
+236481	PP
+236484	PP
+236492	NP
+236494	NP
+236496	NP
+236498	NP
+NP
+236501	PP
+236506	PP
+236509	NP
+236511	PP
+236513	NP
+236516	PP
+NP
+236519	PP
+236521	PP
+236523	PP
+236525	NP
+236529	PP
+NP
+236533	PP
+236536	PP
+236540	NP
+PP
+236543	NP
+236545	PP
+236550	PP
+PP
+PP
+236555	NP
+236557	NP
+236564	NP
+236567	NP
+236569	NP
+236574	PP
+236576	NP
+236580	PP
+236583	NP
+NP
+236586	PP
+236588	VP
+236590	PP
+PP
+PP
+236596	NP
+NP
+NP
+PP
+236601	NP
+236603	PP
+236605	NP
+NP
+236610	PP
+236612	NP
+236617	PP
+236619	NP
+PP
+236622	NP
+PP
+236626	NP
+236632	NP
+236641	PP
+236646	NP
+236648	PP
+236650	PP
+236657	NP
+236660	NP
+PP
+NP
+PP
+236670	NP
+NP
+236674	PP
+236677	PP
+236684	NP
+236686	NP
+236691	NP
+PP
+236695	NP
+236699	NP
+PP
+236702	PP
+236711	NP
+236714	NP
+236723	NP
+236728	NP
+236731	PP
+236738	PP
+236742	NP
+PP
+236745	NP
+236753	NP
+236762	PP
+236767	PP
+236769	NP
+PP
+NP
+NP
+236774	NP
+236776	PP
+236778	PP
+NP
+236781	NP
+236787	NP
+PP
+236792	NP
+NP
+236797	NP
+236800	PP
+236802	NP
+236808	PP
+PP
+236816	NP
+236819	NP
+236822	NP
+PP
+236832	NP
+236837	PP
+236839	PP
+236842	PP
+236844	PP
+236846	NP
+PP
+236849	NP
+236852	NP
+PP
+236860	PP
+236866	NP
+236871	NP
+236874	NP
+PP
+236878	NP
+236880	PP
+236887	NP
+PP
+236893	NP
+PP
+236897	PP
+236904	NP
+236908	PP
+236910	PP
+NP
+236913	PP
+236916	PP
+236918	PP
+236921	PP
+236923	PP
+236925	PP
+NP
+236928	PP
+236930	NP
+PP
+236933	NP
+236935	PP
+236940	NP
+236943	NP
+236945	NP
+236947	NP
+NP
+236950	PP
+PP
+236954	PP
+NP
+236958	PP
+236960	NP
+236962	NP
+NP
+PP
+236967	PP
+236973	NP
+236975	NP
+236979	NP
+236981	PP
+236989	NP
+PP
+NP
+PP
+236994	NP
+236998	PP
+NP
+NP
+237003	NP
+237013	PP
+237018	NP
+237021	NP
+237023	NP
+237027	PP
+237031	PP
+237035	NP
+237042	NP
+PP
+237046	PP
+237048	PP
+NP
+237052	PP
+237055	PP
+237062	NP
+PP
+237067	NP
+PP
+237071	NP
+237073	NP
+237076	PP
+237078	NP
+237087	PP
+237091	PP
+237097	PP
+237101	NP
+237105	NP
+237107	NP
+237110	PP
+237114	NP
+237122	PP
+237124	NP
+237126	PP
+237130	PP
+237132	PP
+NP
+237139	PP
+237146	PP
+237148	AdvP
+237156	PP
+237159	NP
+237161	NP
+237163	NP
+237171	NP
+NP
+237174	NP
+237177	NP
+237179	NP
+NP
+237184	PP
+237195	NP
+237199	AdjP
+237203	PP
+237207	NP
+237210	PP
+237213	PP
+PP
+237216	NP
+237219	NP
+237222	PP
+237224	NP
+PP
+NP
+237232	PP
+237235	PP
+237238	NP
+PP
+237241	PP
+NP
+237246	PP
+PP
+237250	PP
+237254	NP
+NP
+237257	NP
+PP
+NP
+237262	PP
+237264	PP
+237268	PP
+237270	NP
+237273	PP
+237275	PP
+237277	NP
+237281	PP
+237283	NP
+237285	PP
+NP
+237289	PP
+237295	NP
+237305	NP
+237307	PP
+237311	NP
+237317	NP
+237320	NP
+237324	PP
+237326	NP
+237328	NP
+237332	NP
+237334	NP
+237336	PP
+237338	PP
+237340	PP
+237346	NP
+237348	PP
+237354	NP
+NP
+237359	PP
+237361	PP
+237367	PP
+237370	NP
+237372	NP
+237382	NP
+237385	NP
+237390	NP
+237395	PP
+237398	NP
+237400	NP
+237402	PP
+237407	NP
+237411	PP
+AdvP
+237414	PP
+PP
+237417	NP
+237423	NP
+237426	NP
+PP
+237431	PP
+237434	PP
+237437	PP
+237440	NP
+PP
+237444	NP
+237446	PP
+237448	PP
+NP
+237451	PP
+237454	PP
+237456	NP
+PP
+237462	NP
+237466	NP
+PP
+237469	NP
+NP
+237472	NP
+PP
+237476	PP
+237478	NP
+237486	NP
+237488	PP
+237492	PP
+PP
+PP
+237497	PP
+237499	NP
+237501	NP
+237503	NP
+NP
+237506	PP
+237508	PP
+237511	NP
+237513	PP
+237523	NP
+237527	PP
+NP
+237533	PP
+237536	PP
+PP
+237539	NP
+PP
+237542	NP
+NP
+237549	NP
+NP
+237553	PP
+NP
+237556	NP
+237560	NP
+237563	PP
+237568	PP
+237571	PP
+NP
+237575	NP
+237581	NP
+PP
+PP
+PP
+237595	NP
+237598	PP
+237600	NP
+237603	NP
+237605	PP
+237610	NP
+237616	NP
+NP
+NP
+PP
+237621	NP
+PP
+237624	NP
+237626	NP
+237628	PP
+237633	NP
+237635	PP
+237641	PP
+PP
+237646	PP
+PP
+237652	PP
+237655	PP
+237657	PP
+PP
+237663	PP
+237665	PP
+237670	NP
+237675	NP
+237686	PP
+PP
+237689	NP
+PP
+237693	NP
+PP
+237696	NP
+237699	NP
+237702	PP
+237705	PP
+237714	PP
+237716	NP
+237718	NP
+237721	PP
+237723	NP
+237726	PP
+237728	NP
+237733	PP
+PP
+PP
+237740	PP
+PP
+NP
+PP
+237745	PP
+237749	NP
+PP
+PP
+237753	NP
+237759	NP
+237765	PP
+PP
+237770	PP
+237778	PP
+NP
+237781	NP
+237783	PP
+237789	NP
+PP
+237794	NP
+237803	PP
+237806	NP
+PP
+237812	PP
+237814	PP
+237818	NP
+237821	NP
+237827	PP
+NP
+237830	NP
+237832	NP
+PP
+237835	NP
+237837	PP
+237839	NP
+PP
+237842	PP
+237844	PP
+237849	NP
+237851	NP
+237853	PP
+237855	PP
+NP
+237863	PP
+237866	NP
+237871	PP
+237875	NP
+237879	PP
+237881	PP
+237883	PP
+237885	PP
+237889	PP
+NP
+NP
+237893	PP
+PP
+237901	NP
+237907	NP
+237909	NP
+NP
+237914	PP
+237916	NP
+237922	NP
+237925	PP
+237932	PP
+NP
+237939	NP
+237941	NP
+237948	NP
+NP
+237954	NP
+237957	PP
+237961	NP
+237965	PP
+237967	PP
+237969	NP
+237971	NP
+237973	NP
+237977	PP
+PP
+237981	NP
+237983	NP
+237985	NP
+237996	NP
+PP
+NP
+238000	NP
+238003	NP
+238007	PP
+238009	NP
+238014	NP
+238018	PP
+NP
+238021	PP
+PP
+238026	NP
+238029	NP
+238031	NP
+238034	NP
+238037	NP
+NP
+238042	NP
+238045	NP
+238047	NP
+238053	NP
+238055	NP
+238058	NP
+238083	PP
+238088	NP
+PP
+238092	PP
+238094	PP
+238100	PP
+238106	NP
+238110	NP
+NP
+238114	NP
+238116	NP
+NP
+PP
+238120	NP
+238125	PP
+NP
+238128	PP
+238133	NP
+238136	PP
+238147	NP
+NP
+NP
+238160	PP
+238162	PP
+238164	PP
+238167	NP
+238172	PP
+238175	NP
+PP
+238178	NP
+238180	PP
+PP
+238184	PP
+NP
+238189	PP
+238196	NP
+238203	NP
+238205	NP
+238208	NP
+238210	NP
+238214	PP
+238220	PP
+238222	NP
+238231	NP
+PP
+238234	NP
+238243	NP
+PP
+238247	NP
+238249	PP
+238252	PP
+238255	PP
+238260	NP
+238263	NP
+PP
+NP
+238267	NP
+238271	NP
+238273	NP
+238275	NP
+PP
+238278	PP
+NP
+238282	NP
+238285	NP
+238287	NP
+238289	PP
+238294	NP
+238296	PP
+238298	NP
+AdjP
+238301	PP
+238303	PP
+238306	NP
+238308	NP
+PP
+238313	NP
+238315	PP
+238318	PP
+PP
+PP
+238322	NP
+238329	NP
+238332	NP
+238339	PP
+238346	PP
+238348	NP
+238351	PP
+238360	PP
+238365	NP
+238368	PP
+238370	PP
+AdjP
+238376	NP
+238378	NP
+PP
+238381	NP
+238392	NP
+238395	PP
+238397	PP
+238406	PP
+NP
+238409	PP
+238414	NP
+238419	AdvP
+PP
+238422	PP
+NP
+238425	NP
+238427	NP
+238433	NP
+238436	NP
+238438	NP
+AdvP
+238441	NP
+NP
+238445	PP
+238448	NP
+PP
+PP
+238458	PP
+238460	NP
+238467	PP
+AdvP
+238470	NP
+238472	PP
+NP
+238477	PP
+238481	PP
+238483	PP
+238485	PP
+238487	NP
+238491	NP
+238494	PP
+NP
+PP
+238500	NP
+PP
+238504	PP
+238508	PP
+238512	NP
+238514	PP
+PP
+238519	PP
+238522	NP
+NP
+238525	NP
+238527	NP
+238533	NP
+238535	PP
+NP
+PP
+238540	PP
+PP
+238546	PP
+238550	NP
+NP
+NP
+238555	NP
+PP
+NP
+238562	NP
+PP
+PP
+NP
+238572	PP
+238578	NP
+238581	PP
+238585	PP
+NP
+238588	NP
+238592	NP
+NP
+238596	PP
+238598	PP
+238601	NP
+238603	NP
+238605	NP
+238607	NP
+238609	NP
+PP
+238614	PP
+238617	NP
+238621	NP
+238628	PP
+238633	PP
+NP
+NP
+238637	NP
+238640	NP
+NP
+238644	PP
+PP
+238648	PP
+NP
+238653	PP
+238659	PP
+238661	NP
+238664	PP
+238671	PP
+NP
+238675	PP
+238677	PP
+238680	NP
+238682	PP
+238684	NP
+238688	NP
+238690	NP
+238695	NP
+238697	PP
+238700	PP
+238702	NP
+238704	NP
+238706	NP
+238709	NP
+238713	PP
+238722	NP
+238726	PP
+238728	NP
+238730	NP
+238737	PP
+238739	NP
+238743	PP
+238745	NP
+238748	PP
+NP
+238751	PP
+238754	NP
+238756	PP
+238758	NP
+238760	PP
+NP
+238765	PP
+238767	NP
+238771	PP
+238775	PP
+238780	NP
+NP
+238783	PP
+238785	PP
+238789	PP
+238792	PP
+238795	NP
+238798	NP
+PP
+238804	NP
+NP
+238807	PP
+238809	PP
+PP
+238813	NP
+PP
+238816	PP
+238818	NP
+PP
+238821	PP
+238824	PP
+NP
+238827	NP
+238829	NP
+238833	NP
+238835	PP
+PP
+238839	PP
+238842	PP
+NP
+NP
+238847	NP
+238850	PP
+238852	NP
+NP
+238857	NP
+238861	NP
+238864	NP
+238867	NP
+238869	NP
+238875	PP
+PP
+238878	NP
+238882	PP
+238886	PP
+238890	NP
+238892	NP
+238895	PP
+238897	NP
+NP
+238901	NP
+NP
+NP
+238906	NP
+238908	PP
+238910	NP
+238912	NP
+238914	PP
+NP
+238919	NP
+PP
+238922	NP
+238924	PP
+238926	PP
+238932	NP
+238935	PP
+238942	PP
+238944	PP
+NP
+238950	NP
+238952	NP
+NP
+238958	PP
+NP
+238962	NP
+238965	NP
+238970	PP
+238976	NP
+PP
+238979	NP
+PP
+238985	NP
+238996	NP
+238998	NP
+NP
+239002	PP
+239008	PP
+239012	NP
+239018	PP
+239023	PP
+239025	NP
+239027	NP
+NP
+239031	PP
+239033	PP
+239038	NP
+NP
+239041	NP
+239044	NP
+239048	NP
+239050	PP
+PP
+239054	NP
+239056	NP
+NP
+239059	NP
+239064	NP
+NP
+239073	NP
+239078	NP
+239081	PP
+239092	PP
+239098	PP
+NP
+239101	PP
+239106	PP
+239110	NP
+PP
+239113	NP
+239115	NP
+NP
+239121	PP
+239123	NP
+239126	NP
+239128	PP
+239130	NP
+239134	PP
+239137	PP
+239141	PP
+239149	PP
+239152	PP
+PP
+239155	PP
+PP
+PP
+239160	NP
+PP
+239166	NP
+239171	AdvP
+239173	NP
+PP
+239176	NP
+PP
+239180	NP
+239183	PP
+239185	NP
+239187	NP
+PP
+239190	PP
+239192	PP
+239197	NP
+239204	NP
+PP
+239210	NP
+239212	PP
+239214	PP
+239218	NP
+239221	AdvP
+239224	PP
+239226	PP
+239230	NP
+239237	PP
+239241	PP
+239246	PP
+NP
+239249	PP
+239252	PP
+239254	NP
+239256	NP
+239261	PP
+239266	NP
+239268	PP
+PP
+239271	PP
+239273	NP
+239275	PP
+239280	PP
+PP
+239283	PP
+239285	PP
+NP
+239289	NP
+PP
+239293	PP
+NP
+239304	NP
+239308	NP
+239310	PP
+PP
+239316	NP
+PP
+239324	NP
+239326	NP
+AdjP
+239332	PP
+239334	NP
+239340	NP
+PP
+239344	NP
+239347	PP
+239350	PP
+239355	NP
+239359	PP
+239361	NP
+239365	NP
+239368	PP
+239372	PP
+NP
+PP
+239377	NP
+PP
+239384	NP
+PP
+239392	PP
+239394	NP
+AdvP
+239402	NP
+PP
+239405	NP
+239411	PP
+239413	NP
+239423	NP
+239434	NP
+PP
+239438	NP
+239441	PP
+239446	PP
+239451	NP
+239455	PP
+239460	PP
+239463	PP
+AdvP
+PP
+239467	PP
+239469	NP
+239471	PP
+239475	NP
+239480	PP
+239482	PP
+239484	NP
+NP
+239487	NP
+239490	NP
+239492	NP
+239494	PP
+239497	PP
+239501	NP
+239507	PP
+PP
+239510	NP
+PP
+239516	PP
+239519	PP
+239521	NP
+239523	PP
+239525	PP
+239527	NP
+239529	NP
+PP
+AdvP
+239534	PP
+239536	PP
+239538	PP
+239540	PP
+239546	NP
+239552	PP
+239554	NP
+239556	NP
+239560	NP
+NP
+239564	NP
+239567	PP
+NP
+239570	PP
+239578	PP
+239581	NP
+239586	NP
+239593	PP
+239596	PP
+239602	NP
+239604	PP
+239607	PP
+239609	NP
+PP
+239612	PP
+239616	PP
+239620	NP
+239623	NP
+PP
+PP
+NP
+239631	PP
+NP
+239635	NP
+PP
+PP
+239641	NP
+239645	NP
+239647	PP
+239650	NP
+239653	PP
+NP
+239656	NP
+239661	NP
+NP
+239676	NP
+239679	PP
+239683	PP
+239685	PP
+239687	NP
+239692	PP
+239696	NP
+239698	NP
+PP
+239708	NP
+239710	NP
+NP
+239713	PP
+239716	PP
+239718	NP
+PP
+239721	PP
+NP
+239724	NP
+239726	NP
+239729	PP
+239731	NP
+239733	PP
+NP
+239740	PP
+239745	NP
+239747	PP
+239749	NP
+239751	PP
+PP
+239755	PP
+239757	NP
+239759	NP
+239761	NP
+239763	NP
+239766	PP
+239769	NP
+239775	NP
+NP
+239783	PP
+239789	NP
+239792	NP
+239797	NP
+239803	NP
+239805	PP
+239810	NP
+PP
+239815	PP
+239817	PP
+239821	PP
+PP
+239824	NP
+239830	PP
+NP
+239833	NP
+239838	PP
+239847	PP
+239850	PP
+NP
+239853	NP
+239858	NP
+239864	PP
+239867	NP
+239869	PP
+239871	NP
+NP
+NP
+239879	NP
+239890	NP
+239892	PP
+239894	PP
+PP
+239897	PP
+NP
+239900	NP
+239904	NP
+239906	PP
+PP
+239909	NP
+239912	NP
+PP
+NP
+239916	PP
+PP
+239920	NP
+239924	PP
+239930	NP
+PP
+239933	PP
+239935	NP
+PP
+239938	PP
+239951	PP
+239957	PP
+239959	NP
+239961	NP
+239969	NP
+239971	PP
+239974	PP
+239978	PP
+239985	PP
+239987	PP
+239991	PP
+239994	PP
+239997	PP
+240003	NP
+240005	PP
+240008	NP
+240013	NP
+240015	NP
+240017	NP
+240019	NP
+240021	PP
+240029	NP
+240031	NP
+240035	PP
+240038	PP
+240041	PP
+240048	PP
+PP
+240052	NP
+240058	PP
+240060	PP
+240062	NP
+NP
+240067	NP
+240071	PP
+240074	PP
+240080	PP
+240082	NP
+240085	PP
+NP
+240094	NP
+240097	PP
+240099	NP
+240102	PP
+240108	PP
+240114	NP
+240116	PP
+240118	NP
+NP
+240124	NP
+240126	NP
+240132	NP
+240136	NP
+240147	NP
+240149	NP
+NP
+240152	NP
+240159	PP
+240163	NP
+240169	AdvP
+240175	PP
+240182	NP
+240184	PP
+240186	NP
+NP
+240190	NP
+240192	NP
+PP
+240199	NP
+240201	NP
+PP
+240207	NP
+240209	NP
+240213	PP
+240220	NP
+240223	NP
+240229	NP
+240234	NP
+NP
+240238	NP
+240241	PP
+240245	NP
+PP
+240252	NP
+240254	NP
+240262	NP
+240264	NP
+240266	NP
+240269	NP
+240271	PP
+240276	NP
+240279	NP
+240281	NP
+PP
+240284	NP
+240288	PP
+240290	PP
+NP
+240295	NP
+240299	NP
+PP
+240304	PP
+240310	NP
+240314	PP
+240317	NP
+240319	AdjP
+NP
+240331	PP
+240334	NP
+240338	NP
+PP
+240342	PP
+240346	NP
+240348	PP
+240356	NP
+NP
+240360	PP
+240362	NP
+240364	NP
+NP
+240367	NP
+240369	PP
+240378	PP
+240384	NP
+240386	PP
+240392	NP
+NP
+240395	PP
+240404	NP
+240409	NP
+240411	PP
+240416	PP
+240426	PP
+240434	NP
+NP
+240437	NP
+240443	PP
+240445	NP
+240450	PP
+PP
+240455	NP
+240457	PP
+240459	NP
+240461	NP
+240465	NP
+240467	PP
+240470	PP
+240472	PP
+240479	NP
+PP
+240484	PP
+240488	PP
+NP
+240494	PP
+240498	PP
+240500	NP
+240502	PP
+PP
+NP
+PP
+240509	NP
+240511	PP
+PP
+AdvP
+240515	NP
+240517	PP
+240519	PP
+240522	PP
+240524	NP
+NP
+240527	NP
+240532	PP
+240535	PP
+240539	NP
+240542	PP
+240545	PP
+240548	PP
+240551	NP
+PP
+240557	NP
+240559	NP
+240561	PP
+240564	NP
+PP
+240568	PP
+240570	PP
+240578	NP
+240580	NP
+240584	NP
+240587	NP
+240593	PP
+240597	PP
+240604	NP
+240610	NP
+240613	NP
+240615	PP
+240619	NP
+240622	NP
+240631	NP
+PP
+240636	PP
+240640	PP
+240642	NP
+240647	PP
+240655	PP
+240661	NP
+240663	NP
+PP
+240668	NP
+240670	NP
+240673	PP
+NP
+240676	NP
+240678	PP
+PP
+PP
+240683	PP
+240686	PP
+240690	PP
+240694	PP
+240697	PP
+NP
+240700	NP
+240704	PP
+PP
+240708	PP
+240710	PP
+240714	PP
+240717	NP
+240720	NP
+240725	NP
+240727	NP
+240732	NP
+240736	PP
+240738	NP
+PP
+240743	NP
+240746	PP
+240749	PP
+240753	NP
+240768	PP
+240779	NP
+240783	NP
+NP
+240786	NP
+240790	NP
+PP
+240793	PP
+PP
+240798	PP
+240803	PP
+240806	PP
+240811	PP
+NP
+240815	NP
+PP
+240819	PP
+240821	NP
+240826	PP
+240830	PP
+NP
+240833	PP
+AdvP
+240836	PP
+240838	NP
+240844	NP
+PP
+240847	NP
+240853	NP
+240858	NP
+240860	NP
+240864	NP
+240867	PP
+240870	PP
+240872	PP
+240874	NP
+PP
+240883	NP
+240887	NP
+240906	NP
+240908	PP
+240912	PP
+240914	NP
+240918	PP
+240920	NP
+NP
+240924	NP
+NP
+240927	NP
+240929	NP
+240931	NP
+240933	PP
+PP
+240937	PP
+240941	PP
+240943	PP
+240950	NP
+240952	PP
+240954	NP
+NP
+240957	PP
+240960	NP
+240962	AdvP
+240964	PP
+240967	NP
+PP
+240970	NP
+NP
+240976	NP
+PP
+240979	PP
+PP
+240984	NP
+240988	NP
+240992	PP
+240994	PP
+NP
+240999	PP
+241003	PP
+241007	PP
+241009	PP
+241011	NP
+NP
+241018	AdvP
+241021	PP
+241023	PP
+PP
+241026	NP
+241028	NP
+241030	NP
+241034	PP
+NP
+241038	PP
+241047	NP
+241050	NP
+241052	NP
+241055	PP
+NP
+241058	NP
+241064	NP
+241075	NP
+241078	PP
+241082	PP
+241085	NP
+241087	NP
+241089	PP
+241092	PP
+241096	PP
+241101	NP
+241109	PP
+241113	NP
+241119	PP
+241123	PP
+PP
+241126	PP
+241129	PP
+NP
+PP
+241136	PP
+241138	PP
+241142	PP
+NP
+241149	PP
+241151	NP
+241156	PP
+NP
+241159	PP
+241161	NP
+241167	PP
+241177	PP
+PP
+241180	PP
+PP
+NP
+PP
+241186	PP
+241190	PP
+241192	NP
+241194	PP
+241198	PP
+241205	PP
+241211	NP
+241220	PP
+PP
+241236	PP
+241241	NP
+241251	NP
+241256	PP
+NP
+241259	PP
+241263	PP
+241266	NP
+241268	PP
+241273	PP
+241281	NP
+241283	PP
+241291	NP
+NP
+241295	NP
+241297	PP
+241299	NP
+241302	NP
+241305	PP
+NP
+PP
+241318	PP
+241321	NP
+241324	NP
+PP
+PP
+241331	NP
+241333	NP
+241341	NP
+241343	PP
+241350	PP
+241352	NP
+241354	NP
+241356	NP
+241360	NP
+241367	PP
+241370	NP
+241374	NP
+241377	PP
+241380	PP
+241382	NP
+241384	PP
+241386	NP
+NP
+241390	PP
+241397	NP
+PP
+NP
+241405	PP
+241408	NP
+NP
+241411	PP
+241414	PP
+PP
+241419	PP
+241423	NP
+241425	NP
+PP
+241431	PP
+241433	NP
+PP
+241437	NP
+241442	NP
+PP
+NP
+241448	NP
+241452	PP
+241455	NP
+NP
+241460	PP
+241463	NP
+241465	PP
+NP
+241473	PP
+241480	NP
+241485	NP
+PP
+241488	PP
+241493	NP
+241497	NP
+241500	NP
+241508	NP
+241514	NP
+241516	PP
+241519	NP
+241525	AdvP
+241528	NP
+241530	NP
+241534	PP
+NP
+241539	NP
+241542	NP
+241546	NP
+PP
+241554	PP
+241557	AdvP
+241561	NP
+241564	PP
+PP
+241568	NP
+NP
+241584	NP
+NP
+241587	PP
+241590	NP
+241593	PP
+NP
+241597	PP
+241601	NP
+241605	PP
+PP
+241608	NP
+241610	NP
+241614	NP
+241620	NP
+241623	PP
+241625	PP
+241627	NP
+241631	NP
+241634	PP
+241636	NP
+PP
+241639	PP
+241644	NP
+241649	PP
+241656	NP
+NP
+241661	PP
+241667	NP
+241672	NP
+241684	PP
+241686	NP
+PP
+241694	NP
+PP
+241702	NP
+241706	NP
+241711	NP
+241713	NP
+PP
+241717	NP
+241720	NP
+241724	PP
+241728	NP
+NP
+241732	PP
+241735	NP
+241737	NP
+241740	PP
+241742	PP
+241744	NP
+NP
+241749	NP
+241751	PP
+NP
+241754	NP
+241759	NP
+241762	NP
+241765	NP
+241771	PP
+241773	NP
+241775	PP
+241777	PP
+241782	PP
+241787	NP
+241789	NP
+241791	NP
+241798	NP
+241802	NP
+NP
+241805	PP
+241807	PP
+241810	NP
+241812	NP
+241814	NP
+PP
+PP
+241823	PP
+NP
+241830	NP
+PP
+241833	NP
+241842	PP
+241846	NP
+PP
+241854	PP
+241862	NP
+241866	NP
+241870	PP
+NP
+241875	NP
+241881	NP
+PP
+241889	NP
+241894	NP
+PP
+241897	PP
+241899	PP
+241903	PP
+241905	NP
+241909	PP
+PP
+241915	PP
+241920	PP
+241922	NP
+241924	PP
+241927	NP
+241929	NP
+241931	PP
+PP
+241935	NP
+241937	NP
+241941	PP
+241943	NP
+241945	PP
+PP
+241950	PP
+241954	NP
+241958	PP
+241960	NP
+241964	PP
+241966	PP
+241972	PP
+NP
+241975	PP
+241977	NP
+241981	NP
+241985	PP
+241990	PP
+NP
+241994	PP
+241998	NP
+242000	PP
+242002	NP
+NP
+242005	PP
+242009	PP
+242019	PP
+PP
+242025	NP
+242028	PP
+PP
+242038	PP
+242041	NP
+NP
+242044	NP
+242046	PP
+PP
+242050	PP
+242054	AdvP
+242058	AdvP
+242061	NP
+NP
+242065	NP
+242069	NP
+NP
+242072	NP
+242080	NP
+242082	NP
+242087	NP
+PP
+242090	NP
+242092	PP
+242094	NP
+242096	NP
+PP
+242099	NP
+242101	PP
+242104	PP
+PP
+PP
+242108	PP
+PP
+242111	NP
+PP
+PP
+PP
+PP
+242118	PP
+PP
+PP
+PP
+242123	NP
+NP
+NP
+242127	PP
+242130	PP
+242133	NP
+PP
+PP
+NP
+242138	PP
+NP
+242141	NP
+242144	PP
+PP
+242147	NP
+242150	PP
+242153	AdvP
+242155	PP
+242157	PP
+242161	NP
+242164	PP
+242170	PP
+PP
+242179	PP
+242181	PP
+NP
+242184	PP
+PP
+242190	NP
+NP
+242195	NP
+NP
+242198	PP
+242201	NP
+PP
+242206	NP
+PP
+242210	NP
+PP
+PP
+NP
+PP
+242216	NP
+242219	PP
+NP
+242224	PP
+NP
+242228	PP
+242233	NP
+242235	PP
+242237	PP
+242239	NP
+242245	NP
+PP
+242249	NP
+PP
+PP
+242253	NP
+PP
+242257	NP
+PP
+NP
+PP
+242265	PP
+PP
+242269	NP
+PP
+NP
+242273	NP
+PP
+242276	NP
+242278	NP
+242280	PP
+PP
+242283	PP
+NP
+242286	NP
+242289	PP
+242293	NP
+242295	PP
+242298	NP
+PP
+242304	NP
+242309	NP
+242311	NP
+242326	PP
+242329	NP
+242332	NP
+242336	NP
+242338	PP
+PP
+NP
+242345	NP
+242351	NP
+NP
+242355	NP
+PP
+242359	PP
+242363	PP
+242367	PP
+PP
+242371	NP
+PP
+242374	NP
+242376	NP
+242379	PP
+242381	NP
+242383	NP
+242385	NP
+242389	PP
+242397	PP
+242399	PP
+242401	NP
+242403	PP
+NP
+242411	NP
+242413	NP
+242422	NP
+AdjP
+242425	NP
+PP
+NP
+242431	PP
+242433	NP
+NP
+PP
+PP
+242443	PP
+242445	NP
+242449	PP
+242455	NP
+PP
+242471	NP
+242474	PP
+242476	PP
+NP
+242479	NP
+PP
+242482	PP
+242488	NP
+242490	NP
+242493	NP
+NP
+242496	NP
+PP
+242500	NP
+NP
+242504	NP
+242507	NP
+242509	NP
+242513	PP
+NP
+242517	NP
+242519	NP
+242521	PP
+242524	NP
+242528	NP
+NP
+242534	NP
+242536	NP
+242540	PP
+242542	PP
+242545	NP
+NP
+242553	NP
+PP
+242560	NP
+NP
+NP
+PP
+242565	PP
+242569	PP
+242577	NP
+242579	NP
+NP
+242588	NP
+PP
+242603	NP
+242614	PP
+NP
+242617	NP
+NP
+242620	NP
+PP
+NP
+242626	NP
+242630	PP
+NP
+242636	NP
+PP
+242640	NP
+242642	NP
+242644	NP
+242648	NP
+NP
+PP
+242653	NP
+PP
+PP
+NP
+242658	PP
+NP
+242662	PP
+NP
+PP
+242672	NP
+242675	NP
+PP
+242679	NP
+242687	NP
+242689	NP
+242691	PP
+NP
+242694	PP
+242699	PP
+242701	NP
+242703	NP
+NP
+242709	PP
+242711	PP
+242714	PP
+242723	PP
+242725	PP
+242730	PP
+242732	NP
+242736	NP
+242739	PP
+242741	NP
+242746	PP
+242748	NP
+242750	NP
+PP
+NP
+242754	NP
+242756	NP
+242759	PP
+242762	NP
+242764	NP
+242768	AdvP
+242772	NP
+242776	NP
+NP
+PP
+242783	PP
+PP
+242787	PP
+242790	NP
+242792	PP
+PP
+242796	NP
+NP
+242800	PP
+242803	NP
+PP
+242807	NP
+242810	PP
+NP
+242814	NP
+242816	NP
+NP
+242826	PP
+PP
+PP
+PP
+242832	NP
+242836	NP
+242838	NP
+242841	PP
+242845	NP
+242849	PP
+242852	PP
+PP
+242855	PP
+242858	NP
+PP
+242863	NP
+242866	NP
+242868	NP
+242873	NP
+PP
+242877	NP
+242879	NP
+242882	NP
+242892	PP
+242894	PP
+242898	PP
+242903	PP
+242905	PP
+242908	PP
+242910	PP
+242912	PP
+242915	PP
+PP
+PP
+NP
+242920	NP
+PP
+PP
+242925	PP
+242929	PP
+242931	NP
+242934	NP
+242936	NP
+242938	NP
+242941	NP
+242943	PP
+PP
+242952	PP
+PP
+242956	PP
+242959	PP
+242966	NP
+PP
+NP
+242974	PP
+242976	AdvP
+242979	PP
+242981	PP
+PP
+242986	NP
+PP
+242991	PP
+242995	PP
+PP
+PP
+242999	NP
+243001	PP
+PP
+NP
+PP
+243006	PP
+NP
+AdvP
+PP
+NP
+243012	PP
+243016	PP
+243019	PP
+243027	NP
+243029	PP
+243032	PP
+243035	NP
+243037	NP
+243039	NP
+NP
+NP
+243045	PP
+243048	PP
+243050	NP
+NP
+PP
+PP
+NP
+PP
+PP
+NP
+NP
+243060	PP
+AdvP
+243064	PP
+243066	PP
+PP
+PP
+PP
+243071	PP
+PP
+PP
+PP
+243077	NP
+243079	PP
+243082	NP
+243086	NP
+243089	NP
+243091	NP
+243093	NP
+PP
+243096	NP
+243098	PP
+PP
+PP
+243104	NP
+NP
+243111	NP
+243115	PP
+243119	PP
+PP
+243124	PP
+PP
+243128	PP
+PP
+243131	NP
+PP
+243136	NP
+NP
+243141	NP
+243144	NP
+243148	NP
+243151	PP
+243153	PP
+243161	PP
+243170	NP
+243176	NP
+243178	NP
+243184	NP
+243186	NP
+PP
+243190	NP
+PP
+PP
+243194	NP
+243196	NP
+NP
+NP
+243201	NP
+PP
+PP
+243205	NP
+NP
+NP
+243213	PP
+PP
+243218	PP
+PP
+243228	PP
+243234	PP
+243236	PP
+243238	NP
+243240	NP
+243242	PP
+PP
+243246	PP
+243248	NP
+243251	PP
+243253	NP
+243256	PP
+243260	NP
+243262	NP
+PP
+NP
+243268	NP
+NP
+243272	PP
+243276	NP
+243280	PP
+243282	NP
+243284	NP
+PP
+243287	NP
+243289	NP
+NP
+PP
+243296	NP
+243298	NP
+PP
+243302	NP
+NP
+243308	NP
+243310	PP
+243312	NP
+243316	NP
+243318	NP
+243321	PP
+243327	NP
+NP
+243330	NP
+PP
+PP
+243336	PP
+243339	NP
+243341	PP
+243344	PP
+PP
+243347	NP
+243350	PP
+243352	PP
+243357	PP
+243360	NP
+243364	NP
+243368	PP
+NP
+243373	NP
+243379	NP
+PP
+243382	PP
+NP
+PP
+243389	PP
+243392	NP
+NP
+243399	NP
+PP
+NP
+243404	PP
+243407	PP
+243409	NP
+243411	NP
+243413	NP
+243419	NP
+243422	PP
+243427	PP
+243429	NP
+PP
+243432	NP
+243439	PP
+243458	NP
+243463	NP
+243465	PP
+243469	PP
+243472	PP
+243478	NP
+243498	NP
+243500	PP
+243502	NP
+243506	NP
+243508	NP
+243511	NP
+PP
+243514	NP
+PP
+243517	NP
+243520	PP
+243522	PP
+NP
+243528	PP
+243530	NP
+PP
+NP
+NP
+243535	NP
+NP
+NP
+NP
+243540	NP
+NP
+PP
+243545	PP
+PP
+243548	PP
+NP
+NP
+243554	NP
+PP
+NP
+243558	PP
+243561	PP
+243563	NP
+243565	PP
+NP
+NP
+243569	NP
+243571	NP
+243573	PP
+NP
+243579	PP
+243588	NP
+243590	PP
+243592	NP
+243600	PP
+NP
+243603	PP
+NP
+243606	PP
+NP
+243609	NP
+PP
+243612	PP
+243615	PP
+243617	NP
+PP
+243620	PP
+243624	NP
+PP
+243627	PP
+243632	NP
+243636	NP
+243639	NP
+243642	NP
+243644	PP
+243646	PP
+243648	NP
+243650	NP
+243652	NP
+243654	NP
+NP
+NP
+243663	NP
+PP
+243667	PP
+NP
+NP
+243671	NP
+NP
+243676	PP
+NP
+243679	PP
+PP
+243682	NP
+PP
+243685	NP
+NP
+243688	PP
+243692	NP
+243694	NP
+243707	PP
+243710	NP
+243712	NP
+243718	NP
+243720	NP
+243722	NP
+243725	NP
+PP
+243728	PP
+243731	NP
+243734	PP
+PP
+243742	NP
+PP
+243747	PP
+243765	PP
+NP
+PP
+243769	PP
+243771	NP
+243774	PP
+243779	PP
+NP
+243785	PP
+243795	PP
+243799	PP
+243803	PP
+243806	PP
+243808	NP
+243810	PP
+PP
+243813	PP
+243823	PP
+243826	PP
+243831	NP
+PP
+243837	NP
+NP
+243842	NP
+PP
+PP
+243850	NP
+PP
+243853	NP
+243855	PP
+243857	PP
+243861	NP
+243865	NP
+243868	PP
+243875	NP
+NP
+243878	PP
+NP
+243881	PP
+243884	NP
+243887	NP
+PP
+243894	NP
+NP
+243901	NP
+243903	NP
+243905	NP
+243907	NP
+243912	PP
+243915	NP
+243928	NP
+NP
+PP
+243934	PP
+NP
+243937	NP
+PP
+243950	NP
+243957	NP
+243959	NP
+243966	NP
+NP
+PP
+243971	PP
+243973	PP
+243975	NP
+243977	NP
+243979	NP
+243981	PP
+NP
+243984	PP
+243986	NP
+PP
+243990	PP
+243995	PP
+243998	NP
+NP
+244004	PP
+244009	NP
+244013	NP
+244017	PP
+244019	NP
+PP
+NP
+244026	PP
+244030	NP
+244034	PP
+244036	PP
+244048	NP
+PP
+244052	PP
+PP
+PP
+244056	NP
+244059	PP
+244062	PP
+244066	PP
+244069	NP
+244072	PP
+244074	NP
+NP
+244078	NP
+244081	NP
+244083	PP
+NP
+244088	NP
+244091	PP
+NP
+244097	PP
+244100	PP
+244107	PP
+244111	PP
+244115	PP
+NP
+244121	NP
+244125	PP
+244128	PP
+NP
+244132	PP
+244136	PP
+244139	PP
+244141	NP
+NP
+244144	PP
+244149	NP
+NP
+244153	PP
+244156	NP
+244159	NP
+244163	PP
+244174	PP
+244183	NP
+244189	NP
+244194	NP
+NP
+PP
+NP
+PP
+244202	PP
+244204	NP
+PP
+NP
+244217	PP
+PP
+244233	PP
+244235	NP
+244237	NP
+PP
+244243	NP
+NP
+244247	NP
+244250	PP
+244253	NP
+244258	PP
+244261	NP
+244263	NP
+PP
+NP
+244267	NP
+244273	NP
+244277	NP
+244284	NP
+244286	PP
+244288	PP
+244292	PP
+NP
+244304	NP
+244306	NP
+244311	NP
+244317	PP
+244322	NP
+244325	NP
+244328	NP
+PP
+244336	NP
+NP
+NP
+PP
+244342	NP
+NP
+NP
+NP
+AdvP
+NP
+244350	PP
+244354	NP
+NP
+244358	NP
+244360	NP
+NP
+NP
+244364	NP
+244367	PP
+NP
+244370	NP
+NP
+244373	NP
+NP
+244380	PP
+NP
+244385	NP
+244388	NP
+244390	NP
+244398	NP
+244401	NP
+244406	NP
+NP
+244414	NP
+PP
+244418	PP
+NP
+244421	NP
+NP
+244427	NP
+244431	NP
+244436	PP
+244438	PP
+244440	PP
+AdvP
+NP
+244444	NP
+244449	NP
+244452	PP
+244455	PP
+NP
+244458	PP
+244460	NP
+244463	NP
+244467	PP
+244471	PP
+244474	NP
+244476	NP
+PP
+244479	PP
+PP
+244482	PP
+244488	NP
+244491	NP
+244493	NP
+244496	NP
+NP
+244501	NP
+NP
+PP
+NP
+244507	NP
+244509	NP
+244512	NP
+244514	NP
+244522	NP
+244524	NP
+PP
+244528	PP
+244530	NP
+NP
+244533	NP
+244535	NP
+244537	NP
+PP
+244542	NP
+244544	PP
+244547	NP
+244549	PP
+244552	PP
+244557	PP
+244560	NP
+244562	NP
+PP
+NP
+244566	NP
+244568	NP
+244571	NP
+NP
+244574	PP
+NP
+NP
+244578	NP
+PP
+244583	PP
+244585	PP
+244587	PP
+244589	PP
+244591	PP
+244593	PP
+244595	PP
+NP
+244599	NP
+244601	NP
+NP
+PP
+244605	NP
+244608	NP
+244611	NP
+244613	NP
+244615	NP
+244617	NP
+244619	NP
+244621	NP
+244623	NP
+244631	PP
+244634	PP
+244636	NP
+PP
+244639	NP
+244641	NP
+244646	PP
+244649	PP
+244653	PP
+244655	NP
+PP
+244662	NP
+244671	NP
+244679	NP
+244681	PP
+244684	PP
+244686	PP
+NP
+NP
+NP
+244696	PP
+244698	PP
+244700	NP
+NP
+244707	NP
+244714	NP
+NP
+244719	PP
+NP
+244723	PP
+NP
+244727	AdvP
+NP
+244730	NP
+244733	PP
+NP
+244739	PP
+NP
+244742	NP
+244744	PP
+244748	NP
+NP
+NP
+NP
+NP
+NP
+NP
+NP
+NP
+244764	NP
+244775	NP
+PP
+244778	PP
+244780	NP
+244782	NP
+NP
+244787	NP
+NP
+NP
+244794	PP
+244798	NP
+244800	NP
+244802	NP
+244805	NP
+244807	NP
+PP
+244819	NP
+244822	PP
+244824	NP
+244827	PP
+244845	NP
+244852	NP
+NP
+244856	NP
+244862	PP
+244865	NP
+244867	PP
+244870	NP
+244877	NP
+244884	NP
+NP
+244892	NP
+244895	NP
+244899	NP
+244901	PP
+244909	NP
+NP
+244913	NP
+244916	NP
+244924	NP
+NP
+244927	NP
+NP
+PP
+244932	NP
+244942	NP
+PP
+244946	PP
+244953	PP
+NP
+244957	PP
+244960	NP
+244963	PP
+244968	NP
+244970	NP
+244973	PP
+244975	NP
+244977	NP
+244979	NP
+244983	PP
+244985	NP
+244990	PP
+244998	PP
+NP
+245004	PP
+245006	PP
+245011	PP
+245018	PP
+NP
+245022	PP
+245027	NP
+245032	NP
+NP
+245035	PP
+PP
+NP
+245042	NP
+245046	PP
+245049	PP
+245052	NP
+245054	NP
+245057	NP
+245059	PP
+PP
+245062	PP
+245064	NP
+245067	NP
+245070	PP
+245073	NP
+245075	PP
+PP
+245078	NP
+NP
+PP
+245082	NP
+245084	PP
+245087	PP
+NP
+245093	PP
+245096	NP
+245099	NP
+245108	PP
+245111	NP
+245114	NP
+PP
+245117	PP
+245120	PP
+PP
+245123	NP
+PP
+NP
+245130	NP
+245132	NP
+245137	PP
+245140	PP
+245143	PP
+PP
+245147	NP
+PP
+245150	NP
+245152	NP
+245155	PP
+245159	NP
+245165	PP
+PP
+245172	NP
+245176	NP
+245180	PP
+245186	PP
+245194	NP
+245196	PP
+245201	PP
+245205	PP
+PP
+245208	PP
+245213	PP
+245218	PP
+245222	PP
+245224	NP
+245227	NP
+245229	PP
+245234	NP
+245236	NP
+245239	PP
+245246	NP
+245248	PP
+PP
+245252	PP
+PP
+245260	PP
+PP
+PP
+245264	PP
+245268	NP
+245270	PP
+245272	PP
+PP
+245276	NP
+PP
+245282	NP
+245285	PP
+NP
+245289	PP
+245293	NP
+NP
+245299	PP
+NP
+245308	NP
+245313	PP
+245318	PP
+245320	PP
+245322	PP
+245330	NP
+245336	PP
+245340	PP
+245345	PP
+245354	PP
+245357	NP
+245362	PP
+245368	PP
+NP
+245373	NP
+PP
+245376	NP
+NP
+PP
+245380	PP
+245386	PP
+245388	PP
+NP
+245391	NP
+PP
+PP
+NP
+PP
+245403	NP
+PP
+245414	PP
+PP
+NP
+245420	PP
+PP
+PP
+PP
+245425	PP
+245427	NP
+PP
+245432	PP
+245434	PP
+245436	NP
+PP
+245441	PP
+245443	NP
+245445	PP
+PP
+245449	PP
+PP
+245452	PP
+PP
+NP
+245456	PP
+245460	PP
+245462	NP
+245467	PP
+245469	PP
+245471	NP
+PP
+245474	PP
+245477	PP
+NP
+245483	PP
+245488	PP
+PP
+245491	PP
+245495	NP
+245508	NP
+245511	PP
+PP
+245515	NP
+245522	PP
+245525	NP
+245529	NP
+245538	PP
+245541	NP
+245548	NP
+245552	NP
+NP
+245560	NP
+245562	NP
+NP
+PP
+245567	NP
+PP
+NP
+245571	NP
+PP
+245583	NP
+245592	NP
+245594	NP
+245596	NP
+245598	NP
+245600	NP
+245604	PP
+245611	NP
+245613	NP
+245615	NP
+NP
+245618	NP
+245620	NP
+245624	NP
+245631	NP
+PP
+PP
+245636	PP
+245641	PP
+245644	PP
+245648	PP
+245651	PP
+245654	NP
+245659	PP
+245666	PP
+245669	NP
+245674	PP
+NP
+245682	NP
+PP
+PP
+245686	NP
+245690	NP
+245700	PP
+245705	NP
+245710	NP
+PP
+NP
+245715	NP
+NP
+245718	NP
+245722	NP
+245726	NP
+245728	NP
+245732	PP
+245742	NP
+245745	NP
+245754	NP
+245758	PP
+245762	NP
+245767	NP
+245774	PP
+245790	PP
+245794	PP
+245812	PP
+245814	NP
+NP
+245821	NP
+245827	NP
+245835	NP
+245837	PP
+NP
+245842	PP
+245845	PP
+245854	NP
+245858	PP
+245865	PP
+245867	NP
+245870	NP
+245872	PP
+245874	NP
+245877	NP
+245880	NP
+245886	NP
+245892	PP
+245895	NP
+245897	NP
+245899	PP
+245901	NP
+245905	NP
+NP
+245919	PP
+PP
+245925	NP
+245927	PP
+245931	NP
+PP
+245936	NP
+245941	PP
+245961	PP
+245966	PP
+245977	PP
+245984	PP
+245988	NP
+245991	NP
+245993	NP
+245995	NP
+245998	PP
+246001	PP
+PP
+PP
+246006	PP
+246011	PP
+246013	PP
+246030	PP
+246034	NP
+246038	NP
+246042	PP
+246048	PP
+246051	PP
+246060	PP
+246063	NP
+246070	PP
+246072	PP
+246078	PP
+246080	NP
+246082	PP
+246084	NP
+PP
+PP
+246092	NP
+246094	PP
+246099	NP
+246103	NP
+246105	PP
+246110	PP
+246115	PP
+NP
+246121	PP
+NP
+PP
+246126	PP
+246128	PP
+PP
+246132	PP
+246136	PP
+NP
+246145	PP
+NP
+246151	NP
+246153	NP
+246160	PP
+246163	PP
+246165	NP
+NP
+PP
+NP
+246170	PP
+246173	NP
+246176	NP
+NP
+246180	NP
+246182	NP
+246185	NP
+246191	PP
+246195	AdvP
+246198	PP
+246205	NP
+246210	NP
+246215	NP
+246217	NP
+246220	NP
+NP
+246224	NP
+PP
+246227	NP
+246230	PP
+246232	PP
+246234	PP
+246237	NP
+NP
+246240	PP
+246242	NP
+246245	NP
+246251	NP
+246254	PP
+246257	PP
+246262	PP
+NP
+246267	PP
+246269	PP
+246272	PP
+246280	PP
+PP
+246285	PP
+246295	NP
+246301	NP
+246322	PP
+NP
+NP
+NP
+NP
+NP
+246330	NP
+246332	NP
+NP
+NP
+NP
+246339	PP
+246342	NP
+NP
+246346	NP
+246348	NP
+246354	NP
+NP
+246359	NP
+PP
+246362	NP
+NP
+246366	NP
+NP
+246371	PP
+246374	PP
+246378	NP
+NP
+246383	PP
+246390	NP
+PP
+PP
+246400	PP
+246402	NP
+246405	NP
+246407	NP
+NP
+NP
+246412	NP
+NP
+NP
+NP
+246418	NP
+NP
+NP
+246423	NP
+246427	PP
+PP
+246430	NP
+246432	PP
+246437	NP
+PP
+246441	PP
+246443	PP
+246445	NP
+246447	PP
+246449	NP
+246451	PP
+246461	PP
+246473	PP
+246480	NP
+246486	NP
+246489	NP
+NP
+246495	PP
+246501	NP
+246505	PP
+246508	NP
+246510	NP
+PP
+246513	NP
+PP
+NP
+246521	NP
+246527	PP
+PP
+246531	NP
+246534	NP
+246538	NP
+246542	NP
+246545	NP
+246549	PP
+246556	PP
+246561	NP
+246564	NP
+246567	NP
+246569	PP
+246572	PP
+246585	NP
+PP
+246588	NP
+246590	NP
+246592	NP
+246598	NP
+246600	PP
+246602	PP
+246604	PP
+PP
+NP
+246611	PP
+246613	PP
+246620	PP
+246632	PP
+246641	NP
+246645	NP
+246647	NP
+246653	NP
+NP
+NP
+246671	NP
+246675	NP
+246680	NP
+246682	NP
+246685	NP
+246688	NP
+246691	NP
+246695	NP
+246701	NP
+246704	NP
+246706	PP
+246712	PP
+NP
+246717	PP
+246732	PP
+246739	PP
+246742	PP
+246744	NP
+246748	NP
+246757	PP
+NP
+246760	NP
+246762	NP
+246769	PP
+246774	PP
+246777	NP
+246779	PP
+246784	NP
+246786	NP
+246798	NP
+246801	PP
+PP
+246806	PP
+246813	NP
+246823	PP
+NP
+246826	PP
+246828	PP
+NP
+246831	PP
+246833	PP
+NP
+246836	NP
+PP
+NP
+246841	NP
+246849	NP
+246856	NP
+246859	NP
+246865	PP
+246867	NP
+246871	PP
+NP
+246877	PP
+PP
+246883	PP
+246885	NP
+246887	PP
+246891	NP
+AdvP
+246895	PP
+246897	NP
+246905	NP
+246908	PP
+246915	NP
+246918	PP
+NP
+246932	NP
+246942	NP
+246947	NP
+246953	PP
+246956	PP
+246959	NP
+246963	PP
+246967	NP
+246969	NP
+246971	NP
+PP
+246975	PP
+246978	PP
+246982	PP
+246986	NP
+246990	NP
+246993	NP
+246999	NP
+247003	NP
+247005	NP
+247008	NP
+247010	NP
+247012	NP
+247014	NP
+247017	NP
+247019	NP
+247021	PP
+247026	NP
+247032	PP
+247037	NP
+247062	NP
+247067	NP
+PP
+247071	NP
+PP
+247075	PP
+247079	NP
+247082	NP
+PP
+247086	NP
+PP
+247091	PP
+NP
+247094	NP
+PP
+247098	NP
+NP
+247101	NP
+247103	NP
+247105	NP
+247107	NP
+247115	PP
+NP
+247120	PP
+247126	NP
+247130	NP
+247135	NP
+247150	NP
+247161	NP
+PP
+247165	PP
+247168	PP
+247172	NP
+247175	NP
+247178	PP
+247180	NP
+247182	NP
+247184	PP
+247186	NP
+247188	PP
+247190	NP
+247192	PP
+247196	NP
+247201	NP
+247204	NP
+247208	NP
+247211	NP
+NP
+247214	NP
+NP
+247217	PP
+247220	NP
+247223	PP
+247229	PP
+PP
+NP
+247244	NP
+247249	PP
+247253	PP
+NP
+247258	PP
+247265	NP
+247269	NP
+247271	NP
+247275	NP
+247279	NP
+NP
+247282	NP
+PP
+247286	NP
+247288	NP
+NP
+247306	NP
+247310	NP
+247312	NP
+247315	NP
+247317	NP
+247319	NP
+247334	NP
+247336	NP
+NP
+PP
+247343	PP
+NP
+247346	NP
+247351	NP
+247357	PP
+247366	PP
+247370	PP
+NP
+247373	PP
+247379	PP
+247388	PP
+247400	NP
+247411	NP
+247416	NP
+NP
+247419	NP
+NP
+NP
+NP
+NP
+PP
+247427	NP
+NP
+NP
+247431	NP
+247447	NP
+NP
+247450	NP
+NP
+247455	PP
+247457	PP
+247460	PP
+247462	PP
+PP
+247465	NP
+247468	PP
+PP
+247471	PP
+247473	PP
+PP
+NP
+PP
+247478	NP
+PP
+NP
+PP
+PP
+247486	NP
+NP
+247490	NP
+247503	NP
+PP
+247512	NP
+247515	NP
+247524	PP
+247527	PP
+247529	NP
+247532	NP
+PP
+247535	NP
+247538	PP
+247541	PP
+247544	NP
+247547	NP
+247549	PP
+247558	PP
+NP
+247569	PP
+247574	PP
+247580	PP
+247593	PP
+NP
+PP
+247598	NP
+NP
+247601	PP
+247605	PP
+247607	NP
+NP
+247610	NP
+247612	PP
+247617	NP
+247619	NP
+247623	NP
+247628	PP
+247630	PP
+247636	NP
+PP
+PP
+247648	PP
+247651	PP
+247654	PP
+247660	PP
+247663	PP
+247665	NP
+247668	PP
+247676	PP
+247681	NP
+PP
+247693	PP
+NP
+247696	NP
+NP
+247699	NP
+NP
+247704	NP
+PP
+247708	NP
+PP
+247712	PP
+247714	NP
+247716	NP
+PP
+247720	PP
+247722	NP
+PP
+247725	NP
+247729	NP
+247731	NP
+247733	NP
+NP
+247738	NP
+247740	NP
+247743	NP
+247745	NP
+247748	NP
+247751	NP
+PP
+247754	PP
+247758	NP
+247760	NP
+247764	NP
+247770	PP
+PP
+247774	PP
+247776	NP
+247782	PP
+PP
+247786	PP
+NP
+247790	NP
+247794	NP
+247796	NP
+247799	PP
+247802	NP
+NP
+247805	NP
+247813	NP
+247815	NP
+NP
+247820	NP
+NP
+NP
+247825	AdvP
+NP
+247834	NP
+247837	NP
+247839	NP
+NP
+247842	NP
+247846	NP
+247848	NP
+247850	NP
+247855	PP
+NP
+PP
+247859	NP
+247861	NP
+247863	NP
+247867	NP
+247873	NP
+PP
+247894	NP
+247902	NP
+PP
+247907	NP
+247921	NP
+247930	NP
+247933	NP
+247940	NP
+247943	NP
+247946	NP
+247955	NP
+247960	NP
+247962	PP
+247964	NP
+247973	NP
+247982	PP
+247984	PP
+247987	NP
+NP
+247993	PP
+247995	PP
+247997	PP
+248001	NP
+248004	PP
+PP
+248008	PP
+248011	PP
+248021	NP
+248023	NP
+248025	NP
+248051	NP
+248063	NP
+248068	PP
+248082	NP
+248090	NP
+NP
+248095	PP
+NP
+PP
+248099	NP
+248104	PP
+NP
+248108	PP
+248113	NP
+248118	PP
+248120	NP
+248122	PP
+248131	NP
+248133	NP
+248139	NP
+248141	NP
+248143	NP
+248145	NP
+248149	NP
+248152	NP
+PP
+248161	NP
+248165	NP
+NP
+248170	PP
+248172	NP
+NP
+248175	NP
+248177	NP
+PP
+248181	NP
+NP
+248184	NP
+248187	PP
+248191	NP
+248198	NP
+PP
+248203	NP
+248207	NP
+PP
+248219	NP
+248221	PP
+248223	PP
+NP
+248229	PP
+248231	NP
+248234	NP
+PP
+248252	PP
+248264	PP
+248267	NP
+248269	NP
+248271	NP
+248274	NP
+248277	PP
+248284	NP
+248289	NP
+248291	PP
+NP
+PP
+248300	NP
+248305	PP
+NP
+248312	PP
+PP
+NP
+248316	PP
+248327	NP
+248343	NP
+248350	PP
+248353	PP
+248356	NP
+248365	PP
+248372	PP
+PP
+248376	NP
+PP
+248381	NP
+248384	NP
+248386	PP
+NP
+248389	PP
+248396	NP
+NP
+NP
+248403	NP
+248411	NP
+NP
+248421	NP
+248431	PP
+248435	NP
+NP
+248439	NP
+248449	NP
+248451	NP
+248453	NP
+248455	PP
+248473	NP
+248476	PP
+NP
+248479	PP
+248481	PP
+PP
+248485	NP
+248490	PP
+248492	PP
+248494	PP
+NP
+PP
+248500	PP
+248504	PP
+248508	NP
+PP
+248511	NP
+248513	NP
+NP
+248520	PP
+248523	NP
+PP
+248529	PP
+248534	PP
+248537	NP
+248540	NP
+248542	NP
+248546	NP
+248548	NP
+248550	PP
+248554	PP
+248562	PP
+248564	NP
+248566	NP
+PP
+248569	NP
+248572	PP
+PP
+248575	PP
+248578	NP
+248589	NP
+NP
+248595	NP
+248598	PP
+248605	NP
+NP
+248620	NP
+248623	NP
+248628	NP
+NP
+NP
+NP
+248635	NP
+248637	NP
+248642	NP
+248644	NP
+248646	NP
+248648	NP
+248650	NP
+248654	PP
+248656	NP
+248658	PP
+248660	PP
+248662	PP
+248664	PP
+248666	PP
+248668	PP
+248670	NP
+248672	NP
+248674	NP
+248676	NP
+248682	PP
+248684	NP
+PP
+248688	NP
+NP
+248691	NP
+NP
+PP
+248695	NP
+PP
+248698	NP
+248700	NP
+248702	NP
+248704	NP
+248706	NP
+248708	NP
+248712	NP
+248716	NP
+NP
+248730	NP
+248736	NP
+248739	NP
+248742	NP
+248745	NP
+248753	NP
+PP
+248756	NP
+248758	NP
+NP
+NP
+NP
+NP
+248767	NP
+PP
+AdjP
+248772	PP
+248775	NP
+248779	PP
+PP
+248782	NP
+248784	NP
+248786	PP
+NP
+PP
+248801	PP
+248805	NP
+PP
+248811	PP
+248814	PP
+248819	PP
+248833	PP
+248836	NP
+248838	PP
+NP
+248842	PP
+PP
+NP
+248854	PP
+NP
+248857	PP
+248864	PP
+248866	PP
+248869	PP
+PP
+248875	PP
+PP
+248887	PP
+248890	NP
+PP
+248897	NP
+PP
+NP
+248902	NP
+248908	PP
+NP
+248915	NP
+248918	NP
+248921	PP
+248924	PP
+248927	NP
+248930	PP
+NP
+NP
+248936	NP
+248940	NP
+PP
+NP
+PP
+PP
+248948	PP
+PP
+248951	PP
+248954	PP
+248956	NP
+248959	PP
+PP
+248964	NP
+PP
+248969	PP
+248971	NP
+PP
+248974	PP
+248976	NP
+248978	PP
+248980	PP
+248982	PP
+248984	NP
+248986	NP
+248988	PP
+248990	NP
+248993	NP
+248998	PP
+249000	PP
+PP
+PP
+249006	NP
+249009	PP
+NP
+249012	PP
+PP
+249015	NP
+249017	PP
+249021	PP
+249023	AdvP
+249026	NP
+PP
+NP
+PP
+NP
+PP
+249033	PP
+NP
+249036	NP
+PP
+249040	PP
+249042	PP
+249051	PP
+249056	PP
+NP
+249059	NP
+249061	PP
+NP
+249065	PP
+249067	NP
+249069	PP
+249071	PP
+249073	PP
+249075	PP
+PP
+249078	PP
+249081	NP
+249085	PP
+249088	PP
+249091	NP
+249097	PP
+PP
+249100	PP
+249105	PP
+249107	NP
+PP
+NP
+PP
+NP
+NP
+PP
+PP
+249117	PP
+PP
+249125	NP
+PP
+249129	NP
+249131	PP
+249136	PP
+249138	NP
+249141	NP
+NP
+249147	AdvP
+PP
+PP
+249154	NP
+249159	PP
+249161	NP
+249166	PP
+249172	PP
+NP
+NP
+249176	PP
+249179	PP
+249182	NP
+249187	PP
+249192	PP
+249195	NP
+249197	NP
+249199	AdvP
+249201	NP
+249203	NP
+249207	PP
+249209	PP
+249213	NP
+PP
+249221	NP
+249226	PP
+PP
+249230	PP
+249232	NP
+249235	PP
+PP
+249240	PP
+249244	NP
+249252	PP
+249258	PP
+NP
+249261	PP
+PP
+NP
+249265	NP
+249270	NP
+249272	NP
+PP
+249276	NP
+NP
+PP
+PP
+PP
+PP
+249288	PP
+NP
+249291	NP
+249295	PP
+PP
+249299	NP
+249301	PP
+249306	NP
+249308	PP
+PP
+PP
+249315	PP
+NP
+PP
+249322	NP
+NP
+249325	NP
+249327	NP
+PP
+249332	PP
+249336	NP
+PP
+PP
+249341	AdvP
+NP
+249344	PP
+NP
+249347	AdjP
+249349	NP
+249355	PP
+PP
+249359	PP
+AdjP
+249362	PP
+249364	NP
+NP
+249370	PP
+PP
+249374	NP
+PP
+249378	NP
+PP
+NP
+PP
+249385	PP
+249387	PP
+249391	PP
+249394	PP
+249396	NP
+NP
+NP
+249401	NP
+249403	NP
+NP
+249406	NP
+249408	NP
+249410	PP
+PP
+PP
+PP
+249415	NP
+249419	NP
+249422	PP
+249424	NP
+NP
+249428	PP
+PP
+249431	NP
+PP
+249434	PP
+NP
+249437	NP
+PP
+249441	NP
+249444	NP
+249450	NP
+PP
+NP
+249454	PP
+249459	PP
+PP
+PP
+249463	NP
+PP
+NP
+249467	NP
+249469	PP
+PP
+249484	NP
+PP
+249487	NP
+PP
+249493	PP
+249495	PP
+NP
+249498	PP
+NP
+PP
+249502	NP
+PP
+249505	NP
+PP
+249510	NP
+249517	NP
+PP
+249521	PP
+NP
+PP
+NP
+249526	PP
+NP
+249529	PP
+249532	NP
+249534	NP
+249537	NP
+249539	NP
+249553	NP
+249556	PP
+249558	PP
+PP
+249569	NP
+249571	PP
+249574	PP
+249578	NP
+PP
+249582	PP
+249586	NP
+249591	PP
+249593	PP
+PP
+249596	PP
+249601	PP
+249603	PP
+249612	PP
+249615	NP
+PP
+249622	NP
+249628	PP
+249634	NP
+249637	PP
+249639	PP
+PP
+249643	PP
+249648	NP
+249654	PP
+249656	NP
+249658	PP
+249663	PP
+249665	PP
+249668	PP
+249671	PP
+249677	PP
+NP
+NP
+249683	NP
+PP
+249688	PP
+249691	NP
+249693	PP
+249699	NP
+249701	PP
+NP
+PP
+249705	NP
+249707	PP
+249709	PP
+249711	NP
+249715	PP
+249720	NP
+PP
+249726	PP
+NP
+249731	NP
+249734	PP
+249738	NP
+249740	NP
+NP
+PP
+249746	NP
+PP
+249750	PP
+249772	NP
+249774	PP
+NP
+249779	PP
+249781	PP
+NP
+249786	NP
+249795	PP
+249797	NP
+PP
+249802	PP
+249805	NP
+PP
+249808	NP
+249812	NP
+249814	PP
+249817	NP
+249820	NP
+249822	PP
+249834	PP
+249838	PP
+249841	NP
+249845	PP
+249848	PP
+249857	PP
+249861	PP
+249863	PP
+249867	PP
+249871	PP
+249873	NP
+249875	NP
+PP
+249880	PP
+249883	NP
+PP
+249892	NP
+249895	PP
+249899	PP
+249909	PP
+249915	NP
+249917	PP
+249924	PP
+249926	PP
+PP
+249929	PP
+NP
+NP
+249933	NP
+249937	PP
+249939	NP
+249942	PP
+249947	NP
+249956	PP
+PP
+PP
+249960	PP
+AdvP
+249963	PP
+249965	NP
+PP
+249969	PP
+249973	PP
+249977	NP
+249980	NP
+249982	PP
+249985	NP
+PP
+249990	PP
+249992	PP
+249997	PP
+PP
+250001	PP
+250005	PP
+250014	PP
+PP
+250023	PP
+NP
+PP
+250028	PP
+250030	PP
+250032	PP
+NP
+250036	NP
+PP
+250042	NP
+250045	PP
+250055	PP
+250057	NP
+250060	NP
+250063	NP
+250065	PP
+250067	NP
+250078	PP
+PP
+NP
+PP
+NP
+250084	PP
+250088	NP
+250091	NP
+250097	NP
+PP
+PP
+NP
+250106	PP
+250108	PP
+NP
+NP
+PP
+250116	PP
+NP
+PP
+250120	PP
+PP
+250127	PP
+250129	PP
+250135	NP
+250138	PP
+250146	PP
+250149	NP
+PP
+250152	PP
+PP
+250160	NP
+250162	PP
+250167	PP
+NP
+250170	NP
+250172	NP
+250176	PP
+250179	PP
+250189	PP
+250193	NP
+250195	PP
+250197	NP
+250211	PP
+PP
+250217	NP
+250220	NP
+250222	NP
+250224	NP
+NP
+250227	PP
+PP
+250230	NP
+250233	PP
+250237	NP
+NP
+250240	PP
+250245	PP
+NP
+250248	NP
+PP
+250251	PP
+250254	PP
+250256	NP
+NP
+250260	NP
+250263	PP
+NP
+PP
+250267	NP
+PP
+250270	NP
+250273	PP
+250276	NP
+PP
+250281	PP
+250284	PP
+250286	PP
+250289	PP
+250294	NP
+250298	PP
+250301	PP
+250303	PP
+250306	PP
+250308	NP
+250312	NP
+PP
+250317	PP
+250319	NP
+PP
+PP
+250324	NP
+250326	NP
+NP
+250337	PP
+250341	NP
+AdjP
+250344	PP
+250347	NP
+250355	PP
+250357	NP
+250360	NP
+250362	NP
+250366	NP
+250369	NP
+250374	NP
+250378	NP
+250382	PP
+250392	PP
+250394	PP
+250398	NP
+250401	PP
+250405	PP
+250408	PP
+250410	PP
+250412	PP
+250414	PP
+250418	NP
+PP
+250421	PP
+PP
+PP
+250426	PP
+PP
+250430	PP
+250438	NP
+250443	NP
+250449	NP
+250452	NP
+NP
+250455	NP
+250457	NP
+250460	PP
+250462	NP
+PP
+250465	NP
+250483	NP
+NP
+NP
+250487	NP
+PP
+250490	PP
+PP
+250499	NP
+250502	NP
+250506	PP
+250508	PP
+250513	NP
+250515	NP
+250517	PP
+PP
+250523	NP
+PP
+NP
+250528	PP
+PP
+PP
+250534	NP
+250541	NP
+250544	PP
+250548	NP
+NP
+250552	PP
+250555	NP
+250557	PP
+250560	NP
+250562	PP
+NP
+250565	PP
+250579	NP
+250584	PP
+250586	PP
+PP
+250590	PP
+250595	NP
+250609	PP
+250612	PP
+250616	PP
+250619	PP
+250629	NP
+250632	NP
+250638	PP
+250640	PP
+250642	PP
+250644	PP
+250646	PP
+250648	NP
+250657	PP
+250661	NP
+NP
+250664	PP
+250666	PP
+250668	PP
+250670	PP
+250672	PP
+250674	PP
+250676	PP
+250678	PP
+PP
+250681	PP
+PP
+NP
+250697	NP
+250703	PP
+250706	PP
+NP
+250709	NP
+250712	PP
+PP
+250715	PP
+250717	NP
+250723	PP
+250725	PP
+PP
+250729	PP
+250732	NP
+250735	NP
+PP
+250738	PP
+PP
+250742	NP
+250745	PP
+250752	PP
+250754	PP
+250758	PP
+250768	PP
+250770	PP
+250775	PP
+NP
+250782	NP
+NP
+250788	PP
+250790	NP
+250793	PP
+250798	NP
+NP
+PP
+250805	PP
+250807	PP
+NP
+250811	PP
+250823	PP
+250827	NP
+NP
+250830	NP
+250832	PP
+PP
+250839	PP
+NP
+250846	NP
+NP
+250851	PP
+250855	NP
+250858	NP
+NP
+250861	NP
+NP
+250865	PP
+250883	PP
+PP
+250890	NP
+250894	NP
+250896	NP
+250901	PP
+PP
+250904	NP
+PP
+250925	NP
+PP
+250928	NP
+250932	PP
+250935	NP
+250937	PP
+PP
+250940	NP
+250942	NP
+250948	PP
+250951	NP
+250953	PP
+250956	PP
+250960	PP
+250963	PP
+250965	PP
+NP
+250968	PP
+250970	PP
+PP
+PP
+250976	PP
+250983	PP
+250993	PP
+250997	NP
+251003	NP
+251006	PP
+251010	PP
+PP
+251021	PP
+251029	PP
+251031	NP
+251039	NP
+251042	NP
+251044	PP
+251047	PP
+251050	NP
+251052	PP
+251056	PP
+NP
+251060	PP
+251063	PP
+251066	PP
+251068	PP
+251070	NP
+PP
+251076	PP
+251079	PP
+PP
+251092	NP
+251096	PP
+251109	PP
+251123	NP
+251130	PP
+251133	PP
+251135	PP
+251139	PP
+251141	NP
+PP
+251144	NP
+251148	PP
+PP
+251151	NP
+251156	PP
+251158	PP
+251160	NP
+PP
+251164	PP
+251170	PP
+PP
+251173	PP
+251176	PP
+251178	PP
+251180	PP
+251184	PP
+NP
+NP
+251195	PP
+251200	PP
+NP
+251213	PP
+NP
+251216	PP
+251219	PP
+PP
+251222	NP
+251224	PP
+251227	NP
+251230	PP
+PP
+251233	PP
+251240	PP
+251244	NP
+251247	PP
+251252	PP
+251254	NP
+NP
+251257	PP
+PP
+251268	NP
+NP
+251279	NP
+251281	NP
+251284	PP
+251286	NP
+PP
+251296	NP
+251300	PP
+251302	PP
+251304	NP
+251309	NP
+251313	PP
+PP
+251317	PP
+251320	PP
+PP
+251327	NP
+251330	NP
+NP
+251333	NP
+251337	PP
+251339	NP
+PP
+251347	NP
+251354	PP
+251360	PP
+251362	PP
+NP
+PP
+251367	PP
+251369	PP
+PP
+251373	NP
+251376	PP
+251378	NP
+251381	NP
+251393	PP
+251404	PP
+251409	PP
+PP
+251416	PP
+251419	NP
+PP
+251430	PP
+251434	NP
+251437	PP
+251439	NP
+251457	NP
+251460	PP
+251464	NP
+251467	PP
+251470	NP
+251473	NP
+PP
+251476	NP
+NP
+251479	NP
+251481	PP
+NP
+NP
+251485	PP
+251487	PP
+251489	PP
+251493	NP
+251497	NP
+251499	PP
+251502	PP
+251505	PP
+251507	NP
+PP
+251510	NP
+251513	PP
+251517	PP
+251521	PP
+251523	PP
+251527	NP
+251529	PP
+PP
+NP
+251533	PP
+NP
+251536	PP
+PP
+251540	NP
+251545	NP
+251547	PP
+PP
+251554	NP
+251556	PP
+NP
+PP
+251562	PP
+251564	NP
+PP
+NP
+251568	PP
+NP
+PP
+251572	NP
+251574	NP
+PP
+251577	PP
+251582	PP
+PP
+NP
+251588	NP
+251591	NP
+PP
+251600	PP
+251602	NP
+251604	NP
+NP
+PP
+NP
+PP
+251611	PP
+251613	NP
+PP
+251617	PP
+251620	NP
+NP
+251623	PP
+PP
+251627	NP
+251629	PP
+251632	NP
+251634	PP
+251636	PP
+251649	NP
+251652	PP
+251655	NP
+251657	PP
+251660	PP
+NP
+251667	NP
+251669	PP
+251671	PP
+251673	NP
+251676	PP
+251678	NP
+251680	NP
+NP
+251683	PP
+251685	PP
+NP
+251688	NP
+251693	NP
+NP
+PP
+251700	NP
+PP
+251716	PP
+251720	PP
+251722	AdvP
+251731	PP
+251742	PP
+251745	NP
+NP
+NP
+251752	NP
+251756	NP
+251760	NP
+251775	PP
+251779	PP
+251782	PP
+251786	PP
+251790	PP
+251793	PP
+251796	NP
+251798	PP
+251801	PP
+251804	NP
+251811	NP
+PP
+251814	NP
+PP
+251821	NP
+251823	PP
+PP
+251829	NP
+251832	PP
+251834	NP
+251836	PP
+NP
+251842	NP
+251852	NP
+251855	NP
+251857	PP
+NP
+251861	PP
+251864	NP
+251870	NP
+251873	AdvP
+251875	NP
+PP
+251879	NP
+251886	NP
+251898	NP
+251902	NP
+251905	PP
+251907	PP
+251909	NP
+251913	PP
+NP
+251916	PP
+251920	NP
+PP
+251931	NP
+251933	PP
+251936	NP
+NP
+251941	PP
+PP
+NP
+251948	NP
+251959	NP
+251966	PP
+251968	NP
+PP
+PP
+251973	NP
+251977	NP
+251981	PP
+251986	NP
+AdvP
+251989	NP
+251991	PP
+NP
+PP
+252005	PP
+252014	NP
+252016	NP
+252019	NP
+252022	PP
+252026	NP
+NP
+252029	PP
+252045	PP
+252048	NP
+PP
+252052	NP
+252054	NP
+252058	NP
+252067	NP
+252071	PP
+252073	NP
+252076	PP
+252078	NP
+252082	NP
+252084	PP
+252097	PP
+PP
+252102	PP
+PP
+252105	NP
+NP
+252110	NP
+252117	NP
+PP
+252120	PP
+252122	NP
+252125	NP
+252129	PP
+252135	NP
+252138	NP
+252145	PP
+252152	PP
+PP
+252163	NP
+252167	NP
+252173	NP
+PP
+252176	NP
+PP
+252179	NP
+252181	PP
+252184	PP
+252189	PP
+PP
+PP
+252194	PP
+PP
+252199	PP
+PP
+252203	PP
+PP
+PP
+PP
+PP
+252211	PP
+252213	PP
+252216	PP
+252219	PP
+PP
+252223	NP
+PP
+252227	PP
+PP
+252230	NP
+PP
+252233	PP
+PP
+252238	PP
+NP
+252241	PP
+PP
+252245	PP
+252247	PP
+PP
+NP
+252252	PP
+252258	NP
+PP
+PP
+PP
+252268	PP
+252271	PP
+252275	NP
+PP
+252278	NP
+PP
+252285	NP
+252287	NP
+252289	NP
+252292	PP
+252295	PP
+252298	PP
+252300	PP
+PP
+PP
+252308	PP
+252311	NP
+252315	NP
+PP
+252321	NP
+PP
+252325	PP
+PP
+252329	PP
+PP
+NP
+252334	PP
+252336	NP
+252338	NP
+252340	NP
+NP
+252344	PP
+PP
+252353	NP
+252355	NP
+252359	PP
+PP
+252362	PP
+252364	NP
+252366	NP
+PP
+252370	PP
+NP
+252373	PP
+252377	NP
+252380	PP
+PP
+252384	NP
+PP
+252392	PP
+252394	NP
+252396	NP
+PP
+AdjP
+252400	NP
+252405	PP
+252412	PP
+252417	NP
+252421	PP
+NP
+252424	NP
+252426	PP
+PP
+252431	NP
+PP
+NP
+PP
+252436	NP
+PP
+252443	NP
+PP
+252446	NP
+NP
+PP
+PP
+252455	PP
+252458	PP
+NP
+252462	PP
+PP
+PP
+NP
+252467	PP
+PP
+PP
+252471	NP
+252473	NP
+252476	PP
+PP
+252480	NP
+252482	PP
+PP
+252487	NP
+252489	NP
+252492	NP
+252495	NP
+PP
+252498	NP
+252500	PP
+PP
+NP
+252504	PP
+252507	PP
+252510	NP
+NP
+252513	NP
+252516	NP
+252518	PP
+PP
+NP
+252524	NP
+PP
+NP
+PP
+252530	PP
+PP
+252533	NP
+PP
+PP
+252539	PP
+252542	NP
+PP
+252545	NP
+PP
+PP
+NP
+252552	PP
+252555	PP
+PP
+252558	NP
+PP
+PP
+PP
+252564	PP
+252566	NP
+252568	NP
+252570	NP
+252572	PP
+252574	PP
+252578	PP
+252580	PP
+252582	NP
+252584	PP
+252590	NP
+252593	PP
+PP
+252597	PP
+252600	NP
+PP
+252605	PP
+252607	NP
+252609	NP
+PP
+252613	PP
+252618	NP
+252624	PP
+NP
+252628	NP
+252630	PP
+252632	NP
+252636	PP
+252638	NP
+252642	AdjP
+NP
+PP
+252646	PP
+252648	PP
+NP
+252652	NP
+PP
+NP
+PP
+PP
+NP
+252659	PP
+252663	PP
+252668	NP
+252670	PP
+NP
+252673	NP
+PP
+252676	PP
+PP
+252682	NP
+PP
+252688	NP
+252691	PP
+252695	PP
+252699	PP
+252702	PP
+252704	NP
+252707	PP
+252709	PP
+252711	NP
+252715	PP
+252717	NP
+252721	NP
+252724	PP
+252728	NP
+252735	NP
+NP
+252741	NP
+PP
+252747	PP
+252753	PP
+252755	PP
+NP
+252758	PP
+PP
+252761	PP
+AdjP
+252765	NP
+PP
+252770	NP
+NP
+252773	PP
+NP
+252779	PP
+NP
+252784	PP
+252801	PP
+252805	NP
+PP
+252808	NP
+PP
+252812	NP
+252818	PP
+NP
+252821	NP
+PP
+252827	NP
+252836	PP
+252841	NP
+252843	PP
+252845	NP
+252854	PP
+252857	NP
+252865	NP
+NP
+252869	PP
+252875	NP
+252877	PP
+252881	PP
+252885	NP
+NP
+252889	PP
+PP
+NP
+252894	PP
+NP
+NP
+252899	NP
+NP
+NP
+252903	NP
+NP
+252906	NP
+252908	NP
+NP
+PP
+252912	NP
+NP
+252915	NP
+252918	PP
+252922	NP
+PP
+252927	AdjP
+NP
+252935	NP
+252937	NP
+NP
+252940	NP
+252945	NP
+252948	NP
+NP
+NP
+252952	PP
+252957	PP
+252959	NP
+PP
+NP
+252967	NP
+252969	NP
+252973	NP
+252975	NP
+252977	NP
+PP
+252986	NP
+252992	PP
+252994	NP
+252997	PP
+252999	NP
+PP
+PP
+NP
+PP
+253005	NP
+253007	NP
+PP
+PP
+253011	NP
+253016	NP
+253020	PP
+253023	NP
+253025	PP
+253027	NP
+253029	NP
+253031	PP
+253035	PP
+NP
+253040	NP
+PP
+253045	PP
+253048	NP
+PP
+253051	NP
+253054	PP
+253061	NP
+PP
+253064	NP
+253066	NP
+PP
+PP
+253070	PP
+253072	NP
+253078	NP
+PP
+253081	PP
+PP
+PP
+253085	PP
+253090	PP
+PP
+253093	NP
+PP
+253096	PP
+PP
+253103	NP
+253111	PP
+PP
+253114	NP
+253116	NP
+253118	NP
+PP
+PP
+NP
+PP
+253124	NP
+PP
+253127	NP
+253129	PP
+PP
+253133	PP
+253135	NP
+PP
+253138	PP
+PP
+NP
+253142	PP
+253144	NP
+NP
+253147	PP
+NP
+253150	PP
+253156	PP
+PP
+253160	PP
+253163	NP
+NP
+253166	NP
+NP
+253169	NP
+PP
+253173	NP
+253177	PP
+PP
+253184	PP
+253187	PP
+253191	NP
+253193	PP
+253195	NP
+253197	PP
+253199	PP
+NP
+PP
+253203	NP
+253207	NP
+253210	PP
+253212	PP
+NP
+253216	PP
+253218	PP
+253221	PP
+NP
+253229	NP
+253231	NP
+253235	PP
+253243	PP
+PP
+PP
+PP
+253248	PP
+AdvP
+253254	PP
+253262	PP
+253265	NP
+253271	PP
+NP
+253274	PP
+253276	PP
+253282	NP
+253284	PP
+253288	NP
+PP
+NP
+253292	PP
+PP
+PP
+253297	NP
+253305	NP
+253307	PP
+253309	NP
+253311	NP
+253314	PP
+PP
+253320	NP
+NP
+253323	PP
+253327	PP
+253329	PP
+253334	PP
+253337	PP
+NP
+PP
+NP
+NP
+NP
+253344	NP
+NP
+253347	NP
+253350	NP
+253354	NP
+253360	NP
+253363	NP
+253367	PP
+253370	PP
+253372	PP
+253382	NP
+253384	PP
+253393	PP
+NP
+253400	PP
+NP
+253403	NP
+253407	PP
+253410	PP
+253413	AdvP
+PP
+PP
+NP
+253421	PP
+253425	PP
+253428	PP
+253431	NP
+253433	PP
+253436	PP
+NP
+253439	PP
+PP
+PP
+253443	PP
+253447	PP
+253450	NP
+NP
+NP
+253457	PP
+253465	NP
+NP
+253470	NP
+253472	NP
+NP
+253476	NP
+NP
+253481	PP
+253483	PP
+253488	NP
+253491	PP
+NP
+253499	PP
+NP
+253506	AdjP
+NP
+253512	PP
+253526	PP
+PP
+NP
+253531	PP
+PP
+253535	NP
+253537	NP
+NP
+253540	PP
+NP
+253551	NP
+253553	NP
+253555	NP
+253558	NP
+NP
+253562	PP
+253564	PP
+253569	PP
+NP
+253573	PP
+253578	PP
+NP
+NP
+PP
+253583	PP
+253585	NP
+PP
+253595	PP
+253602	PP
+253604	PP
+NP
+253612	PP
+253618	NP
+253620	PP
+253628	PP
+253631	PP
+253639	NP
+253641	NP
+253643	PP
+253645	PP
+253653	NP
+NP
+253657	PP
+253660	NP
+253662	NP
+253680	NP
+NP
+253683	NP
+NP
+NP
+PP
+NP
+253689	NP
+PP
+253692	PP
+253697	NP
+AdjP
+PP
+253705	NP
+253708	PP
+253713	NP
+253715	PP
+253717	NP
+253720	PP
+253723	PP
+NP
+PP
+253727	PP
+253732	NP
+253734	NP
+NP
+253739	PP
+253741	PP
+NP
+253744	PP
+253747	NP
+253750	PP
+253771	PP
+253774	NP
+253776	PP
+253778	PP
+253783	PP
+253785	PP
+253790	PP
+253794	PP
+253812	PP
+253818	NP
+253820	NP
+PP
+253823	PP
+NP
+253827	PP
+253829	NP
+PP
+253832	PP
+253835	NP
+253839	PP
+253845	PP
+253847	NP
+253849	NP
+PP
+NP
+NP
+PP
+253855	NP
+PP
+253859	NP
+253862	NP
+253864	NP
+NP
+PP
+253868	NP
+253871	PP
+253875	PP
+253881	PP
+PP
+253885	PP
+253888	PP
+253890	PP
+PP
+PP
+PP
+253895	NP
+PP
+253898	PP
+253905	NP
+PP
+NP
+PP
+NP
+253913	PP
+253915	NP
+PP
+253919	NP
+PP
+PP
+253924	NP
+PP
+253927	PP
+PP
+PP
+253933	PP
+PP
+253938	PP
+253940	PP
+PP
+253947	PP
+253950	NP
+253955	PP
+NP
+PP
+253961	NP
+253966	PP
+253969	PP
+253971	NP
+253973	PP
+253975	NP
+PP
+253978	PP
+PP
+253986	NP
+PP
+253990	PP
+PP
+253995	PP
+253997	NP
+254003	PP
+254007	PP
+NP
+254013	PP
+PP
+254016	NP
+PP
+PP
+254021	NP
+254024	PP
+254027	PP
+254036	NP
+254039	NP
+PP
+254043	NP
+NP
+254049	NP
+254051	NP
+PP
+254054	NP
+254056	PP
+PP
+254061	PP
+254063	PP
+PP
+254068	NP
+254070	PP
+254074	NP
+PP
+254077	NP
+254080	PP
+PP
+254083	NP
+254090	PP
+NP
+254093	NP
+PP
+254101	NP
+PP
+254104	PP
+254106	NP
+254109	PP
+254115	PP
+254117	PP
+254119	NP
+254121	PP
+254124	NP
+PP
+254128	NP
+254132	PP
+PP
+254136	PP
+254139	PP
+254146	PP
+254149	NP
+254153	NP
+254156	PP
+254159	NP
+254163	PP
+254166	PP
+254174	NP
+254176	NP
+NP
+254182	PP
+254188	PP
+254191	PP
+NP
+PP
+254195	NP
+254197	PP
+PP
+254201	PP
+254206	NP
+PP
+254210	NP
+254212	PP
+254214	PP
+PP
+254217	NP
+NP
+254221	NP
+PP
+NP
+254226	NP
+254228	NP
+254230	PP
+PP
+254235	NP
+PP
+254238	PP
+254244	PP
+254246	NP
+PP
+254249	NP
+254253	PP
+254256	NP
+254258	PP
+254261	PP
+254263	NP
+PP
+254268	PP
+PP
+254276	PP
+254279	PP
+254287	PP
+254290	NP
+254294	NP
+PP
+NP
+254299	NP
+NP
+254302	PP
+PP
+254306	PP
+254309	NP
+254311	PP
+254313	PP
+254316	PP
+254318	PP
+NP
+254324	PP
+254327	PP
+254329	NP
+254331	PP
+254333	NP
+254336	PP
+254338	NP
+PP
+254343	PP
+254346	NP
+254350	PP
+NP
+PP
+254354	PP
+254356	NP
+254359	PP
+254361	PP
+254363	PP
+254365	NP
+254376	NP
+254379	NP
+254382	PP
+NP
+254386	PP
+PP
+254390	PP
+NP
+254394	NP
+254396	PP
+254404	PP
+254406	PP
+NP
+254409	NP
+254411	PP
+254418	NP
+254420	NP
+254425	PP
+PP
+254428	NP
+254430	NP
+PP
+254434	PP
+NP
+254441	PP
+254445	PP
+254451	PP
+254453	NP
+PP
+254464	PP
+PP
+254469	PP
+254473	NP
+PP
+254481	PP
+NP
+254484	PP
+254486	NP
+NP
+254492	NP
+254495	PP
+254498	NP
+NP
+254501	NP
+NP
+PP
+254505	NP
+254509	NP
+254511	PP
+254514	PP
+254517	NP
+PP
+254521	PP
+NP
+NP
+254526	PP
+254530	PP
+PP
+254533	NP
+254536	NP
+PP
+PP
+254542	NP
+254544	PP
+254546	NP
+254549	PP
+PP
+254560	PP
+254562	NP
+254564	PP
+254567	PP
+PP
+254570	NP
+254574	PP
+254577	PP
+254580	PP
+254588	PP
+254590	PP
+254592	PP
+NP
+PP
+NP
+254599	PP
+254601	NP
+254607	NP
+254609	PP
+254612	PP
+254616	PP
+254620	PP
+254622	NP
+254625	PP
+254628	NP
+254643	PP
+254646	NP
+254648	PP
+NP
+254652	AdvP
+254657	NP
+254659	NP
+254661	PP
+254668	PP
+PP
+NP
+254672	NP
+254675	NP
+254683	PP
+254686	NP
+254689	PP
+PP
+NP
+254693	NP
+PP
+NP
+PP
+254704	NP
+254708	NP
+254711	PP
+254713	NP
+254716	PP
+NP
+PP
+254721	PP
+PP
+254726	NP
+254728	PP
+254731	PP
+254736	NP
+254738	NP
+NP
+PP
+PP
+254749	PP
+254753	PP
+254755	PP
+254758	PP
+254761	PP
+254763	PP
+254771	PP
+254776	PP
+254778	NP
+254782	PP
+254784	NP
+254788	PP
+PP
+254794	NP
+254799	NP
+254801	PP
+254803	PP
+PP
+PP
+254810	PP
+NP
+254813	NP
+254815	PP
+PP
+254819	PP
+PP
+254824	PP
+254826	NP
+254828	NP
+254831	NP
+PP
+254834	NP
+NP
+NP
+PP
+PP
+254840	NP
+254842	PP
+PP
+PP
+254847	PP
+254849	PP
+254861	NP
+254864	PP
+254867	NP
+254870	PP
+254872	NP
+NP
+254875	PP
+254877	PP
+NP
+254881	NP
+254883	PP
+NP
+254887	PP
+254894	NP
+PP
+PP
+254902	NP
+PP
+PP
+254910	NP
+254913	PP
+254919	PP
+254928	NP
+254930	NP
+254935	PP
+NP
+254942	PP
+254946	NP
+254954	NP
+254956	PP
+254958	PP
+254962	PP
+254966	PP
+AdvP
+254970	NP
+254973	PP
+NP
+254982	PP
+254984	PP
+PP
+254988	PP
+254992	PP
+PP
+255002	NP
+255004	PP
+255010	NP
+255013	NP
+PP
+255016	AdvP
+255021	PP
+NP
+255026	NP
+255033	NP
+255050	NP
+PP
+PP
+PP
+255055	PP
+255059	PP
+255065	NP
+255072	PP
+255075	PP
+255081	PP
+PP
+255084	PP
+255088	NP
+255090	NP
+255092	NP
+255094	PP
+255098	PP
+255102	NP
+255109	PP
+255112	NP
+PP
+PP
+NP
+255123	NP
+255125	PP
+255127	NP
+255131	NP
+255133	PP
+255142	PP
+255144	NP
+PP
+255148	NP
+255150	NP
+NP
+NP
+PP
+255155	NP
+255158	PP
+255161	NP
+255163	PP
+255167	NP
+255169	NP
+NP
+PP
+255173	PP
+PP
+255177	NP
+PP
+255181	NP
+PP
+255186	PP
+255194	PP
+PP
+255203	NP
+255210	PP
+255212	PP
+255215	NP
+PP
+PP
+PP
+255222	PP
+255225	NP
+NP
+255228	NP
+PP
+255231	NP
+PP
+255234	PP
+PP
+255238	PP
+PP
+255244	PP
+255247	NP
+255252	PP
+255254	NP
+255258	PP
+255262	PP
+255272	PP
+255279	PP
+255282	PP
+NP
+255289	PP
+255296	NP
+255298	NP
+NP
+255301	PP
+255304	PP
+255306	NP
+255309	PP
+255312	PP
+255315	NP
+NP
+PP
+255320	NP
+255322	NP
+255324	NP
+255326	NP
+255330	NP
+255332	PP
+255334	PP
+255337	NP
+PP
+PP
+PP
+PP
+255345	PP
+PP
+255349	NP
+255358	PP
+255360	NP
+255362	PP
+NP
+255365	PP
+NP
+255369	PP
+255371	PP
+255374	NP
+255381	PP
+255383	PP
+PP
+255387	NP
+255389	NP
+255393	PP
+255396	PP
+255400	PP
+255403	PP
+255411	PP
+255415	PP
+PP
+255419	PP
+255422	NP
+255430	PP
+255434	PP
+255447	PP
+255452	NP
+PP
+PP
+255456	NP
+255465	NP
+255476	NP
+255479	NP
+PP
+PP
+NP
+PP
+NP
+NP
+255489	PP
+255492	NP
+PP
+255497	PP
+255501	PP
+255503	PP
+255514	NP
+255516	NP
+255521	PP
+255530	PP
+255534	NP
+255545	NP
+NP
+255561	PP
+NP
+255568	PP
+255570	NP
+PP
+255573	NP
+255576	PP
+255579	NP
+255582	PP
+255584	PP
+255587	NP
+PP
+255591	PP
+PP
+255595	PP
+NP
+255599	PP
+255601	PP
+255603	PP
+NP
+255610	PP
+255616	NP
+255621	NP
+255625	PP
+255627	NP
+255629	PP
+255632	PP
+255634	NP
+255637	PP
+255642	NP
+255646	PP
+NP
+NP
+PP
+255659	NP
+PP
+255662	NP
+PP
+255665	PP
+PP
+255672	NP
+255676	PP
+255678	PP
+255686	PP
+255695	NP
+255697	PP
+255700	PP
+255702	PP
+PP
+255705	NP
+255709	NP
+255712	NP
+255715	NP
+255720	PP
+PP
+255723	NP
+255728	NP
+255734	PP
+255738	NP
+255740	PP
+255742	PP
+255748	NP
+255751	NP
+PP
+NP
+255765	NP
+255771	NP
+255774	NP
+PP
+255781	PP
+255787	PP
+255796	NP
+255799	PP
+255801	PP
+255805	PP
+255807	PP
+255809	PP
+NP
+255813	PP
+255816	NP
+255819	PP
+255821	NP
+255826	NP
+255828	PP
+255830	NP
+NP
+255835	PP
+255838	PP
+255841	NP
+NP
+255845	NP
+255848	NP
+255852	PP
+NP
+PP
+255857	NP
+PP
+255861	NP
+255865	NP
+PP
+255868	PP
+255872	NP
+255875	NP
+255877	NP
+255888	PP
+PP
+255892	PP
+255894	NP
+255912	PP
+255914	PP
+255916	PP
+255918	PP
+PP
+255922	NP
+255927	NP
+255931	NP
+255935	PP
+NP
+255939	PP
+255946	NP
+255951	NP
+255954	NP
+255961	NP
+255963	NP
+PP
+255968	NP
+255972	NP
+255974	NP
+255977	NP
+255982	NP
+255985	AdjP
+255988	NP
+255991	NP
+256000	NP
+256003	PP
+256007	PP
+NP
+256015	NP
+NP
+256018	NP
+256021	NP
+256025	PP
+256027	NP
+NP
+256033	NP
+NP
+PP
+256040	PP
+256042	PP
+256044	NP
+256048	PP
+256051	PP
+256054	PP
+256060	NP
+256065	NP
+256067	PP
+NP
+256072	PP
+256076	NP
+256085	PP
+256087	NP
+AdjP
+256093	NP
+256103	NP
+256116	PP
+PP
+256121	NP
+256123	NP
+256127	NP
+256129	NP
+NP
+256133	PP
+256145	PP
+256148	NP
+PP
+NP
+256156	PP
+256159	NP
+256166	NP
+256168	PP
+256171	NP
+PP
+256174	PP
+256176	NP
+256178	PP
+NP
+256182	NP
+AdjP
+PP
+256186	NP
+256192	NP
+256196	NP
+256201	NP
+256205	PP
+PP
+256211	PP
+256214	PP
+256220	NP
+PP
+256224	NP
+NP
+256228	NP
+256232	PP
+256234	NP
+PP
+256239	PP
+256244	PP
+PP
+256248	NP
+PP
+256255	NP
+256258	NP
+256263	PP
+256265	PP
+PP
+256272	PP
+PP
+256276	NP
+NP
+256282	NP
+PP
+256287	NP
+256291	PP
+PP
+256295	PP
+256297	NP
+256300	PP
+PP
+256305	PP
+NP
+256315	NP
+256317	PP
+NP
+256322	PP
+256324	PP
+NP
+256327	PP
+256329	PP
+256339	NP
+NP
+256344	NP
+256347	PP
+256354	NP
+256357	PP
+PP
+256360	PP
+256367	PP
+256370	PP
+PP
+256377	NP
+256380	PP
+256384	NP
+256395	NP
+256399	NP
+256406	NP
+256408	PP
+256412	PP
+PP
+256415	PP
+256417	NP
+256420	PP
+256423	PP
+NP
+256427	PP
+256429	NP
+256451	PP
+256453	PP
+PP
+256461	NP
+NP
+256464	PP
+256466	NP
+PP
+256473	PP
+256480	NP
+NP
+256484	NP
+256490	PP
+NP
+256493	NP
+PP
+256498	PP
+256500	PP
+256504	PP
+256506	NP
+256508	PP
+256510	NP
+256514	PP
+256516	NP
+PP
+NP
+256523	NP
+256529	PP
+256535	NP
+256537	PP
+256539	PP
+256541	PP
+PP
+256545	PP
+256547	NP
+256549	NP
+256556	NP
+NP
+256559	NP
+256561	PP
+256564	PP
+256566	NP
+256570	NP
+256574	PP
+256577	NP
+256585	NP
+NP
+256588	NP
+256591	PP
+NP
+256596	NP
+256605	NP
+256607	PP
+256610	NP
+NP
+256615	PP
+256619	PP
+256622	PP
+256625	PP
+256627	PP
+256633	PP
+PP
+NP
+256639	NP
+PP
+256649	NP
+256651	AdvP
+256655	PP
+256658	NP
+256661	PP
+256666	NP
+PP
+NP
+256670	PP
+256674	PP
+256676	NP
+256678	NP
+256683	NP
+256685	NP
+256687	NP
+256689	NP
+256698	PP
+256701	NP
+256704	PP
+256710	NP
+256712	PP
+256714	PP
+256716	PP
+256720	PP
+256724	PP
+256728	PP
+256731	PP
+NP
+256735	PP
+PP
+256741	NP
+256746	NP
+PP
+256749	NP
+256753	NP
+PP
+256764	NP
+256769	PP
+NP
+256773	NP
+256775	PP
+256778	NP
+PP
+256781	PP
+256783	NP
+PP
+256789	PP
+256792	PP
+256795	PP
+256800	NP
+PP
+NP
+PP
+256805	PP
+PP
+256809	NP
+PP
+256812	NP
+NP
+PP
+256818	PP
+256821	PP
+PP
+256825	PP
+256829	PP
+256837	NP
+256840	NP
+AdjP
+256843	PP
+256847	NP
+256850	PP
+256860	NP
+256866	PP
+256872	NP
+256875	PP
+256880	PP
+256885	NP
+256888	NP
+NP
+256894	NP
+256898	NP
+256906	NP
+256915	PP
+256918	NP
+256921	NP
+256925	NP
+256927	NP
+256929	NP
+256933	PP
+256936	NP
+PP
+256939	NP
+256941	NP
+256944	PP
+256946	NP
+256948	PP
+256955	NP
+256959	PP
+256961	NP
+AdjP
+256969	PP
+256971	NP
+256975	PP
+256978	PP
+256984	PP
+256993	PP
+257001	NP
+257003	PP
+257006	NP
+257010	NP
+PP
+257015	NP
+257023	PP
+257026	PP
+257028	PP
+257030	NP
+257033	PP
+257035	NP
+PP
+257041	NP
+257048	NP
+257053	NP
+PP
+257057	NP
+257062	PP
+257065	PP
+PP
+257077	NP
+NP
+257080	PP
+257086	NP
+257090	PP
+NP
+PP
+257097	PP
+257099	NP
+257101	NP
+257103	PP
+257108	NP
+257111	PP
+257114	PP
+NP
+257117	PP
+NP
+257123	PP
+257128	PP
+257130	NP
+257133	PP
+NP
+257136	PP
+NP
+257142	NP
+257146	PP
+257148	PP
+257151	PP
+PP
+257156	PP
+NP
+257159	PP
+257161	PP
+257163	PP
+257168	NP
+257171	AdvP
+257189	NP
+257195	NP
+257201	PP
+257203	NP
+PP
+257206	NP
+257210	PP
+257214	AdvP
+257219	PP
+257225	NP
+PP
+257229	NP
+257231	NP
+PP
+PP
+257236	PP
+257239	NP
+PP
+257243	NP
+257248	NP
+NP
+NP
+257253	PP
+PP
+257258	NP
+257260	NP
+PP
+257263	NP
+257266	NP
+257277	PP
+257281	PP
+257284	NP
+PP
+257289	NP
+PP
+257293	NP
+257295	NP
+NP
+PP
+NP
+PP
+NP
+NP
+257306	PP
+257310	NP
+PP
+257313	PP
+NP
+257316	NP
+257318	NP
+257333	NP
+257335	NP
+257338	PP
+257342	PP
+257344	NP
+NP
+257348	NP
+PP
+257351	PP
+257355	PP
+257363	NP
+PP
+257368	NP
+257370	NP
+257379	PP
+PP
+257382	PP
+257385	NP
+257387	PP
+257392	PP
+257403	NP
+257408	NP
+PP
+257415	PP
+PP
+257419	NP
+257422	AdjP
+257427	NP
+257430	NP
+PP
+257434	PP
+257437	NP
+PP
+257442	PP
+NP
+PP
+NP
+NP
+PP
+257449	NP
+PP
+257455	NP
+PP
+257464	NP
+NP
+PP
+257471	PP
+257478	NP
+NP
+257482	NP
+257485	NP
+PP
+257488	NP
+257492	NP
+257495	NP
+PP
+257498	AdjP
+257502	NP
+257505	PP
+NP
+257508	NP
+257510	NP
+PP
+257513	NP
+PP
+257528	NP
+PP
+NP
+257532	PP
+257534	PP
+NP
+257537	NP
+257540	NP
+257542	PP
+257548	PP
+PP
+PP
+257553	PP
+PP
+NP
+257561	NP
+257563	NP
+257567	NP
+PP
+PP
+PP
+257573	NP
+PP
+257576	NP
+NP
+257579	NP
+257583	NP
+257587	NP
+257589	PP
+257591	PP
+257595	PP
+NP
+PP
+257599	PP
+257603	PP
+PP
+257606	NP
+257610	NP
+NP
+NP
+257614	NP
+PP
+257618	PP
+257621	NP
+257625	NP
+PP
+257630	NP
+257632	PP
+PP
+257636	NP
+257638	NP
+257640	PP
+257645	PP
+257652	PP
+257658	PP
+257660	NP
+257666	NP
+257670	NP
+257673	PP
+257677	PP
+257679	PP
+NP
+PP
+257685	PP
+257688	NP
+PP
+PP
+PP
+257694	PP
+257698	PP
+257703	PP
+257707	PP
+257709	PP
+257712	NP
+257716	NP
+257721	PP
+257723	PP
+257726	NP
+257729	PP
+257731	PP
+PP
+NP
+257736	PP
+257738	PP
+257743	NP
+257745	PP
+257750	PP
+257754	NP
+PP
+257757	NP
+257761	NP
+257763	NP
+NP
+257769	NP
+257771	PP
+PP
+PP
+257775	PP
+NP
+257781	PP
+NP
+PP
+257785	PP
+257787	NP
+257790	PP
+257793	NP
+257796	PP
+257798	PP
+257800	PP
+257802	PP
+257806	NP
+257808	PP
+NP
+257811	NP
+257818	PP
+NP
+257826	PP
+257830	PP
+PP
+257833	PP
+257835	PP
+257839	PP
+PP
+257843	PP
+257847	PP
+257850	NP
+257853	NP
+257856	NP
+257858	PP
+NP
+PP
+257863	NP
+257868	NP
+257873	PP
+257875	NP
+257880	NP
+257882	NP
+257884	NP
+257887	AdjP
+257892	NP
+PP
+NP
+257897	PP
+257899	NP
+PP
+257909	NP
+257914	NP
+NP
+257923	PP
+257926	NP
+257930	NP
+PP
+257935	NP
+PP
+257941	PP
+257945	PP
+NP
+PP
+257949	PP
+NP
+257958	NP
+257963	PP
+NP
+257966	NP
+NP
+257969	PP
+PP
+257974	NP
+PP
+257977	NP
+NP
+257980	NP
+PP
+257985	PP
+257996	NP
+257998	PP
+258000	NP
+258002	PP
+NP
+PP
+258007	NP
+258009	NP
+NP
+258013	PP
+PP
+258018	NP
+258024	PP
+258027	PP
+258030	PP
+258032	PP
+258035	PP
+258039	PP
+258043	NP
+PP
+258050	NP
+258052	NP
+258055	NP
+258060	NP
+258063	PP
+258070	PP
+PP
+NP
+258077	PP
+258080	NP
+258082	PP
+258085	PP
+258089	NP
+258091	PP
+NP
+PP
+258097	NP
+258105	PP
+NP
+258111	PP
+258117	PP
+258119	NP
+PP
+258125	PP
+NP
+258129	PP
+258132	NP
+PP
+NP
+258136	PP
+258139	NP
+258141	PP
+258144	NP
+258146	PP
+258148	NP
+PP
+PP
+258155	AdjP
+258157	PP
+258165	PP
+PP
+NP
+258170	PP
+258173	NP
+NP
+PP
+258177	NP
+PP
+258180	PP
+258182	PP
+VP
+258186	PP
+PP
+258189	PP
+258196	PP
+PP
+NP
+258201	NP
+VP
+258204	PP
+258209	PP
+258212	PP
+258215	NP
+258218	PP
+258221	PP
+NP
+258225	PP
+258227	PP
+258232	PP
+258234	NP
+258239	PP
+258241	PP
+258243	PP
+258247	NP
+258253	NP
+258259	NP
+258261	PP
+258263	NP
+258265	NP
+258269	PP
+PP
+258274	NP
+PP
+258281	NP
+258285	PP
+258291	PP
+NP
+258294	NP
+258300	NP
+258305	PP
+258308	PP
+258310	NP
+258314	NP
+258317	PP
+258319	NP
+258323	NP
+258335	NP
+258337	PP
+258340	NP
+PP
+258344	NP
+258347	PP
+258351	PP
+258358	NP
+258361	NP
+PP
+258366	NP
+PP
+PP
+258373	PP
+258377	PP
+AdvP
+258381	NP
+258383	NP
+258386	NP
+258393	NP
+NP
+AdvP
+258398	PP
+258402	NP
+NP
+258406	PP
+258408	NP
+258411	PP
+258416	PP
+NP
+258419	NP
+258425	PP
+258428	NP
+258430	PP
+NP
+258433	NP
+PP
+258439	PP
+258443	PP
+PP
+258446	NP
+NP
+258449	PP
+NP
+258452	NP
+PP
+258456	PP
+258459	NP
+258462	NP
+258464	NP
+258469	PP
+258471	PP
+258476	PP
+258480	PP
+NP
+PP
+258491	NP
+258494	PP
+NP
+258501	PP
+AdvP
+NP
+258505	PP
+258509	NP
+258511	NP
+PP
+PP
+258515	NP
+258517	PP
+NP
+258522	PP
+NP
+258528	NP
+258533	PP
+258540	NP
+PP
+258544	NP
+PP
+PP
+NP
+258549	NP
+PP
+258555	NP
+258558	PP
+NP
+258561	NP
+258565	PP
+258568	PP
+PP
+258574	NP
+258577	NP
+NP
+258584	NP
+PP
+258590	NP
+258592	PP
+PP
+PP
+258599	PP
+258602	PP
+PP
+PP
+258606	PP
+258608	NP
+258611	PP
+258614	NP
+258617	PP
+NP
+258620	PP
+PP
+258625	PP
+258628	NP
+258630	PP
+NP
+258634	PP
+258641	PP
+258645	NP
+258649	PP
+NP
+PP
+258653	NP
+258657	PP
+258671	PP
+258673	PP
+258675	NP
+258680	PP
+258686	NP
+258688	NP
+NP
+258691	PP
+PP
+258694	NP
+258696	PP
+258698	NP
+258707	NP
+PP
+258710	PP
+258712	PP
+NP
+258716	NP
+NP
+NP
+258720	PP
+258724	NP
+PP
+258728	NP
+258731	PP
+PP
+258736	NP
+PP
+PP
+258742	AdvP
+258746	NP
+258748	NP
+258750	NP
+PP
+258755	NP
+258757	PP
+258760	NP
+NP
+PP
+258764	PP
+PP
+258767	NP
+PP
+258770	NP
+NP
+258773	NP
+258779	PP
+258782	NP
+258786	NP
+258791	NP
+258795	PP
+258797	NP
+258799	PP
+258805	NP
+258808	NP
+PP
+PP
+258814	NP
+258816	NP
+258820	PP
+258822	NP
+258833	NP
+258836	PP
+258839	PP
+258841	NP
+258848	NP
+258852	NP
+258854	NP
+258856	PP
+258861	NP
+258867	NP
+NP
+258870	NP
+258873	NP
+258875	NP
+258880	NP
+PP
+258886	NP
+PP
+258897	PP
+258899	NP
+258903	NP
+NP
+PP
+258907	PP
+258912	NP
+258915	NP
+PP
+258921	PP
+NP
+PP
+258937	NP
+PP
+258941	NP
+PP
+258948	NP
+258957	PP
+258963	PP
+PP
+258966	NP
+NP
+258974	PP
+258978	PP
+258986	PP
+PP
+PP
+258990	PP
+258992	NP
+258994	NP
+NP
+258997	NP
+258999	PP
+259001	PP
+259005	PP
+259007	NP
+259009	NP
+NP
+259012	NP
+PP
+259015	NP
+259018	NP
+259024	PP
+259031	PP
+259044	NP
+NP
+259053	NP
+259055	NP
+259057	NP
+259059	PP
+259061	PP
+259066	PP
+259069	NP
+259071	PP
+259074	PP
+259082	NP
+259085	PP
+259089	PP
+259091	PP
+259098	PP
+259101	NP
+259104	NP
+259111	NP
+259115	NP
+259118	NP
+NP
+259121	NP
+NP
+259124	PP
+259130	NP
+NP
+259139	NP
+259144	NP
+PP
+NP
+259148	NP
+259151	NP
+259154	PP
+259161	NP
+PP
+259169	NP
+PP
+259172	PP
+259180	NP
+259182	NP
+259184	NP
+259186	PP
+259189	PP
+NP
+259194	PP
+NP
+259200	NP
+NP
+259204	NP
+259206	NP
+259209	PP
+259220	NP
+PP
+259223	NP
+259225	PP
+259228	NP
+NP
+PP
+NP
+259234	PP
+259236	NP
+NP
+259243	PP
+259245	NP
+259249	PP
+259251	PP
+259258	PP
+259261	NP
+259265	NP
+259268	PP
+259270	PP
+259279	NP
+259281	PP
+259288	NP
+259291	PP
+259296	NP
+259302	PP
+259304	NP
+259310	NP
+259315	AdvP
+259317	NP
+259320	PP
+PP
+259326	PP
+259328	PP
+259330	NP
+NP
+259333	PP
+259341	NP
+PP
+259349	NP
+259351	NP
+259353	NP
+259359	PP
+PP
+259363	NP
+259367	PP
+NP
+259372	PP
+259374	NP
+259378	PP
+259380	NP
+259386	NP
+259388	NP
+259391	PP
+259411	NP
+259425	PP
+259429	PP
+259433	NP
+259436	PP
+259439	AdvP
+259441	NP
+259443	NP
+NP
+259450	AdvP
+259454	NP
+259456	NP
+259458	PP
+259463	NP
+259466	PP
+259469	NP
+PP
+NP
+NP
+259474	NP
+259476	NP
+259479	PP
+259485	NP
+259488	NP
+259490	PP
+259492	NP
+PP
+NP
+259498	NP
+259500	NP
+259505	AdvP
+259508	AdvP
+259528	NP
+NP
+259532	NP
+259535	NP
+PP
+NP
+259543	NP
+NP
+PP
+259550	PP
+259555	NP
+259557	NP
+259559	PP
+PP
+PP
+NP
+259564	PP
+NP
+259567	PP
+NP
+PP
+259572	PP
+PP
+NP
+259578	NP
+259582	PP
+259584	PP
+NP
+259588	NP
+259590	NP
+NP
+259594	NP
+259596	NP
+259598	NP
+259603	PP
+259606	PP
+259615	PP
+259617	NP
+259619	PP
+259632	PP
+259634	PP
+259637	PP
+PP
+259640	NP
+259642	PP
+NP
+PP
+PP
+259647	NP
+PP
+259652	NP
+PP
+259659	PP
+259669	NP
+NP
+PP
+259673	NP
+259675	NP
+259677	NP
+259680	NP
+259683	NP
+NP
+259688	PP
+259690	NP
+259694	PP
+259703	PP
+259708	NP
+259713	NP
+259716	PP
+NP
+259719	PP
+259721	NP
+PP
+NP
+PP
+NP
+259728	NP
+PP
+259731	NP
+NP
+259734	NP
+259737	NP
+PP
+259754	PP
+259756	NP
+259765	PP
+259767	NP
+259771	NP
+259781	PP
+PP
+259789	NP
+PP
+259793	NP
+259796	NP
+259798	PP
+259801	PP
+259804	PP
+NP
+NP
+259810	NP
+PP
+259816	NP
+259818	NP
+259825	NP
+259831	NP
+259833	NP
+PP
+259843	PP
+259849	PP
+259857	NP
+259859	NP
+NP
+259862	NP
+259866	PP
+259870	PP
+259872	PP
+259874	NP
+259876	PP
+NP
+259879	NP
+259881	PP
+259883	NP
+259889	NP
+259895	PP
+259897	PP
+259899	NP
+259901	NP
+259903	NP
+259911	NP
+NP
+259918	PP
+259923	PP
+NP
+259926	PP
+259928	NP
+259936	PP
+259939	NP
+259942	PP
+259944	NP
+259956	NP
+259961	PP
+259964	NP
+259973	NP
+259982	NP
+259989	NP
+259991	NP
+259994	PP
+260000	NP
+260002	NP
+260004	NP
+260010	PP
+260021	NP
+PP
+260026	PP
+NP
+260032	NP
+260035	NP
+260040	NP
+PP
+260044	PP
+260048	PP
+260050	NP
+260052	NP
+PP
+NP
+260061	NP
+260064	PP
+NP
+260068	PP
+260072	PP
+260075	NP
+PP
+260079	NP
+NP
+260082	NP
+PP
+260088	NP
+PP
+260097	NP
+260103	PP
+260107	NP
+260109	NP
+NP
+PP
+260113	PP
+260117	NP
+260119	NP
+260122	PP
+260125	PP
+260127	NP
+260131	NP
+NP
+260136	NP
+NP
+260139	NP
+260141	NP
+NP
+260144	PP
+260146	NP
+260148	NP
+260150	PP
+NP
+NP
+NP
+NP
+260158	PP
+260160	NP
+PP
+260164	PP
+260166	PP
+260174	NP
+PP
+260185	NP
+260189	PP
+260191	PP
+NP
+PP
+260196	PP
+260199	PP
+260201	NP
+260209	NP
+260216	NP
+PP
+260225	PP
+PP
+260228	PP
+260241	PP
+260250	PP
+260253	NP
+NP
+260258	NP
+260260	NP
+260264	NP
+260266	PP
+260268	NP
+260271	PP
+NP
+260275	NP
+260282	NP
+260284	NP
+260286	PP
+260288	NP
+260298	NP
+PP
+260301	NP
+PP
+260304	PP
+260313	NP
+260330	NP
+260336	PP
+260345	NP
+260347	NP
+260350	PP
+260352	AdvP
+260354	PP
+260357	NP
+260364	PP
+NP
+260380	PP
+260382	NP
+260384	NP
+260389	NP
+PP
+260394	NP
+PP
+260397	PP
+260400	NP
+260402	PP
+260404	NP
+260406	PP
+260409	PP
+260412	NP
+PP
+NP
+260419	PP
+NP
+260422	NP
+260424	PP
+260428	NP
+260430	NP
+NP
+260435	PP
+260438	NP
+PP
+260441	NP
+260445	PP
+260448	NP
+260450	NP
+260454	NP
+PP
+260461	NP
+260463	NP
+260466	PP
+260469	NP
+260475	NP
+260477	NP
+260479	PP
+260482	PP
+NP
+260488	NP
+260494	NP
+260496	PP
+260500	NP
+260503	NP
+260511	PP
+260515	NP
+260518	NP
+260520	NP
+NP
+260523	PP
+260530	PP
+260532	NP
+PP
+260535	NP
+260537	NP
+260543	PP
+260546	PP
+260548	PP
+PP
+260551	PP
+PP
+PP
+260555	PP
+PP
+260558	PP
+PP
+260565	PP
+NP
+260568	PP
+260571	PP
+PP
+260577	PP
+260583	NP
+260587	PP
+260589	PP
+260592	PP
+260594	NP
+260605	PP
+260608	PP
+260610	PP
+PP
+260616	NP
+260620	PP
+260623	PP
+NP
+260626	NP
+PP
+260630	NP
+260632	PP
+260643	PP
+PP
+NP
+260648	NP
+260650	PP
+NP
+260654	PP
+260656	PP
+PP
+260660	PP
+260664	NP
+260666	PP
+NP
+260669	PP
+PP
+PP
+260677	PP
+260680	NP
+PP
+NP
+PP
+260685	NP
+NP
+260688	NP
+260690	PP
+260695	PP
+260698	PP
+NP
+260701	PP
+260703	PP
+260706	NP
+PP
+260710	PP
+260712	PP
+AdjP
+NP
+PP
+260718	NP
+PP
+260721	NP
+260723	PP
+260725	PP
+260727	PP
+NP
+260730	PP
+AdvP
+260734	NP
+260742	PP
+260746	NP
+260748	PP
+260753	NP
+260755	PP
+260758	PP
+260764	NP
+260771	PP
+260773	NP
+260776	PP
+NP
+PP
+260781	PP
+260786	PP
+260789	NP
+PP
+260793	PP
+260795	PP
+260797	PP
+260800	NP
+260803	NP
+260805	NP
+260807	NP
+NP
+260811	NP
+260813	NP
+260815	NP
+260818	PP
+260822	PP
+260834	PP
+PP
+260837	NP
+260839	PP
+260844	NP
+260851	PP
+260862	NP
+NP
+260865	PP
+PP
+NP
+260869	NP
+260871	NP
+260874	PP
+260878	PP
+260881	NP
+NP
+260884	NP
+PP
+PP
+260889	NP
+260895	PP
+260899	NP
+260901	PP
+260905	NP
+260908	NP
+260912	NP
+260917	NP
+260920	PP
+NP
+NP
+260925	NP
+PP
+260929	NP
+NP
+260935	PP
+260937	PP
+260940	PP
+260948	NP
+260950	NP
+PP
+260957	PP
+260964	NP
+PP
+NP
+PP
+NP
+PP
+260975	NP
+260979	PP
+260981	NP
+260987	PP
+260990	PP
+NP
+260994	NP
+PP
+NP
+260998	PP
+261003	NP
+261007	NP
+261010	NP
+261012	PP
+261015	PP
+261018	NP
+261024	PP
+261031	NP
+PP
+261034	PP
+261037	NP
+261039	PP
+261041	NP
+261045	PP
+261048	PP
+261050	PP
+261057	NP
+NP
+261064	PP
+261066	NP
+261069	NP
+261071	NP
+261074	PP
+PP
+261080	PP
+261090	PP
+NP
+261094	PP
+261097	PP
+261099	NP
+261101	PP
+PP
+NP
+261107	NP
+261109	PP
+PP
+261114	PP
+261117	NP
+261120	NP
+261123	PP
+261126	NP
+PP
+261129	NP
+PP
+261134	PP
+261136	NP
+PP
+261144	NP
+261146	PP
+261150	PP
+261153	PP
+261156	NP
+261159	PP
+261162	NP
+PP
+NP
+261166	NP
+PP
+261169	PP
+261171	NP
+261173	NP
+NP
+261177	NP
+261180	NP
+261182	PP
+NP
+261185	NP
+PP
+NP
+261193	NP
+261195	PP
+261199	NP
+NP
+261203	NP
+261205	NP
+261211	NP
+261213	NP
+261220	PP
+261223	PP
+NP
+261226	PP
+261229	PP
+261233	NP
+261241	AdjP
+261243	NP
+NP
+261248	PP
+PP
+261258	NP
+PP
+PP
+261263	PP
+261269	NP
+PP
+261277	PP
+261281	NP
+261284	PP
+261288	PP
+261291	NP
+261293	PP
+261296	PP
+NP
+261300	PP
+261302	NP
+261304	NP
+NP
+NP
+261309	PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+261327	PP
+261335	NP
+261340	NP
+261344	AdvP
+261351	NP
+261356	PP
+PP
+261361	PP
+261364	PP
+261367	PP
+261371	NP
+NP
+261376	AdvP
+261379	PP
+NP
+261382	NP
+261387	NP
+NP
+261391	PP
+261393	NP
+261396	PP
+261400	PP
+261403	NP
+261406	PP
+261408	PP
+261410	PP
+261413	NP
+261418	NP
+261420	PP
+PP
+261427	PP
+261431	NP
+NP
+261435	NP
+261439	PP
+261442	PP
+261445	NP
+PP
+PP
+261451	NP
+NP
+261458	NP
+261461	NP
+PP
+NP
+261465	PP
+NP
+261470	NP
+261474	NP
+261477	NP
+NP
+261482	NP
+261485	PP
+261487	NP
+261493	NP
+261495	NP
+261499	NP
+261503	NP
+261505	PP
+261508	NP
+261510	PP
+NP
+NP
+NP
+261518	PP
+261521	PP
+261525	PP
+PP
+261530	NP
+261542	PP
+PP
+NP
+261546	PP
+261549	PP
+PP
+261554	PP
+261558	NP
+261561	NP
+261564	PP
+261567	NP
+261570	NP
+NP
+261575	NP
+261577	NP
+261580	NP
+261582	NP
+261584	NP
+261586	NP
+PP
+261590	NP
+261594	PP
+261597	NP
+261599	NP
+261602	PP
+261605	PP
+261611	NP
+261619	NP
+PP
+261627	NP
+261629	NP
+261635	NP
+261638	PP
+261643	NP
+261646	PP
+261649	PP
+NP
+261654	PP
+261656	NP
+PP
+261661	PP
+261666	PP
+PP
+261669	PP
+261674	NP
+PP
+261677	NP
+261682	PP
+261693	NP
+PP
+NP
+261700	NP
+261703	PP
+NP
+261708	NP
+PP
+PP
+NP
+PP
+261715	NP
+261720	PP
+261726	PP
+261729	NP
+PP
+PP
+NP
+261740	NP
+261747	PP
+NP
+PP
+261757	PP
+261759	PP
+261768	PP
+NP
+261772	NP
+PP
+261778	PP
+261780	PP
+PP
+PP
+261786	NP
+261788	NP
+PP
+261794	NP
+261797	NP
+261799	PP
+261801	NP
+261806	PP
+261811	NP
+261814	NP
+261816	PP
+NP
+261825	PP
+261830	NP
+NP
+261834	PP
+NP
+261840	NP
+261843	NP
+261846	PP
+261849	NP
+261852	NP
+PP
+261859	PP
+PP
+261865	NP
+PP
+261870	PP
+261873	PP
+NP
+261877	PP
+261884	NP
+261887	PP
+261889	NP
+261894	NP
+261897	PP
+261904	NP
+261907	PP
+261917	PP
+261921	PP
+261923	PP
+261927	NP
+261932	NP
+261937	PP
+NP
+261943	NP
+261945	PP
+NP
+261948	PP
+261950	PP
+261953	PP
+261958	NP
+261966	PP
+NP
+261969	NP
+261973	NP
+261980	NP
+261982	NP
+261986	PP
+261988	NP
+261990	PP
+261992	PP
+261994	NP
+PP
+261998	PP
+262002	NP
+PP
+262005	PP
+262011	NP
+262013	NP
+262018	NP
+PP
+262023	NP
+262027	NP
+262031	NP
+262035	NP
+262040	NP
+PP
+262044	NP
+262050	NP
+262053	NP
+PP
+NP
+262057	PP
+PP
+262063	NP
+262065	PP
+NP
+262071	AdvP
+NP
+262075	NP
+262077	PP
+262081	PP
+PP
+262085	PP
+262090	PP
+262094	PP
+262102	NP
+262105	NP
+PP
+262111	NP
+262117	NP
+262123	NP
+262125	NP
+262127	NP
+262130	NP
+NP
+262135	PP
+PP
+262138	PP
+262141	PP
+262143	NP
+262148	NP
+262153	NP
+262157	PP
+262160	NP
+262163	PP
+262165	PP
+262172	NP
+262175	PP
+262184	PP
+262187	PP
+262193	PP
+PP
+262199	NP
+262201	NP
+PP
+262205	NP
+262208	NP
+NP
+262212	PP
+NP
+262221	NP
+262235	NP
+262237	NP
+PP
+262244	NP
+262246	NP
+NP
+262249	NP
+262251	NP
+262255	NP
+262258	PP
+262261	NP
+PP
+262266	NP
+262277	NP
+262284	NP
+PP
+262287	PP
+NP
+262290	PP
+262292	NP
+262294	NP
+NP
+262297	PP
+262301	NP
+PP
+262307	PP
+262309	PP
+262313	NP
+262319	PP
+262322	NP
+262325	NP
+262328	PP
+262332	PP
+262335	NP
+PP
+262339	NP
+262342	NP
+262348	NP
+262352	PP
+PP
+262355	NP
+262359	PP
+NP
+262362	NP
+262366	NP
+262369	NP
+PP
+262372	PP
+262374	NP
+262376	PP
+NP
+262381	PP
+NP
+262386	NP
+262388	NP
+262392	NP
+PP
+262395	NP
+262397	PP
+262400	PP
+262402	PP
+262404	PP
+262406	NP
+262408	NP
+262411	NP
+NP
+262415	NP
+262420	PP
+262424	PP
+NP
+262427	NP
+PP
+262432	NP
+262434	NP
+262441	NP
+PP
+262445	PP
+PP
+262449	PP
+PP
+262454	NP
+262457	NP
+PP
+262460	NP
+262462	PP
+PP
+262465	NP
+NP
+262470	PP
+262472	PP
+262474	NP
+262478	NP
+PP
+262488	PP
+262492	PP
+262498	NP
+NP
+262501	PP
+262503	PP
+PP
+262506	NP
+262510	PP
+262513	NP
+262519	PP
+262523	PP
+262528	NP
+PP
+262531	NP
+262533	PP
+262536	NP
+262541	NP
+NP
+262545	PP
+262547	NP
+PP
+NP
+262551	NP
+PP
+262554	PP
+PP
+262557	NP
+262560	NP
+262565	NP
+NP
+262568	NP
+262571	NP
+262581	NP
+PP
+262584	NP
+PP
+PP
+262588	PP
+262591	PP
+PP
+262596	NP
+262598	NP
+NP
+262604	NP
+NP
+PP
+262609	PP
+262611	NP
+262614	NP
+PP
+NP
+262620	PP
+PP
+262623	NP
+PP
+262626	PP
+262628	NP
+PP
+262632	PP
+262635	NP
+262637	PP
+262641	PP
+NP
+262645	NP
+NP
+262652	PP
+262662	NP
+NP
+262669	NP
+262672	NP
+262679	NP
+262681	PP
+262683	NP
+262685	NP
+NP
+262690	NP
+PP
+262693	NP
+262698	PP
+PP
+262702	NP
+NP
+262705	NP
+262709	NP
+NP
+262712	NP
+262716	NP
+262718	PP
+262720	NP
+262725	NP
+NP
+262730	NP
+262735	NP
+262739	PP
+262741	PP
+262744	NP
+262747	NP
+262749	NP
+262754	NP
+PP
+262757	NP
+262759	NP
+262764	NP
+262766	PP
+262768	PP
+262770	NP
+PP
+262774	NP
+262780	PP
+262783	NP
+PP
+262787	NP
+NP
+262791	NP
+NP
+PP
+262796	NP
+262798	NP
+262801	NP
+NP
+262809	NP
+262812	PP
+262815	NP
+262818	PP
+262821	PP
+262831	NP
+262834	PP
+262837	NP
+262839	NP
+262845	PP
+262847	NP
+262849	PP
+262852	NP
+262856	NP
+262858	NP
+262860	PP
+262864	PP
+262867	NP
+262872	PP
+262874	NP
+PP
+262878	NP
+262884	NP
+262892	PP
+NP
+262897	PP
+262899	NP
+PP
+262902	PP
+PP
+262905	PP
+262907	PP
+NP
+PP
+262913	PP
+262915	PP
+262918	PP
+262923	NP
+262928	PP
+262933	NP
+262935	PP
+262937	NP
+262940	PP
+PP
+262945	PP
+262950	PP
+262959	NP
+262961	NP
+262965	PP
+262970	PP
+262976	PP
+NP
+262983	PP
+262992	NP
+262999	PP
+263002	PP
+NP
+263005	NP
+263008	NP
+NP
+263013	PP
+PP
+263018	NP
+263024	NP
+263026	PP
+263028	NP
+263033	NP
+PP
+263040	PP
+263044	NP
+PP
+263051	NP
+PP
+263056	PP
+263060	NP
+263063	NP
+263066	NP
+263073	PP
+263078	NP
+263083	PP
+263086	NP
+263089	PP
+263092	NP
+NP
+263095	PP
+263100	NP
+263104	NP
+263107	NP
+263116	PP
+263123	NP
+263129	NP
+263131	NP
+PP
+263134	NP
+PP
+263142	NP
+263146	PP
+263153	NP
+263156	NP
+263161	PP
+NP
+263164	PP
+NP
+263175	PP
+263177	NP
+263184	NP
+263186	NP
+PP
+NP
+PP
+263192	NP
+263196	PP
+263199	NP
+263202	NP
+263211	NP
+263214	PP
+263216	NP
+263229	NP
+263231	PP
+263235	NP
+263237	NP
+263239	NP
+263243	NP
+263249	PP
+263255	NP
+263257	NP
+PP
+263261	NP
+263266	PP
+263269	PP
+263271	NP
+263277	PP
+NP
+263281	NP
+PP
+263284	NP
+263289	PP
+263294	PP
+263297	PP
+263299	NP
+PP
+263312	NP
+PP
+263316	PP
+263319	NP
+PP
+NP
+263325	PP
+263329	PP
+263331	NP
+PP
+263340	PP
+263342	PP
+PP
+263349	NP
+263351	NP
+263355	PP
+263358	PP
+263367	NP
+263369	PP
+263371	NP
+263382	PP
+263387	PP
+PP
+263394	PP
+263396	PP
+263404	PP
+NP
+263417	PP
+263420	PP
+263422	PP
+PP
+263425	PP
+NP
+PP
+263432	PP
+263434	NP
+263437	NP
+263440	PP
+263443	NP
+PP
+AdjP
+263449	PP
+NP
+263456	NP
+PP
+NP
+263460	NP
+PP
+263463	NP
+NP
+263466	PP
+NP
+PP
+NP
+263471	NP
+NP
+263474	PP
+263478	PP
+PP
+263481	NP
+PP
+263492	PP
+263494	NP
+263504	PP
+263507	PP
+NP
+NP
+263511	NP
+NP
+263514	NP
+263520	NP
+PP
+263523	PP
+263542	PP
+263546	PP
+NP
+263553	NP
+263559	NP
+PP
+263573	NP
+263575	NP
+263580	PP
+263583	PP
+NP
+263593	NP
+263596	NP
+263602	NP
+263610	NP
+PP
+PP
+263615	NP
+263618	PP
+263621	NP
+263626	NP
+263628	NP
+263630	AdvP
+263632	PP
+NP
+263638	NP
+263643	NP
+263645	NP
+263648	NP
+PP
+263652	PP
+263654	NP
+263657	PP
+263662	NP
+263665	NP
+263668	PP
+263674	NP
+263676	NP
+263684	PP
+PP
+263690	NP
+263692	NP
+263701	PP
+263708	NP
+263714	NP
+PP
+NP
+263721	NP
+263723	NP
+263725	PP
+263731	NP
+263742	PP
+263745	PP
+263747	PP
+PP
+263751	PP
+NP
+263754	PP
+263756	NP
+263762	NP
+PP
+263768	NP
+263772	NP
+263776	PP
+NP
+263781	PP
+263786	PP
+NP
+263790	NP
+263793	PP
+NP
+263798	PP
+263801	NP
+263806	NP
+263808	NP
+NP
+263816	NP
+263828	NP
+263830	PP
+263838	PP
+AdvP
+263841	NP
+263843	PP
+263845	NP
+PP
+263850	NP
+263852	PP
+PP
+263859	PP
+AdvP
+263862	NP
+PP
+263865	NP
+263871	NP
+263873	NP
+NP
+263880	NP
+263888	NP
+263890	PP
+263896	NP
+263899	NP
+263902	NP
+263916	PP
+263922	NP
+263926	PP
+263929	PP
+263932	PP
+263940	NP
+263945	PP
+263947	AdvP
+263951	PP
+263954	PP
+PP
+263960	NP
+263962	NP
+NP
+263969	NP
+263982	PP
+263987	NP
+263993	NP
+263998	PP
+NP
+264001	PP
+264003	NP
+264007	NP
+264010	NP
+264018	PP
+264022	NP
+264024	NP
+264026	PP
+264028	PP
+264030	PP
+264035	PP
+PP
+264040	PP
+PP
+264046	NP
+264048	NP
+PP
+264053	PP
+NP
+264057	PP
+264059	PP
+264068	PP
+264071	PP
+264074	PP
+PP
+264081	NP
+264085	PP
+NP
+PP
+NP
+264091	PP
+PP
+NP
+PP
+264097	NP
+264099	PP
+264102	NP
+PP
+PP
+264108	NP
+264112	NP
+264115	NP
+264118	NP
+264120	NP
+NP
+264123	NP
+264125	NP
+NP
+264129	NP
+264144	NP
+264148	PP
+264150	PP
+264152	NP
+PP
+264155	PP
+264158	PP
+264160	NP
+PP
+264169	NP
+PP
+264172	PP
+264174	PP
+NP
+264179	NP
+264181	NP
+264183	PP
+264187	NP
+264189	NP
+NP
+264193	NP
+264198	NP
+264201	NP
+264204	NP
+264222	NP
+264224	PP
+264227	PP
+264229	PP
+264231	NP
+264234	PP
+264241	NP
+264243	NP
+264248	NP
+264250	NP
+264253	NP
+PP
+PP
+264258	NP
+264261	PP
+264264	NP
+NP
+264267	NP
+264270	NP
+264276	NP
+264285	PP
+264287	PP
+NP
+264290	NP
+264295	NP
+NP
+264298	NP
+264300	PP
+264304	NP
+264306	PP
+264316	NP
+264318	NP
+264322	NP
+264324	PP
+264328	NP
+PP
+264334	NP
+264336	NP
+264338	NP
+264343	NP
+264345	PP
+264348	PP
+264351	PP
+264353	NP
+264355	NP
+264361	NP
+264363	NP
+264368	NP
+264370	PP
+264373	NP
+NP
+264376	PP
+264380	PP
+264384	NP
+264386	PP
+NP
+264393	NP
+264395	PP
+264399	NP
+PP
+264402	PP
+264404	NP
+NP
+264410	NP
+264412	NP
+264415	NP
+264418	NP
+NP
+264421	NP
+264424	PP
+NP
+264427	PP
+NP
+264430	PP
+264433	NP
+PP
+264436	NP
+264440	NP
+PP
+264450	PP
+264455	PP
+264457	NP
+264461	PP
+264463	NP
+264465	PP
+264467	NP
+264473	NP
+264475	PP
+264477	NP
+264480	NP
+NP
+264491	NP
+PP
+264497	PP
+PP
+NP
+264501	PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+264524	PP
+264526	NP
+264534	NP
+264536	PP
+264538	NP
+264540	NP
+264543	PP
+NP
+264546	NP
+264548	PP
+PP
+264551	NP
+264554	NP
+PP
+264557	NP
+264562	NP
+264576	PP
+264578	NP
+264581	PP
+PP
+264584	PP
+264588	PP
+264590	PP
+264592	PP
+264600	PP
+264607	PP
+264609	NP
+NP
+PP
+264613	NP
+264616	PP
+NP
+264619	NP
+264621	PP
+264625	NP
+NP
+264629	PP
+264631	NP
+264634	NP
+264636	NP
+PP
+264639	NP
+NP
+PP
+PP
+264644	NP
+NP
+264648	PP
+264650	PP
+264655	NP
+264659	NP
+264664	PP
+264666	PP
+NP
+264669	NP
+264671	NP
+264673	NP
+264675	PP
+264679	PP
+264681	NP
+264684	NP
+264687	NP
+264689	NP
+264692	PP
+NP
+264698	NP
+264700	NP
+264702	NP
+PP
+NP
+264706	PP
+264708	NP
+264713	NP
+NP
+264717	NP
+NP
+264722	NP
+264724	PP
+264726	NP
+264729	PP
+PP
+264733	NP
+264737	PP
+264739	PP
+264742	NP
+264744	NP
+264747	PP
+NP
+264751	PP
+PP
+264755	PP
+264761	NP
+264768	NP
+264772	NP
+PP
+264779	NP
+NP
+PP
+264784	PP
+264786	NP
+NP
+AdvP
+264794	NP
+PP
+NP
+264798	NP
+264800	PP
+PP
+PP
+264805	NP
+PP
+264808	NP
+NP
+PP
+264813	NP
+NP
+PP
+264817	PP
+264822	PP
+NP
+264825	NP
+NP
+264828	PP
+264830	NP
+264833	PP
+264837	NP
+264841	NP
+PP
+NP
+264846	NP
+PP
+264851	NP
+264855	PP
+264859	PP
+264861	NP
+NP
+NP
+264865	NP
+264868	NP
+PP
+264871	PP
+264873	NP
+NP
+PP
+PP
+264881	NP
+264883	PP
+NP
+264887	NP
+264892	PP
+264894	NP
+264898	PP
+264901	PP
+264911	NP
+264913	PP
+264916	NP
+PP
+NP
+PP
+NP
+PP
+264923	PP
+NP
+264927	NP
+PP
+NP
+PP
+264932	NP
+264937	NP
+NP
+264940	NP
+264945	PP
+264950	NP
+264954	NP
+264960	NP
+PP
+264963	PP
+264965	PP
+264972	PP
+264977	NP
+264980	NP
+264983	PP
+264986	PP
+264992	PP
+264996	PP
+265001	NP
+265008	NP
+PP
+265014	NP
+PP
+265019	PP
+PP
+265025	NP
+265032	PP
+265042	PP
+265050	NP
+NP
+265053	NP
+265055	NP
+265057	NP
+265063	PP
+265071	PP
+265073	NP
+265084	NP
+265086	NP
+265090	NP
+265093	PP
+265096	PP
+265098	NP
+PP
+265102	NP
+265105	PP
+265107	PP
+265113	NP
+PP
+265120	NP
+265123	PP
+NP
+NP
+NP
+265130	PP
+265132	PP
+265134	PP
+265139	NP
+265142	PP
+PP
+NP
+PP
+265147	PP
+265149	PP
+NP
+265152	PP
+265156	NP
+PP
+265163	PP
+PP
+265167	NP
+PP
+265170	NP
+NP
+265174	PP
+265176	NP
+265181	NP
+NP
+265184	NP
+265187	NP
+265190	NP
+PP
+265194	NP
+265197	PP
+265199	PP
+265201	PP
+265203	PP
+265205	NP
+265212	NP
+265214	NP
+265217	NP
+NP
+265221	NP
+265224	NP
+265228	NP
+265232	NP
+PP
+265236	NP
+265238	PP
+265241	NP
+NP
+PP
+PP
+NP
+PP
+265253	NP
+PP
+NP
+265258	PP
+NP
+NP
+265262	NP
+265265	PP
+NP
+265268	PP
+265272	NP
+265278	NP
+PP
+265281	NP
+265283	NP
+265285	PP
+265289	NP
+265291	PP
+265295	NP
+265298	PP
+265301	PP
+265307	NP
+265310	PP
+265316	NP
+265318	PP
+NP
+PP
+265323	NP
+PP
+265333	PP
+265341	NP
+PP
+PP
+265345	PP
+265350	NP
+PP
+265353	NP
+265355	NP
+265358	NP
+265360	PP
+265362	NP
+265365	NP
+265367	NP
+NP
+265370	PP
+PP
+265376	PP
+265378	NP
+PP
+PP
+265387	NP
+NP
+265390	NP
+NP
+265393	NP
+265396	NP
+PP
+265399	NP
+PP
+265404	PP
+265406	NP
+265408	NP
+265410	PP
+265412	PP
+265417	PP
+NP
+PP
+NP
+NP
+265427	NP
+PP
+NP
+PP
+265433	NP
+265435	NP
+265437	PP
+NP
+265441	NP
+PP
+265444	NP
+265446	NP
+NP
+265449	NP
+265453	NP
+265457	PP
+265460	NP
+265467	NP
+265469	NP
+PP
+265473	PP
+265479	PP
+265485	PP
+265488	NP
+265490	PP
+NP
+265494	PP
+265496	PP
+265502	PP
+PP
+265506	PP
+265509	PP
+265513	NP
+265515	NP
+265517	PP
+265519	NP
+AdjP
+265523	NP
+265525	PP
+265528	PP
+265533	NP
+265535	NP
+265539	PP
+265541	PP
+PP
+265545	PP
+PP
+265551	PP
+265554	PP
+265557	NP
+265560	NP
+265566	NP
+265569	NP
+265574	NP
+265591	NP
+265596	NP
+NP
+265599	NP
+265602	NP
+265604	PP
+PP
+NP
+265610	PP
+265613	PP
+NP
+NP
+NP
+265619	PP
+265622	PP
+265624	NP
+265629	NP
+265633	PP
+265637	PP
+265644	NP
+265649	PP
+NP
+PP
+265658	NP
+265660	PP
+265662	NP
+265666	PP
+265668	PP
+265670	NP
+265675	NP
+265685	PP
+265687	NP
+265692	PP
+265699	NP
+265701	PP
+265704	PP
+265706	PP
+265708	NP
+PP
+265720	NP
+265722	NP
+265728	PP
+265733	PP
+265737	NP
+265739	PP
+NP
+265742	PP
+265744	NP
+PP
+265747	NP
+265749	PP
+NP
+PP
+NP
+NP
+265755	PP
+265757	PP
+265759	PP
+265761	NP
+265764	NP
+265767	NP
+265770	PP
+NP
+PP
+265774	NP
+NP
+265777	PP
+265779	NP
+NP
+265783	PP
+265786	PP
+265788	NP
+265790	NP
+265793	NP
+265795	NP
+265797	NP
+265799	NP
+NP
+PP
+265803	NP
+265805	PP
+265807	NP
+PP
+265811	PP
+PP
+PP
+265816	NP
+265818	NP
+PP
+265821	NP
+265823	PP
+265829	PP
+265831	NP
+265836	NP
+265838	NP
+265840	AdvP
+265843	NP
+265846	NP
+265849	PP
+NP
+265852	PP
+265855	NP
+265859	NP
+PP
+265862	NP
+265864	PP
+NP
+NP
+265868	NP
+NP
+265871	NP
+265873	PP
+265875	NP
+265881	PP
+265883	NP
+265885	NP
+PP
+265888	NP
+265891	NP
+PP
+265894	NP
+265896	NP
+PP
+265899	NP
+PP
+265902	NP
+265904	NP
+NP
+265907	NP
+PP
+265910	NP
+265913	NP
+265915	NP
+PP
+265920	NP
+265928	NP
+265937	NP
+265940	NP
+NP
+265943	NP
+PP
+265948	NP
+PP
+265951	NP
+NP
+265954	NP
+265956	NP
+PP
+265963	NP
+265965	NP
+PP
+265968	NP
+265971	NP
+PP
+265974	NP
+265978	PP
+NP
+265981	NP
+PP
+265984	NP
+265986	NP
+265989	NP
+265995	PP
+265998	PP
+266004	NP
+266009	NP
+266012	PP
+266016	NP
+266018	NP
+PP
+266021	NP
+PP
+PP
+266028	NP
+266033	PP
+266037	PP
+NP
+266042	NP
+PP
+NP
+266046	NP
+266048	PP
+266051	NP
+NP
+266057	NP
+266059	PP
+PP
+266062	NP
+NP
+PP
+266067	NP
+266070	NP
+266072	NP
+266074	PP
+266079	NP
+266081	PP
+PP
+266084	NP
+266087	NP
+PP
+266091	PP
+PP
+266096	PP
+266098	NP
+266101	NP
+266108	NP
+PP
+266112	PP
+266116	NP
+266122	NP
+266125	NP
+PP
+266131	NP
+266136	NP
+266144	PP
+PP
+266149	PP
+NP
+266153	PP
+PP
+266156	NP
+266165	NP
+NP
+266169	NP
+266171	PP
+NP
+266174	NP
+266176	NP
+266178	NP
+266190	NP
+266193	PP
+266195	PP
+266197	NP
+266206	PP
+NP
+266209	PP
+266211	NP
+266213	NP
+NP
+266217	PP
+266219	NP
+266224	NP
+266228	NP
+266232	NP
+266240	NP
+266245	NP
+266249	PP
+NP
+266252	PP
+266255	NP
+266257	NP
+266259	NP
+NP
+266262	NP
+NP
+266270	PP
+PP
+266273	NP
+266275	PP
+266277	NP
+NP
+266280	PP
+266282	PP
+266286	NP
+266290	PP
+266292	NP
+NP
+PP
+266296	NP
+PP
+266300	NP
+PP
+266304	PP
+266307	NP
+PP
+266312	NP
+PP
+266315	NP
+NP
+266319	NP
+266322	NP
+PP
+PP
+266334	NP
+266337	PP
+266345	AdvP
+266347	PP
+PP
+266351	PP
+266357	PP
+266359	PP
+266361	NP
+PP
+266364	PP
+266366	NP
+266368	NP
+NP
+PP
+266375	NP
+266377	PP
+NP
+266380	PP
+266382	AdvP
+266387	PP
+PP
+266390	PP
+266397	PP
+NP
+266400	NP
+266402	PP
+266405	NP
+266407	PP
+266411	NP
+266415	NP
+266418	PP
+266423	PP
+266425	NP
+266427	NP
+PP
+PP
+NP
+266433	PP
+266435	NP
+NP
+PP
+266439	NP
+NP
+266442	PP
+266448	AdvP
+266451	NP
+AdvP
+266454	PP
+266456	NP
+AdvP
+266459	PP
+266461	NP
+AdvP
+266464	PP
+266466	NP
+AdvP
+266469	PP
+266471	NP
+AdvP
+266474	PP
+266476	NP
+266478	NP
+PP
+266481	NP
+PP
+NP
+266486	PP
+PP
+266489	PP
+PP
+266493	NP
+266495	NP
+266497	NP
+266500	NP
+PP
+266503	NP
+PP
+266507	NP
+266509	PP
+266515	PP
+266518	PP
+266522	NP
+266533	NP
+266536	NP
+NP
+266543	NP
+NP
+NP
+266551	PP
+266556	NP
+266559	PP
+266566	NP
+266569	NP
+NP
+266572	NP
+266574	NP
+266576	NP
+266579	NP
+266581	PP
+266584	PP
+NP
+NP
+PP
+NP
+266597	NP
+266601	NP
+NP
+266606	PP
+266608	NP
+PP
+266611	NP
+PP
+266614	NP
+266618	PP
+266621	NP
+266627	NP
+266629	PP
+266631	PP
+266633	NP
+266635	PP
+266638	PP
+266642	PP
+266647	NP
+266650	PP
+266652	NP
+PP
+266656	NP
+PP
+PP
+266662	NP
+266664	NP
+266667	NP
+PP
+266670	PP
+NP
+266673	PP
+266675	PP
+266677	PP
+NP
+266680	PP
+266684	PP
+266687	PP
+266694	NP
+266697	PP
+266700	PP
+266704	NP
+266706	NP
+PP
+266711	NP
+266715	PP
+266719	NP
+266728	NP
+266732	PP
+NP
+NP
+266738	NP
+266740	NP
+266744	PP
+PP
+NP
+266751	NP
+266753	PP
+NP
+266756	NP
+266758	NP
+PP
+266765	PP
+NP
+PP
+266769	PP
+266775	PP
+266782	PP
+266787	PP
+266791	PP
+PP
+266802	PP
+266805	NP
+266809	NP
+266811	NP
+PP
+266814	PP
+PP
+266817	NP
+266824	PP
+266827	PP
+266834	PP
+266837	PP
+266842	NP
+266849	PP
+PP
+266852	PP
+266854	NP
+266856	NP
+PP
+266859	NP
+PP
+266862	PP
+266864	NP
+266866	NP
+PP
+266870	NP
+PP
+NP
+266880	NP
+266884	PP
+266890	NP
+266901	PP
+266914	NP
+PP
+266920	NP
+266922	NP
+266926	NP
+266928	PP
+266936	PP
+PP
+266942	PP
+PP
+266945	NP
+NP
+266948	NP
+NP
+266952	NP
+266954	NP
+PP
+NP
+266960	NP
+PP
+NP
+PP
+NP
+PP
+NP
+PP
+NP
+NP
+266971	NP
+PP
+NP
+266975	PP
+266980	NP
+266983	NP
+266985	NP
+266987	NP
+NP
+PP
+NP
+266994	NP
+NP
+266999	NP
+267001	NP
+NP
+267004	NP
+NP
+NP
+267008	NP
+267010	NP
+267012	NP
+267014	NP
+267016	NP
+267018	NP
+267020	NP
+267022	NP
+267024	NP
+267026	NP
+267028	NP
+267030	NP
+267032	NP
+NP
+267035	NP
+267037	PP
+NP
+NP
+PP
+267044	PP
+267046	NP
+267048	NP
+267050	NP
+267054	NP
+267057	NP
+NP
+267060	NP
+PP
+NP
+267064	NP
+PP
+NP
+AdvP
+267075	NP
+PP
+AdvP
+267079	PP
+NP
+267085	PP
+267088	NP
+267090	PP
+PP
+267093	NP
+267095	NP
+PP
+267098	NP
+NP
+PP
+NP
+267105	NP
+PP
+267108	NP
+267112	NP
+NP
+PP
+267121	NP
+267124	PP
+267126	PP
+267129	NP
+267133	NP
+267135	NP
+267139	PP
+267144	NP
+267151	PP
+267159	NP
+267162	NP
+NP
+267169	NP
+NP
+267176	NP
+267179	NP
+267183	NP
+267188	NP
+PP
+267192	NP
+267198	NP
+267200	NP
+PP
+NP
+267204	PP
+267210	NP
+267214	PP
+267217	NP
+267228	NP
+267232	NP
+267234	NP
+267237	PP
+267239	NP
+PP
+267243	PP
+267246	PP
+267248	NP
+NP
+267252	PP
+267259	NP
+PP
+275274	NP
+275281	NP
+275284	NP
+275293	NP
+275297	NP
+275299	NP
+275303	NP
+275307	NP
+275311	NP
+275333	NP
+275340	NP
+275347	NP
+275350	NP
+275358	NP
+275360	NP
+275400	NP
+275404	NP
+275406	NP
+275410	NP
+275412	NP
+275418	NP
+275420	NP
+275456	NP
+275459	NP
+275461	NP
+275471	NP
+275473	NP
+275476	PP
+275479	PP
+275485	PP
+275488	PP
+275490	NP
+275492	NP
+275498	PP
+275500	NP
+275502	NP
+275505	PP
+275507	NP
+275512	NP
+275518	NP
+275521	NP
+275523	NP
+275534	NP
+275539	NP
+275541	NP
+275552	NP
+275556	NP
+275564	NP
+275570	NP
+275575	NP
+275579	NP
+275581	NP
+275592	NP
+275603	NP
+275617	NP
+275622	NP
+275627	NP
+275634	NP
+275641	NP
+275643	NP
+275647	NP
+275651	NP
+275660	NP
+NP
+275663	NP
+275668	NP
+275672	NP
+275677	NP
+275688	NP
+275693	NP
+275695	NP
+275704	NP
+275706	NP
+275711	NP
+275716	NP
+275720	NP
+275722	NP
+275728	NP
+275730	NP
+275733	NP
+275741	NP
+275743	NP
+275745	NP
+275751	NP
+275765	NP
+275780	NP
+275784	NP
+275786	PP
+275790	NP
+275792	NP
+275798	NP
+275814	NP
+275818	NP
+275820	NP
+275832	NP
+275836	NP
+275838	NP
+275853	NP
+275857	NP
+275859	NP
+275867	NP
+275869	NP
+275877	NP
+275883	NP
+275888	NP
+275894	NP
+275897	NP
+275901	PP
+275905	PP
+275907	NP
+275909	NP
+275911	NP
+275915	PP
+275921	NP
+275925	NP
+275932	NP
+275941	NP
+275945	NP
+275962	NP
+275966	NP
+275968	NP
+275973	NP
+275979	NP
+275981	NP
+275985	NP
+275989	NP
+275991	NP
+275996	NP
+276005	NP
+276007	NP
+276015	NP
+276017	NP
+276019	NP
+276024	NP
+276029	NP
+276035	NP
+NP
+276041	NP
+276045	NP
+276047	NP
+276049	NP
+276054	NP
+276056	NP
+276064	NP
+276069	NP
+276073	NP
+276077	NP
+276082	NP
+276086	NP
+276090	NP
+276097	NP
+276099	NP
+276104	NP
+276109	NP
+276116	NP
+276118	NP
+276122	NP
+276124	NP
+276126	NP
+276128	NP
+276133	NP
+276141	NP
+276145	NP
+276147	NP
+276154	NP
+276157	NP
+276161	NP
+276163	NP
+276167	AdjP
+276169	NP
+276182	NP
+NP
+276193	NP
+276195	NP
+276197	NP
+276202	NP
+276222	NP
+276228	NP
+276232	NP
+276234	NP
+276239	NP
+276244	NP
+276248	NP
+276259	NP
+276263	NP
+276267	NP
+276289	NP
+276306	NP
+276309	NP
+276311	NP
+276314	NP
+276322	NP
+276326	NP
+276330	NP
+276334	NP
+276338	NP
+276345	NP
+276349	NP
+276356	NP
+276363	NP
+276365	NP
+276368	NP
+276374	NP
+276376	NP
+276381	NP
+276383	NP
+276385	NP
+276391	NP
+276397	NP
+276408	NP
+276414	NP
+276416	NP
+276422	NP
+276424	AdjP
+276428	NP
+276430	NP
+276432	NP
+276434	NP
+276438	NP
+276440	NP
+276452	NP
+276454	NP
+276468	NP
+276477	NP
+NP
+276481	PP
+276483	NP
+276494	NP
+276497	NP
+NP
+276500	NP
+276504	NP
+276507	NP
+276510	PP
+276512	NP
+276515	NP
+276517	NP
+276520	NP
+276531	NP
+276544	NP
+276546	NP
+276551	NP
+276553	NP
+276555	NP
+276558	NP
+276568	NP
+276570	NP
+276574	NP
+276588	NP
+276590	NP
+276596	NP
+276598	NP
+276604	NP
+276606	NP
+276610	NP
+276616	NP
+276618	NP
+276622	NP
+276627	NP
+276631	NP
+276633	NP
+276638	NP
+276640	NP
+276644	NP
+276646	NP
+276651	NP
+276653	NP
+276657	NP
+276661	NP
+276665	NP
+276670	NP
+276674	NP
+276676	NP
+276680	NP
+276694	NP
+276698	PP
+276700	NP
+276711	PP
+276713	NP
+276720	NP
+276725	NP
+276730	NP
+276734	NP
+276736	NP
+276741	NP
+276743	NP
+276764	NP
+276766	NP
+276782	NP
+276784	NP
+276800	NP
+276804	NP
+276808	NP
+276811	NP
+276813	PP
+276817	NP
+276819	NP
+276832	NP
+276836	NP
+276838	NP
+276846	NP
+276851	NP
+276856	NP
+276858	PP
+276860	NP
+276864	NP
+276868	NP
+276873	NP
+276875	NP
+276879	NP
+276881	NP
+276884	NP
+276886	PP
+276888	NP
+276892	NP
+276896	NP
+276905	NP
+276909	NP
+276912	NP
+276916	NP
+276922	NP
+276930	NP
+NP
+NP
+276936	NP
+276943	NP
+276945	NP
+276947	NP
+276954	NP
+276956	NP
+276958	NP
+276965	NP
+276976	NP
+276978	NP
+276980	NP
+276996	NP
+277004	NP
+277014	NP
+277016	NP
+277018	NP
+277024	NP
+277028	NP
+277033	NP
+277039	NP
+277043	NP
+277048	NP
+277053	NP
+277056	VP
+277060	NP
+277067	NP
+277088	NP
+277099	NP
+277101	NP
+277107	NP
+NP
+277111	NP
+277120	NP
+277122	NP
+277127	NP
+277129	NP
+277137	NP
+277139	NP
+277148	NP
+277150	NP
+277155	NP
+277157	NP
+277165	NP
+277173	NP
+277177	NP
+277189	NP
+277195	NP
+277200	NP
+277205	NP
+277210	NP
+277212	NP
+277220	NP
+277222	NP
+277227	NP
+277229	NP
+277240	NP
+277245	AdjP
+277249	NP
+277263	NP
+277265	NP
+NP
+277271	NP
+277278	NP
+277282	NP
+277297	NP
+277302	NP
+277307	NP
+277316	NP
+277318	NP
+277321	NP
+277323	PP
+277328	NP
+277349	NP
+277357	NP
+277364	NP
+277372	NP
+NP
+277376	NP
+277381	NP
+277385	NP
+277394	NP
+277396	NP
+277399	NP
+277401	PP
+277403	NP
+277413	PP
+277415	NP
+277419	PP
+277421	NP
+277426	NP
+277431	NP
+277436	NP
+277440	NP
+277445	NP
+277449	NP
+277453	NP
+277455	NP
+277460	NP
+277466	NP
+277470	PP
+277472	NP
+277476	PP
+277478	NP
+277480	NP
+277482	NP
+277490	NP
+277496	NP
+277498	NP
+277503	NP
+277506	NP
+277508	NP
+277511	NP
+277513	PP
+277515	NP
+277519	NP
+277521	NP
+277526	NP
+277536	NP
+277538	NP
+277544	NP
+277552	NP
+277555	NP
+277557	PP
+277559	NP
+277563	NP
+277567	NP
+277571	NP
+277575	PP
+277579	PP
+277583	NP
+NP
+277587	NP
+277592	NP
+277599	NP
+277609	NP
+277617	NP
+277623	NP
+NP
+277627	NP
+277635	NP
+277639	NP
+277649	NP
+277657	NP
+277662	NP
+277667	NP
+277676	NP
+277678	NP
+277681	NP
+277683	PP
+277685	NP
+277689	NP
+277691	NP
+277696	NP
+277700	NP
+277723	NP
+277727	NP
+277729	NP
+277733	NP
+277735	NP
+277743	NP
+277747	NP
+277749	NP
+277755	NP
+277759	NP
+277761	NP
+277766	NP
+277769	NP
+277771	PP
+277794	NP
+277800	NP
+277814	NP
+277816	NP
+277818	NP
+277829	NP
+NP
+277833	NP
+277839	PP
+277843	NP
+277845	NP
+277854	NP
+277856	NP
+277863	NP
+277865	NP
+277867	NP
+277876	NP
+277878	NP
+277900	NP
+NP
+277904	NP
+277911	NP
+277915	NP
+277917	NP
+277925	NP
+277934	NP
+277940	NP
+277946	NP
+277950	NP
+277953	NP
+277955	PP
+277957	NP
+277959	NP
+277961	NP
+277963	NP
+277968	NP
+PP
+277971	NP
+277973	NP
+277979	NP
+277985	NP
+277987	NP
+277995	NP
+277997	NP
+278002	NP
+278004	NP
+278013	NP
+278015	NP
+278017	NP
+278019	NP
+278028	NP
+278032	NP
+278036	NP
+278038	NP
+278059	NP
+278072	NP
+278077	NP
+278079	NP
+278082	NP
+278084	PP
+278086	NP
+278090	NP
+278100	NP
+278104	NP
+278108	NP
+278110	NP
+278117	NP
+278122	NP
+278133	NP
+278138	NP
+278144	NP
+278150	NP
+278157	NP
+278159	NP
+278169	NP
+278176	NP
+278191	NP
+278200	NP
+278202	NP
+278211	NP
+278213	NP
+278215	NP
+278221	NP
+278224	NP
+278226	NP
+278229	NP
+278231	PP
+278233	NP
+278237	NP
+278239	NP
+278247	NP
+278252	NP
+278257	NP
+278272	NP
+NP
+278278	NP
+278282	NP
+278286	NP
+278300	NP
+278307	NP
+278314	NP
+NP
+278320	NP
+278324	NP
+278328	NP
+278342	NP
+278349	NP
+278356	NP
+278363	NP
+278365	NP
+278368	VP
+278377	NP
+278382	NP
+278396	NP
+278409	NP
+278418	NP
+278422	NP
+278431	NP
+278434	NP
+278440	NP
+278446	NP
+278448	PP
+278460	NP
+278475	NP
+278494	NP
+278496	NP
+278498	NP
+278503	NP
+278505	NP
+278509	NP
+278511	NP
+278513	NP
+278516	NP
+278520	NP
+278522	NP
+278524	NP
+278537	NP
+NP
+278546	NP
+278548	NP
+278552	NP
+278560	NP
+278581	NP
+278585	NP
+278597	NP
+278612	NP
+278614	NP
+278619	NP
+278621	NP
+278628	NP
+278634	NP
+278644	NP
+278649	NP
+278653	NP
+278661	NP
+278668	NP
+278676	NP
+278680	NP
+278691	NP
+278695	NP
+278700	NP
+278704	NP
+278706	NP
+278708	NP
+278712	NP
+NP
+278715	NP
+278718	AdjP
+278723	NP
+NP
+278733	NP
+278735	NP
+278743	NP
+278745	NP
+278753	NP
+278755	NP
+278757	NP
+278763	NP
+278769	NP
+278773	NP
+278777	NP
+278782	NP
+278789	NP
+278794	NP
+278800	NP
+278804	NP
+278806	NP
+278812	NP
+278814	NP
+278822	NP
+278824	NP
+278836	NP
+278843	NP
+278849	NP
+278858	NP
+278862	NP
+278864	NP
+278869	NP
+278878	NP
+278880	NP
+278884	NP
+278890	NP
+278895	NP
+278897	NP
+278902	NP
+278904	NP
+278911	NP
+278922	NP
+278925	NP
+278932	NP
+278942	NP
+278946	NP
+278948	NP
+278955	NP
+278961	NP
+278968	NP
+278985	NP
+278992	NP
+278997	NP
+279005	NP
+279007	NP
+279024	NP
+279028	NP
+279033	NP
+279037	NP
+279047	NP
+279064	NP
+279073	NP
+279078	NP
+279089	NP
+279098	NP
+279100	NP
+279102	NP
+279110	NP
+279119	NP
+279126	NP
+NP
+279135	NP
+279137	NP
+279139	NP
+279160	NP
+279167	NP
+279172	NP
+NP
+279175	NP
+279185	NP
+279190	NP
+279202	NP
+279206	NP
+279208	NP
+279213	NP
+279221	NP
+NP
+279224	NP
+279240	NP
+279247	NP
+279249	NP
+279251	NP
+279259	NP
+NP
+279265	NP
+279269	NP
+279271	NP
+279276	NP
+279278	NP
+279282	NP
+279286	NP
+279295	VP
+279304	NP
+279315	NP
+279317	NP
+279322	NP
+279324	NP
+279329	NP
+279331	NP
+279335	NP
+279340	NP
+279344	NP
+279347	NP
+279350	NP
+279353	NP
+279361	NP
+279363	NP
+279371	NP
+279373	NP
+279379	NP
+279381	NP
+279393	NP
+279399	NP
+279401	NP
+279409	NP
+279416	NP
+279421	NP
+279427	NP
+279432	NP
+279437	NP
+279439	NP
+279443	NP
+279449	NP
+279451	NP
+279460	NP
+279462	NP
+279465	NP
+279467	PP
+279471	NP
+279482	NP
+279486	NP
+279500	NP
+279510	NP
+279518	NP
+279527	NP
+279531	NP
+279533	NP
+279537	NP
+279542	NP
+279544	NP
+279546	NP
+279556	NP
+279560	NP
+279567	NP
+279580	NP
+279588	NP
+279590	NP
+279594	PP
+279604	NP
+279609	NP
+279617	NP
+279619	NP
+279628	NP
+279630	NP
+279632	NP
+279647	VP
+279653	NP
+279655	NP
+279665	NP
+NP
+279671	NP
+279679	NP
+279681	NP
+279686	NP
+279688	NP
+279692	NP
+279697	NP
+279699	NP
+279706	NP
+279708	NP
+279715	NP
+279717	NP
+279726	NP
+279734	NP
+279738	NP
+279743	NP
+279747	NP
+279771	PP
+279775	NP
+279779	NP
+279781	NP
+279784	NP
+NP
+279789	NP
+279791	NP
+279793	NP
+279797	VP
+279809	NP
+279816	NP
+279818	NP
+279821	NP
+279823	PP
+279825	NP
+279831	NP
+279836	NP
+279838	NP
+279841	NP
+279843	PP
+279845	NP
+279850	NP
+279857	NP
+279859	NP
+279864	NP
+279866	NP
+279871	NP
+279873	NP
+279878	NP
+279882	NP
+279900	NP
+279908	NP
+279914	NP
+279925	NP
+279933	NP
+279941	NP
+NP
+279949	NP
+279956	NP
+279964	NP
+279966	NP
+279974	NP
+279976	NP
+279983	NP
+279987	NP
+279989	NP
+279993	NP
+279995	NP
+280022	NP
+280037	NP
+280039	NP
+280041	NP
+280053	NP
+280057	NP
+280061	NP
+280068	NP
+280072	NP
+280074	NP
+280079	NP
+280081	PP
+280083	NP
+280085	NP
+280087	NP
+280090	PP
+280093	NP
+280095	NP
+280099	NP
+280102	PP
+280106	NP
+280108	NP
+280115	NP
+280119	NP
+280130	NP
+280134	NP
+280137	NP
+280152	NP
+280154	NP
+280165	NP
+280175	NP
+280177	NP
+280185	NP
+280187	NP
+280200	NP
+280217	NP
+280232	NP
+280240	NP
+280248	NP
+280253	NP
+280255	NP
+280261	NP
+280264	NP
+280268	NP
+280279	NP
+280286	NP
+280288	NP
+280301	NP
+280310	NP
+280315	NP
+280331	NP
+280336	NP
+280341	NP
+280345	NP
+280347	NP
+280355	NP
+280360	NP
+280370	NP
+280380	PP
+280385	NP
+280387	NP
+280389	NP
+280394	NP
+280396	NP
+280399	VP
+280404	PP
+280413	NP
+280422	NP
+280430	NP
+280442	NP
+280446	NP
+280448	NP
+280453	NP
+280455	NP
+280486	NP
+280514	NP
+280517	NP
+280519	NP
+280522	NP
+280524	NP
+280528	NP
+280532	NP
+280543	NP
+280547	NP
+280561	NP
+280577	NP
+280583	NP
+280594	NP
+280597	NP
+280599	NP
+280604	NP
+280608	NP
+280614	NP
+280631	NP
+280641	NP
+280653	NP
+280662	NP
+280664	NP
+280669	NP
+280671	NP
+280673	NP
+280678	NP
+280686	NP
+280709	NP
+NP
+280717	NP
+280719	NP
+280721	NP
+280727	NP
+280729	NP
+280731	NP
+280735	PP
+280737	NP
+280739	NP
+280743	PP
+280751	NP
+280759	NP
+280764	NP
+280769	NP
+280774	NP
+280776	NP
+280778	NP
+280784	NP
+280788	NP
+280790	NP
+280795	NP
+280799	NP
+280801	NP
+280806	NP
+280808	NP
+280816	NP
+280821	NP
+280823	NP
+280828	NP
+280830	NP
+280834	NP
+280844	NP
+280852	NP
+280856	NP
+280862	NP
+280864	NP
+280866	NP
+280869	NP
+280873	NP
+280877	NP
+280879	NP
+280883	NP
+280885	NP
+280887	NP
+280890	NP
+280894	NP
+280900	NP
+280904	NP
+NP
+280912	NP
+280914	NP
+280924	NP
+280928	NP
+NP
+280936	NP
+280938	NP
+280940	NP
+280944	NP
+280954	NP
+280958	NP
+280962	NP
+280967	NP
+280969	NP
+280979	NP
+280981	NP
+280983	AdjP
+280989	NP
+280991	NP
+NP
+280999	NP
+NP
+NP
+281005	NP
+281011	NP
+281015	NP
+281017	NP
+281022	NP
+281024	NP
+281028	NP
+281030	NP
+281036	NP
+281041	NP
+281046	NP
+281050	NP
+281052	NP
+281055	NP
+281057	NP
+281061	NP
+281063	NP
+281069	NP
+281072	NP
+281074	NP
+281077	NP
+281079	PP
+281090	NP
+NP
+281100	NP
+281113	NP
+281117	NP
+281131	NP
+281139	NP
+281155	NP
+281164	NP
+281166	NP
+281168	NP
+281187	NP
+281189	NP
+281191	NP
+281193	NP
+281213	NP
+281215	NP
+281229	NP
+281231	NP
+NP
+281241	NP
+281257	NP
+281263	NP
+281280	NP
+281284	NP
+281286	NP
+281295	NP
+281297	NP
+281302	NP
+281308	NP
+281326	NP
+281332	NP
+281339	NP
+281341	NP
+281343	NP
+281347	NP
+281349	NP
+281351	NP
+281360	NP
+281362	NP
+281378	NP
+281380	NP
+281387	NP
+281389	NP
+281399	NP
+281404	NP
+281406	NP
+281416	NP
+281421	NP
+281423	NP
+281431	NP
+281433	NP
+281452	NP
+281457	NP
+281459	NP
+281475	NP
+281477	NP
+281483	NP
+281485	NP
+281488	NP
+281492	NP
+281494	NP
+281499	NP
+281509	NP
+281511	NP
+281516	NP
+281518	NP
+281524	NP
+281526	NP
+281531	NP
+281533	NP
+281551	NP
+281557	NP
+281565	NP
+281570	NP
+281574	NP
+281576	NP
+281578	NP
+281580	NP
+281586	NP
+281590	NP
+281592	NP
+281600	NP
+281603	NP
+281607	NP
+281609	NP
+281616	NP
+281618	NP
+281621	NP
+281642	NP
+281644	NP
+281646	NP
+281650	NP
+281652	NP
+281656	NP
+281661	NP
+281663	NP
+281668	NP
+281677	NP
+281679	NP
+281681	NP
+281684	NP
+281688	NP
+281690	NP
+281692	NP
+281701	NP
+281703	NP
+281705	NP
+281707	NP
+281712	NP
+281714	NP
+281717	NP
+281720	NP
+281725	NP
+281727	NP
+281732	NP
+281737	NP
+281739	NP
+281747	NP
+281753	NP
+281755	NP
+281758	NP
+281761	NP
+281766	NP
+281771	NP
+281783	NP
+281785	NP
+281787	NP
+281796	NP
+281798	NP
+281803	NP
+281805	NP
+281807	NP
+281810	NP
+281814	NP
+281816	NP
+281818	NP
+281828	NP
+281831	NP
+281833	NP
+281840	NP
+281842	NP
+281852	NP
+281858	NP
+281860	NP
+281864	NP
+281866	NP
+281871	NP
+NP
+281877	NP
+281882	NP
+NP
+281889	NP
+281894	NP
+281905	NP
+281907	NP
+281923	PP
+281925	NP
+281929	PP
+281931	NP
+281933	NP
+281940	NP
+281942	NP
+281946	NP
+281948	NP
+281952	NP
+281956	NP
+281961	NP
+281965	NP
+281969	NP
+281990	NP
+281992	NP
+281996	NP
+281998	NP
+282012	NP
+282016	NP
+282018	NP
+282022	NP
+282034	NP
+282036	NP
+282042	NP
+282046	NP
+282054	NP
+282061	NP
+282067	NP
+282077	NP
+282083	NP
+282098	NP
+282107	NP
+282118	NP
+282134	NP
+282142	NP
+282146	NP
+282154	NP
+282157	NP
+282159	NP
+282163	NP
+282165	NP
+282169	NP
+282185	NP
+282187	NP
+NP
+282191	NP
+282193	NP
+282199	AdjP
+282211	NP
+282216	NP
+282226	NP
+282238	NP
+282242	NP
+282250	NP
+282252	NP
+282258	NP
+282265	NP
+282271	NP
+282285	NP
+282291	NP
+282295	NP
+282300	NP
+282319	NP
+282326	PP
+282328	NP
+282335	NP
+282342	NP
+282344	NP
+NP
+282350	NP
+NP
+282353	NP
+282363	NP
+282365	NP
+282367	NP
+282381	NP
+282385	NP
+282387	NP
+282400	NP
+282402	NP
+282406	NP
+282408	NP
+282414	NP
+282418	NP
+282428	NP
+282432	NP
+282440	NP
+282442	NP
+282447	NP
+282449	NP
+282453	NP
+282455	NP
+282461	NP
+282469	NP
+282485	NP
+282493	NP
+282509	NP
+NP
+282513	NP
+282517	NP
+282537	NP
+282541	NP
+282550	NP
+282554	NP
+282561	NP
+282564	NP
+282586	NP
+282588	NP
+282599	NP
+NP
+282605	NP
+282609	NP
+282615	NP
+282624	NP
+282626	NP
+282630	NP
+282637	NP
+282639	NP
+282650	NP
+282655	NP
+282660	NP
+282662	NP
+282664	NP
+282666	NP
+282671	NP
+282675	NP
+282681	NP
+282685	NP
+NP
+282694	NP
+282696	NP
+282698	NP
+282703	NP
+282716	NP
+282721	NP
+282723	NP
+282734	NP
+282741	NP
+282745	NP
+282756	NP
+282777	NP
+282785	NP
+282788	NP
+282790	NP
+282794	NP
+282809	NP
+282811	NP
+NP
+282815	NP
+282817	NP
+282833	NP
+282838	NP
+282840	NP
+282850	PP
+282852	NP
+282865	NP
+282867	NP
+282872	NP
+282874	NP
+282877	NP
+282885	NP
+282893	NP
+282903	NP
+282905	NP
+282907	NP
+282926	NP
+282928	NP
+282930	NP
+282938	NP
+282940	NP
+282942	NP
+282953	NP
+282955	NP
+282957	NP
+282967	NP
+282969	NP
+282971	NP
+282976	NP
+282978	NP
+282980	NP
+282990	NP
+282992	NP
+282994	NP
+282996	NP
+283000	NP
+283006	NP
+283008	NP
+283014	NP
+283021	NP
+283023	NP
+283030	NP
+283033	NP
+283035	NP
+283038	NP
+283052	NP
+283054	NP
+283057	NP
+283059	PP
+283061	NP
+283069	NP
+283071	NP
+283075	NP
+283082	NP
+283084	NP
+283086	NP
+283088	NP
+283094	NP
+283097	VP
+283101	NP
+283107	NP
+283110	VP
+283114	NP
+283128	NP
+283136	NP
+283147	NP
+283168	NP
+283173	NP
+283179	NP
+283188	NP
+283195	NP
+283201	NP
+283209	NP
+283214	NP
+283219	NP
+283221	NP
+283226	NP
+283228	NP
+283232	NP
+283234	NP
+283236	NP
+283238	NP
+283242	NP
+283244	NP
+283249	NP
+283251	NP
+283256	NP
+283264	NP
+283266	NP
+283270	NP
+283272	NP
+283277	NP
+283282	NP
+283290	NP
+283292	NP
+283297	NP
+283307	NP
+283311	NP
+283316	NP
+283320	NP
+283348	NP
+283351	NP
+283353	NP
+283356	NP
+283365	NP
+283376	NP
+283380	NP
+283386	NP
+283395	NP
+283397	NP
+283421	NP
+283423	NP
+283434	NP
+283439	NP
+283445	NP
+283452	NP
+283457	NP
+283462	NP
+283469	NP
+283471	NP
+283494	NP
+NP
+283509	NP
+283511	NP
+283518	PP
+283520	NP
+283523	NP
+283531	NP
+283537	NP
+283539	NP
+283543	NP
+283549	NP
+283563	NP
+283570	NP
+283577	NP
+283579	NP
+283587	PP
+283589	NP
+283591	NP
+283595	PP
+283597	NP
+283602	NP
+283617	NP
+NP
+283623	NP
+283632	NP
+283634	NP
+283643	NP
+283645	NP
+283647	NP
+283652	NP
+283660	NP
+283666	NP
+283668	NP
+283670	NP
+283675	NP
+NP
+283683	NP
+283685	NP
+283687	NP
+283693	NP
+283697	NP
+283699	NP
+283706	NP
+NP
+283718	NP
+283720	NP
+283725	NP
+283727	NP
+283729	NP
+283735	NP
+283750	NP
+283752	NP
+283756	NP
+283758	NP
+283765	NP
+283772	NP
+283776	NP
+283780	NP
+283782	NP
+283784	NP
+283790	NP
+283797	NP
+283804	NP
+283806	NP
+283808	NP
+283813	NP
+NP
+283821	NP
+283829	NP
+283832	NP
+283834	NP
+283837	NP
+283839	PP
+283849	PP
+283858	NP
+283872	NP
+283880	NP
+283882	NP
+283885	NP
+283887	PP
+283892	NP
+NP
+283900	NP
+283904	NP
+283912	NP
+283926	NP
+283928	NP
+283943	NP
+283948	NP
+283952	NP
+283958	NP
+283961	VP
+283969	NP
+283972	VP
+283981	PP
+283985	NP
+283989	NP
+283995	NP
+283997	NP
+284000	NP
+284002	PP
+284006	VP
+284013	NP
+284015	NP
+284019	NP
+284028	NP
+284047	NP
+284049	NP
+284055	NP
+284057	NP
+284062	NP
+284064	NP
+284072	NP
+284076	NP
+284080	NP
+284091	NP
+284093	NP
+NP
+284102	NP
+284106	NP
+284108	NP
+284110	NP
+284119	NP
+284133	NP
+284139	NP
+284145	NP
+284148	NP
+284151	NP
+284153	NP
+284162	NP
+284168	NP
+284177	NP
+284179	NP
+NP
+284183	NP
+284188	NP
+284192	NP
+284194	NP
+284201	NP
+284206	NP
+284211	NP
+284213	NP
+NP
+284216	NP
+284219	PP
+284221	NP
+284232	NP
+284236	NP
+284251	NP
+284255	NP
+284260	NP
+284267	NP
+284285	NP
+284287	NP
+284291	NP
+284301	NP
+284305	PP
+284313	NP
+NP
+284316	NP
+284319	PP
+284321	NP
+284326	NP
+284335	NP
+284341	NP
+284347	NP
+284349	NP
+284351	NP
+284374	NP
+284376	NP
+284392	NP
+284400	NP
+284409	NP
+284413	NP
+284418	NP
+284441	VP
+284451	NP
+284457	NP
+284459	NP
+284461	NP
+284466	NP
+284471	NP
+284473	NP
+284475	NP
+284503	NP
+284508	NP
+284510	NP
+284514	NP
+284516	NP
+284522	NP
+284526	NP
+284528	NP
+284530	NP
+284549	NP
+284551	NP
+284563	NP
+284565	NP
+284574	NP
+284576	NP
+284581	NP
+284589	NP
+284591	NP
+284596	NP
+284601	NP
+284608	NP
+284616	NP
+284624	NP
+284629	NP
+284636	NP
+284641	NP
+284643	NP
+284647	NP
+284656	NP
+284660	NP
+284665	PP
+284667	NP
+284669	NP
+284678	PP
+284685	NP
+284689	NP
+284697	NP
+284699	NP
+284701	NP
+284705	NP
+284718	NP
+284726	NP
+284731	NP
+284753	NP
+284761	NP
+284763	NP
+284781	NP
+284785	NP
+284787	NP
+284789	NP
+284793	NP
+284795	NP
+284804	NP
+284806	NP
+284808	NP
+284815	NP
+284819	NP
+284821	NP
+284831	NP
+284836	PP
+284838	NP
+284842	PP
+284847	NP
+284849	NP
+284856	NP
+284858	NP
+284866	NP
+284868	NP
+284891	NP
+284893	NP
+284899	NP
+284903	PP
+284914	NP
+284917	NP
+284922	NP
+284931	NP
+284941	NP
+284948	NP
+284961	NP
+284963	NP
+284965	NP
+284972	NP
+284975	NP
+284977	PP
+284996	NP
+285000	NP
+285005	NP
+285010	PP
+285014	PP
+285018	NP
+285029	NP
+285033	NP
+285046	NP
+285050	NP
+285054	NP
+285059	NP
+285064	NP
+285067	NP
+285076	NP
+285081	NP
+285085	NP
+285092	NP
+285098	NP
+285103	NP
+285105	PP
+285107	NP
+285109	NP
+285115	NP
+285125	NP
+285129	NP
+285131	NP
+285133	NP
+285137	NP
+285139	NP
+285146	NP
+285159	NP
+285164	NP
+285168	NP
+285171	NP
+285176	NP
+285181	NP
+285186	NP
+285196	NP
+285203	NP
+285211	NP
+285215	NP
+285218	PP
+285220	NP
+285233	NP
+285253	NP
+285258	NP
+285264	NP
+285271	NP
+285276	NP
+285279	NP
+285283	NP
+285285	NP
+285287	NP
+285291	NP
+285295	NP
+285306	NP
+285309	NP
+285312	NP
+285346	NP
+285356	NP
+285368	PP
+285370	NP
+285374	NP
+285376	NP
+285385	NP
+285389	NP
+285393	NP
+285395	NP
+285397	NP
+285404	NP
+285408	NP
+285413	NP
+285430	NP
+285432	NP
+285436	NP
+285440	NP
+285444	NP
+285451	NP
+285459	NP
+285461	AdjP
+285463	NP
+285471	NP
+285475	NP
+285489	NP
+285494	NP
+285501	NP
+285503	NP
+285506	NP
+285519	NP
+285521	NP
+285527	NP
+285533	NP
+285540	NP
+285549	NP
+285551	NP
+285557	NP
+285563	NP
+NP
+285568	PP
+285573	NP
+285577	NP
+285581	NP
+285599	NP
+285601	NP
+285607	NP
+285612	NP
+285617	NP
+285626	NP
+285629	NP
+285631	NP
+285635	NP
+285640	NP
+285646	NP
+285648	NP
+285653	NP
+285655	NP
+285662	NP
+285674	NP
+285677	NP
+285683	NP
+285687	NP
+285697	NP
+285699	NP
+285701	NP
+285707	NP
+285711	NP
+285716	NP
+285719	NP
+285751	NP
+285753	NP
+285755	NP
+285758	NP
+285762	NP
+285764	NP
+285766	NP
+285778	NP
+285782	NP
+285790	NP
+285792	NP
+285802	NP
+285811	NP
+285816	NP
+285818	NP
+285823	NP
+NP
+285829	NP
+285837	NP
+285845	NP
+285847	NP
+285855	NP
+285859	NP
+285864	NP
+285877	NP
+285881	NP
+285885	NP
+285889	NP
+285893	NP
+285902	NP
+285906	NP
+285908	NP
+285920	NP
+285922	NP
+285927	NP
+285937	NP
+285939	PP
+285941	NP
+285946	NP
+285948	NP
+285950	NP
+285956	NP
+285959	NP
+285961	NP
+285965	NP
+285967	NP
+285971	NP
+285973	NP
+285978	NP
+285986	NP
+285988	NP
+285998	NP
+286002	NP
+286004	PP
+286009	NP
+286012	PP
+286014	NP
+286019	NP
+286021	NP
+286024	PP
+286026	NP
+286028	NP
+286030	NP
+286034	PP
+286036	NP
+286038	NP
+286040	NP
+286044	PP
+286046	NP
+286048	NP
+286050	NP
+286054	NP
+286061	NP
+286066	NP
+286068	NP
+286070	NP
+286074	NP
+286086	NP
+286097	NP
+286101	NP
+286107	NP
+286111	NP
+286113	NP
+286123	NP
+286125	NP
+286130	NP
+286134	NP
+286136	NP
+286140	NP
+286142	NP
+286145	NP
+286149	NP
+286160	NP
+286162	NP
+286172	NP
+286174	NP
+286176	NP
+286181	NP
+286186	NP
+286188	NP
+286197	NP
+286204	NP
+286206	NP
+286208	PP
+286210	NP
+286214	NP
+286216	NP
+286218	PP
+286220	NP
+286224	NP
+286226	NP
+286228	PP
+286230	NP
+286235	NP
+286241	NP
+286251	NP
+286257	NP
+286260	NP
+286267	NP
+286272	NP
+286287	NP
+286289	NP
+286293	NP
+286305	NP
+286309	NP
+286314	NP
+286317	AdjP
+286320	NP
+286326	NP
+286332	NP
+286334	NP
+286336	NP
+286346	NP
+286355	NP
+286362	NP
+286365	NP
+286367	PP
+286375	NP
+286384	NP
+286387	PP
+286391	PP
+286393	NP
+286395	NP
+286397	PP
+286403	NP
+286406	PP
+286410	PP
+286416	NP
+286419	PP
+286421	NP
+286423	NP
+286425	NP
+286429	PP
+286440	NP
+286444	NP
+286448	NP
+286452	NP
+286454	NP
+286456	NP
+286460	NP
+286464	NP
+286468	NP
+286472	NP
+286488	NP
+286491	NP
+286495	NP
+286504	NP
+286508	NP
+286510	NP
+286515	NP
+286517	NP
+286526	NP
+286530	NP
+286534	NP
+286553	NP
+286555	NP
+286560	NP
+286562	NP
+286568	NP
+286570	NP
+286572	NP
+286574	NP
+286581	NP
+286583	NP
+286585	NP
+286596	NP
+286598	NP
+286600	NP
+286604	NP
+286608	NP
+286610	NP
+286612	NP
+286634	NP
+286636	NP
+286640	PP
+286643	PP
+286650	NP
+286654	NP
+286657	PP
+286659	NP
+286661	NP
+286665	NP
+286668	PP
+286670	NP
+286672	NP
+286676	NP
+286681	NP
+286685	NP
+286692	NP
+NP
+286707	NP
+286713	NP
+286717	NP
+286723	NP
+286735	NP
+286742	NP
+286747	NP
+286751	NP
+286753	NP
+286768	NP
+286770	NP
+286772	NP
+286781	NP
+286784	NP
+286786	NP
+286790	NP
+286792	NP
+286801	NP
+286803	NP
+286812	NP
+286841	VP
+286845	NP
+286847	NP
+286851	NP
+286853	NP
+286870	NP
+286872	NP
+286881	NP
+286883	NP
+286885	NP
+286889	NP
+286891	NP
+286897	NP
+286905	NP
+286907	NP
+286909	NP
+286916	NP
+286920	NP
+286926	PP
+286928	NP
+286932	NP
+286936	PP
+286938	NP
+286942	PP
+286944	NP
+286946	NP
+286951	PP
+286953	NP
+286957	NP
+286967	NP
+286969	NP
+286975	NP
+286982	NP
+286985	PP
+286987	NP
+286990	PP
+286992	NP
+287000	NP
+287009	NP
+287012	NP
+287026	NP
+287034	NP
+287042	NP
+287046	NP
+287059	NP
+287061	NP
+287063	NP
+287065	NP
+287076	NP
+287078	NP
+287080	NP
+NP
+287091	NP
+287098	NP
+287103	NP
+287105	NP
+287111	NP
+287113	NP
+287115	NP
+287117	NP
+287124	NP
+287126	NP
+287128	NP
+287133	NP
+287135	NP
+287139	NP
+287141	NP
+287143	NP
+287147	NP
+287155	NP
+287159	NP
+287164	NP
+287168	NP
+287170	NP
+287173	PP
+287175	NP
+287178	PP
+287180	NP
+287185	NP
+287192	NP
+287211	NP
+287219	NP
+287223	NP
+287228	NP
+287235	NP
+NP
+287243	NP
+287245	NP
+287247	NP
+287251	NP
+287260	NP
+287262	NP
+287266	NP
+287268	NP
+287270	NP
+287272	NP
+287277	VP
+287281	NP
+NP
+287286	NP
+287288	PP
+287290	NP
+287306	NP
+287315	NP
+287317	NP
+287319	NP
+287321	NP
+287323	NP
+287327	NP
+287332	NP
+287341	NP
+287357	NP
+287367	NP
+287369	NP
+287373	NP
+287375	NP
+287384	NP
+287386	NP
+287394	NP
+NP
+287400	NP
+287406	NP
+287408	NP
+287413	NP
+287415	NP
+287420	NP
+287422	NP
+287426	NP
+287431	NP
+287441	NP
+287443	NP
+NP
+287448	PP
+287452	PP
+287458	NP
+287462	NP
+287465	NP
+287469	NP
+287471	NP
+287473	NP
+287477	NP
+287479	NP
+287485	NP
+287489	NP
+287491	NP
+287496	PP
+287511	NP
+287515	NP
+287517	NP
+287531	NP
+287533	NP
+287539	NP
+287548	NP
+287550	NP
+287555	NP
+287578	NP
+287586	NP
+287588	NP
+287597	NP
+287601	NP
+287607	NP
+287621	NP
+287623	NP
+287629	NP
+287648	NP
+287650	NP
+287652	NP
+287657	NP
+287661	NP
+287663	NP
+NP
+287674	NP
+287678	NP
+287686	NP
+287690	NP
+287693	NP
+287704	NP
+287706	NP
+287708	NP
+287710	NP
+287716	NP
+287724	NP
+287728	NP
+287731	NP
+287742	NP
+287744	NP
+287746	NP
+287748	NP
+287755	NP
+287761	NP
+287766	NP
+287770	NP
+287778	NP
+287781	NP
+287791	NP
+287810	NP
+287824	NP
+287828	NP
+287830	NP
+287832	NP
+287835	NP
+287839	NP
+287841	NP
+287843	NP
+287849	NP
+287851	NP
+287855	NP
+287857	NP
+287862	NP
+287868	NP
+287870	NP
+287877	NP
+287889	NP
+287898	NP
+287909	PP
+287911	NP
+287914	NP
+287916	NP
+287918	NP
+287922	NP
+287925	NP
+287954	PP
+287966	NP
+NP
+287969	NP
+287971	NP
+287974	NP
+287978	NP
+287980	PP
+287987	NP
+287989	NP
+287991	NP
+287995	NP
+287999	NP
+288001	NP
+288012	PP
+288028	PP
+288035	NP
+288037	NP
+288042	NP
+288049	NP
+288056	NP
+288058	NP
+288063	NP
+288068	NP
+288075	NP
+288077	NP
+288082	NP
+288086	NP
+288088	NP
+288090	NP
+288094	NP
+288096	NP
+288099	NP
+288110	NP
+288115	NP
+288121	PP
+288124	PP
+288126	NP
+288130	NP
+288134	NP
+288139	NP
+288147	NP
+288170	NP
+288175	NP
+288177	NP
+288184	NP
+288189	NP
+288191	NP
+288196	NP
+288199	NP
+288201	NP
+288208	NP
+288220	NP
+288222	NP
+288233	NP
+288237	NP
+288244	NP
+288252	NP
+288254	NP
+288269	NP
+288275	PP
+288290	NP
+288295	NP
+288297	NP
+288304	NP
+NP
+288312	NP
+288314	NP
+288318	NP
+288335	NP
+288343	NP
+288345	NP
+NP
+288349	NP
+288356	NP
+288365	NP
+288367	NP
+288369	NP
+288371	NP
+288375	NP
+NP
+288384	NP
+288386	NP
+288388	NP
+288390	NP
+288395	NP
+288397	NP
+288399	NP
+288409	NP
+NP
+288419	NP
+288421	NP
+288428	NP
+288442	NP
+288444	NP
+288456	NP
+288458	NP
+288466	NP
+288473	NP
+288477	NP
+288479	NP
+288481	NP
+288486	NP
+288496	NP
+288502	NP
+288508	NP
+288520	NP
+288543	NP
+288549	NP
+288553	VP
+288557	NP
+288565	NP
+288569	NP
+288579	NP
+288581	NP
+288585	NP
+288593	NP
+288595	NP
+288601	NP
+NP
+288605	PP
+288611	PP
+288613	NP
+288618	NP
+288620	NP
+288640	NP
+288647	NP
+288649	PP
+288655	NP
+288660	NP
+288662	NP
+288666	NP
+288672	NP
+288676	NP
+288678	NP
+288689	NP
+288694	NP
+288696	NP
+288704	NP
+288706	NP
+288724	NP
+288733	NP
+288735	NP
+288738	NP
+288749	NP
+288752	NP
+288756	NP
+288765	NP
+288767	NP
+288769	NP
+288774	NP
+288779	NP
+288784	NP
+NP
+288790	NP
+288799	NP
+288801	NP
+288806	NP
+288820	NP
+288826	NP
+288829	NP
+288831	NP
+288833	NP
+288842	NP
+288844	NP
+288848	NP
+288850	NP
+288855	NP
+288857	NP
+288859	NP
+288865	NP
+288875	NP
+288877	NP
+288888	NP
+288899	NP
+288907	NP
+288916	NP
+288937	NP
+288939	NP
+288951	NP
+288953	NP
+288961	NP
+288965	NP
+288967	NP
+288969	NP
+288973	NP
+288980	NP
+288987	NP
+289004	NP
+289014	NP
+289024	NP
+289026	NP
+289030	NP
+289032	NP
+289036	NP
+289043	NP
+289050	NP
+289054	NP
+289056	NP
+289059	NP
+289061	NP
+289065	NP
+289070	NP
+289072	NP
+289074	NP
+289082	NP
+289089	NP
+289091	NP
+289101	NP
+289111	NP
+289113	NP
+289129	NP
+289146	NP
+289152	NP
+289157	NP
+NP
+289167	NP
+289172	NP
+289187	PP
+289189	NP
+289213	NP
+289217	NP
+289219	NP
+289224	NP
+289228	NP
+289231	PP
+289235	PP
+289237	NP
+289239	NP
+289249	NP
+289251	NP
+289257	NP
+289263	NP
+289274	NP
+289276	NP
+289281	NP
+289283	NP
+289289	NP
+289291	NP
+289301	NP
+289303	NP
+289312	NP
+289324	NP
+289329	NP
+289342	NP
+289348	NP
+289350	NP
+289354	NP
+NP
+289359	NP
+289361	NP
+289363	NP
+289378	NP
+289387	NP
+289392	NP
+289397	NP
+289403	NP
+289412	NP
+289419	NP
+289432	NP
+289440	NP
+289444	NP
+289446	NP
+289450	NP
+289455	NP
+289457	NP
+289466	NP
+289469	NP
+289478	PP
+289498	NP
+289500	NP
+289503	PP
+289506	PP
+289523	NP
+289525	NP
+289527	NP
+289531	NP
+289535	NP
+289537	NP
+289541	NP
+289543	NP
+289547	NP
+289557	NP
+289565	NP
+NP
+289574	NP
+289581	NP
+289587	NP
+289589	NP
+NP
+289598	NP
+289600	NP
+289602	NP
+289604	NP
+289608	NP
+NP
+289612	PP
+289616	NP
+289624	NP
+289626	NP
+289638	NP
+289643	NP
+289645	NP
+289647	NP
+289651	NP
+289658	NP
+289660	NP
+289663	VP
+289668	NP
+289672	NP
+289674	NP
+289679	NP
+289682	NP
+289687	NP
+289690	NP
+289694	NP
+289702	NP
+289706	NP
+289713	NP
+289715	NP
+289726	NP
+289731	NP
+289745	NP
+289753	NP
+289758	NP
+289762	NP
+289764	NP
+289786	NP
+289793	NP
+289800	NP
+289802	NP
+289824	NP
+289829	NP
+289835	NP
+289841	NP
+289848	NP
+289852	NP
+289859	NP
+289866	NP
+289871	NP
+289877	NP
+289881	NP
+289890	NP
+289900	NP
+289906	NP
+289913	NP
+289920	NP
+289922	NP
+289927	NP
+289931	NP
+289935	NP
+289946	NP
+289949	PP
+289953	PP
+289955	NP
+289960	NP
+289964	NP
+289966	NP
+289969	NP
+289973	NP
+289977	NP
+289979	NP
+289988	NP
+289992	NP
+289994	NP
+289996	NP
+290000	NP
+290002	NP
+290008	NP
+290014	NP
+290017	NP
+290022	NP
+290026	NP
+290030	NP
+290035	NP
+290039	NP
+290043	NP
+290049	NP
+290053	NP
+290055	PP
+290057	NP
+290063	NP
+290065	NP
+290067	NP
+290071	NP
+NP
+290080	NP
+290086	NP
+290098	NP
+290100	NP
+290106	NP
+290111	AdjP
+290117	NP
+290119	NP
+290121	NP
+290129	NP
+290131	NP
+290135	NP
+290137	NP
+290142	NP
+290149	NP
+290163	NP
+290166	NP
+290168	NP
+290171	NP
+290180	NP
+290185	NP
+290191	NP
+290196	NP
+290210	NP
+290214	NP
+290216	NP
+290225	NP
+290227	NP
+290232	NP
+290237	NP
+290239	NP
+290241	NP
+290248	NP
+290250	NP
+290254	NP
+290273	NP
+290275	NP
+290281	NP
+290283	NP
+290288	NP
+290295	NP
+290297	NP
+290302	NP
+290306	NP
+290318	NP
+290323	NP
+290325	NP
+290328	VP
+290340	NP
+290342	NP
+290346	PP
+290348	NP
+290358	NP
+290360	NP
+290371	NP
+290373	NP
+290383	NP
+290386	PP
+290390	NP
+290392	NP
+290394	NP
+290400	NP
+290404	NP
+290406	NP
+290408	NP
+290410	NP
+290415	NP
+290419	NP
+290421	NP
+290434	NP
+290458	VP
+290461	NP
+290466	NP
+290485	NP
+290491	NP
+290493	PP
+290501	NP
+290503	NP
+290513	NP
+290515	NP
+290519	NP
+290521	NP
+290535	NP
+290552	NP
+290554	NP
+290558	NP
+290570	NP
+290587	NP
+290589	PP
+290591	NP
+290605	NP
+290619	NP
+290626	NP
+290631	NP
+290636	NP
+290638	NP
+290643	NP
+290650	NP
+290657	NP
+290659	NP
+290665	NP
+290671	NP
+290679	NP
+290681	NP
+290685	NP
+290691	NP
+290696	NP
+290698	NP
+290714	NP
+290719	NP
+290727	NP
+290729	NP
+290733	NP
+290740	NP
+290742	NP
+290751	NP
+290755	NP
+290757	NP
+290764	NP
+290766	NP
+290772	NP
+290778	NP
+290783	NP
+290801	VP
+290803	NP
+290805	NP
+290809	NP
+290817	NP
+290819	NP
+290823	NP
+290825	NP
+290827	NP
+290832	NP
+290840	NP
+290842	NP
+290864	NP
+290866	NP
+290870	NP
+290874	NP
+290880	NP
+290885	NP
+290888	NP
+290898	NP
+290917	NP
+290922	NP
+290926	NP
+290931	NP
+290947	NP
+290949	PP
+290954	NP
+290956	NP
+290958	NP
+290967	NP
+290969	NP
+290984	NP
+290991	NP
+290997	NP
+290999	NP
+291002	NP
+291004	NP
+291020	NP
+291025	NP
+291029	NP
+291042	NP
+291044	NP
+291046	NP
+291048	NP
+291058	NP
+291065	NP
+291075	NP
+291077	NP
+291081	NP
+291085	NP
+291088	PP
+291090	NP
+291094	PP
+291096	NP
+291100	PP
+291104	PP
+291106	NP
+291110	PP
+291112	NP
+291116	PP
+291128	NP
+291133	NP
+291142	NP
+291144	NP
+291151	NP
+291153	NP
+291160	NP
+291185	NP
+291187	NP
+291193	NP
+291195	NP
+291197	NP
+291217	NP
+291219	NP
+291227	NP
+291243	PP
+291249	NP
+291259	NP
+291261	NP
+291263	NP
+291275	NP
+291283	NP
+291298	NP
+291300	NP
+291302	NP
+291306	NP
+291314	NP
+291319	NP
+291322	NP
+291324	NP
+291327	NP
+291331	NP
+291338	NP
+291340	NP
+291342	NP
+291346	NP
+291356	NP
+291358	NP
+291362	NP
+291364	NP
+291375	NP
+291377	NP
+291381	NP
+291383	NP
+291387	NP
+291389	NP
+291393	NP
+291395	NP
+291399	NP
+291406	NP
+291408	NP
+291412	NP
+291414	NP
+291419	NP
+291421	NP
+291424	NP
+291433	NP
+291445	NP
+291450	NP
+291453	PP
+291455	NP
+291458	PP
+291460	NP
+291468	NP
+291470	NP
+291481	NP
+291490	NP
+291509	NP
+291519	NP
+291521	NP
+291523	NP
+291531	PP
+291535	PP
+291539	PP
+291548	PP
+291552	NP
+291559	NP
+291561	NP
+291563	NP
+291565	NP
+291570	NP
+291583	NP
+291589	NP
+291597	PP
+291599	NP
+291609	NP
+291619	NP
+291635	NP
+291641	NP
+291648	NP
+291650	NP
+291652	NP
+291656	NP
+291658	NP
+291660	NP
+291664	NP
+291666	NP
+PP
+291669	NP
+291680	NP
+291682	NP
+291684	NP
+291691	PP
+291695	PP
+291699	PP
+291708	NP
+291713	NP
+291719	NP
+291734	NP
+291745	NP
+291747	NP
+291754	NP
+291774	NP
+291788	NP
+291790	NP
+291795	NP
+291799	NP
+291804	NP
+291809	NP
+291812	NP
+291814	PP
+291816	NP
+291823	NP
+291831	NP
+291833	NP
+291837	NP
+291839	NP
+291843	NP
+291857	NP
+291862	NP
+291864	NP
+291868	NP
+291876	NP
+291885	NP
+291893	NP
+291901	NP
+291905	NP
+291935	NP
+291939	NP
+291944	NP
+291946	NP
+291948	NP
+291952	NP
+291954	NP
+291956	NP
+291961	NP
+291965	NP
+291968	NP
+291970	PP
+291972	NP
+291978	NP
+292004	PP
+292006	NP
+292010	PP
+292012	NP
+292015	VP
+292032	NP
+292035	NP
+292038	NP
+292044	NP
+292046	NP
+292048	NP
+292052	NP
+292065	NP
+292070	NP
+292073	NP
+NP
+292080	NP
+292089	NP
+292091	NP
+292095	NP
+292102	NP
+292106	NP
+292113	NP
+292119	PP
+292121	NP
+292125	PP
+292127	NP
+292134	NP
+292149	NP
+292154	NP
+292156	NP
+292161	NP
+292173	NP
+292175	NP
+292179	NP
+292189	NP
+292199	NP
+292203	NP
+292212	NP
+292216	NP
+292218	NP
+292223	NP
+292225	NP
+292231	NP
+292249	NP
+292256	NP
+292261	NP
+PP
+292269	NP
+292273	NP
+292277	NP
+292281	NP
+292288	NP
+292290	NP
+292295	NP
+292297	NP
+292299	NP
+292307	NP
+292316	NP
+PP
+292322	NP
+292326	NP
+292331	NP
+292349	NP
+292355	NP
+292362	NP
+292364	NP
+292368	NP
+292373	NP
+292389	NP
+292397	NP
+292399	NP
+292404	NP
+292406	NP
+292408	NP
+292426	NP
+292428	NP
+292430	NP
+292434	NP
+292438	NP
+292440	PP
+292448	NP
+292450	NP
+292456	NP
+292475	NP
+292477	NP
+292482	NP
+292487	NP
+292492	NP
+292497	NP
+292502	NP
+292504	NP
+292508	NP
+292511	NP
+292514	NP
+292516	NP
+292520	NP
+292533	NP
+292546	PP
+292548	NP
+292550	NP
+292554	PP
+292556	NP
+292558	NP
+292562	PP
+292564	NP
+292566	NP
+292579	NP
+292581	NP
+292596	NP
+292598	NP
+292600	NP
+292609	NP
+292627	NP
+292630	NP
+292632	PP
+292634	NP
+292636	NP
+292640	NP
+292654	NP
+292660	NP
+292682	NP
+292691	NP
+292702	NP
+292704	NP
+292708	NP
+292710	NP
+292721	NP
+292723	NP
+292725	NP
+292751	NP
+292754	NP
+292756	NP
+292760	NP
+292764	NP
+292766	NP
+292768	NP
+292773	NP
+292775	NP
+292777	NP
+292779	NP
+292794	NP
+292796	NP
+292798	NP
+292803	NP
+292808	NP
+292817	NP
+292824	NP
+292828	NP
+292836	NP
+292845	NP
+292850	NP
+292855	NP
+292867	NP
+292873	NP
+292878	NP
+292888	NP
+292900	NP
+292911	NP
+292915	NP
+292924	NP
+292926	NP
+292939	NP
+292944	NP
+292953	NP
+292955	NP
+292963	NP
+292974	NP
+292981	NP
+292983	NP
+292989	PP
+292993	PP
+292998	NP
+293000	NP
+293004	NP
+293006	NP
+293010	NP
+293022	NP
+293029	NP
+NP
+293036	NP
+293047	NP
+293051	NP
+293056	NP
+293066	NP
+293073	NP
+293075	NP
+293080	NP
+293090	NP
+293092	NP
+293094	NP
+293100	NP
+293106	NP
+293121	NP
+293136	NP
+293140	VP
+293143	NP
+293149	NP
+293157	NP
+293160	NP
+293162	NP
+293168	NP
+293177	PP
+293181	PP
+293185	PP
+293189	NP
+293196	NP
+293198	NP
+293200	NP
+293208	NP
+293212	NP
+293214	NP
+293221	NP
+293223	NP
+293227	NP
+293233	NP
+293238	NP
+293240	NP
+293247	NP
+293249	NP
+293265	NP
+293269	NP
+293275	NP
+293279	NP
+293281	NP
+293283	NP
+293295	NP
+293301	NP
+293308	NP
+293317	NP
+293319	NP
+293323	NP
+293325	NP
+293330	NP
+293332	NP
+293337	NP
+293341	NP
+293343	NP
+293347	NP
+293349	NP
+293359	NP
+293363	NP
+293370	NP
+293374	NP
+293378	NP
+293380	NP
+293383	NP
+293385	NP
+293389	NP
+293397	NP
+PP
+293400	NP
+293408	NP
+293419	NP
+293423	NP
+293435	NP
+293441	NP
+293444	NP
+293449	NP
+293454	NP
+293458	NP
+293465	NP
+293472	PP
+293474	NP
+293476	NP
+293478	NP
+293482	NP
+293484	NP
+293495	NP
+293502	NP
+293504	NP
+293512	NP
+293514	NP
+293526	NP
+293528	NP
+293534	NP
+293536	NP
+293549	NP
+293551	NP
+293559	NP
+293561	NP
+293571	NP
+293575	NP
+293579	NP
+293581	NP
+293583	NP
+293588	NP
+293590	NP
+293594	NP
+293596	NP
+293603	NP
+293605	NP
+293611	NP
+293619	NP
+293621	NP
+293627	NP
+293629	NP
+293631	NP
+293635	NP
+293637	NP
+293639	NP
+293653	NP
+293659	NP
+293663	NP
+293665	NP
+293670	NP
+293675	NP
+293681	NP
+293686	NP
+293688	NP
+293690	NP
+293704	NP
+293706	NP
+293715	NP
+293727	NP
+293731	NP
+293741	NP
+293755	NP
+293760	NP
+293765	NP
+293781	NP
+293784	NP
+293793	NP
+293797	NP
+293799	NP
+293803	NP
+293805	NP
+293815	NP
+293820	NP
+293823	NP
+293829	NP
+293835	NP
+293846	NP
+293852	NP
+293854	NP
+293856	NP
+293860	NP
+293862	NP
+293875	NP
+293882	NP
+293886	NP
+293890	NP
+NP
+293899	NP
+293902	NP
+NP
+293918	NP
+293920	NP
+293924	NP
+293929	NP
+293931	NP
+293946	NP
+293948	NP
+293957	NP
+293961	NP
+293965	NP
+293969	NP
+293971	NP
+293975	NP
+293977	NP
+293979	NP
+293981	NP
+293986	NP
+293990	NP
+293998	NP
+294005	NP
+294021	NP
+294023	NP
+294029	NP
+294033	NP
+294037	NP
+294043	NP
+294055	NP
+294066	NP
+294071	NP
+294078	NP
+294080	NP
+294089	NP
+294096	NP
+294102	NP
+294109	NP
+294114	NP
+294119	NP
+294124	NP
+294126	NP
+294133	NP
+294135	NP
+294140	NP
+NP
+294146	NP
+294152	NP
+294154	NP
+294156	NP
+294161	NP
+294163	NP
+294165	NP
+294167	NP
+294171	NP
+294173	NP
+294175	NP
+294181	NP
+294189	NP
+294191	NP
+294198	NP
+294203	NP
+294207	NP
+294214	NP
+294224	NP
+294227	AdjP
+294231	PP
+294233	NP
+294240	VP
+294262	NP
+294265	NP
+294267	NP
+294270	NP
+294281	NP
+294289	NP
+294291	NP
+294312	NP
+294314	NP
+294316	NP
+294331	NP
+294343	NP
+294352	PP
+294354	NP
+294359	NP
+294376	NP
+294382	NP
+294384	NP
+294403	NP
+294408	NP
+294419	PP
+294437	NP
+294439	NP
+294443	NP
+294451	NP
+294453	NP
+294456	NP
+294458	NP
+294482	NP
+294490	NP
+294497	NP
+294506	NP
+294513	NP
+294520	NP
+294522	NP
+294526	NP
+294532	NP
+294544	NP
+294548	NP
+294556	NP
+294564	NP
+294568	NP
+294573	NP
+294579	NP
+294581	NP
+294585	NP
+294587	NP
+294598	NP
+294600	NP
+294610	NP
+294612	NP
+294633	NP
+294640	NP
+NP
+294650	NP
+294652	NP
+294657	NP
+294663	NP
+294667	NP
+294672	NP
+294675	PP
+294677	NP
+294680	PP
+294682	NP
+294684	NP
+294686	NP
+294692	NP
+294696	NP
+294701	NP
+294705	NP
+294711	NP
+294715	NP
+294717	NP
+294719	NP
+294726	NP
+294730	NP
+294751	PP
+294753	NP
+294755	NP
+294757	NP
+294761	PP
+294763	NP
+294782	NP
+294784	NP
+294787	NP
+294793	NP
+294801	NP
+294803	NP
+294807	NP
+294814	NP
+294828	NP
+294838	NP
+294847	NP
+294867	NP
+294869	NP
+294875	NP
+294877	NP
+294894	NP
+294905	NP
+294910	NP
+294912	NP
+294916	NP
+294924	NP
+294940	NP
+294943	VP
+294953	NP
+294962	NP
+294964	NP
+294966	NP
+294973	NP
+294975	NP
+294985	NP
+294987	NP
+294989	NP
+294993	NP
+294995	NP
+294997	NP
+295002	NP
+295004	NP
+295006	NP
+295022	NP
+295045	PP
+295049	PP
+295051	NP
+295057	NP
+NP
+295079	NP
+295093	NP
+295099	VP
+295118	NP
+295120	NP
+295123	NP
+295127	NP
+295141	NP
+295149	NP
+295151	NP
+295160	NP
+295168	NP
+295170	NP
+295192	PP
+295194	NP
+295198	PP
+295219	NP
+295241	NP
+295243	NP
+295245	NP
+295251	NP
+295255	PP
+295265	NP
+295267	NP
+295271	NP
+295275	NP
+295277	NP
+295281	NP
+295285	NP
+295291	NP
+295295	NP
+295304	NP
+295315	NP
+295319	NP
+295334	NP
+295340	NP
+295353	NP
+295355	NP
+295357	NP
+295361	NP
+295363	NP
+295369	NP
+295372	NP
+295374	PP
+295398	NP
+295416	NP
+295421	NP
+295429	NP
+295433	NP
+295438	NP
+295448	NP
+295452	NP
+NP
+295456	NP
+295458	NP
+295463	NP
+295470	NP
+295479	NP
+295503	NP
+295510	NP
+295519	NP
+295526	PP
+295528	NP
+295532	NP
+295534	NP
+295536	NP
+295540	NP
+295542	NP
+295550	NP
+295558	NP
+295564	NP
+295571	NP
+295575	NP
+295582	NP
+295586	NP
+295588	NP
+295594	NP
+295617	NP
+295623	NP
+295630	NP
+295632	NP
+295639	NP
+295654	NP
+295656	NP
+295659	NP
+295661	PP
+295663	NP
+295667	NP
+295675	NP
+295680	NP
+295684	NP
+295688	NP
+295693	NP
+295697	NP
+295710	NP
+295713	NP
+295716	NP
+295749	NP
+295762	NP
+295769	NP
+295773	NP
+295775	NP
+295777	NP
+295790	NP
+295796	NP
+295803	NP
+295808	NP
+295822	NP
+295826	NP
+295828	NP
+295837	NP
+295844	NP
+295851	NP
+295870	NP
+295874	NP
+295888	NP
+295895	NP
+295897	NP
+295904	NP
+295910	NP
+NP
+295916	NP
+295927	NP
+295950	NP
+295957	NP
+295979	NP
+295983	NP
+295987	NP
+296003	NP
+296005	NP
+296017	NP
+296019	PP
+296021	NP
+296026	NP
+296031	NP
+296033	NP
+296037	NP
+296043	NP
+296045	NP
+296049	NP
+296053	NP
+296062	NP
+296067	AdjP
+296075	NP
+296077	NP
+296084	NP
+296086	NP
+296089	PP
+296091	NP
+296093	NP
+296095	NP
+296099	PP
+296101	NP
+296103	NP
+296105	NP
+296109	PP
+296111	NP
+296113	NP
+296115	NP
+296119	PP
+296121	NP
+296123	NP
+296125	NP
+296129	NP
+296147	PP
+296149	NP
+296151	NP
+296155	PP
+296157	NP
+296159	NP
+296163	PP
+296165	NP
+296167	NP
+296176	NP
+296187	NP
+296189	NP
+296191	NP
+296199	NP
+296212	NP
+296214	NP
+296216	NP
+296220	NP
+296224	NP
+296230	NP
+296234	NP
+296236	NP
+296246	NP
+296251	NP
+296253	NP
+296258	NP
+296265	NP
+296267	PP
+296269	NP
+296273	NP
+296275	PP
+296277	NP
+296281	NP
+296283	PP
+296285	NP
+296290	NP
+296292	NP
+296300	NP
+296306	NP
+296314	NP
+296317	NP
+296322	NP
+296327	NP
+NP
+296332	NP
+296338	NP
+296346	NP
+296348	NP
+296351	NP
+296353	NP
+296355	NP
+296357	NP
+296362	NP
+296366	NP
+296368	NP
+296372	NP
+296376	NP
+296383	NP
+296385	NP
+296397	NP
+296399	NP
+296401	NP
+296405	NP
+296428	NP
+296430	NP
+296439	NP
+296470	NP
+296475	NP
+296477	NP
+296489	NP
+296491	NP
+296500	NP
+296502	NP
+296514	VP
+296520	NP
+296522	NP
+296532	NP
+296534	NP
+296539	PP
+296541	NP
+296545	NP
+296549	PP
+296551	NP
+296556	NP
+296558	NP
+296563	PP
+296565	NP
+296569	NP
+296573	NP
+296583	NP
+296585	NP
+296591	NP
+296596	PP
+296598	NP
+296603	PP
+296605	NP
+296620	NP
+296647	NP
+296649	NP
+296653	NP
+NP
+296664	NP
+296670	VP
+296673	NP
+296678	NP
+296681	NP
+296683	PP
+296685	NP
+296690	NP
+296692	NP
+296699	NP
+296709	NP
+296713	NP
+296715	NP
+296718	PP
+296720	NP
+296723	PP
+296725	NP
+296730	NP
+296737	NP
+296756	NP
+296763	NP
+296767	NP
+296772	NP
+296778	NP
+NP
+296784	NP
+296787	NP
+296789	NP
+296791	PP
+296795	NP
+296808	NP
+296813	NP
+296819	NP
+296829	NP
+296831	NP
+296845	NP
+296849	NP
+296853	NP
+296857	NP
+296861	NP
+296868	NP
+296872	NP
+296879	NP
+296881	NP
+296885	NP
+296889	NP
+296891	NP
+NP
+296899	NP
+296902	VP
+296910	NP
+NP
+296915	NP
+296920	NP
+296924	NP
+296947	NP
+296951	NP
+296960	NP
+296962	NP
+296967	NP
+296974	NP
+296976	NP
+296978	NP
+296982	NP
+296991	NP
+NP
+296995	NP
+297002	NP
+297010	NP
+297012	NP
+297017	NP
+297032	NP
+297038	NP
+297040	NP
+297044	NP
+NP
+297056	NP
+297066	NP
+297077	NP
+297079	PP
+297087	PP
+297092	NP
+297094	NP
+297101	NP
+297108	NP
+297110	NP
+297117	NP
+NP
+297125	NP
+297127	NP
+297131	NP
+297140	NP
+297148	NP
+297150	NP
+NP
+297154	NP
+297165	NP
+297167	NP
+297169	NP
+297173	NP
+NP
+297180	NP
+297182	NP
+297184	NP
+297189	NP
+297191	NP
+297193	NP
+297210	NP
+297226	NP
+297242	NP
+297247	NP
+297253	NP
+297257	NP
+297261	NP
+297270	NP
+297278	NP
+297290	NP
+297293	NP
+297323	NP
+297327	VP
+297331	NP
+297347	NP
+297349	NP
+297353	NP
+297355	NP
+297357	NP
+297364	NP
+297366	NP
+297373	PP
+297381	NP
+297385	NP
+297389	NP
+297405	NP
+297411	NP
+297413	NP
+297418	NP
+297437	NP
+297459	NP
+297465	NP
+297469	NP
+297473	NP
+297482	NP
+297484	PP
+297486	NP
+297488	NP
+297490	NP
+297494	VP
+297498	NP
+297503	NP
+297506	NP
+297511	NP
+297513	NP
+297517	NP
+297534	NP
+NP
+297539	NP
+297544	NP
+297551	NP
+297566	NP
+297569	NP
+297571	NP
+297573	NP
+297581	NP
+297583	NP
+297587	NP
+297589	NP
+297594	NP
+297596	NP
+297598	NP
+297605	NP
+297618	NP
+297630	NP
+297634	NP
+297636	NP
+297638	NP
+297648	NP
+297651	NP
+297660	NP
+297685	NP
+NP
+297708	NP
+297714	NP
+297716	NP
+297726	NP
+297728	NP
+297748	NP
+297751	VP
+297756	NP
+297761	NP
+297772	NP
+297774	NP
+297796	NP
+297798	NP
+297826	NP
+297831	NP
+297839	NP
+297841	NP
+297847	NP
+297860	NP
+297866	NP
+297868	NP
+297875	NP
+297877	NP
+297885	NP
+297891	NP
+297905	NP
+297915	VP
+297918	NP
+297920	NP
+297922	NP
+297926	NP
+297928	NP
+297930	NP
+297942	NP
+297948	NP
+297958	NP
+297962	NP
+297966	NP
+297972	NP
+297975	NP
+297978	NP
+297980	NP
+297984	NP
+297997	NP
+297999	NP
+298003	NP
+298008	NP
+298019	NP
+298021	NP
+298024	NP
+298026	NP
+298045	NP
+298047	NP
+298052	PP
+298055	PP
+298059	NP
+298064	NP
+298069	NP
+298076	NP
+298086	NP
+298092	NP
+298094	NP
+298096	NP
+298098	NP
+298108	NP
+298114	NP
+298126	NP
+298128	PP
+298131	NP
+298135	NP
+298138	VP
+298142	NP
+298144	NP
+298148	NP
+298153	NP
+298155	NP
+298168	NP
+298182	VP
+298189	NP
+298191	NP
+298193	NP
+298197	NP
+298201	NP
+298207	NP
+298215	NP
+298221	NP
+298223	NP
+298233	NP
+298235	NP
+298239	NP
+298250	NP
+298252	NP
+298254	NP
+298266	NP
+298270	NP
+298279	NP
+298286	NP
+298288	NP
+298292	NP
+298297	NP
+298303	NP
+298316	PP
+298318	NP
+298325	NP
+298327	NP
+298330	PP
+298334	PP
+298340	NP
+298345	NP
+298347	NP
+298349	NP
+298358	NP
+298377	PP
+298381	NP
+298390	NP
+298394	NP
+298396	NP
+298405	NP
+NP
+298413	NP
+298425	NP
+298427	NP
+298440	NP
+298449	NP
+298454	NP
+298456	NP
+298466	NP
+298468	NP
+298472	NP
+298474	NP
+298487	NP
+298494	NP
+298498	NP
+298500	NP
+298504	NP
+298506	NP
+298509	NP
+NP
+298514	NP
+298519	NP
+298521	NP
+298526	NP
+298531	NP
+298535	NP
+298537	NP
+298539	NP
+298544	NP
+298552	VP
+298555	NP
+298557	NP
+298565	NP
+298567	NP
+298569	NP
+298571	NP
+298575	NP
+298579	NP
+298581	NP
+298583	NP
+298588	NP
+298590	NP
+298592	NP
+298597	NP
+298599	NP
+298601	VP
+298603	NP
+298608	NP
+298610	NP
+298617	NP
+298619	NP
+298621	NP
+298623	NP
+298639	NP
+298643	NP
+298645	NP
+298651	NP
+298660	NP
+298662	NP
+298679	PP
+298681	NP
+298683	NP
+298688	NP
+298690	NP
+298696	NP
+298698	NP
+298705	NP
+298717	NP
+298723	NP
+298731	NP
+298735	NP
+298737	NP
+298746	NP
+298760	NP
+298762	NP
+298766	NP
+298768	NP
+298772	VP
+298783	NP
+298790	NP
+298794	VP
+298801	NP
+298803	NP
+298805	NP
+298809	NP
+298811	NP
+298816	NP
+298818	NP
+298822	NP
+298824	NP
+298839	NP
+298841	NP
+298843	NP
+298846	NP
+298851	NP
+298855	NP
+298857	NP
+298861	NP
+298864	PP
+298866	NP
+298871	NP
+298873	NP
+298885	NP
+298889	NP
+298899	NP
+298909	NP
+298917	NP
+298921	NP
+298925	NP
+298927	NP
+298932	NP
+298934	NP
+298938	NP
+298943	NP
+298948	NP
+298964	NP
+298966	NP
+298973	NP
+298975	NP
+298981	NP
+298991	NP
+298998	NP
+299002	NP
+299004	NP
+299015	NP
+NP
+299021	NP
+299027	NP
+299032	NP
+299034	NP
+299043	NP
+299045	NP
+299054	NP
+299056	NP
+299072	NP
+299074	NP
+299076	NP
+299082	NP
+299084	NP
+299086	NP
+299095	NP
+299097	NP
+299099	NP
+299103	NP
+299105	NP
+299113	NP
+299115	NP
+299126	NP
+299133	NP
+299138	NP
+299141	NP
+299143	NP
+299148	NP
+299150	NP
+299152	NP
+299154	NP
+299160	NP
+299164	NP
+299173	NP
+299178	NP
+299188	NP
+299192	NP
+299200	NP
+299205	NP
+299207	NP
+299210	NP
+299214	NP
+299216	NP
+299220	NP
+299227	NP
+299232	NP
+299234	NP
+299241	NP
+299246	NP
+299250	NP
+299252	NP
+299257	NP
+299265	NP
+299267	NP
+299269	NP
+299276	NP
+299278	NP
+299280	NP
+299282	NP
+299287	NP
+299297	NP
+299299	NP
+299302	NP
+299308	NP
+299319	NP
+299324	NP
+299333	NP
+299338	NP
+299340	NP
+299342	NP
+299344	NP
+299347	NP
+299349	NP
+299357	NP
+299359	NP
+299363	NP
+299369	NP
+299376	NP
+299378	NP
+299385	NP
+299387	NP
+299389	NP
+299396	NP
+299403	NP
+299407	NP
+299412	NP
+299414	NP
+299416	NP
+299418	NP
+PP
+299422	NP
+299425	PP
+299427	NP
+299431	PP
+299433	NP
+299435	NP
+299439	NP
+299441	NP
+299445	NP
+NP
+299454	NP
+299456	NP
+299461	NP
+299472	NP
+299474	NP
+299492	NP
+299496	NP
+299498	NP
+299502	NP
+299504	NP
+299506	NP
+299518	NP
+299523	NP
+299527	NP
+299536	NP
+299540	NP
+299542	NP
+NP
+299546	PP
+299548	NP
+299553	NP
+NP
+299563	NP
+299572	NP
+299574	NP
+299581	PP
+299583	NP
+299586	PP
+299588	NP
+299592	PP
+299594	NP
+299597	PP
+299599	NP
+299605	NP
+299620	NP
+299625	NP
+NP
+299629	NP
+299638	NP
+299644	NP
+299647	NP
+299652	NP
+299656	NP
+299658	NP
+299675	NP
+299679	NP
+299687	NP
+299696	NP
+299700	NP
+299712	NP
+299720	NP
+299734	NP
+NP
+299745	NP
+299750	NP
+299757	NP
+299763	NP
+299768	NP
+NP
+299779	NP
+299788	NP
+299792	NP
+299794	NP
+299806	NP
+299821	NP
+299826	NP
+299832	NP
+299838	NP
+299840	NP
+299842	NP
+299846	NP
+299848	NP
+299857	NP
+299862	NP
+299871	NP
+299873	NP
+299876	NP
+299880	NP
+299882	NP
+299890	NP
+299898	NP
+299907	VP
+299911	NP
+299913	NP
+299915	NP
+299922	NP
+299927	NP
+299931	NP
+299939	NP
+299945	NP
+299947	NP
+299955	NP
+299963	NP
+299968	NP
+299970	NP
+299977	NP
+299980	NP
+299982	NP
+299986	NP
+299988	NP
+299990	NP
+299994	NP
+299996	PP
+299998	NP
+300002	NP
+300005	NP
+300010	VP
+300012	NP
+300014	NP
+300018	NP
+300031	NP
+300033	NP
+300037	PP
+300039	NP
+300044	NP
+300046	PP
+300048	NP
+300052	PP
+300054	NP
+300057	NP
+NP
+300062	NP
+300068	NP
+300076	NP
+300079	PP
+300081	NP
+300085	NP
+300093	NP
+300095	NP
+300100	NP
+300115	NP
+300130	NP
+300132	PP
+300134	NP
+300136	NP
+300139	PP
+300141	NP
+300144	PP
+300147	NP
+300163	NP
+300171	NP
+300173	NP
+300181	NP
+300183	NP
+300185	NP
+300194	NP
+300201	NP
+300207	NP
+300215	NP
+300219	NP
+300227	NP
+300231	NP
+300235	NP
+300237	NP
+300246	NP
+300248	NP
+300252	NP
+300261	NP
+300266	NP
+300268	NP
+300278	NP
+300280	NP
+300282	NP
+300296	VP
+300301	NP
+300305	NP
+300309	NP
+300311	NP
+300316	NP
+300323	NP
+300325	PP
+300332	NP
+NP
+300337	NP
+300339	NP
+300353	NP
+300355	NP
+300359	NP
+300380	NP
+300382	NP
+300386	NP
+300391	NP
+300393	NP
+300395	NP
+300397	NP
+300401	NP
+300403	PP
+300405	NP
+300410	NP
+300412	NP
+300416	NP
+300421	NP
+300425	NP
+300429	NP
+300449	NP
+300456	NP
+300458	NP
+300463	NP
+300467	NP
+300471	NP
+300473	NP
+300477	AdjP
+300479	NP
+300492	NP
+NP
+300501	NP
+300505	NP
+300507	NP
+300509	NP
+300514	NP
+300554	NP
+300562	NP
+300564	NP
+300568	NP
+300577	NP
+300579	AdjP
+300583	NP
+300585	NP
+300587	NP
+300592	NP
+300598	NP
+300602	NP
+300604	NP
+300608	NP
+300615	NP
+300617	NP
+300632	NP
+300636	NP
+300641	PP
+300645	NP
+300647	NP
+300649	NP
+300651	NP
+300655	PP
+300674	NP
+300684	NP
+300686	NP
+300698	NP
+300700	NP
+300703	NP
+300710	VP
+300715	NP
+300722	NP
+300726	NP
+300730	NP
+300734	NP
+300738	NP
+300742	NP
+300746	NP
+300750	NP
+300754	NP
+300758	NP
+300762	NP
+300766	NP
+300770	NP
+300774	NP
+300778	NP
+300782	NP
+300786	NP
+300790	NP
+300794	NP
+300798	NP
+300802	NP
+300806	NP
+300810	NP
+300814	NP
+300818	NP
+300822	NP
+300826	NP
+300830	NP
+300834	NP
+300838	NP
+300842	NP
+300846	NP
+300850	NP
+300854	NP
+300858	NP
+300862	NP
+300866	NP
+300870	NP
+300874	NP
+300878	NP
+300882	NP
+300886	NP
+300890	NP
+300894	NP
+300898	NP
+300902	NP
+300906	NP
+300910	NP
+300914	NP
+300918	NP
+300922	NP
+300926	NP
+300930	NP
+300934	NP
+300938	NP
+300942	NP
+300946	NP
+300950	NP
+300954	NP
+300958	NP
+300962	NP
+300966	NP
+300970	NP
+300974	NP
+300978	NP
+300982	NP
+300986	NP
+300990	NP
+300994	NP
+300998	NP
+301002	NP
+301006	NP
+301010	NP
+301014	NP
+301018	NP
+301022	NP
+301027	NP
+301031	NP
+301036	NP
+301040	NP
+301046	NP
+301051	NP
+NP
+301062	NP
+301065	NP
+301077	NP
+301084	NP
+301086	NP
+301088	NP
+301092	NP
+301098	NP
+NP
+NP
+301106	NP
+301108	NP
+301122	NP
+301124	NP
+301135	NP
+301137	NP
+301139	NP
+301145	NP
+301151	NP
+301164	NP
+301172	NP
+301174	NP
+301190	NP
+301192	NP
+301194	NP
+301198	NP
+301203	NP
+301205	NP
+301212	NP
+301214	NP
+301222	VP
+301229	NP
+301231	NP
+301233	NP
+301237	NP
+301244	NP
+301253	VP
+301265	NP
+301275	NP
+301277	NP
+301280	PP
+301282	NP
+301285	VP
+301292	NP
+301297	NP
+301299	NP
+301306	NP
+301308	NP
+301310	NP
+301315	NP
+301317	NP
+301327	NP
+301333	NP
+301339	NP
+301341	NP
+301350	NP
+301352	NP
+301361	NP
+301363	NP
+301367	NP
+301374	NP
+301378	NP
+301384	NP
+301386	NP
+301391	NP
+301396	NP
+301398	NP
+301409	NP
+301415	NP
+301423	NP
+301428	PP
+301430	NP
+301435	NP
+301440	NP
+301442	NP
+301448	NP
+301454	NP
+301461	NP
+301463	NP
+301467	VP
+301471	NP
+301476	NP
+301478	NP
+301485	NP
+301490	NP
+301495	NP
+301508	NP
+301510	NP
+301523	NP
+301534	NP
+301545	NP
+301551	PP
+301555	NP
+301557	NP
+301559	NP
+301564	NP
+301568	NP
+301570	NP
+301575	NP
+301578	VP
+301602	NP
+301616	NP
+301618	NP
+301627	NP
+301645	NP
+301647	NP
+301651	NP
+301653	NP
+301660	VP
+301664	NP
+301666	NP
+301668	NP
+301678	NP
+301680	NP
+301684	VP
+301688	NP
+301690	NP
+301697	NP
+301709	NP
+301711	NP
+301715	NP
+301720	NP
+301728	NP
+301732	NP
+301737	NP
+301745	NP
+301750	NP
+301752	NP
+301758	NP
+301764	NP
+301769	NP
+301771	PP
+301773	NP
+301775	NP
+301782	NP
+301790	NP
+301802	NP
+301804	NP
+301806	PP
+301810	NP
+301812	NP
+301814	NP
+301824	NP
+301831	NP
+301837	NP
+301840	VP
+301847	NP
+301854	NP
+301856	NP
+301861	AdjP
+301885	NP
+301887	NP
+301892	NP
+301897	NP
+301899	PP
+301907	NP
+301909	NP
+301913	VP
+301917	NP
+301923	NP
+301925	NP
+301929	VP
+301933	VP
+301940	VP
+301944	NP
+301946	NP
+301948	NP
+301966	VP
+301975	NP
+301979	NP
+301983	NP
+301987	NP
+301991	NP
+301995	NP
+302000	NP
+302005	NP
+302009	NP
+302013	NP
+302019	NP
+302026	NP
+302032	NP
+302034	NP
+302038	NP
+302047	NP
+302049	NP
+302053	NP
+302059	NP
+302063	NP
+302065	NP
+302074	NP
+302076	NP
+302093	NP
+302102	NP
+302104	NP
+302108	NP
+302115	VP
+302121	NP
+302125	NP
+302127	NP
+302131	NP
+302133	NP
+302139	NP
+302167	NP
+302172	NP
+302174	NP
+302190	NP
+302192	NP
+302208	NP
+302210	NP
+302220	NP
+302224	NP
+302235	NP
+302238	NP
+302240	PP
+302242	NP
+302249	NP
+302255	NP
+302257	NP
+302270	NP
+302285	NP
+302296	NP
+302315	NP
+302317	NP
+302319	NP
+302324	NP
+302326	NP
+302331	PP
+302336	NP
+302341	NP
+302345	NP
+302347	NP
+302352	NP
+302356	NP
+302363	NP
+NP
+302367	NP
+302371	NP
+302375	NP
+302380	NP
+302386	NP
+302390	NP
+302398	NP
+302416	NP
+302422	NP
+302434	NP
+NP
+302440	NP
+302444	VP
+302448	NP
+302450	NP
+302452	NP
+302458	NP
+302472	NP
+302474	NP
+302490	NP
+302498	NP
+302509	NP
+302513	NP
+NP
+302517	NP
+302521	NP
+NP
+302525	NP
+302527	NP
+302529	PP
+302532	NP
+302534	NP
+302540	NP
+302542	NP
+302550	NP
+302552	NP
+302558	NP
+302563	NP
+302572	NP
+302576	NP
+302578	NP
+302585	NP
+302587	NP
+302603	NP
+302608	NP
+302610	NP
+302612	NP
+302616	NP
+302618	NP
+302625	NP
+302629	NP
+302633	NP
+302640	NP
+302645	NP
+302650	NP
+302662	NP
+302666	NP
+302673	NP
+302680	NP
+302689	NP
+302693	NP
+302700	NP
+302704	NP
+302725	NP
+302735	NP
+302752	NP
+302759	NP
+302767	NP
+302775	NP
+302788	NP
+302792	NP
+302794	NP
+302808	NP
+302814	NP
+302816	NP
+302820	NP
+302823	NP
+302825	PP
+302827	NP
+302829	NP
+302831	NP
+302833	NP
+302836	NP
+302840	NP
+302842	PP
+302844	NP
+302846	NP
+302850	NP
+302854	NP
+302857	NP
+302859	PP
+302861	NP
+302863	NP
+302867	NP
+PP
+302870	NP
+302872	NP
+302880	NP
+302882	NP
+302886	NP
+302889	NP
+302891	PP
+302893	NP
+302895	NP
+302897	NP
+302899	NP
+302903	VP
+302919	NP
+302921	NP
+302931	NP
+302935	NP
+302937	NP
+302939	NP
+302941	NP
+302950	NP
+302957	NP
+302961	NP
+302968	NP
+302975	NP
+302979	NP
+302984	NP
+302990	NP
+303002	NP
+303012	NP
+303014	NP
+NP
+303021	NP
+303023	NP
+303027	NP
+303029	NP
+303031	NP
+303036	NP
+303043	NP
+303049	NP
+303054	NP
+303059	NP
+303065	NP
+303080	NP
+303089	NP
+303091	NP
+303100	NP
+303118	NP
+303127	NP
+303130	NP
+303137	NP
+303145	NP
+303149	NP
+303152	NP
+303154	NP
+303158	NP
+303164	NP
+303166	NP
+303171	NP
+303173	NP
+303175	NP
+303177	NP
+303182	NP
+303184	NP
+303209	NP
+303226	NP
+303230	NP
+NP
+303237	NP
+303239	NP
+303242	PP
+303246	NP
+303248	NP
+303253	NP
+303257	NP
+303261	NP
+303264	NP
+303266	NP
+303272	NP
+303283	NP
+303291	NP
+303293	NP
+303302	NP
+303319	NP
+303323	NP
+303329	NP
+303338	NP
+303344	PP
+303346	NP
+303351	NP
+303363	NP
+303367	NP
+303371	NP
+303377	NP
+303382	NP
+303384	PP
+303386	NP
+303388	NP
+303390	NP
+303394	NP
+303396	NP
+303400	NP
+303406	NP
+303409	NP
+303414	NP
+303418	NP
+303420	NP
+303429	NP
+303431	NP
+NP
+303447	NP
+303453	NP
+303455	NP
+303466	NP
+303476	NP
+303478	NP
+303480	NP
+303485	NP
+303493	NP
+303495	NP
+303497	NP
+303503	NP
+303510	NP
+303512	NP
+303514	NP
+303521	NP
+303523	NP
+303529	NP
+303534	NP
+303536	NP
+303538	NP
+303543	NP
+303550	NP
+303592	NP
+303598	NP
+303601	NP
+303604	NP
+303613	NP
+303618	NP
+303624	NP
+303628	NP
+303633	NP
+303639	NP
+NP
+303643	NP
+303650	NP
+303661	NP
+303665	NP
+303672	NP
+303685	NP
+303687	NP
+303691	NP
+303698	NP
+303701	VP
+303706	NP
+303722	NP
+303726	NP
+303732	NP
+303742	PP
+303752	NP
+303760	NP
+303766	NP
+303768	NP
+303773	NP
+303781	NP
+303783	NP
+303791	NP
+303793	NP
+303795	NP
+303804	NP
+303808	NP
+303813	NP
+303815	NP
+303817	NP
+303819	NP
+303835	NP
+303837	NP
+303842	PP
+303844	NP
+303854	NP
+303856	NP
+303862	PP
+303864	NP
+303877	NP
+303884	NP
+303895	NP
+303897	NP
+303901	NP
+303904	PP
+303906	NP
+303908	NP
+303912	NP
+303954	NP
+303958	NP
+303960	NP
+303965	NP
+303969	NP
+303971	NP
+303975	NP
+303977	NP
+303983	NP
+303987	NP
+303992	NP
+303994	NP
+304002	NP
+304004	NP
+304012	NP
+304019	NP
+304021	NP
+304023	NP
+304032	NP
+304041	NP
+304045	NP
+304047	NP
+304049	NP
+304056	NP
+304065	NP
+304069	NP
+304075	NP
+304077	NP
+304079	NP
+304083	NP
+304088	NP
+304091	NP
+NP
+304095	PP
+304097	NP
+304108	NP
+304121	NP
+304124	NP
+304127	NP
+304132	NP
+304134	NP
+304138	NP
+304153	NP
+304157	NP
+304172	NP
+304176	NP
+304178	NP
+304182	NP
+304194	NP
+304198	NP
+304205	NP
+304209	NP
+304217	PP
+304219	NP
+304223	PP
+304225	NP
+304233	NP
+304237	NP
+304246	NP
+304248	NP
+304250	NP
+304259	NP
+304261	NP
+304263	NP
+304265	NP
+304267	NP
+304289	NP
+304291	NP
+304299	NP
+304301	NP
+304313	VP
+304322	NP
+304327	NP
+304329	NP
+304333	NP
+304335	NP
+304339	NP
+304342	NP
+304344	NP
+304354	NP
+304357	NP
+304361	NP
+304367	NP
+304369	NP
+304371	NP
+304376	NP
+304378	NP
+304380	NP
+304406	NP
+304410	NP
+304412	NP
+304419	NP
+304425	NP
+304430	NP
+304441	NP
+304453	NP
+304455	NP
+304457	NP
+304461	NP
+304476	NP
+304479	NP
+304484	NP
+304491	NP
+304502	PP
+304504	NP
+304506	NP
+304512	NP
+304514	NP
+304522	NP
+304532	NP
+304537	NP
+304545	NP
+NP
+304553	NP
+304555	NP
+304559	NP
+304561	PP
+304566	NP
+304574	NP
+304594	NP
+304596	NP
+304612	NP
+304619	NP
+304621	NP
+304623	NP
+304640	NP
+304642	NP
+304651	NP
+304659	NP
+304663	NP
+304669	NP
+NP
+304672	NP
+304681	NP
+304683	NP
+304687	PP
+304689	PP
+304696	NP
+304698	NP
+304702	NP
+304704	NP
+304708	NP
+304721	NP
+304723	NP
+304729	VP
+304741	NP
+304747	NP
+304750	NP
+304757	NP
+304759	NP
+304765	NP
+304767	NP
+304772	NP
+304783	NP
+304795	NP
+304804	NP
+304810	NP
+304817	NP
+304828	NP
+304830	NP
+304834	NP
+304836	NP
+304841	NP
+304843	NP
+304848	NP
+304852	NP
+304854	NP
+304858	NP
+304866	NP
+304868	NP
+304873	NP
+NP
+304879	NP
+304889	NP
+304896	NP
+304898	NP
+304900	NP
+304905	NP
+304917	NP
+304919	NP
+304924	NP
+304929	NP
+304931	PP
+304934	VP
+304938	NP
+304940	NP
+304945	NP
+304947	NP
+304959	NP
+304975	NP
+304980	NP
+304983	NP
+304985	NP
+304997	NP
+304999	NP
+305005	NP
+305009	NP
+305017	PP
+305019	NP
+305024	NP
+305026	NP
+305041	NP
+305049	NP
+305051	NP
+305062	NP
+305074	NP
+305076	NP
+305084	NP
+305089	NP
+305091	NP
+305093	NP
+305098	NP
+305101	NP
+305103	NP
+305107	NP
+305109	NP
+305112	NP
+305118	NP
+305120	NP
+305124	NP
+305128	NP
+305133	VP
+305141	NP
+NP
+305158	NP
+305160	NP
+305162	NP
+305170	NP
+305174	NP
+305176	NP
+305185	NP
+305191	NP
+305193	NP
+305212	NP
+305214	NP
+305216	NP
+305227	NP
+305232	NP
+305239	NP
+305242	VP
+305248	NP
+305257	NP
+305264	NP
+305269	NP
+305282	NP
+305284	NP
+305289	NP
+305291	NP
+305301	NP
+305308	NP
+305313	NP
+305315	NP
+305324	PP
+305326	NP
+305328	NP
+305342	NP
+305346	NP
+305348	NP
+305362	NP
+305367	NP
+305383	NP
+305385	NP
+305390	NP
+305392	NP
+305398	NP
+305403	NP
+305407	NP
+305412	NP
+305423	NP
+305431	NP
+305434	NP
+305441	PP
+305448	NP
+305451	PP
+305454	PP
+305459	NP
+305468	NP
+PP
+305477	NP
+305479	NP
+305483	NP
+305490	NP
+305492	NP
+305497	NP
+305502	NP
+305504	NP
+305508	NP
+305514	NP
+305516	NP
+305521	NP
+NP
+305527	NP
+305540	NP
+305557	NP
+305567	NP
+305583	NP
+305587	NP
+305589	NP
+305597	NP
+305604	PP
+305611	PP
+305613	NP
+305615	NP
+305617	NP
+305619	NP
+305634	NP
+305638	NP
+305642	NP
+305644	NP
+305648	NP
+305650	NP
+305655	NP
+305658	NP
+305662	NP
+305673	NP
+305680	NP
+305682	NP
+305695	NP
+305704	NP
+305709	NP
+305734	NP
+305739	NP
+305741	NP
+305744	PP
+305746	NP
+305748	NP
+305750	NP
+305754	PP
+305756	NP
+305758	NP
+305760	NP
+305764	PP
+305766	NP
+305768	NP
+305770	NP
+305774	PP
+305776	NP
+305778	NP
+305780	NP
+305785	NP
+305793	NP
+305803	PP
+305806	PP
+305817	NP
+NP
+305827	NP
+305840	NP
+305848	NP
+305850	NP
+305858	NP
+305872	NP
+305874	NP
+305880	NP
+305897	NP
+305900	NP
+305905	NP
+305908	NP
+305910	NP
+305912	NP
+305916	NP
+305923	NP
+305930	NP
+305952	NP
+305958	VP
+305961	NP
+305967	NP
+305969	NP
+305979	NP
+305986	NP
+305990	NP
+305994	NP
+NP
+305998	NP
+306002	PP
+306007	NP
+306021	PP
+306043	NP
+306049	NP
+306059	NP
+306061	NP
+306075	NP
+306078	PP
+306081	NP
+306095	NP
+306100	NP
+306103	NP
+306105	PP
+306112	VP
+306126	PP
+306132	NP
+306134	NP
+306136	NP
+306143	PP
+306150	NP
+306154	NP
+306164	NP
+306170	NP
+306185	NP
+306197	NP
+306206	NP
+306208	NP
+306215	NP
+306227	NP
+306234	NP
+306248	NP
+306252	NP
+306256	NP
+306261	NP
+306263	NP
+306271	NP
+NP
+306274	AdjP
+306281	NP
+306283	NP
+NP
+306294	NP
+306296	PP
+306298	NP
+306302	NP
+306312	NP
+306314	NP
+306321	NP
+306330	NP
+306338	NP
+306340	NP
+306342	NP
+306345	NP
+306352	NP
+306356	NP
+306358	NP
+306360	NP
+NP
+306368	NP
+306370	NP
+306372	NP
+306376	NP
+306386	NP
+306390	NP
+NP
+306398	NP
+306400	NP
+306411	NP
+306416	NP
+306424	NP
+306426	NP
+306430	NP
+306435	NP
+306439	NP
+306441	NP
+306443	NP
+306449	NP
+306451	NP
+306456	NP
+306459	NP
+306461	PP
+306466	NP
+306468	NP
+306472	NP
+306496	NP
+306505	NP
+306509	NP
+306512	NP
+306516	NP
+306521	NP
+306533	NP
+306542	NP
+306546	NP
+306550	NP
+306554	NP
+306558	NP
+306562	NP
+306564	NP
+306566	NP
+306571	NP
+306575	NP
+306577	NP
+306579	PP
+306581	NP
+306585	NP
+306587	NP
+306589	PP
+306591	NP
+306596	NP
+306598	NP
+306600	NP
+306604	NP
+306610	NP
+306620	NP
+306630	NP
+306632	NP
+306639	NP
+306641	NP
+306646	NP
+306652	NP
+306654	NP
+306656	NP
+306666	NP
+306668	NP
+306670	NP
+306685	NP
+306687	NP
+306689	NP
+306691	NP
+306696	NP
+306700	NP
+NP
+306705	PP
+306707	NP
+306710	PP
+306712	NP
+306719	NP
+306723	NP
+306728	NP
+NP
+306734	NP
+306739	NP
+306741	NP
+306746	NP
+306750	NP
+306757	NP
+306759	NP
+306765	NP
+306767	NP
+306772	NP
+306774	NP
+306778	NP
+306780	NP
+306782	NP
+306790	NP
+306794	NP
+306799	NP
+306803	NP
+306807	NP
+306812	NP
+306814	NP
+306831	NP
+306842	PP
+306845	VP
+306849	NP
+306854	NP
+NP
+306857	NP
+306859	NP
+306861	NP
+306868	NP
+306874	NP
+306878	NP
+306880	NP
+306882	NP
+306888	NP
+306890	NP
+306892	NP
+306898	NP
+306902	NP
+306904	NP
+306906	NP
+306910	NP
+306913	NP
+306915	NP
+306917	NP
+306923	NP
+306925	NP
+306932	NP
+306936	NP
+306940	NP
+306947	NP
+306951	NP
+306953	NP
+306958	PP
+306960	NP
+306965	NP
+306978	PP
+306986	NP
+306993	NP
+307001	NP
+NP
+307006	NP
+307014	NP
+307019	NP
+307025	NP
+307027	NP
+307031	NP
+307037	NP
+307042	NP
+307045	NP
+307053	NP
+307057	NP
+307069	NP
+307071	NP
+307109	PP
+307113	NP
+307115	NP
+307121	NP
+307129	NP
+307131	NP
+307133	NP
+307141	PP
+307144	NP
+307163	NP
+307165	NP
+307170	NP
+307176	NP
+307180	NP
+307182	NP
+307187	NP
+307195	NP
+307197	NP
+NP
+307201	PP
+307203	NP
+307209	NP
+307213	NP
+307215	NP
+307219	NP
+307228	NP
+307232	NP
+307237	NP
+NP
+307250	PP
+307252	NP
+307256	PP
+307258	NP
+307260	NP
+307275	NP
+307284	NP
+307286	NP
+307295	NP
+307307	NP
+307309	NP
+307311	NP
+307317	NP
+307319	NP
+307327	NP
+NP
+307333	NP
+307338	NP
+307340	NP
+307345	NP
+307350	NP
+307352	NP
+307356	NP
+307360	NP
+307364	NP
+307375	NP
+307377	NP
+NP
+307382	PP
+307386	PP
+307392	NP
+307396	NP
+307399	NP
+307402	NP
+307407	NP
+307409	NP
+307411	NP
+307419	NP
+307421	NP
+307429	NP
+307436	NP
+307446	NP
+307452	VP
+307456	NP
+307460	PP
+307462	NP
+307480	NP
+307484	NP
+307486	NP
+307491	NP
+307496	NP
+307510	NP
+307513	NP
+307517	NP
+307520	NP
+307527	PP
+307535	NP
+307537	NP
+307543	NP
+307550	NP
+307567	NP
+307569	NP
+307574	NP
+307576	NP
+307580	NP
+307584	NP
+307588	NP
+307590	NP
+307595	NP
+307600	NP
+307602	NP
+307617	NP
+307619	PP
+307621	NP
+307627	NP
+307630	NP
+307639	NP
+307643	NP
+307645	NP
+307654	NP
+307661	NP
+NP
+307669	NP
+307675	NP
+307677	NP
+307690	VP
+307695	NP
+307697	NP
+307701	NP
+307715	NP
+307724	NP
+307754	NP
+307756	NP
+307769	NP
+307771	NP
+307775	NP
+307779	NP
+307783	NP
+307796	NP
+307798	NP
+307802	NP
+307804	NP
+307812	NP
+307816	NP
+307819	NP
+307827	NP
+307829	NP
+307833	NP
+307837	NP
+307846	NP
+307848	NP
+307852	NP
+307854	NP
+307859	NP
+307861	NP
+307866	NP
+307868	NP
+307889	NP
+307891	NP
+307914	NP
+307916	NP
+307922	NP
+307924	NP
+307927	NP
+307931	NP
+307933	NP
+307935	NP
+307945	NP
+307947	NP
+307951	NP
+307953	NP
+307955	NP
+307960	PP
+307967	PP
+307975	NP
+307977	NP
+307979	NP
+307988	NP
+307990	NP
+308000	NP
+308031	NP
+308037	NP
+308041	NP
+308047	NP
+308057	NP
+308064	NP
+308066	NP
+308068	NP
+308070	NP
+308072	NP
+308076	VP
+308081	NP
+308091	NP
+308106	NP
+308118	NP
+308120	NP
+308139	NP
+308144	VP
+308158	NP
+308164	NP
+308166	NP
+308174	NP
+308189	NP
+308191	NP
+308195	NP
+308197	NP
+308201	NP
+308203	NP
+308207	NP
+308223	NP
+308225	NP
+308227	NP
+308234	NP
+308236	NP
+308238	NP
+308249	NP
+308253	NP
+308255	NP
+308267	NP
+308280	NP
+308286	NP
+308290	NP
+308292	NP
+308297	NP
+308319	NP
+308323	NP
+308332	NP
+308339	NP
+NP
+308346	NP
+308360	NP
+308362	NP
+308366	NP
+308370	NP
+308374	NP
+308378	NP
+308382	NP
+308385	NP
+308388	NP
+308390	NP
+308392	NP
+308398	NP
+308408	PP
+308423	NP
+308437	NP
+308442	NP
+308450	PP
+308454	NP
+308456	PP
+308460	NP
+308462	NP
+308473	NP
+308479	PP
+308483	PP
+308487	VP
+308493	NP
+308497	NP
+308501	NP
+308506	NP
+308514	NP
+308518	NP
+NP
+NP
+308523	PP
+308529	PP
+308539	NP
+308548	NP
+308550	NP
+308555	NP
+308558	NP
+308562	NP
+308566	NP
+308568	NP
+308574	NP
+308578	NP
+308580	NP
+308584	NP
+308592	NP
+NP
+308618	NP
+308620	NP
+308622	NP
+308626	NP
+308628	NP
+308637	NP
+308644	NP
+NP
+308647	NP
+308655	NP
+AdjP
+308661	NP
+308665	NP
+308670	NP
+308677	NP
+308679	NP
+308685	NP
+308687	NP
+308689	NP
+NP
+308696	NP
+308698	NP
+308703	NP
+308713	NP
+308715	NP
+308717	NP
+308722	NP
+308724	NP
+308729	PP
+308731	NP
+308735	PP
+308742	NP
+308744	NP
+308749	NP
+308751	NP
+308757	NP
+308763	NP
+308765	NP
+308773	PP
+308775	NP
+308779	PP
+308788	NP
+308790	NP
+308795	NP
+308801	NP
+308803	NP
+308808	NP
+308813	NP
+308815	NP
+308821	NP
+308823	NP
+308827	VP
+308834	NP
+NP
+308838	NP
+308852	NP
+308859	NP
+308864	NP
+308868	NP
+308870	NP
+308878	NP
+308893	NP
+308895	NP
+308900	NP
+NP
+308903	NP
+308909	NP
+308915	NP
+308924	NP
+308930	NP
+308932	NP
+308941	PP
+308943	NP
+308956	NP
+308958	NP
+308960	NP
+308971	NP
+308981	NP
+308985	NP
+308987	NP
+308991	NP
+308994	NP
+308996	NP
+308998	NP
+309000	NP
+309006	NP
+309011	NP
+309016	NP
+309023	NP
+309027	NP
+309035	NP
+309037	NP
+309043	NP
+309045	NP
+NP
+309051	NP
+309053	NP
+309055	NP
+309060	NP
+309063	NP
+309068	NP
+309070	NP
+309072	NP
+309078	NP
+309080	NP
+309084	AdjP
+309086	PP
+309090	PP
+309095	AdjP
+PP
+309101	PP
+309107	NP
+309109	NP
+309117	NP
+309148	NP
+309155	NP
+309160	AdjP
+PP
+309166	NP
+309169	NP
+309173	NP
+309181	NP
+309183	NP
+309190	NP
+309194	NP
+309198	NP
+309201	NP
+309207	NP
+309224	NP
+309229	NP
+309231	NP
+309238	NP
+309240	NP
+309242	NP
+309247	NP
+309251	NP
+309259	NP
+309263	NP
+309265	NP
+309270	NP
+309276	NP
+309280	NP
+309289	PP
+309291	NP
+309293	NP
+309302	NP
+309304	NP
+309306	NP
+309311	NP
+309316	NP
+NP
+309325	NP
+309329	NP
+309331	NP
+309341	NP
+309363	NP
+309365	NP
+309367	NP
+309369	NP
+309380	NP
+NP
+NP
+309386	NP
+309392	NP
+309409	NP
+309417	NP
+309419	NP
+309432	NP
+309434	NP
+309439	NP
+309444	NP
+NP
+309452	NP
+309476	PP
+309478	NP
+309482	NP
+309488	NP
+309493	NP
+NP
+309497	PP
+309504	NP
+309538	NP
+309546	NP
+309550	NP
+309564	PP
+309569	NP
+309578	NP
+309580	NP
+309596	NP
+309602	NP
+309607	NP
+309611	NP
+309613	NP
+309618	NP
+309620	NP
+309631	NP
+309633	NP
+309640	NP
+309644	NP
+309646	NP
+309648	NP
+309650	NP
+309652	NP
+309662	PP
+309664	NP
+309666	PP
+309668	NP
+309671	PP
+309673	NP
+309675	PP
+309679	NP
+309681	NP
+309685	NP
+309687	NP
+309693	NP
+NP
+309701	NP
+309703	NP
+309707	PP
+309709	NP
+309711	NP
+309713	NP
+309715	NP
+309717	NP
+309724	NP
+309733	NP
+309735	NP
+309750	NP
+309756	NP
+309758	NP
+309762	NP
+309764	NP
+309768	NP
+309773	NP
+309777	NP
+309782	PP
+309786	NP
+309790	NP
+309795	NP
+309801	NP
+309805	NP
+309813	VP
+309817	NP
+309831	NP
+309841	NP
+309849	NP
+NP
+309858	NP
+309860	NP
+309873	NP
+309880	NP
+309891	NP
+309893	NP
+309902	NP
+309905	NP
+309907	NP
+309919	NP
+309926	NP
+309928	NP
+309935	NP
+309940	PP
+309942	NP
+309951	NP
+309958	NP
+309970	NP
+309976	NP
+309978	NP
+309987	NP
+309989	NP
+310001	NP
+310006	NP
+310009	NP
+310013	NP
+310017	NP
+310019	NP
+310031	NP
+310050	NP
+310052	NP
+310058	NP
+310060	NP
+310071	NP
+310081	NP
+310086	NP
+310088	NP
+310092	NP
+310107	NP
+310122	NP
+310124	NP
+310126	NP
+310131	NP
+310136	NP
+310138	NP
+310140	NP
+310147	NP
+310150	PP
+310154	NP
+310176	NP
+310178	NP
+310180	NP
+310184	NP
+NP
+310192	NP
+310210	NP
+310214	NP
+310216	NP
+310229	NP
+310231	NP
+310239	NP
+310255	NP
+310262	NP
+310267	NP
+310276	NP
+310292	NP
+310301	NP
+310319	NP
+310327	NP
+310337	NP
+310347	NP
+310349	NP
+310357	NP
+310362	NP
+310367	NP
+310369	NP
+310383	NP
+310394	NP
+310396	NP
+310411	NP
+310413	NP
+310417	NP
+310422	NP
+310428	NP
+310439	NP
+310453	NP
+NP
+310466	NP
+310472	NP
+310479	NP
+310486	NP
+310498	NP
+310505	NP
+310507	NP
+310518	NP
+310520	NP
+310523	NP
+310527	NP
+310535	NP
+310552	NP
+310567	NP
+NP
+310570	NP
+310592	NP
+310597	NP
+310601	NP
+310603	NP
+310630	NP
+310645	NP
+310650	NP
+310654	NP
+310661	NP
+310665	NP
+310670	NP
+310672	NP
+310674	NP
+310676	NP
+310678	NP
+310682	NP
+310684	NP
+310686	NP
+310694	NP
+310698	NP
+310702	NP
+310711	NP
+310713	NP
+310716	PP
+310718	NP
+310725	NP
+310741	NP
+NP
+310749	PP
+310754	NP
+310763	NP
+310771	NP
+310773	NP
+NP
+310777	PP
+310787	NP
+310789	NP
+310791	NP
+310796	NP
+310802	NP
+310811	VP
+310815	PP
+310819	NP
+310822	NP
+310827	NP
+310832	NP
+310834	NP
+310839	NP
+310846	NP
+310848	NP
+310854	NP
+310858	NP
+310862	NP
+310866	NP
+310873	NP
+310878	NP
+310887	NP
+310908	NP
+310912	VP
+310921	NP
+310926	NP
+310929	NP
+310939	NP
+310944	NP
+310946	NP
+310948	NP
+310967	NP
+310969	NP
+310972	NP
+310974	NP
+310977	NP
+310992	NP
+310997	NP
+310999	NP
+311003	NP
+311018	NP
+311024	NP
+311026	NP
+311034	NP
+311038	NP
+311046	NP
+311048	NP
+311058	NP
+311068	NP
+311072	NP
+311074	NP
+311076	NP
+311092	NP
+311094	NP
+311100	NP
+311119	NP
+311128	NP
+311133	NP
+311135	NP
+311139	NP
+311141	NP
+311152	NP
+311159	NP
+311169	NP
+311173	NP
+311178	NP
+311183	NP
+311190	NP
+311193	NP
+311204	NP
+311206	NP
+NP
+311216	NP
+311221	NP
+311224	NP
+311226	PP
+311239	NP
+311250	NP
+311256	NP
+311260	NP
+311264	NP
+311272	NP
+311288	NP
+311292	NP
+311296	NP
+311302	NP
+311306	NP
+311308	NP
+311317	NP
+311324	NP
+311331	NP
+311333	PP
+311335	NP
+311339	NP
+311341	PP
+311343	NP
+311347	NP
+311349	PP
+311351	NP
+311355	NP
+311357	NP
+311365	NP
+311367	NP
+311371	NP
+311377	NP
+311384	NP
+NP
+311389	NP
+311400	NP
+311405	NP
+311407	NP
+311411	NP
+311416	NP
+311420	NP
+311441	NP
+311443	NP
+311465	NP
+311470	NP
+PP
+311481	NP
+PP
+311485	NP
+311490	NP
+311496	NP
+311501	NP
+311513	NP
+311515	NP
+311522	NP
+311524	NP
+311538	PP
+311552	VP
+311558	NP
+311560	NP
+311565	NP
+311567	NP
+311573	NP
+311575	NP
+311579	NP
+311588	NP
+311593	PP
+311595	NP
+311599	NP
+311604	PP
+311606	NP
+311611	PP
+311613	NP
+311630	NP
+311632	NP
+311640	NP
+311644	NP
+311653	NP
+NP
+311659	VP
+311677	NP
+311683	NP
+311685	NP
+311695	NP
+311702	NP
+311704	NP
+311709	NP
+311711	NP
+311717	NP
+311726	NP
+311731	NP
+311735	NP
+311739	NP
+311741	NP
+311755	NP
+311757	NP
+311764	NP
+311770	NP
+311774	NP
+311779	NP
+311786	NP
+311795	NP
+311801	NP
+311808	NP
+311812	NP
+311814	NP
+311816	NP
+311821	NP
+311825	NP
+311831	NP
+311833	NP
+311835	NP
+311838	VP
+311844	NP
+311853	NP
+311859	NP
+311865	NP
+311869	NP
+311871	NP
+311873	NP
+311878	NP
+311882	NP
+311891	NP
+311896	NP
+311898	NP
+311900	NP
+311919	NP
+311921	NP
+311937	NP
+311944	NP
+311951	NP
+311953	NP
+311963	NP
+311965	NP
+311968	NP
+311989	NP
+312002	NP
+312004	NP
+312006	NP
+312017	NP
+312021	NP
+312023	NP
+312025	NP
+312030	NP
+312032	NP
+312037	NP
+312039	NP
+312046	NP
+312048	NP
+312056	NP
+312058	NP
+312062	NP
+312064	NP
+312066	PP
+312068	NP
+312070	NP
+312079	NP
+312085	NP
+312091	NP
+312094	NP
+312100	NP
+NP
+312126	NP
+312128	NP
+312136	NP
+312138	PP
+312142	NP
+312157	NP
+312167	NP
+312169	NP
+312174	NP
+312182	NP
+312184	NP
+312188	NP
+312190	NP
+312197	NP
+312199	NP
+312201	NP
+312218	NP
+312223	NP
+312230	PP
+312232	PP
+312236	PP
+312262	NP
+312268	NP
+312279	NP
+312281	PP
+312290	NP
+312294	NP
+312296	NP
+312298	NP
+312303	NP
+312308	NP
+312317	NP
+312326	NP
+312335	NP
+312349	NP
+312353	NP
+312357	NP
+312362	NP
+312366	NP
+312370	NP
+312379	NP
+312381	NP
+312390	NP
+312392	NP
+312397	PP
+312407	NP
+312409	PP
+312412	NP
+312415	NP
+312420	NP
+NP
+312424	NP
+312437	NP
+312439	NP
+312445	NP
+312447	NP
+312465	NP
+312473	NP
+312475	NP
+312479	NP
+312481	NP
+312483	NP
+312489	NP
+312491	NP
+312493	NP
+312501	NP
+312503	NP
+312515	NP
+312538	NP
+312566	NP
+312568	NP
+312576	NP
+312589	NP
+312591	NP
+312593	NP
+312602	NP
+312604	NP
+312619	NP
+312623	VP
+312626	NP
+312628	NP
+312633	NP
+312635	NP
+312637	NP
+312639	NP
+312645	NP
+312647	NP
+312659	NP
+312661	NP
+312666	NP
+312668	NP
+312672	NP
+312677	NP
+312688	NP
+312690	NP
+312699	NP
+312703	NP
+312707	NP
+NP
+312717	NP
+312719	NP
+312722	PP
+312724	NP
+312727	PP
+312737	NP
+312739	NP
+312743	NP
+312750	NP
+312752	NP
+312760	VP
+312764	NP
+312779	NP
+312784	NP
+312788	NP
+312795	NP
+312797	NP
+312806	NP
+312811	NP
+312815	NP
+312817	NP
+312828	NP
+312832	NP
+312836	NP
+312841	NP
+312853	NP
+NP
+312868	AdjP
+312871	VP
+312879	VP
+312883	NP
+NP
+312888	NP
+312895	NP
+312911	NP
+312922	NP
+312927	NP
+312943	NP
+312949	NP
+312958	NP
+312963	NP
+312966	NP
+312977	NP
+312987	NP
+312989	NP
+312997	NP
+313001	NP
+313016	NP
+313020	NP
+313025	NP
+313027	NP
+313036	NP
+313042	NP
+313058	NP
+313066	NP
+313070	NP
+313072	NP
+313074	NP
+313077	NP
+313082	NP
+313088	NP
+313090	NP
+313099	NP
+313101	NP
+313106	NP
+313108	NP
+313123	NP
+313125	NP
+313140	NP
+313142	NP
+313150	NP
+313155	NP
+313160	NP
+313162	NP
+313166	NP
+313173	NP
+313175	NP
+313185	NP
+313189	NP
+313199	NP
+313205	NP
+313207	NP
+313210	NP
+NP
+313219	NP
+313221	NP
+313223	AdjP
+313233	NP
+313238	NP
+NP
+NP
+313243	NP
+313249	VP
+313253	NP
+313257	NP
+313261	PP
+313265	NP
+313267	NP
+313271	NP
+313273	NP
+313279	NP
+313281	NP
+313287	NP
+313290	VP
+313300	VP
+313304	NP
+313307	NP
+313313	NP
+313325	NP
+313330	NP
+313332	NP
+313338	NP
+313346	NP
+313351	NP
+313354	NP
+313368	NP
+313375	NP
+313382	NP
+313389	NP
+313393	NP
+313395	NP
+313400	NP
+313402	NP
+313408	NP
+313413	NP
+313418	NP
+313423	NP
+313427	NP
+313429	NP
+313434	NP
+313443	NP
+313447	NP
+NP
+313451	PP
+313455	NP
+313463	NP
+313472	NP
+313485	PP
+313489	NP
+313491	NP
+313494	VP
+313498	NP
+313508	NP
+NP
+313522	NP
+313529	NP
+NP
+313546	NP
+NP
+313553	NP
+313555	PP
+313559	NP
+313563	NP
+313565	AdjP
+313567	PP
+313575	NP
+313579	NP
+313581	NP
+313585	NP
+313589	NP
+313591	NP
+313595	NP
+313607	PP
+313609	NP
+313613	NP
+313619	NP
+NP
+313623	PP
+313627	NP
+313632	NP
+313636	NP
+313641	NP
+313643	PP
+313647	NP
+313653	NP
+313660	NP
+313665	NP
+NP
+313668	NP
+313673	NP
+313682	NP
+313684	NP
+313688	PP
+313692	PP
+313694	NP
+313696	NP
+313700	NP
+313702	NP
+313706	PP
+313711	NP
+313738	NP
+313750	NP
+313753	VP
+313760	NP
+313768	NP
+313774	NP
+313778	NP
+313780	PP
+313788	NP
+313790	PP
+313792	NP
+313798	NP
+313800	NP
+313802	NP
+313807	NP
+313814	VP
+313821	NP
+313823	NP
+313826	NP
+313828	NP
+313832	NP
+313834	NP
+313845	NP
+313849	NP
+313854	NP
+313861	NP
+313872	NP
+313884	NP
+313886	NP
+313890	NP
+313899	NP
+313913	NP
+313918	NP
+313920	NP
+313924	PP
+313926	NP
+313930	NP
+313932	NP
+313942	NP
+313944	NP
+313946	NP
+313953	NP
+313961	PP
+313966	NP
+313976	NP
+313983	NP
+313987	VP
+313992	NP
+314006	NP
+314015	NP
+314030	NP
+314032	NP
+314039	NP
+314052	NP
+314064	NP
+314067	VP
+314069	NP
+314071	NP
+314073	NP
+314080	NP
+314084	NP
+314096	NP
+314109	NP
+314111	NP
+314116	PP
+314120	PP
+314122	NP
+314126	PP
+314128	NP
+314132	PP
+314143	NP
+314145	NP
+314148	NP
+314150	PP
+314152	NP
+314154	PP
+314157	AdjP
+314174	NP
+314176	NP
+314190	NP
+314194	NP
+314201	NP
+NP
+314207	NP
+314209	NP
+314211	NP
+314216	NP
+314218	NP
+314252	NP
+314256	NP
+314261	NP
+314266	NP
+314273	NP
+314279	NP
+314293	NP
+314295	NP
+314297	NP
+314303	NP
+314306	VP
+314318	NP
+314320	NP
+314322	NP
+314327	NP
+314329	NP
+314375	NP
+314381	NP
+314383	NP
+314388	NP
+314392	NP
+PP
+314395	NP
+314397	NP
+314405	NP
+314407	NP
+314412	NP
+314431	NP
+314438	NP
+314440	NP
+314446	PP
+314449	NP
+314456	NP
+314458	NP
+314460	NP
+314470	NP
+314476	NP
+314478	NP
+314485	NP
+314495	PP
+314498	PP
+314500	NP
+314502	NP
+314512	NP
+314520	NP
+314522	NP
+314525	NP
+314527	PP
+314553	NP
+314558	NP
+314560	NP
+314564	NP
+314571	NP
+314583	NP
+314585	NP
+314592	NP
+314594	NP
+314596	NP
+314601	NP
+314603	NP
+314607	NP
+314609	NP
+314614	NP
+314616	NP
+314622	NP
+314626	NP
+314628	NP
+314632	NP
+314637	NP
+314639	NP
+314652	NP
+314656	NP
+314663	VP
+314666	NP
+NP
+NP
+314672	PP
+314674	NP
+314676	NP
+314678	NP
+314683	NP
+314705	NP
+314709	NP
+314724	NP
+314732	NP
+314738	NP
+314740	NP
+314746	NP
+314748	NP
+314753	NP
+314760	NP
+314769	NP
+314771	NP
+314775	NP
+314779	NP
+314781	NP
+314785	AdjP
+314791	NP
+314793	NP
+314803	NP
+314813	NP
+314821	NP
+314824	NP
+314829	NP
+314833	NP
+314836	NP
+314847	NP
+314849	NP
+314851	NP
+314857	NP
+314861	VP
+314865	NP
+314867	NP
+314869	NP
+314880	NP
+314886	NP
+314897	NP
+314903	NP
+314908	NP
+314910	NP
+314912	NP
+314914	NP
+314922	NP
+314927	NP
+314931	NP
+314939	NP
+314943	NP
+314947	NP
+314951	NP
+314953	NP
+314957	NP
+314969	NP
+314974	NP
+314978	NP
+314980	PP
+314982	NP
+314985	NP
+314987	NP
+314998	NP
+315000	NP
+315013	NP
+315015	NP
+315024	NP
+315026	NP
+315028	NP
+315030	NP
+315043	NP
+315045	NP
+315047	NP
+315052	NP
+315058	NP
+315066	NP
+315074	NP
+315080	NP
+315082	NP
+315092	NP
+315104	NP
+315110	NP
+315113	NP
+315115	NP
+315117	NP
+315125	NP
+315129	NP
+315131	NP
+315148	NP
+315150	NP
+315169	NP
+315187	NP
+315189	NP
+315191	NP
+315193	NP
+315195	NP
+315197	NP
+315207	NP
+315220	NP
+315230	NP
+315235	NP
+315243	NP
+315248	NP
+315254	VP
+315259	NP
+315263	NP
+315265	NP
+315269	NP
+315271	NP
+315278	VP
+315287	NP
+315294	VP
+315298	NP
+315303	NP
+315305	NP
+315314	NP
+315322	NP
+315331	VP
+315335	NP
+315345	VP
+315353	NP
+315356	NP
+315358	NP
+315364	NP
+315366	NP
+315368	NP
+315373	NP
+315375	NP
+315377	NP
+315386	NP
+315390	NP
+315395	NP
+315400	NP
+315410	NP
+315415	NP
+315425	NP
+315427	NP
+315441	NP
+315443	NP
+315448	NP
+315459	NP
+315461	NP
+315485	NP
+315492	NP
+315497	NP
+315502	NP
+NP
+NP
+315506	NP
+315509	PP
+315511	NP
+315516	NP
+315518	NP
+315523	NP
+315530	NP
+315534	NP
+315540	PP
+315542	NP
+315549	NP
+315553	NP
+315558	NP
+315561	NP
+315568	NP
+315573	NP
+315575	NP
+315577	NP
+315591	NP
+315596	NP
+NP
+315599	NP
+315609	NP
+315611	NP
+315615	NP
+315617	NP
+315624	NP
+NP
+315632	NP
+315638	NP
+315647	NP
+315650	NP
+315659	NP
+315665	NP
+315686	NP
+315690	NP
+NP
+315707	PP
+315709	NP
+NP
+315715	PP
+315724	NP
+315731	NP
+315768	NP
+315781	NP
+315788	NP
+315800	NP
+315807	NP
+315826	NP
+315831	NP
+315841	NP
+315853	NP
+315871	NP
+315873	NP
+315878	NP
+NP
+315886	NP
+315890	NP
+315892	NP
+315895	NP
+315915	NP
+315917	NP
+315925	NP
+315927	NP
+315934	NP
+315936	NP
+315941	NP
+315943	NP
+315947	NP
+315955	NP
+315957	NP
+315963	NP
+315972	NP
+315979	NP
+315984	NP
+315986	NP
+315988	NP
+315997	NP
+316003	PP
+316005	NP
+316008	PP
+316010	NP
+316019	NP
+316041	NP
+316047	NP
+316062	NP
+316083	NP
+316091	NP
+316097	NP
+NP
+316100	NP
+316106	NP
+316111	PP
+316113	NP
+316116	PP
+316118	NP
+316124	NP
+316132	NP
+316136	NP
+316162	NP
+316164	NP
+316180	NP
+316190	NP
+316199	NP
+316205	NP
+316207	NP
+316222	NP
+316226	NP
+316237	NP
+316245	NP
+316272	NP
+316289	NP
+316312	NP
+316323	AdjP
+316336	NP
+316344	NP
+316359	NP
+316368	NP
+316380	NP
+316384	NP
+316395	NP
+316397	NP
+316399	NP
+316401	NP
+316413	NP
+316427	NP
+316429	PP
+316431	NP
+316435	NP
+316443	NP
+316450	NP
+316458	NP
+316460	NP
+316467	NP
+316469	NP
+316474	NP
+316481	NP
+316505	NP
+316514	NP
+316516	NP
+316520	NP
+316523	AdjP
+316525	NP
+316528	NP
+316535	NP
+316537	NP
+316546	NP
+316548	NP
+316561	NP
+316587	NP
+316589	NP
+316595	NP
+316597	NP
+316599	NP
+316601	NP
+316607	NP
+316609	NP
+316611	NP
+316617	NP
+316620	NP
+316622	PP
+316624	NP
+316626	NP
+316631	NP
+316647	NP
+316651	NP
+316659	NP
+316661	NP
+316664	NP
+316667	NP
+316680	NP
+316685	NP
+316687	NP
+316691	NP
+316694	NP
+316696	NP
+316698	NP
+316719	NP
+316726	NP
+316728	PP
+316730	NP
+316732	NP
+316737	NP
+316739	NP
+316744	NP
+316746	NP
+316750	NP
+316764	NP
+316782	PP
+316784	NP
+316790	NP
+316794	NP
+316803	NP
+316805	NP
+316808	NP
+316817	NP
+316822	NP
+316825	NP
+316832	NP
+316840	NP
+316844	NP
+316851	NP
+316869	NP
+316880	NP
+316885	NP
+316892	NP
+316899	NP
+316906	NP
+316911	NP
+316923	NP
+316929	NP
+316934	NP
+316941	NP
+316955	NP
+316959	NP
+316969	NP
+316984	NP
+316990	NP
+316996	NP
+317001	NP
+317005	NP
+317007	NP
+317011	NP
+317014	NP
+317022	NP
+317024	NP
+317029	NP
+317031	NP
+317043	NP
+317049	NP
+317053	VP
+317057	PP
+317059	NP
+317069	NP
+317071	PP
+317073	NP
+317078	NP
+317082	NP
+NP
+317085	PP
+317087	NP
+317090	NP
+317095	NP
+317097	NP
+317102	NP
+317112	NP
+317119	NP
+317121	NP
+317153	NP
+317160	NP
+317162	NP
+317167	NP
+317172	NP
+317176	NP
+317182	NP
+317184	NP
+317189	NP
+317191	NP
+317193	NP
+317208	NP
+317210	NP
+317219	NP
+317224	NP
+317231	NP
+317233	NP
+317236	NP
+317240	NP
+317245	NP
+317254	NP
+317259	NP
+317261	NP
+317264	VP
+317268	NP
+317277	NP
+317291	NP
+317302	NP
+317304	NP
+317308	NP
+317312	NP
+317318	NP
+317323	NP
+317331	NP
+317337	NP
+317342	NP
+317344	NP
+317348	NP
+317352	NP
+317357	NP
+317361	NP
+317363	NP
+NP
+317383	NP
+317385	NP
+317387	NP
+317389	NP
+317394	NP
+317401	NP
+317406	NP
+317412	NP
+317417	NP
+317424	NP
+317431	NP
+317436	NP
+317445	NP
+317448	NP
+317451	NP
+317456	NP
+317469	NP
+317473	NP
+317482	PP
+317484	NP
+317486	NP
+317489	NP
+317502	NP
+317508	NP
+317510	NP
+317524	NP
+PP
+317544	VP
+317548	NP
+317554	NP
+317556	NP
+317560	NP
+317580	NP
+317587	NP
+317589	NP
+317596	NP
+317600	PP
+317606	NP
+317613	PP
+317615	NP
+317624	NP
+317629	NP
+317636	NP
+317638	NP
+317640	NP
+317643	NP
+317650	NP
+317655	NP
+317660	NP
+317662	NP
+317665	NP
+NP
+317681	NP
+317690	NP
+317692	NP
+317697	NP
+317699	NP
+317710	NP
+317714	NP
+317718	NP
+NP
+317725	NP
+317730	NP
+317736	NP
+317740	NP
+317748	PP
+317750	PP
+317757	NP
+317763	PP
+317767	NP
+317780	NP
+317782	NP
+317784	NP
+317791	NP
+317801	NP
+317808	NP
+317812	NP
+317816	NP
+317826	NP
+317828	NP
+317834	NP
+317845	PP
+317864	NP
+317869	NP
+317880	NP
+317893	NP
+317898	PP
+317900	NP
+317913	NP
+317920	NP
+317943	NP
+317947	NP
+317954	NP
+317968	NP
+317972	NP
+317996	NP
+317998	NP
+318000	NP
+318006	NP
+NP
+318016	NP
+318018	NP
+318021	NP
+318023	NP
+318025	NP
+318043	NP
+318045	NP
+318048	NP
+318052	NP
+318061	NP
+318065	NP
+318077	NP
+318086	PP
+318088	NP
+318090	NP
+318094	PP
+318098	NP
+318105	NP
+318112	PP
+318125	NP
+318143	PP
+318145	NP
+318152	NP
+318156	NP
+NP
+318171	PP
+318176	NP
+318190	NP
+318196	NP
+318201	NP
+318203	NP
+318208	NP
+318210	NP
+318212	NP
+318218	NP
+318223	NP
+318230	NP
+318234	NP
+318245	NP
+318250	NP
+318264	NP
+318271	NP
+318278	NP
+318287	NP
+318310	NP
+318312	NP
+318319	NP
+318324	NP
+318326	NP
+318335	NP
+318343	NP
+318351	NP
+318357	NP
+318359	NP
+318368	PP
+318370	NP
+318372	NP
+318375	NP
+318379	NP
+318382	NP
+318392	NP
+318396	NP
+318402	NP
+318407	NP
+318409	NP
+318414	NP
+318418	NP
+318422	NP
+318428	NP
+318436	NP
+318438	NP
+318448	NP
+318452	NP
+318456	NP
+318458	NP
+318462	NP
+NP
+318470	NP
+318472	NP
+318479	NP
+318481	NP
+318500	NP
+318511	NP
+318513	NP
+318530	AdjP
+318539	NP
+318541	NP
+318545	NP
+318547	NP
+318549	NP
+318576	NP
+318583	NP
+318587	NP
+318593	NP
+318606	NP
+318608	NP
+318614	NP
+318621	NP
+318626	NP
+318633	NP
+318637	NP
+318639	NP
+318648	NP
+318652	NP
+318654	NP
+318656	NP
+318661	NP
+318664	NP
+318677	NP
+318690	NP
+318692	NP
+318697	NP
+318699	NP
+318704	NP
+318707	NP
+318712	NP
+318714	NP
+318716	NP
+318723	NP
+318733	NP
+318739	NP
+318748	PP
+318758	NP
+318762	NP
+318764	NP
+318771	NP
+318782	NP
+318788	NP
+318797	NP
+318803	NP
+318815	NP
+318821	NP
+318826	NP
+318828	NP
+318837	NP
+318841	NP
+318852	AdjP
+318859	NP
+318863	NP
+318865	NP
+318870	NP
+318872	NP
+318895	NP
+318900	AdjP
+318902	PP
+318907	NP
+318913	NP
+318915	NP
+318923	NP
+318929	NP
+318931	NP
+318937	NP
+318944	NP
+318948	NP
+318953	NP
+318958	NP
+318962	NP
+318967	NP
+318969	NP
+318971	NP
+318977	NP
+318995	NP
+318999	NP
+319005	NP
+319011	NP
+319020	NP
+319023	NP
+319025	AdjP
+319038	NP
+319043	NP
+319047	NP
+319050	NP
+319056	PP
+319058	NP
+319065	NP
+319085	NP
+319099	NP
+319105	NP
+319107	NP
+319114	NP
+319120	NP
+319128	NP
+319134	NP
+319148	NP
+319162	NP
+319170	NP
+319184	NP
+319203	NP
+319213	NP
+319217	NP
+319222	NP
+319235	NP
+319237	NP
+319239	NP
+319264	NP
+NP
+319273	PP
+319275	NP
+319292	NP
+319300	NP
+319304	NP
+319306	NP
+319308	NP
+319316	NP
+319320	NP
+319329	NP
+319334	NP
+319341	NP
+319352	NP
+319362	NP
+319365	NP
+319369	NP
+319382	NP
+319384	NP
+319413	NP
+319415	NP
+319419	NP
+319421	NP
+319425	NP
+319429	NP
+319432	NP
+319452	NP
+319456	NP
+319458	NP
+319474	NP
+319478	NP
+319485	NP
+NP
+319492	NP
+319496	NP
+319499	NP
+319508	NP
+319519	NP
+319523	NP
+319525	NP
+319529	NP
+319533	NP
+NP
+319540	PP
+319545	NP
+319554	NP
+319561	NP
+319565	NP
+319567	NP
+319569	NP
+319579	NP
+319588	NP
+319592	NP
+319594	NP
+319596	NP
+319598	NP
+319606	NP
+319608	NP
+319610	NP
+319614	NP
+319616	NP
+319620	NP
+319630	NP
+319635	NP
+319637	NP
+319640	NP
+319642	NP
+319647	NP
+319649	NP
+319651	NP
+319656	NP
+319665	NP
+319669	NP
+319673	NP
+AdjP
+319681	NP
+319692	VP
+319696	NP
+319698	NP
+319706	NP
+319708	NP
+319718	NP
+319724	NP
+319729	NP
+319731	NP
+319733	NP
+319749	NP
+319755	NP
+319757	NP
+319762	NP
+319766	NP
+319769	VP
+319793	NP
+319797	PP
+319800	PP
+319802	NP
+319804	NP
+319811	NP
+319813	NP
+319822	NP
+319826	NP
+319829	NP
+319831	NP
+319846	NP
+319853	NP
+319855	NP
+319857	NP
+319862	NP
+319864	NP
+319872	NP
+319876	NP
+319878	NP
+319882	NP
+319898	NP
+319914	NP
+319919	NP
+319921	NP
+NP
+319929	NP
+319941	NP
+319943	NP
+319957	NP
+319959	NP
+319965	NP
+319967	NP
+319969	NP
+319999	NP
+320004	NP
+320008	PP
+320010	NP
+320015	PP
+320017	NP
+320021	NP
+320029	NP
+320039	NP
+320051	NP
+320063	NP
+320070	NP
+320074	NP
+320076	NP
+320081	NP
+320085	NP
+320101	NP
+320108	NP
+320111	NP
+320113	NP
+320115	NP
+320120	NP
+320126	NP
+320128	NP
+320145	NP
+320150	NP
+320155	NP
+320163	NP
+320173	NP
+320181	NP
+320184	NP
+320191	NP
+320199	NP
+320215	PP
+320222	NP
+320224	NP
+320234	NP
+320245	NP
+320247	NP
+320259	NP
+320261	NP
+320280	NP
+320291	NP
+320295	NP
+320300	NP
+320306	NP
+320309	PP
+320311	NP
+320316	NP
+320324	PP
+320328	NP
+320333	NP
+320337	NP
+320343	NP
+320358	NP
+320362	NP
+320365	NP
+NP
+320370	PP
+320374	NP
+320384	NP
+320389	NP
+320396	NP
+320402	NP
+320409	NP
+320416	NP
+320418	NP
+320420	NP
+320427	NP
+320430	NP
+320438	NP
+320443	NP
+320445	NP
+320447	PP
+320449	NP
+320453	NP
+320456	NP
+320461	NP
+320463	NP
+320470	NP
+320474	NP
+320485	NP
+320492	NP
+320496	NP
+320500	NP
+320510	NP
+320512	NP
+320514	NP
+320530	PP
+320539	NP
+NP
+NP
+320547	NP
+320549	NP
+320554	NP
+320558	NP
+320565	NP
+320567	NP
+320569	NP
+320576	NP
+320579	NP
+320581	NP
+320583	NP
+320590	NP
+320600	NP
+320614	NP
+320616	NP
+320618	NP
+320620	NP
+320631	NP
+NP
+320635	PP
+320637	NP
+320643	NP
+320657	NP
+320664	NP
+320669	NP
+320674	NP
+NP
+320681	NP
+320688	NP
+320690	NP
+320695	NP
+320702	NP
+320706	NP
+320708	NP
+320710	NP
+320719	VP
+320722	NP
+320727	NP
+320731	NP
+320735	NP
+320743	VP
+320750	NP
+320760	NP
+320792	NP
+320797	NP
+320799	PP
+320801	NP
+320803	NP
+320828	NP
+320830	NP
+320837	NP
+320839	NP
+320843	NP
+320852	NP
+320858	NP
+320862	NP
+NP
+320868	NP
+320874	NP
+320876	NP
+320878	NP
+320885	NP
+320891	NP
+NP
+320900	NP
+NP
+320907	NP
+320912	NP
+320917	NP
+320927	NP
+320935	NP
+NP
+320941	NP
+320943	NP
+NP
+320950	NP
+320962	NP
+320969	NP
+320975	NP
+320977	NP
+320981	NP
+320983	NP
+320985	NP
+321004	NP
+321011	NP
+321029	NP
+321033	NP
+321038	NP
+321043	NP
+321050	NP
+321055	NP
+321070	NP
+321078	NP
+PP
+321081	NP
+321089	NP
+321095	NP
+321097	NP
+321102	NP
+321104	NP
+321121	NP
+321130	NP
+321136	NP
+321153	NP
+321157	NP
+321161	NP
+321163	NP
+321170	NP
+321172	NP
+321178	NP
+321189	NP
+321191	NP
+321193	NP
+321200	NP
+321205	NP
+NP
+321211	NP
+321214	NP
+321217	NP
+321219	PP
+321221	NP
+321231	NP
+321243	NP
+321252	NP
+321256	NP
+321264	NP
+321269	NP
+321271	NP
+321277	VP
+321287	NP
+321297	NP
+321301	NP
+321312	NP
+321318	NP
+321322	NP
+321341	NP
+321346	NP
+321350	NP
+321354	NP
+321363	NP
+321367	NP
+321371	NP
+321377	NP
+321388	NP
+321396	NP
+321405	NP
+321411	NP
+321436	PP
+321445	VP
+321449	PP
+321451	NP
+321453	NP
+321457	NP
+321459	NP
+321461	NP
+321472	NP
+321474	NP
+321476	NP
+321497	NP
+321518	NP
+321532	NP
+321534	NP
+321548	NP
+321587	NP
+321593	NP
+321604	NP
+321608	NP
+321612	PP
+321616	NP
+321618	NP
+321620	NP
+321622	NP
+321646	NP
+321650	NP
+321654	NP
+321658	NP
+321666	NP
+321668	NP
+321693	NP
+321711	NP
+321716	NP
+321727	NP
+NP
+321744	NP
+321751	NP
+321753	NP
+321760	NP
+321765	NP
+321767	NP
+321772	NP
+321774	NP
+321786	NP
+321789	NP
+321791	NP
+321793	NP
+321818	NP
+321820	NP
+321825	NP
+321827	NP
+321837	NP
+321845	NP
+321847	NP
+321863	NP
+321868	NP
+321879	NP
+321887	NP
+321891	NP
+321895	NP
+321897	NP
+321899	NP
+321905	NP
+321907	NP
+321913	NP
+321921	NP
+321933	NP
+321947	NP
+NP
+321967	NP
+321969	NP
+321974	NP
+321979	NP
+NP
+321982	NP
+321984	PP
+321988	NP
+321995	NP
+322009	NP
+322039	NP
+322048	NP
+322058	NP
+322071	NP
+322073	NP
+322075	NP
+322080	NP
+322084	NP
+322086	NP
+322090	NP
+322093	NP
+322095	NP
+322099	NP
+322102	NP
+322107	NP
+322109	NP
+322116	NP
+322120	NP
+322122	NP
+322127	AdjP
+322133	NP
+322137	NP
+322139	NP
+322149	NP
+322156	NP
+322158	NP
+322168	NP
+322177	NP
+322179	NP
+322191	NP
+322202	NP
+322207	NP
+322217	NP
+322225	NP
+322229	NP
+322238	NP
+322240	NP
+322249	NP
+322251	NP
+322256	NP
+322258	NP
+322277	NP
+322279	NP
+322284	NP
+322289	NP
+322291	NP
+322296	NP
+322300	NP
+322303	NP
+322305	NP
+322307	NP
+322311	NP
+322340	NP
+322355	PP
+322363	NP
+322383	PP
+322387	PP
+322391	PP
+322405	NP
+322414	NP
+322416	NP
+NP
+322425	NP
+322427	NP
+322429	NP
+322433	NP
+NP
+322448	NP
+322459	NP
+322468	NP
+322470	NP
+322482	NP
+322487	NP
+322509	NP
+322519	NP
+322529	NP
+322534	NP
+322545	NP
+322550	NP
+322557	NP
+322559	NP
+322568	NP
+322570	NP
+322576	NP
+322578	NP
+322584	NP
+322587	VP
+322599	NP
+322603	NP
+322605	NP
+322609	NP
+322611	NP
+322622	NP
+322629	NP
+322633	NP
+322638	NP
+322645	NP
+322649	NP
+322668	NP
+322681	NP
+322689	NP
+322693	NP
+322700	NP
+322710	NP
+322716	NP
+322722	NP
+322724	NP
+322726	NP
+322735	NP
+322754	NP
+322760	NP
+322765	NP
+322788	NP
+322796	NP
+322808	NP
+322813	NP
+322818	NP
+322822	NP
+322824	NP
+322833	NP
+322835	NP
+322841	PP
+322846	NP
+322848	NP
+322859	NP
+322864	NP
+322866	NP
+322872	NP
+322880	NP
+322885	NP
+322891	NP
+322897	NP
+322901	NP
+322906	NP
+322910	NP
+322914	NP
+322916	NP
+322921	NP
+322925	NP
+322932	VP
+322948	NP
+322950	NP
+322981	VP
+322998	NP
+323000	NP
+323005	NP
+323008	NP
+323012	NP
+323020	NP
+323032	NP
+323034	NP
+323038	NP
+323040	NP
+323042	NP
+323050	NP
+323052	NP
+323064	NP
+323066	NP
+323072	NP
+323076	NP
+323078	PP
+323080	NP
+323084	PP
+323086	NP
+323104	NP
+323117	NP
+323124	NP
+323134	PP
+323143	NP
+NP
+323150	NP
+323152	NP
+323154	NP
+323168	NP
+323171	NP
+323179	NP
+323184	NP
+323188	NP
+323190	NP
+323192	NP
+323203	NP
+323207	NP
+NP
+323220	NP
+323230	NP
+323233	NP
+323244	NP
+323246	NP
+323248	NP
+323255	NP
+323259	NP
+323261	NP
+323263	NP
+323266	NP
+323268	NP
+323270	NP
+323282	NP
+323285	NP
+323292	NP
+323294	NP
+323296	NP
+NP
+323302	NP
+323306	NP
+323311	VP
+323315	NP
+323329	PP
+323331	NP
+323333	NP
+323337	PP
+323339	NP
+323341	NP
+323346	PP
+323350	PP
+323352	NP
+323356	NP
+323365	NP
+323367	NP
+323376	NP
+323387	NP
+323390	VP
+323404	NP
+323406	NP
+323410	NP
+323412	PP
+323414	NP
+323416	NP
+323418	NP
+323426	NP
+323437	NP
+323441	NP
+323447	NP
+323461	NP
+323463	NP
+NP
+323470	VP
+323479	NP
+323481	NP
+323488	NP
+323490	NP
+323497	NP
+323507	NP
+323509	NP
+323520	NP
+323522	NP
+323524	NP
+323528	NP
+323532	NP
+323534	NP
+323538	NP
+NP
+323545	NP
+NP
+323551	NP
+323553	NP
+323557	NP
+323559	NP
+323568	NP
+323570	NP
+323586	NP
+323595	NP
+323599	NP
+323606	NP
+323615	NP
+323620	NP
+323622	NP
+323645	NP
+323655	NP
+323657	NP
+323659	NP
+323677	NP
+323679	NP
+323683	NP
+323685	NP
+323693	NP
+323697	NP
+323710	NP
+323721	NP
+323726	NP
+323747	VP
+323764	NP
+323774	NP
+323784	NP
+323789	NP
+323798	NP
+323805	NP
+323821	NP
+323842	NP
+323845	VP
+323851	NP
+323854	NP
+323856	NP
+323858	NP
+323863	NP
+323867	NP
+323874	NP
+323880	VP
+323890	NP
+323892	NP
+323896	NP
+323898	NP
+323900	NP
+323906	NP
+323918	NP
+323933	AdvP
+323949	NP
+323954	NP
+323956	NP
+323966	NP
+323968	NP
+323970	NP
+323974	NP
+323976	NP
+323980	NP
+323982	NP
+323984	NP
+323986	NP
+323992	NP
+323994	NP
+324000	NP
+324004	NP
+324008	NP
+324015	NP
+324021	NP
+324026	NP
+324028	NP
+324034	NP
+324046	AdjP
+324051	AdjP
+324053	NP
+324057	NP
+324077	NP
+324083	NP
+324088	NP
+324090	NP
+324092	NP
+324099	NP
+324108	NP
+324110	NP
+324118	NP
+324124	NP
+324130	NP
+324135	NP
+324139	NP
+324151	NP
+324175	PP
+324179	NP
+324184	NP
+324186	NP
+324188	NP
+324193	NP
+324195	NP
+324204	NP
+324222	NP
+324227	NP
+324229	NP
+324234	NP
+324242	NP
+324247	NP
+324250	NP
+324255	VP
+324260	NP
+324262	NP
+324264	NP
+324274	NP
+324276	NP
+324280	NP
+324284	NP
+324291	NP
+324296	PP
+324302	PP
+324304	NP
+324306	NP
+324315	NP
+324320	NP
+324324	NP
+324326	NP
+324331	NP
+324339	NP
+324346	NP
+324360	NP
+324367	NP
+324371	NP
+324373	NP
+324378	NP
+324383	NP
+324389	NP
+324391	NP
+324396	NP
+324414	NP
+324420	NP
+324425	NP
+324427	PP
+324431	NP
+324436	NP
+324440	NP
+324442	NP
+324449	NP
+324454	NP
+324473	NP
+324478	NP
+324480	NP
+324485	NP
+324489	NP
+324493	NP
+324498	NP
+324502	NP
+324506	NP
+324516	NP
+NP
+324521	NP
+324523	NP
+324532	NP
+324534	NP
+324536	NP
+324543	NP
+324548	NP
+324552	NP
+324572	NP
+324579	NP
+324581	PP
+324583	NP
+324592	NP
+324601	NP
+324603	NP
+324607	NP
+324609	NP
+324614	NP
+324618	NP
+324620	NP
+324622	NP
+324627	NP
+324631	NP
+324633	NP
+324640	NP
+324644	NP
+324656	NP
+324663	NP
+324668	NP
+324673	NP
+324678	NP
+324680	NP
+324688	NP
+324690	NP
+324694	NP
+324696	NP
+324705	NP
+324710	NP
+324716	NP
+324719	VP
+324723	NP
+NP
+324731	NP
+324734	NP
+324736	NP
+324738	NP
+324744	NP
+324746	NP
+324754	NP
+324756	NP
+324758	NP
+324772	NP
+324774	PP
+324776	NP
+324778	NP
+324782	NP
+324784	NP
+324788	NP
+324790	NP
+PP
+324793	NP
+324795	NP
+324807	NP
+324812	NP
+324814	NP
+324819	NP
+324833	NP
+324835	NP
+324837	NP
+324839	NP
+324848	NP
+324850	NP
+324852	NP
+324856	NP
+NP
+324878	NP
+324883	NP
+324892	NP
+324897	PP
+324899	NP
+324903	NP
+324905	NP
+324911	NP
+324919	NP
+324928	NP
+324932	NP
+NP
+324946	NP
+324972	NP
+324981	NP
+324984	NP
+324991	NP
+324996	NP
+325008	NP
+325018	NP
+325036	NP
+325040	NP
+325042	NP
+325063	NP
+325067	NP
+325071	NP
+325086	NP
+325098	NP
+325103	NP
+325112	NP
+325116	NP
+325120	NP
+325124	NP
+325126	NP
+325142	NP
+325148	NP
+325152	NP
+325157	PP
+325159	NP
+325161	NP
+325163	NP
+325171	NP
+325173	NP
+325181	NP
+325185	PP
+325187	NP
+325189	NP
+325197	NP
+NP
+325215	NP
+325217	NP
+325222	NP
+325231	PP
+325236	PP
+325238	NP
+325240	NP
+325247	PP
+325249	NP
+325251	NP
+325257	NP
+325259	NP
+325264	VP
+325268	NP
+325276	NP
+325282	NP
+325285	NP
+325287	NP
+325294	NP
+325300	NP
+325316	NP
+325319	VP
+325323	NP
+325342	NP
+325348	NP
+325352	NP
+325357	VP
+325362	PP
+325369	NP
+325371	NP
+325373	NP
+325377	NP
+325379	NP
+325384	NP
+NP
+325390	NP
+325392	NP
+325396	NP
+325399	PP
+325401	NP
+325413	NP
+325415	NP
+325419	NP
+325428	VP
+325435	NP
+325437	NP
+NP
+325445	NP
+325447	NP
+325453	NP
+325455	NP
+325462	NP
+325467	NP
+325469	NP
+325477	NP
+325481	NP
+325490	NP
+325494	NP
+325496	NP
+325499	NP
+325507	NP
+325512	NP
+325514	NP
+325518	NP
+325524	NP
+325526	NP
+325543	NP
+325547	NP
+325549	NP
+325554	NP
+325556	NP
+325559	NP
+325567	NP
+325569	NP
+325571	NP
+325582	NP
+325584	NP
+325591	NP
+325593	NP
+325597	NP
+325602	NP
+325609	NP
+325611	NP
+325614	VP
+325621	NP
+NP
+325635	VP
+325642	NP
+NP
+325646	PP
+325648	NP
+325652	NP
+325654	PP
+325656	NP
+325660	NP
+325671	NP
+325683	NP
+325685	NP
+325687	NP
+325700	NP
+325711	NP
+325722	NP
+325724	NP
+325727	NP
+325730	NP
+325732	PP
+325738	NP
+325740	NP
+325752	NP
+325756	NP
+325758	NP
+325764	PP
+325769	VP
+325776	NP
+325780	NP
+325784	NP
+325788	NP
+325793	NP
+325801	NP
+325804	NP
+325811	NP
+325817	NP
+325819	NP
+325825	NP
+325827	NP
+325831	NP
+325836	NP
+325838	NP
+325842	NP
+325844	NP
+325849	NP
+325854	NP
+325859	PP
+325861	NP
+325863	NP
+325867	PP
+325869	NP
+325871	NP
+325875	NP
+NP
+325881	NP
+325883	NP
+325889	NP
+325894	NP
+325901	NP
+325914	NP
+325917	NP
+325927	NP
+325932	NP
+325938	NP
+325941	NP
+325944	NP
+325960	NP
+325965	AdjP
+NP
+325969	NP
+325972	NP
+325974	NP
+325979	NP
+325985	NP
+325987	NP
+326004	NP
+326010	NP
+326016	NP
+326021	NP
+326023	NP
+326030	NP
+326037	NP
+326043	NP
+326045	NP
+326056	NP
+326068	NP
+326074	NP
+NP
+326085	NP
+326087	NP
+326089	NP
+326093	NP
+326095	NP
+326099	NP
+326101	NP
+326103	NP
+326113	NP
+326117	NP
+326125	NP
+326128	NP
+326133	NP
+326135	NP
+326137	NP
+326139	NP
+326143	NP
+326154	NP
+326159	NP
+326163	NP
+326169	NP
+326173	NP
+326175	NP
+326180	NP
+326191	NP
+326193	NP
+326202	NP
+326206	NP
+326208	NP
+326220	NP
+326222	NP
+326228	NP
+326230	NP
+326232	NP
+326237	NP
+326239	NP
+326241	NP
+326248	NP
+326250	NP
+326254	NP
+326256	NP
+326258	PP
+326263	NP
+326265	NP
+326268	NP
+326275	NP
+NP
+326278	NP
+326280	NP
+326288	NP
+326293	NP
+NP
+326299	AdjP
+326302	VP
+326307	NP
+326309	NP
+326311	NP
+326315	NP
+326319	NP
+326321	NP
+326323	NP
+326327	NP
+326340	NP
+326347	NP
+326351	NP
+326355	NP
+326365	NP
+326375	NP
+326382	NP
+326384	NP
+326394	NP
+326402	NP
+326407	NP
+326409	NP
+326411	NP
+326414	NP
+326419	NP
+326422	NP
+326424	NP
+326431	NP
+326433	NP
+326435	NP
+326443	NP
+326450	NP
+326457	NP
+326471	NP
+326473	NP
+326479	NP
+326484	NP
+326488	NP
+326490	NP
+326494	NP
+326503	NP
+326512	NP
+326522	NP
+326526	NP
+326528	NP
+326530	NP
+326532	NP
+326542	NP
+326546	NP
+326550	NP
+326557	NP
+326565	NP
+326580	NP
+326582	NP
+326590	NP
+326592	NP
+326594	NP
+326596	NP
+326600	NP
+326602	NP
+326609	NP
+326623	NP
+326625	NP
+326634	NP
+326636	NP
+326638	NP
+326640	NP
+326648	NP
+326652	NP
+326655	NP
+326657	PP
+326660	NP
+326665	NP
+326675	NP
+326677	NP
+326684	NP
+326686	NP
+326688	NP
+326692	NP
+326702	NP
+326710	NP
+326712	NP
+326717	NP
+326719	NP
+326724	NP
+326726	NP
+326732	NP
+326734	NP
+326736	NP
+326738	NP
+PP
+326742	NP
+326748	NP
+326752	NP
+326754	NP
+326759	NP
+326768	NP
+326773	NP
+326777	NP
+326780	NP
+326782	NP
+326784	PP
+326789	NP
+326792	NP
+326797	NP
+326800	NP
+326804	NP
+326810	NP
+326812	NP
+326819	NP
+326821	NP
+326825	NP
+326827	NP
+326829	NP
+326835	NP
+326841	NP
+326843	NP
+326848	NP
+326851	NP
+326855	NP
+326857	NP
+326859	NP
+326863	NP
+326872	NP
+326875	NP
+326878	NP
+326880	PP
+326890	AdvP
+326901	NP
+326905	NP
+326910	NP
+326915	NP
+326919	NP
+326923	NP
+326931	NP
+326942	NP
+326947	NP
+326950	PP
+326952	NP
+326956	PP
+326958	NP
+326965	NP
+326967	NP
+326974	NP
+326976	NP
+326981	NP
+326985	NP
+326987	NP
+326989	NP
+326994	NP
+326996	NP
+327002	NP
+327014	NP
+327021	NP
+327026	NP
+327031	NP
+327038	NP
+327042	NP
+327052	NP
+327054	NP
+327068	NP
+327071	NP
+327080	NP
+327085	NP
+327104	NP
+327108	NP
+NP
+327120	NP
+327122	NP
+327124	NP
+327137	NP
+327150	NP
+327160	AdjP
+327163	NP
+327168	NP
+NP
+327173	NP
+327178	NP
+327184	NP
+327188	NP
+327193	NP
+327199	NP
+327203	NP
+327207	NP
+327211	NP
+327213	NP
+327215	PP
+327220	NP
+327224	NP
+327230	NP
+327235	NP
+327237	NP
+327244	NP
+327247	PP
+327249	NP
+327253	PP
+327255	NP
+327257	NP
+327264	NP
+NP
+327271	NP
+327273	NP
+327275	NP
+327289	NP
+327292	NP
+327294	NP
+327298	NP
+327306	NP
+327308	NP
+327313	NP
+327317	NP
+327321	NP
+327335	NP
+327337	NP
+327340	NP
+327342	NP
+327344	NP
+327349	NP
+327354	VP
+327359	NP
+327364	NP
+327366	NP
+327371	NP
+327374	NP
+327391	NP
+327395	NP
+NP
+327400	NP
+327408	NP
+327423	NP
+327428	NP
+327430	NP
+327432	NP
+327444	NP
+327452	NP
+327454	NP
+327461	NP
+327463	NP
+327465	NP
+327468	NP
+327475	NP
+327477	NP
+327482	NP
+327486	NP
+327493	NP
+327495	NP
+327497	NP
+327509	NP
+327513	NP
+327515	NP
+327520	NP
+327522	NP
+327524	NP
+327530	NP
+327532	NP
+327537	NP
+327539	NP
+327542	NP
+327553	NP
+327561	NP
+327569	NP
+327571	NP
+327577	NP
+327596	NP
+327601	NP
+327605	NP
+327609	NP
+327615	NP
+327617	NP
+327626	NP
+327628	NP
+327634	PP
+327636	NP
+327638	NP
+327642	PP
+327644	NP
+327649	NP
+327651	NP
+327653	NP
+327662	NP
+327667	NP
+327669	NP
+327672	NP
+327691	PP
+327693	NP
+327712	NP
+327714	NP
+327716	NP
+327718	NP
+NP
+327727	NP
+327733	NP
+327737	NP
+327740	NP
+327742	PP
+327747	NP
+327754	NP
+327759	NP
+327768	NP
+327770	NP
+327776	NP
+327782	NP
+327784	NP
+327786	NP
+NP
+327793	NP
+327797	NP
+327802	NP
+327806	NP
+327808	PP
+327811	NP
+327815	NP
+327817	NP
+327819	NP
+327821	NP
+327823	NP
+327828	NP
+327833	NP
+327836	NP
+327844	NP
+327851	NP
+327857	NP
+327861	NP
+327864	NP
+327866	NP
+327870	NP
+327882	NP
+327885	VP
+327888	NP
+327898	NP
+327909	NP
+327916	NP
+NP
+327926	NP
+327933	NP
+327935	NP
+NP
+327943	NP
+327948	NP
+327950	NP
+327952	NP
+327964	NP
+327975	NP
+NP
+327981	NP
+327983	NP
+327985	NP
+327995	NP
+327997	PP
+327999	NP
+328002	NP
+328004	NP
+328006	AdjP
+328008	NP
+328010	NP
+328021	NP
+NP
+328028	NP
+328030	NP
+328033	NP
+328036	AdjP
+328047	NP
+328051	NP
+328053	NP
+328055	NP
+328067	NP
+NP
+328077	NP
+NP
+328083	NP
+NP
+328099	NP
+328101	NP
+328103	NP
+328110	NP
+328112	NP
+328117	NP
+328123	PP
+328125	NP
+328129	PP
+328137	NP
+NP
+328145	NP
+328149	NP
+328154	NP
+328156	NP
+328158	NP
+328162	NP
+328169	NP
+328171	NP
+328175	NP
+328177	NP
+328182	NP
+NP
+NP
+NP
+328187	PP
+328191	AdjP
+328198	NP
+NP
+328204	NP
+328208	NP
+328210	NP
+328212	NP
+328220	NP
+328222	NP
+328229	NP
+328231	AdjP
+328236	NP
+328256	NP
+328264	NP
+328266	NP
+328271	NP
+328273	NP
+328280	NP
+328282	NP
+328299	NP
+328305	NP
+328307	PP
+328310	NP
+328319	NP
+328321	PP
+328330	NP
+328334	NP
+328345	NP
+328349	NP
+328353	NP
+328357	NP
+328363	NP
+328367	NP
+328370	NP
+328376	NP
+328378	NP
+328380	NP
+328384	NP
+328391	NP
+328395	NP
+328408	NP
+328412	NP
+328428	NP
+328430	NP
+328433	NP
+328435	NP
+328440	NP
+328452	NP
+328454	NP
+328458	NP
+328460	NP
+328465	NP
+328470	NP
+328478	NP
+328482	NP
+NP
+328500	NP
+NP
+328504	PP
+328512	NP
+328516	NP
+328536	NP
+NP
+328549	NP
+328551	NP
+328559	NP
+328576	NP
+328578	NP
+328580	NP
+328590	NP
+328598	NP
+328600	NP
+328602	NP
+328607	NP
+328609	NP
+328620	NP
+328627	NP
+328632	NP
+328636	NP
+328643	NP
+328649	NP
+328651	NP
+328655	NP
+328657	NP
+328661	NP
+328672	NP
+328674	NP
+328682	NP
+328688	NP
+328690	NP
+328698	NP
+328700	NP
+328715	NP
+328723	NP
+328730	NP
+328736	NP
+328745	NP
+328747	NP
+328749	NP
+328754	NP
+328762	NP
+328767	NP
+328778	NP
+328780	NP
+328783	NP
+328785	NP
+328788	NP
+328790	NP
+328805	NP
+328811	NP
+328825	PP
+328835	NP
+NP
+328842	NP
+328851	NP
+328853	NP
+328856	NP
+328861	NP
+NP
+328874	NP
+328876	NP
+328878	NP
+328880	NP
+328883	NP
+328885	NP
+328898	NP
+328900	NP
+328902	NP
+328913	NP
+328916	NP
+328918	NP
+328921	NP
+328923	PP
+328928	NP
+328935	NP
+328937	NP
+328950	NP
+328956	NP
+328962	PP
+328968	PP
+328970	NP
+328974	PP
+328976	NP
+328981	NP
+328986	NP
+328992	NP
+328994	NP
+329000	NP
+329004	NP
+329010	NP
+329016	NP
+329021	NP
+329023	NP
+329028	NP
+329034	NP
+329036	NP
+329044	NP
+NP
+329051	NP
+329056	NP
+NP
+329066	NP
+329068	NP
+329070	NP
+329072	NP
+329080	NP
+329082	NP
+329087	NP
+329089	NP
+329096	NP
+329099	PP
+329101	NP
+329104	NP
+329109	NP
+329111	NP
+329113	NP
+329117	NP
+329119	NP
+329122	NP
+329126	NP
+329133	NP
+329135	NP
+329139	NP
+329143	NP
+329151	NP
+329155	NP
+329161	NP
+329163	NP
+329165	NP
+329171	NP
+329173	NP
+329175	NP
+329179	NP
+329181	NP
+329185	NP
+329190	NP
+329208	NP
+329210	NP
+329217	NP
+329219	NP
+329224	NP
+329231	AdjP
+329236	NP
+329240	NP
+329242	NP
+329247	NP
+329253	NP
+329257	NP
+329263	NP
+329265	NP
+329267	NP
+329276	NP
+329282	NP
+329294	NP
+329297	NP
+329302	NP
+329304	NP
+329313	NP
+329315	NP
+329319	NP
+329321	NP
+329328	NP
+329336	NP
+329343	NP
+329347	NP
+329349	NP
+329351	NP
+329360	NP
+329370	NP
+329375	VP
+329379	NP
+329384	NP
+329386	NP
+329393	NP
+329396	NP
+329398	PP
+329403	NP
+329405	NP
+329407	NP
+329414	NP
+329431	NP
+329448	NP
+329450	NP
+329452	NP
+329462	NP
+329470	NP
+329487	NP
+NP
+329492	NP
+329497	NP
+329502	NP
+329504	NP
+329511	PP
+329514	PP
+329517	NP
+329519	NP
+329521	NP
+329538	NP
+329540	NP
+329542	NP
+329546	NP
+329548	NP
+329557	NP
+329564	VP
+329572	NP
+329577	NP
+PP
+329586	NP
+329588	NP
+329603	VP
+329606	NP
+329611	VP
+329615	NP
+329617	NP
+329620	NP
+329636	NP
+329638	NP
+329640	NP
+329642	NP
+329644	NP
+329649	NP
+329663	NP
+329672	NP
+329674	NP
+329683	NP
+NP
+329690	NP
+329694	NP
+329699	NP
+NP
+329702	NP
+329712	NP
+329714	NP
+329716	NP
+329722	NP
+329726	NP
+329735	NP
+329748	NP
+329750	NP
+329757	NP
+329759	NP
+329772	NP
+329776	PP
+329779	PP
+329791	NP
+329795	NP
+329799	NP
+329801	NP
+329803	NP
+329808	VP
+329815	NP
+329817	NP
+329821	NP
+329831	NP
+329839	NP
+329856	NP
+329858	NP
+329869	NP
+329873	NP
+329877	NP
+329881	NP
+329886	NP
+329890	NP
+329902	PP
+329906	PP
+329908	NP
+329915	NP
+329920	NP
+NP
+329930	NP
+329934	NP
+329945	NP
+329948	NP
+329953	NP
+329960	NP
+329972	NP
+329979	NP
+329994	NP
+329996	NP
+329998	NP
+330005	NP
+330007	PP
+330010	PP
+330012	NP
+330017	NP
+330035	NP
+330040	NP
+330052	NP
+330057	NP
+330068	NP
+330073	NP
+330080	VP
+330090	NP
+330112	NP
+330118	NP
+330133	NP
+NP
+330141	NP
+330148	PP
+330150	NP
+330156	NP
+330169	NP
+330179	NP
+330185	NP
+330187	NP
+330193	NP
+330203	NP
+330210	NP
+330218	NP
+330221	NP
+330230	NP
+330232	NP
+PP
+330241	NP
+330248	NP
+330250	NP
+330262	NP
+330271	NP
+330293	NP
+330298	NP
+330308	NP
+330312	NP
+330326	NP
+330331	NP
+330342	NP
+330344	NP
+330348	VP
+330359	NP
+330361	NP
+330363	NP
+330372	NP
+330389	NP
+330391	NP
+330400	NP
+330402	NP
+330404	NP
+330408	NP
+330410	NP
+330412	NP
+330414	NP
+330421	PP
+330424	NP
+330429	NP
+NP
+NP
+330435	NP
+330453	NP
+330457	NP
+330464	NP
+330468	NP
+330475	NP
+NP
+330485	NP
+330501	NP
+330506	NP
+330526	NP
+330532	NP
+330540	NP
+330544	NP
+330549	NP
+330551	NP
+330556	NP
+330566	NP
+330570	NP
+330572	NP
+NP
+NP
+330578	PP
+330581	NP
+330583	PP
+330594	NP
+330596	NP
+330598	NP
+330614	PP
+330616	NP
+NP
+330620	NP
+330624	NP
+330635	NP
+330637	NP
+330641	NP
+330643	NP
+330649	NP
+330656	NP
+330661	NP
+330669	NP
+330673	NP
+330675	NP
+330679	NP
+NP
+330686	NP
+330696	NP
+330700	NP
+330720	NP
+330726	NP
+330729	NP
+330734	NP
+330738	NP
+330740	NP
+330774	NP
+330787	NP
+330792	NP
+330796	NP
+330798	NP
+330802	NP
+330813	NP
+330828	NP
+330840	NP
+330849	NP
+330851	NP
+330853	NP
+330855	NP
+330859	NP
+330863	NP
+330865	NP
+330880	NP
+330883	NP
+330885	PP
+330892	NP
+330898	VP
+330901	NP
+330903	NP
+330907	NP
+330909	NP
+330920	NP
+330927	NP
+330954	PP
+330956	NP
+330959	PP
+330961	NP
+330963	NP
+330966	VP
+330972	NP
+330974	NP
+330982	NP
+330988	NP
+330993	NP
+330997	NP
+331006	NP
+331021	NP
+331027	NP
+331042	NP
+331050	NP
+331059	NP
+331063	NP
+331065	NP
+331069	NP
+331073	NP
+331078	NP
+331080	PP
+331086	NP
+331095	NP
+331106	PP
+331109	NP
+331111	NP
+331113	NP
+331123	NP
+331125	NP
+331130	NP
+331132	NP
+331141	NP
+331158	NP
+331160	NP
+331163	NP
+331169	NP
+331175	NP
+331177	NP
+331186	NP
+331191	NP
+331193	NP
+331197	NP
+331203	NP
+331205	NP
+PP
+331214	PP
+331216	NP
+331220	NP
+331222	NP
+331224	NP
+331237	NP
+331239	NP
+331247	NP
+331249	NP
+331257	NP
+331262	NP
+331267	NP
+331272	NP
+331276	NP
+331278	NP
+331288	PP
+331293	NP
+331297	VP
+331316	NP
+331325	NP
+331327	NP
+331329	NP
+331333	NP
+331337	NP
+331341	NP
+331343	NP
+331345	NP
+331360	NP
+331362	NP
+331369	NP
+331379	NP
+331387	NP
+331403	NP
+NP
+331406	NP
+331412	NP
+331414	NP
+331416	NP
+331424	NP
+331426	NP
+331442	NP
+331444	NP
+331446	NP
+331453	NP
+331455	NP
+331462	PP
+331469	NP
+331471	NP
+331478	NP
+331484	NP
+331494	NP
+331509	NP
+331515	NP
+331517	PP
+331525	NP
+331543	PP
+331554	PP
+331556	NP
+331559	NP
+331568	NP
+331574	NP
+331579	NP
+331582	NP
+331584	NP
+331587	NP
+331593	PP
+331600	NP
+331603	NP
+331605	NP
+331610	NP
+331612	NP
+331622	AdjP
+331625	NP
+331643	NP
+331647	NP
+331659	NP
+331662	NP
+331670	NP
+331672	PP
+331676	NP
+331682	NP
+331684	NP
+331689	NP
+331699	NP
+331701	NP
+331706	NP
+331710	NP
+331717	NP
+331720	NP
+331724	NP
+331730	NP
+331732	PP
+331734	NP
+331739	NP
+331741	NP
+331752	NP
+331758	NP
+331762	NP
+331773	NP
+331780	NP
+331784	NP
+331793	NP
+331797	VP
+331803	NP
+331810	NP
+331821	NP
+331826	NP
+331828	NP
+331835	NP
+331839	NP
+331849	NP
+331855	NP
+331866	NP
+331878	NP
+331880	NP
+331882	NP
+331887	NP
+331907	NP
+331913	NP
+331917	NP
+331919	NP
+331921	NP
+331923	NP
+331925	NP
+331927	NP
+331932	NP
+331934	NP
+331937	NP
+331940	NP
+331942	NP
+331947	VP
+331955	NP
+331957	NP
+331963	NP
+331965	NP
+331969	NP
+331978	NP
+331999	NP
+332005	NP
+332010	NP
+332015	AdjP
+332019	NP
+332030	PP
+332032	NP
+332035	PP
+332038	VP
+332050	NP
+332052	PP
+332054	NP
+332056	NP
+332058	NP
+332064	NP
+332068	NP
+332079	NP
+332101	NP
+332103	NP
+332123	NP
+332125	NP
+332133	NP
+332144	NP
+332151	NP
+332154	NP
+332165	NP
+332167	NP
+332177	NP
+332187	NP
+332189	NP
+332201	NP
+332203	NP
+332207	NP
+332209	NP
+332211	NP
+332219	NP
+332226	NP
+332230	NP
+332236	NP
+332242	NP
+332249	NP
+332251	NP
+332257	NP
+332262	NP
+332268	NP
+332273	NP
+332275	NP
+332283	NP
+332286	NP
+332290	NP
+332293	NP
+332296	NP
+332298	NP
+332301	NP
+332303	NP
+332305	NP
+332308	NP
+332333	NP
+332335	NP
+332337	NP
+332342	NP
+332346	PP
+332350	NP
+332352	NP
+332362	NP
+332366	NP
+332368	NP
+332373	NP
+332377	NP
+332379	NP
+332384	NP
+332386	NP
+332389	NP
+332393	NP
+332406	NP
+NP
+332410	PP
+332412	NP
+332426	NP
+332429	NP
+NP
+332436	NP
+332443	NP
+332445	NP
+332447	PP
+332449	NP
+332454	NP
+332461	NP
+332465	NP
+332469	NP
+332472	PP
+332474	NP
+332478	NP
+332482	NP
+332492	NP
+332499	NP
+332502	NP
+332505	NP
+332507	PP
+332509	NP
+332522	NP
+332524	NP
+332527	NP
+332529	PP
+332531	NP
+332533	NP
+332537	NP
+332539	NP
+332542	NP
+332547	NP
+332557	NP
+332559	NP
+332561	NP
+332567	NP
+332569	NP
+332582	NP
+332584	NP
+332589	NP
+332591	NP
+332595	NP
+NP
+332598	PP
+332604	NP
+332606	NP
+NP
+332616	NP
+332618	NP
+332622	NP
+332624	NP
+332626	NP
+332631	NP
+332636	NP
+332646	NP
+332657	NP
+332661	PP
+332663	NP
+332666	PP
+332672	NP
+332677	NP
+332679	NP
+332687	NP
+332692	PP
+332694	NP
+332696	NP
+332698	NP
+332710	NP
+332712	NP
+332715	NP
+332720	PP
+332724	NP
+332734	NP
+NP
+332741	NP
+332743	NP
+332762	NP
+332773	NP
+332777	NP
+332784	NP
+332786	NP
+332795	NP
+332797	NP
+332800	NP
+332809	NP
+332813	NP
+332815	NP
+332818	NP
+332822	NP
+332826	NP
+332828	NP
+332833	NP
+332836	NP
+332838	NP
+332842	NP
+332844	NP
+332857	NP
+332861	NP
+332865	NP
+332867	NP
+332873	NP
+332875	NP
+332880	NP
+332887	NP
+332894	NP
+332896	NP
+332904	NP
+332906	NP
+332910	VP
+332914	NP
+332919	NP
+332921	NP
+332925	NP
+332927	NP
+332933	NP
+332935	NP
+NP
+332938	NP
+332942	NP
+332944	NP
+332946	NP
+332951	NP
+332959	NP
+332961	NP
+332966	NP
+332968	NP
+332980	NP
+332987	NP
+332991	NP
+332993	NP
+332995	NP
+333005	NP
+333010	NP
+333016	NP
+333018	NP
+333022	NP
+333032	NP
+333037	NP
+333039	NP
+333041	NP
+333043	NP
+333050	NP
+333052	NP
+333057	NP
+333059	NP
+333066	NP
+333071	NP
+333077	NP
+333079	NP
+333085	PP
+333087	NP
+333089	NP
+333097	NP
+333100	NP
+333102	NP
+333110	NP
+333113	VP
+333124	NP
+333126	NP
+333137	NP
+333139	NP
+333148	NP
+333163	NP
+333168	NP
+333171	NP
+333176	NP
+333183	NP
+333187	NP
+333191	NP
+333199	NP
+333203	NP
+333210	AdjP
+333215	NP
+333217	NP
+333221	NP
+333223	NP
+333227	NP
+333231	NP
+333235	NP
+333237	NP
+333239	PP
+333243	NP
+333245	NP
+333248	NP
+333252	NP
+333263	NP
+333283	NP
+333290	NP
+333297	NP
+333303	NP
+333308	PP
+333310	NP
+333314	PP
+333318	PP
+333322	NP
+333324	NP
+333332	NP
+333336	NP
+333338	NP
+333340	NP
+333356	NP
+333368	VP
+333372	NP
+333374	NP
+333378	NP
+333397	AdjP
+333401	NP
+333406	NP
+333413	NP
+333416	NP
+333424	AdjP
+333427	NP
+333431	NP
+333440	NP
+333442	NP
+333444	PP
+333448	NP
+333457	NP
+NP
+333465	NP
+333475	NP
+333477	NP
+333484	NP
+333492	NP
+333496	NP
+333500	NP
+333509	NP
+333511	NP
+333513	PP
+333515	NP
+333517	NP
+333519	NP
+333525	NP
+333529	NP
+333533	NP
+333537	NP
+NP
+333551	NP
+333559	NP
+333561	NP
+333567	NP
+333569	NP
+333574	NP
+333579	NP
+333581	NP
+333597	NP
+333604	NP
+333606	NP
+333608	NP
+333612	NP
+333614	NP
+333621	NP
+333623	NP
+333626	NP
+333635	NP
+333649	NP
+333665	NP
+333670	NP
+333672	NP
+333679	NP
+333681	NP
+333692	NP
+333694	NP
+333700	NP
+333702	NP
+333708	NP
+333719	NP
+333721	PP
+333723	NP
+333727	NP
+333732	NP
+333734	NP
+333736	NP
+333740	NP
+333746	NP
+333751	NP
+333758	NP
+333762	NP
+333765	NP
+333769	NP
+333773	NP
+333775	NP
+333783	NP
+333795	NP
+333798	NP
+333802	NP
+333806	NP
+333810	NP
+333814	NP
+333816	NP
+PP
+333819	NP
+333828	NP
+333830	PP
+333836	PP
+333840	NP
+333848	NP
+333850	NP
+333857	NP
+333860	NP
+333864	NP
+333866	NP
+333869	NP
+333871	NP
+333882	NP
+333889	NP
+333891	NP
+333893	NP
+333898	AdjP
+333903	NP
+333905	NP
+333928	NP
+333938	NP
+333948	NP
+333963	NP
+333965	NP
+333969	NP
+333971	NP
+333976	NP
+333985	NP
+333991	NP
+333993	NP
+333999	NP
+334011	NP
+334027	NP
+334029	NP
+334033	NP
+334037	NP
+334046	PP
+334050	PP
+334056	NP
+NP
+334060	NP
+334063	NP
+NP
+334073	NP
+334075	NP
+PP
+334090	NP
+334095	NP
+NP
+334103	NP
+334110	NP
+334116	NP
+334122	NP
+334124	PP
+334143	NP
+334147	NP
+334149	NP
+334155	NP
+334160	NP
+334164	NP
+334169	NP
+334183	NP
+334186	VP
+334211	NP
+334216	NP
+334218	NP
+NP
+334226	VP
+334230	NP
+334232	NP
+334240	NP
+334242	NP
+334246	NP
+334253	NP
+334257	NP
+NP
+334261	NP
+334263	NP
+334271	NP
+334281	NP
+334288	NP
+334290	NP
+334296	NP
+334299	NP
+334307	NP
+334310	NP
+334316	NP
+334321	NP
+334324	NP
+334331	NP
+334339	NP
+334348	NP
+334353	NP
+334358	NP
+334360	NP
+334362	NP
+334365	NP
+334369	NP
+334373	NP
+334377	NP
+334384	NP
+334388	NP
+334405	NP
+334418	NP
+334420	NP
+334425	NP
+334429	NP
+334434	NP
+334450	NP
+334452	NP
+334456	NP
+334462	NP
+334470	NP
+334472	NP
+334487	NP
+334498	NP
+334505	NP
+334507	NP
+334512	NP
+334514	NP
+334518	NP
+334520	NP
+334522	PP
+334524	NP
+334526	NP
+334532	NP
+334534	NP
+334536	NP
+334538	NP
+334542	NP
+334548	NP
+NP
+334555	NP
+334566	NP
+334573	NP
+334578	NP
+334605	NP
+334614	NP
+334619	NP
+334623	NP
+334631	NP
+334635	NP
+334641	NP
+334653	NP
+334657	NP
+334672	NP
+334675	NP
+334680	PP
+334684	NP
+334688	NP
+334691	NP
+NP
+334695	NP
+334697	NP
+334700	NP
+NP
+334704	NP
+334707	AdjP
+334714	NP
+334717	NP
+NP
+334727	NP
+334731	NP
+334737	NP
+334741	NP
+334752	NP
+334754	NP
+334760	NP
+334764	NP
+334772	NP
+334776	NP
+334784	NP
+334789	NP
+334795	NP
+334797	NP
+334799	NP
+334804	PP
+334810	NP
+334813	PP
+334822	PP
+334827	NP
+334829	NP
+NP
+334833	NP
+334838	AdjP
+334844	NP
+PP
+334847	NP
+334853	PP
+334855	NP
+334859	NP
+334863	NP
+334865	NP
+334879	PP
+334881	NP
+334885	NP
+334890	NP
+334901	PP
+334904	NP
+334908	NP
+334918	NP
+334924	NP
+334935	NP
+334938	NP
+334945	NP
+334949	NP
+334959	NP
+334963	NP
+334968	NP
+334973	NP
+334978	NP
+334982	NP
+334987	NP
+334992	NP
+NP
+334997	NP
+334999	NP
+335006	NP
+335008	NP
+335012	NP
+335017	NP
+335019	NP
+335022	NP
+335031	NP
+335033	NP
+335035	NP
+335038	NP
+335048	NP
+335058	NP
+335062	NP
+335066	NP
+335068	NP
+335070	PP
+335079	NP
+335084	NP
+335091	NP
+335098	NP
+335102	NP
+335104	NP
+335106	NP
+335109	NP
+335112	NP
+335114	NP
+335116	NP
+335118	NP
+335131	NP
+NP
+335147	NP
+335149	NP
+335151	NP
+PP
+335158	NP
+335163	NP
+335172	NP
+335174	NP
+335185	NP
+335187	NP
+335222	NP
+335233	NP
+335237	NP
+335240	NP
+335242	PP
+335248	NP
+335255	NP
+NP
+NP
+335263	NP
+335269	NP
+335275	NP
+335279	NP
+335293	NP
+335297	NP
+335307	NP
+335310	NP
+335315	NP
+335333	NP
+335337	NP
+335339	NP
+335343	NP
+335347	NP
+335352	NP
+335354	NP
+NP
+335362	NP
+335365	VP
+335372	NP
+335378	NP
+335380	NP
+335382	NP
+335387	NP
+335413	NP
+NP
+335421	NP
+335427	NP
+335429	NP
+335434	NP
+335443	NP
+335448	NP
+335463	NP
+335468	NP
+335472	NP
+335475	NP
+335484	PP
+335493	NP
+335495	PP
+335502	NP
+335507	NP
+335511	NP
+335527	NP
+335546	NP
+335553	NP
+335564	NP
+335580	NP
+335586	NP
+335590	NP
+NP
+NP
+335598	NP
+335604	NP
+335607	VP
+335611	NP
+335613	NP
+335623	PP
+335625	NP
+335629	NP
+335634	NP
+335643	NP
+335645	NP
+335650	NP
+335660	NP
+335667	NP
+335680	NP
+335707	NP
+335709	NP
+335723	NP
+335728	NP
+335730	NP
+335733	NP
+335741	NP
+335743	NP
+335752	NP
+335759	NP
+335763	NP
+335770	NP
+335772	NP
+335774	NP
+335785	NP
+335795	NP
+335797	NP
+335802	NP
+335811	NP
+335813	NP
+335822	NP
+335828	NP
+335830	NP
+335835	PP
+335839	NP
+335841	NP
+335854	NP
+335856	NP
+335861	NP
+335863	NP
+335865	NP
+NP
+335872	NP
+335874	NP
+335878	NP
+335881	NP
+335887	VP
+335891	NP
+335894	NP
+335897	NP
+335903	NP
+335905	NP
+335915	NP
+335923	NP
+335925	NP
+335934	NP
+NP
+335952	NP
+335957	NP
+335960	NP
+335971	NP
+335985	NP
+335990	NP
+335995	NP
+335998	NP
+336009	NP
+336026	NP
+336029	NP
+336037	NP
+336042	NP
+NP
+336047	NP
+336049	AdjP
+336052	PP
+336054	NP
+336057	NP
+336061	NP
+336067	AdjP
+336073	NP
+336075	NP
+PP
+336078	NP
+336085	NP
+336087	NP
+336091	NP
+336100	NP
+336104	NP
+336106	NP
+336108	NP
+336111	NP
+336130	NP
+336132	NP
+336134	NP
+336136	NP
+336145	NP
+336148	NP
+336150	NP
+336154	NP
+336160	NP
+336170	NP
+336179	NP
+336184	NP
+336189	NP
+336192	NP
+336194	NP
+336200	NP
+336207	VP
+336220	NP
+336239	PP
+336241	NP
+336245	NP
+336253	NP
+336260	NP
+336265	NP
+336267	NP
+336271	NP
+336275	VP
+336282	NP
+NP
+336292	NP
+336301	NP
+336303	NP
+PP
+336314	NP
+336316	NP
+336321	NP
+336329	NP
+NP
+336350	NP
+336358	NP
+336365	NP
+336369	NP
+336378	NP
+NP
+336383	NP
+336393	NP
+336410	NP
+336412	NP
+336414	NP
+336423	NP
+336427	NP
+336434	NP
+336436	NP
+336438	NP
+336454	NP
+336457	VP
+336461	NP
+336465	NP
+336475	NP
+336479	NP
+336489	NP
+336512	NP
+336516	NP
+336522	VP
+336528	NP
+336552	NP
+336558	NP
+336560	NP
+336567	NP
+336573	NP
+336575	NP
+336583	NP
+336589	NP
+336595	NP
+336602	NP
+336612	NP
+336614	NP
+336616	NP
+336627	PP
+336636	NP
+PP
+336642	NP
+336644	PP
+336647	NP
+336649	NP
+336665	NP
+336667	NP
+336684	NP
+336686	NP
+336690	NP
+336695	NP
+336700	NP
+336702	NP
+336704	NP
+336706	NP
+336713	NP
+336716	NP
+336725	NP
+336727	NP
+336732	NP
+336734	NP
+336740	NP
+336742	NP
+336744	NP
+336749	NP
+336751	NP
+336757	NP
+336759	NP
+336763	NP
+336765	NP
+336769	NP
+336771	NP
+336773	NP
+336778	NP
+336780	NP
+336791	NP
+336811	NP
+336816	NP
+336818	NP
+336820	NP
+336822	NP
+336830	NP
+336841	NP
+336843	NP
+336850	NP
+336858	NP
+336861	NP
+336869	NP
+336873	NP
+336881	NP
+336883	NP
+336885	NP
+336889	NP
+336894	NP
+336899	NP
+336907	NP
+336914	NP
+336935	VP
+336948	NP
+336963	PP
+336965	NP
+336972	NP
+336977	NP
+336982	NP
+337006	NP
+337008	NP
+337010	NP
+337013	NP
+337017	NP
+337024	NP
+337031	NP
+337033	PP
+337035	NP
+337038	NP
+337045	NP
+337047	NP
+337052	NP
+337056	NP
+337060	NP
+337062	NP
+337067	NP
+337077	NP
+337085	NP
+337095	NP
+337104	NP
+337106	NP
+337109	NP
+337114	NP
+337117	NP
+337122	NP
+NP
+337131	NP
+337133	NP
+337135	PP
+337145	NP
+337148	NP
+337166	NP
+337176	NP
+337180	NP
+337182	NP
+337191	NP
+337194	NP
+337200	NP
+337208	PP
+337212	NP
+PP
+337215	NP
+337218	NP
+337229	NP
+337253	NP
+337255	NP
+337257	NP
+337272	NP
+337277	NP
+337281	NP
+337283	NP
+337285	NP
+337287	NP
+337293	NP
+NP
+337303	NP
+337307	NP
+PP
+337310	NP
+337315	NP
+337319	NP
+337329	NP
+337335	NP
+337339	NP
+337343	NP
+NP
+337352	NP
+337356	NP
+337358	NP
+337362	VP
+337367	NP
+337371	NP
+337378	NP
+337384	NP
+337390	NP
+337397	NP
+337405	NP
+337407	NP
+337419	NP
+337423	NP
+337435	VP
+337442	NP
+337449	NP
+337453	NP
+337459	NP
+337463	NP
+337467	NP
+337469	NP
+337471	NP
+337476	NP
+337478	NP
+337483	NP
+337495	NP
+337500	NP
+337502	NP
+337507	NP
+337511	NP
+337513	NP
+337515	NP
+337525	NP
+337527	NP
+337530	NP
+AdjP
+337538	NP
+337545	NP
+337555	NP
+337564	NP
+337566	NP
+PP
+337570	NP
+337575	NP
+337583	NP
+337585	NP
+337590	NP
+NP
+337596	NP
+337598	NP
+337602	NP
+337604	NP
+337606	NP
+337610	NP
+337617	NP
+337633	NP
+337638	NP
+337646	NP
+337663	NP
+337672	NP
+337685	NP
+337698	NP
+337711	NP
+337716	NP
+337718	NP
+337720	NP
+NP
+337729	NP
+337733	NP
+NP
+337736	AdjP
+337738	PP
+337740	NP
+337744	NP
+337746	NP
+337748	NP
+337756	NP
+337763	NP
+337765	NP
+337767	NP
+337771	NP
+337779	PP
+337781	NP
+337783	NP
+337789	NP
+337798	NP
+337802	NP
+337810	NP
+337823	NP
+337825	PP
+337830	VP
+337837	NP
+337846	NP
+337850	NP
+337852	NP
+337857	VP
+337863	NP
+337874	NP
+337876	NP
+337881	NP
+337885	NP
+337897	NP
+337903	NP
+337908	NP
+337916	NP
+337918	NP
+337933	NP
+337948	NP
+337961	NP
+337968	VP
+337974	NP
+337979	NP
+337983	NP
+337987	NP
+337989	NP
+338005	NP
+338011	NP
+338013	NP
+338016	NP
+338023	NP
+338032	NP
+338037	NP
+338044	NP
+338046	NP
+338057	NP
+338059	NP
+338067	NP
+338074	NP
+338085	NP
+338090	NP
+338113	NP
+338115	NP
+338117	NP
+338119	NP
+338121	NP
+338127	NP
+NP
+338148	NP
+338153	NP
+338158	NP
+338165	PP
+338171	PP
+338190	NP
+338193	NP
+338197	NP
+338207	NP
+338215	PP
+338224	NP
+338226	NP
+338228	NP
+338235	NP
+338244	NP
+338247	NP
+338252	NP
+338259	NP
+338263	NP
+338268	NP
+338275	NP
+338292	NP
+338300	NP
+PP
+338304	NP
+338306	AdjP
+338317	NP
+PP
+338332	NP
+338335	NP
+338338	NP
+338345	NP
+338349	NP
+338353	NP
+338355	NP
+338357	NP
+338367	NP
+338371	NP
+338377	NP
+338379	NP
+338383	NP
+338388	NP
+338395	NP
+338405	NP
+338407	NP
+338411	NP
+338413	NP
+338415	NP
+338420	NP
+AdjP
+338430	NP
+338436	NP
+338454	NP
+338465	NP
+338469	NP
+338478	NP
+338484	NP
+338493	NP
+338495	NP
+338499	NP
+338501	NP
+338503	NP
+338508	NP
+338511	NP
+338517	NP
+338521	NP
+338529	NP
+338540	NP
+338545	NP
+338547	NP
+338554	NP
+338558	NP
+338566	NP
+338570	NP
+338578	NP
+338581	NP
+338583	PP
+338585	NP
+338588	NP
+338591	NP
+338593	NP
+NP
+338603	NP
+338608	NP
+338617	NP
+338620	NP
+338625	PP
+338636	PP
+338638	NP
+338647	PP
+338649	NP
+338653	PP
+338655	NP
+338663	NP
+338667	NP
+338672	NP
+338674	PP
+338676	NP
+338682	NP
+338685	NP
+338687	PP
+338689	NP
+338693	NP
+338710	NP
+338714	NP
+338720	NP
+338725	NP
+338727	NP
+338734	NP
+338738	PP
+338742	PP
+338745	NP
+338748	NP
+PP
+338751	NP
+338769	NP
+338776	NP
+338783	NP
+338792	PP
+338794	NP
+338799	NP
+338803	PP
+338811	NP
+338813	NP
+338818	NP
+338824	NP
+338827	NP
+338829	NP
+338836	NP
+338838	NP
+PP
+338853	NP
+338863	NP
+338885	NP
+338893	NP
+338897	NP
+338899	NP
+338901	NP
+338905	NP
+338915	NP
+338931	NP
+PP
+338939	NP
+338947	AdjP
+338949	AdjP
+338960	NP
+338967	NP
+338980	PP
+338982	NP
+338984	NP
+338986	NP
+338990	PP
+338992	NP
+338996	PP
+339016	NP
+339018	NP
+339021	VP
+339032	AdjP
+339042	NP
+339052	NP
+339070	PP
+339072	NP
+339084	NP
+339088	NP
+339090	NP
+339092	NP
+339113	NP
+339122	NP
+339132	NP
+339139	NP
+339141	NP
+339148	NP
+NP
+339156	NP
+PP
+339171	NP
+339173	NP
+NP
+339183	NP
+339193	NP
+339197	NP
+339201	NP
+339206	NP
+339215	NP
+339217	NP
+339219	PP
+339222	NP
+339237	NP
+339239	NP
+339241	NP
+339247	NP
+339249	NP
+339251	NP
+339262	AdjP
+339277	PP
+339281	PP
+339283	PP
+339293	NP
+339295	NP
+PP
+339302	NP
+339312	NP
+339321	NP
+339323	NP
+339325	NP
+PP
+339335	NP
+339339	NP
+NP
+339343	PP
+339349	PP
+339351	NP
+339353	NP
+339356	PP
+339365	NP
+339367	NP
+339369	NP
+339371	NP
+339373	NP
+339378	NP
+339380	NP
+339382	NP
+339384	NP
+339386	NP
+339391	NP
+339397	NP
+339406	NP
+339420	NP
+339422	NP
+339426	NP
+339437	NP
+339443	NP
+PP
+339446	NP
+339453	NP
+339455	NP
+339460	PP
+339462	PP
+339464	NP
+339466	NP
+339473	NP
+339482	NP
+339484	NP
+339490	NP
+339495	NP
+339497	NP
+339499	NP
+339511	NP
+339516	NP
+339533	NP
+339535	NP
+339543	NP
+339548	PP
+339550	NP
+339554	PP
+339556	NP
+339565	PP
+339568	PP
+339573	NP
+339575	NP
+339577	NP
+339580	PP
+339582	NP
+339586	NP
+339590	NP
+339592	PP
+339596	NP
+339598	PP
+339606	NP
+339611	NP
+NP
+339614	PP
+339622	NP
+339625	NP
+339627	NP
+339629	NP
+339633	NP
+339638	NP
+339641	AdjP
+339643	NP
+339650	NP
+339655	NP
+339657	PP
+339659	NP
+339663	NP
+NP
+339674	NP
+339684	NP
+339687	NP
+339692	NP
+339699	NP
+339704	NP
+339713	NP
+339731	VP
+339745	NP
+339757	PP
+339761	PP
+339764	AdvP
+339769	NP
+339771	NP
+339778	NP
+NP
+339785	NP
+339789	NP
+339793	NP
+339804	AdjP
+339810	NP
+339817	NP
+339826	NP
+339829	NP
+339834	NP
+339836	NP
+339839	NP
+339841	NP
+339845	NP
+339849	NP
+339851	NP
+PP
+339854	NP
+339861	NP
+339875	NP
+339884	NP
+339888	NP
+339890	PP
+339892	NP
+339899	NP
+339901	NP
+339906	NP
+339910	NP
+339916	NP
+339922	NP
+339933	NP
+NP
+339952	NP
+339960	NP
+339964	NP
+339968	AdvP
+339972	NP
+339976	NP
+339980	NP
+339982	NP
+339984	NP
+339992	NP
+339996	NP
+340015	NP
+NP
+340018	NP
+340021	PP
+340025	PP
+340034	AdjP
+340040	NP
+340050	NP
+340061	NP
+340073	NP
+340075	NP
+340084	NP
+340089	AdjP
+340092	NP
+340102	NP
+340106	NP
+340110	NP
+340114	NP
+NP
+340120	NP
+340132	NP
+340137	NP
+340140	NP
+340163	NP
+340172	NP
+340176	NP
+340178	NP
+340195	NP
+340206	NP
+340213	NP
+340221	NP
+340225	NP
+340230	NP
+340236	NP
+340238	NP
+340251	NP
+340253	NP
+340256	NP
+340262	NP
+340277	NP
+340279	NP
+340281	PP
+340283	NP
+340295	NP
+340302	NP
+340315	NP
+340319	NP
+340321	NP
+340329	NP
+340334	NP
+340348	NP
+340351	NP
+340370	NP
+340381	NP
+340383	NP
+340385	PP
+340387	NP
+340392	NP
+340402	NP
+340408	PP
+340411	NP
+340416	PP
+340418	NP
+340425	NP
+340430	NP
+340434	NP
+340438	NP
+340448	NP
+340450	NP
+340455	NP
+NP
+340461	NP
+340471	NP
+340488	NP
+340490	PP
+340492	NP
+NP
+340497	NP
+NP
+340500	NP
+340502	NP
+340509	NP
+340511	NP
+340527	NP
+340532	NP
+340540	PP
+340542	NP
+340547	NP
+340551	NP
+NP
+NP
+340556	NP
+340569	NP
+340580	NP
+340586	PP
+340590	NP
+340595	NP
+340599	NP
+340615	NP
+340617	NP
+340621	NP
+340625	NP
+340636	NP
+340640	NP
+340642	NP
+340644	NP
+340650	NP
+340652	NP
+340654	NP
+340660	NP
+340671	NP
+340675	NP
+340678	NP
+340684	NP
+340686	NP
+340688	NP
+340691	NP
+340700	PP
+340704	NP
+340709	NP
+340715	NP
+340717	PP
+340727	NP
+NP
+340737	NP
+340741	NP
+340743	NP
+340748	NP
+340754	NP
+340756	NP
+340760	NP
+340763	PP
+340766	PP
+340783	NP
+340785	NP
+340791	NP
+340795	NP
+340797	NP
+340801	NP
+NP
+340817	NP
+340819	NP
+NP
+340829	NP
+340848	NP
+340850	NP
+340852	NP
+340859	NP
+340868	NP
+340870	NP
+340875	PP
+340878	NP
+340885	NP
+340891	NP
+340896	NP
+340900	NP
+340904	NP
+340906	NP
+340910	NP
+340915	NP
+340917	NP
+340919	NP
+340924	NP
+340935	NP
+340939	NP
+340946	NP
+340948	NP
+340957	NP
+340961	NP
+340963	NP
+340967	NP
+340969	NP
+340986	NP
+340989	NP
+340999	NP
+341010	NP
+341018	NP
+341023	NP
+341027	NP
+341029	NP
+341038	NP
+341040	NP
+341044	NP
+341046	NP
+341048	NP
+341050	NP
+341057	NP
+341059	NP
+341066	NP
+341068	NP
+341070	NP
+341078	NP
+341087	NP
+341089	NP
+PP
+341093	NP
+341107	NP
+341114	PP
+341119	PP
+341121	NP
+341123	NP
+341137	NP
+PP
+341145	NP
+341147	PP
+341158	NP
+341162	NP
+341173	PP
+341176	PP
+341191	NP
+341193	NP
+341207	NP
+341209	NP
+341217	NP
+341220	NP
+341224	NP
+341229	NP
+341233	NP
+341235	NP
+341252	NP
+341254	NP
+341259	NP
+341261	NP
+341266	NP
+341268	NP
+341270	NP
+341274	NP
+341276	NP
+341278	NP
+341292	NP
+341294	NP
+341296	NP
+341298	NP
+341305	NP
+341311	NP
+341313	NP
+341317	NP
+341329	NP
+341338	NP
+341345	NP
+341349	NP
+341353	NP
+341355	PP
+341360	NP
+341364	NP
+341366	NP
+341368	NP
+341372	NP
+341374	NP
+341385	NP
+341387	NP
+341389	NP
+341403	NP
+341424	NP
+341427	NP
+341435	NP
+341437	NP
+341447	NP
+341451	NP
+341465	NP
+341467	NP
+341477	NP
+341487	NP
+341489	NP
+341494	NP
+341497	NP
+341499	NP
+341503	NP
+341507	NP
+341512	NP
+341514	NP
+341521	NP
+341524	NP
+341528	NP
+341532	NP
+341537	NP
+341539	NP
+341541	NP
+341545	NP
+341547	NP
+341553	NP
+341555	NP
+341582	NP
+341584	NP
+341593	NP
+341611	NP
+341619	NP
+341632	NP
+341636	NP
+341641	NP
+341649	NP
+341654	NP
+341656	NP
+341660	PP
+341662	NP
+341664	NP
+341668	NP
+341683	NP
+341685	NP
+341689	NP
+341691	NP
+341711	NP
+341715	NP
+341718	NP
+341720	NP
+341722	PP
+341725	NP
+341728	NP
+341732	NP
+341735	NP
+341739	NP
+341743	NP
+341756	NP
+341758	NP
+341760	NP
+341767	NP
+341769	NP
+341775	NP
+341788	NP
+341796	NP
+341798	NP
+341803	NP
+341810	NP
+PP
+341818	NP
+341820	NP
+PP
+341827	NP
+341834	PP
+341836	NP
+341842	PP
+341844	NP
+341847	PP
+341852	PP
+341854	NP
+341861	NP
+341865	NP
+341869	PP
+341873	PP
+341875	NP
+341880	NP
+341882	NP
+341887	NP
+341889	NP
+341893	NP
+341900	NP
+341902	NP
+341909	NP
+341913	NP
+341915	NP
+341928	NP
+341930	NP
+341939	NP
+341945	NP
+341961	NP
+341963	NP
+341967	NP
+341969	NP
+341973	NP
+341975	NP
+341992	NP
+342016	NP
+342020	NP
+342026	NP
+342028	NP
+342032	NP
+342039	NP
+342046	NP
+342048	NP
+342057	NP
+342059	NP
+342067	PP
+342069	NP
+342077	NP
+342084	NP
+342103	NP
+342107	NP
+342110	NP
+342114	PP
+342116	NP
+342122	NP
+342129	NP
+342131	NP
+342135	NP
+342140	NP
+342143	NP
+342145	PP
+342153	PP
+342156	PP
+342158	NP
+342160	NP
+342163	PP
+342165	NP
+342167	NP
+342169	NP
+342172	PP
+342174	NP
+342176	NP
+342178	NP
+342180	NP
+342182	PP
+342184	NP
+342186	NP
+342188	NP
+342191	PP
+342193	NP
+342195	NP
+342197	NP
+342199	NP
+342202	PP
+342204	NP
+342206	NP
+342209	PP
+342215	PP
+342217	NP
+342224	NP
+342231	NP
+342236	NP
+342249	NP
+342256	NP
+342261	NP
+342267	NP
+342269	NP
+342295	PP
+342299	PP
+342311	NP
+342320	NP
+342322	NP
+342330	NP
+342335	NP
+342341	NP
+342346	PP
+342348	NP
+342352	PP
+342354	PP
+342356	NP
+342367	PP
+342371	PP
+342381	NP
+342384	NP
+342386	NP
+342388	NP
+342391	NP
+342394	NP
+342396	PP
+342398	NP
+342404	NP
+342420	NP
+342424	NP
+342426	NP
+342428	NP
+NP
+PP
+342435	NP
+342437	NP
+342446	NP
+342449	NP
+342453	NP
+342455	NP
+342463	NP
+342469	PP
+342492	NP
+342494	NP
+342499	NP
+342501	PP
+342503	NP
+NP
+342509	NP
+342511	NP
+342513	PP
+342515	NP
+342519	NP
+342525	NP
+342544	NP
+342550	NP
+342557	NP
+342562	NP
+342564	NP
+342566	NP
+342571	NP
+342573	NP
+342575	NP
+342599	PP
+342608	NP
+342610	NP
+342616	NP
+342618	NP
+342623	NP
+342625	NP
+342632	NP
+342637	NP
+342639	NP
+342648	NP
+342654	NP
+NP
+342663	NP
+342665	NP
+342667	NP
+342669	NP
+342677	NP
+342695	NP
+342697	NP
+342701	NP
+342703	NP
+342708	NP
+342723	NP
+342728	NP
+342742	NP
+342744	NP
+342750	NP
+342758	NP
+342760	NP
+342762	NP
+342764	NP
+342770	NP
+342772	NP
+342780	NP
+342785	NP
+342787	NP
+342801	NP
+342807	NP
+342812	NP
+342820	NP
+342835	PP
+342838	PP
+342842	PP
+342846	NP
+342848	NP
+342850	NP
+342852	NP
+342863	NP
+342869	NP
+NP
+342878	NP
+342880	NP
+342882	NP
+342886	NP
+342888	NP
+342890	PP
+342894	NP
+342897	NP
+342899	NP
+342906	NP
+342911	PP
+342913	NP
+342930	NP
+342938	NP
+NP
+342946	NP
+342952	NP
+342954	NP
+342956	NP
+342960	NP
+342962	NP
+342964	NP
+342971	NP
+342981	NP
+342985	NP
+342991	PP
+342993	NP
+342997	NP
+343001	NP
+343007	NP
+343009	NP
+343011	NP
+343013	NP
+343019	PP
+343021	NP
+343023	NP
+343025	NP
+343044	NP
+343048	NP
+343054	NP
+343062	NP
+343064	NP
+343084	NP
+343086	NP
+343091	NP
+343095	NP
+343103	NP
+343105	NP
+343107	NP
+343113	NP
+343119	NP
+343121	NP
+343123	NP
+343128	NP
+343133	NP
+343135	NP
+343140	NP
+343142	NP
+343151	NP
+343184	NP
+343186	NP
+343188	NP
+343194	NP
+343199	NP
+343214	NP
+343254	NP
+343262	NP
+343267	NP
+343273	NP
+343275	NP
+343277	NP
+343279	NP
+343285	NP
+343288	NP
+343292	NP
+343296	NP
+343300	NP
+343310	NP
+343321	NP
+343326	NP
+343333	NP
+343338	NP
+343342	NP
+343347	NP
+343349	NP
+343354	NP
+343356	NP
+343366	NP
+343368	NP
+343384	NP
+343388	NP
+343395	NP
+NP
+343399	NP
+343414	NP
+343421	NP
+343429	NP
+343431	NP
+343433	NP
+343448	NP
+343451	NP
+343453	NP
+343455	NP
+343458	NP
+343460	PP
+343462	NP
+343466	NP
+343468	NP
+343477	NP
+343484	NP
+343488	NP
+343490	NP
+343513	NP
+343534	NP
+343537	NP
+343539	PP
+343549	NP
+343575	NP
+343584	NP
+343593	NP
+343612	NP
+343621	NP
+343623	NP
+343643	NP
+343659	NP
+343661	NP
+343665	NP
+343667	NP
+343674	NP
+343676	NP
+343680	NP
+343682	NP
+343684	NP
+343690	NP
+343692	NP
+343694	NP
+343699	NP
+343701	NP
+343707	NP
+NP
+343710	NP
+343712	NP
+343723	NP
+343725	NP
+343747	PP
+343754	NP
+343756	NP
+343758	NP
+343760	NP
+343768	NP
+343770	NP
+343773	NP
+343777	NP
+343780	NP
+343783	NP
+343785	NP
+343791	NP
+343797	NP
+343800	PP
+343802	NP
+343804	NP
+343808	PP
+343814	NP
+343819	NP
+343821	NP
+343829	PP
+343833	PP
+343841	NP
+343849	NP
+343854	NP
+343856	NP
+343861	NP
+343863	NP
+343871	NP
+343873	NP
+343880	NP
+343882	NP
+343892	PP
+343896	PP
+343925	NP
+343938	NP
+343940	NP
+343942	NP
+343946	NP
+343948	NP
+NP
+343969	NP
+343971	NP
+343987	NP
+343993	NP
+343997	NP
+344001	NP
+344022	NP
+344024	NP
+344026	NP
+344030	NP
+344032	NP
+344038	NP
+344040	NP
+344044	NP
+344046	NP
+344048	NP
+344050	NP
+344061	PP
+344068	NP
+344070	NP
+344074	NP
+344076	NP
+344078	NP
+344082	NP
+344084	NP
+344086	NP
+344088	NP
+344090	NP
+344092	NP
+344094	NP
+344100	NP
+344107	NP
+344115	NP
+344117	NP
+344119	NP
+344121	NP
+344126	NP
+344132	NP
+344134	NP
+344136	NP
+344138	NP
+344153	NP
+344157	NP
+344165	NP
+344175	NP
+344177	NP
+344197	NP
+344199	NP
+344201	NP
+344203	NP
+344209	NP
+344227	NP
+344232	NP
+344236	PP
+344242	NP
+344254	NP
+344256	NP
+344262	NP
+344264	NP
+344266	NP
+344287	NP
+344291	NP
+344296	NP
+344324	NP
+344326	NP
+344331	NP
+344333	NP
+344335	NP
+344338	NP
+344340	PP
+344346	NP
+344348	NP
+344354	NP
+344358	NP
+344366	NP
+344373	NP
+344378	NP
+344380	NP
+344383	NP
+344385	NP
+NP
+344389	PP
+344393	NP
+344397	NP
+344401	NP
+344405	NP
+344409	NP
+344413	NP
+344421	NP
+344424	NP
+344426	PP
+344430	NP
+344435	NP
+344442	NP
+344444	NP
+344450	NP
+344452	NP
+344454	PP
+344466	NP
+344468	NP
+344470	NP
+344474	NP
+344479	NP
+344481	NP
+344488	NP
+344492	NP
+NP
+344511	NP
+344513	NP
+344525	NP
+PP
+344529	NP
+344531	NP
+344535	PP
+344539	PP
+344556	NP
+344573	NP
+344575	NP
+344584	NP
+344591	NP
+344597	NP
+344601	NP
+344603	NP
+344612	NP
+344615	NP
+344632	NP
+344636	NP
+344638	NP
+344656	NP
+344660	NP
+344663	NP
+344671	NP
+344673	NP
+344675	NP
+344680	NP
+344687	PP
+344689	PP
+344693	PP
+344695	PP
+344700	PP
+344702	NP
+344706	NP
+344708	NP
+344717	NP
+344723	NP
+344727	NP
+344732	NP
+344734	NP
+344736	NP
+344740	NP
+344742	NP
+344744	NP
+344754	NP
+344777	NP
+344779	PP
+344799	NP
+344801	NP
+344808	NP
+344812	NP
+344820	NP
+344823	NP
+344825	NP
+344827	NP
+344831	NP
+344833	NP
+NP
+344836	PP
+344838	NP
+344841	PP
+344855	NP
+NP
+344864	NP
+344866	NP
+344877	NP
+344880	NP
+344882	PP
+344886	NP
+344892	NP
+PP
+344898	NP
+344900	NP
+344904	NP
+344909	NP
+344919	PP
+344921	NP
+344923	NP
+344927	PP
+344929	NP
+344931	NP
+344935	NP
+344937	NP
+344943	NP
+344945	NP
+344952	NP
+344954	NP
+344984	NP
+344988	NP
+344995	NP
+345007	NP
+345016	NP
+345028	NP
+345035	NP
+345037	NP
+345041	NP
+345046	NP
+345048	NP
+345050	NP
+345054	NP
+345060	NP
+345064	NP
+345073	NP
+345077	NP
+345081	NP
+345085	NP
+345094	NP
+345101	NP
+NP
+345105	NP
+345110	NP
+345112	NP
+345124	NP
+345129	NP
+345133	NP
+345138	NP
+345144	NP
+345151	PP
+345153	NP
+345155	NP
+345159	NP
+345179	NP
+345183	NP
+345185	NP
+345188	NP
+345190	NP
+345193	NP
+345195	NP
+345200	NP
+345203	PP
+345207	PP
+345211	PP
+345215	PP
+345217	NP
+345221	NP
+345227	NP
+345237	NP
+345249	NP
+345256	NP
+345264	NP
+345269	NP
+345278	NP
+345284	NP
+345289	PP
+345295	NP
+345310	NP
+345318	NP
+345324	NP
+345332	NP
+345334	NP
+345336	NP
+345338	NP
+345340	NP
+345368	NP
+PP
+345403	NP
+345405	NP
+PP
+345418	NP
+345420	PP
+345424	NP
+345429	NP
+345443	NP
+345445	NP
+345459	NP
+PP
+345466	NP
+345471	NP
+345478	NP
+345482	NP
+345486	NP
+345490	NP
+345492	NP
+345494	NP
+345503	NP
+345509	NP
+345526	NP
+345528	NP
+345538	NP
+345543	NP
+345555	PP
+345559	PP
+345563	PP
+345571	NP
+345578	NP
+345580	NP
+345582	NP
+345586	NP
+345589	NP
+NP
+345593	AdjP
+345595	NP
+345599	NP
+345601	NP
+345607	NP
+345613	NP
+345615	NP
+345621	NP
+NP
+345624	NP
+345627	NP
+345638	NP
+345659	NP
+345664	NP
+345670	NP
+345681	PP
+345690	NP
+345697	NP
+345699	NP
+345701	NP
+345706	NP
+345712	NP
+345718	NP
+345755	NP
+345757	NP
+345782	NP
+345787	PP
+345791	NP
+345804	NP
+345812	NP
+345814	NP
+345818	NP
+345823	NP
+345839	VP
+345847	NP
+NP
+345858	NP
+345860	NP
+345864	NP
+345879	NP
+345901	PP
+345903	PP
+345905	NP
+345909	PP
+345911	PP
+345913	NP
+345925	NP
+345931	NP
+345937	NP
+345943	NP
+345949	NP
+345965	NP
+345969	NP
+NP
+345977	NP
+345992	NP
+346000	NP
+346012	NP
+346014	NP
+346019	NP
+346021	NP
+346037	NP
+346044	NP
+346055	NP
+346073	NP
+346092	NP
+346094	NP
+346144	NP
+346151	NP
+346156	NP
+346158	NP
+346204	NP
+346210	NP
+346217	NP
+346224	NP
+346226	NP
+346237	NP
+346239	PP
+346241	NP
+346257	NP
+346259	NP
+346263	NP
+346266	NP
+346269	NP
+346271	PP
+346277	NP
+346279	NP
+346284	NP
+346296	NP
+346303	NP
+346320	NP
+346324	NP
+346326	NP
+346335	NP
+346342	NP
+346348	NP
+346355	NP
+346357	NP
+346361	PP
+346363	NP
+346367	PP
+346369	NP
+346371	NP
+346373	NP
+346380	NP
+346383	NP
+346387	NP
+346400	NP
+346404	NP
+346410	NP
+346412	NP
+346421	NP
+346425	NP
+346427	NP
+346434	NP
+346440	NP
+346442	NP
+346459	NP
+346465	NP
+346467	NP
+346471	NP
+346473	NP
+346480	NP
+346484	NP
+346486	NP
+346488	NP
+346491	NP
+346498	NP
+346500	NP
+346513	NP
+346517	NP
+346519	NP
+346523	NP
+346527	NP
+346536	NP
+346547	NP
+346552	NP
+346562	NP
+346566	NP
+346568	NP
+346573	NP
+346575	NP
+346579	NP
+346583	NP
+346585	NP
+346587	PP
+346592	NP
+346594	PP
+346596	NP
+346606	NP
+346612	PP
+346614	NP
+346620	PP
+346622	NP
+346624	NP
+346628	PP
+346632	PP
+346634	PP
+346636	NP
+346640	NP
+346642	NP
+346651	NP
+346667	NP
+NP
+346677	NP
+346683	NP
+346705	NP
+346707	NP
+346710	NP
+346713	NP
+346715	PP
+346723	NP
+346729	NP
+346734	NP
+346747	NP
+346749	NP
+346754	PP
+346757	NP
+346759	NP
+346766	PP
+346768	NP
+346770	NP
+346772	NP
+346776	NP
+346782	NP
+346787	NP
+346789	PP
+346791	NP
+346795	NP
+346797	NP
+346800	NP
+346802	PP
+346813	NP
+346818	NP
+346820	NP
+346824	NP
+346830	NP
+346832	NP
+346837	NP
+346840	NP
+346842	PP
+346849	NP
+346863	NP
+346871	NP
+346873	NP
+NP
+346877	PP
+346883	NP
+346885	NP
+346889	NP
+346893	NP
+346897	NP
+346899	NP
+346901	NP
+346903	NP
+346905	NP
+346909	NP
+346911	NP
+PP
+346914	NP
+346920	NP
+346922	NP
+346925	NP
+346927	NP
+346930	PP
+346941	NP
+346944	NP
+346948	NP
+346952	NP
+346956	PP
+346962	NP
+346964	NP
+NP
+346968	PP
+346973	NP
+346975	NP
+NP
+346979	PP
+346985	NP
+346987	NP
+346991	NP
+346993	NP
+346995	PP
+346999	PP
+347001	NP
+347005	NP
+347007	NP
+347010	NP
+347012	PP
+347014	NP
+347029	NP
+347036	NP
+NP
+347040	PP
+347044	NP
+347046	NP
+347059	NP
+347061	NP
+PP
+347075	NP
+347077	NP
+347083	NP
+347085	NP
+PP
+347089	NP
+347093	NP
+347096	NP
+NP
+347101	NP
+347107	NP
+347111	NP
+347115	NP
+347124	NP
+347126	NP
+347132	NP
+347137	NP
+347144	NP
+347146	NP
+347151	NP
+347161	NP
+347166	NP
+347171	NP
+347173	NP
+347179	NP
+347181	NP
+347187	NP
+347190	NP
+347192	NP
+347200	NP
+347202	NP
+347212	NP
+347214	NP
+347226	NP
+347228	NP
+347233	NP
+347235	NP
+347240	NP
+347242	NP
+347244	NP
+347250	NP
+347257	NP
+347259	NP
+347263	NP
+347265	NP
+347271	NP
+347273	NP
+347280	NP
+347284	NP
+347286	NP
+347288	NP
+347292	NP
+347296	NP
+347298	NP
+347301	NP
+347303	NP
+347314	NP
+NP
+347319	NP
+NP
+347322	NP
+347327	PP
+347329	NP
+347335	NP
+347340	NP
+347342	NP
+347344	NP
+347354	NP
+NP
+347358	PP
+347360	NP
+347364	NP
+347367	NP
+347369	NP
+347376	NP
+347389	NP
+347404	NP
+347406	NP
+347408	NP
+347423	NP
+347427	NP
+347432	NP
+347434	NP
+347441	NP
+347445	NP
+347447	NP
+NP
+347450	NP
+347459	NP
+347461	NP
+347464	NP
+347466	NP
+347477	NP
+347480	NP
+347482	NP
+347489	NP
+347491	NP
+347497	NP
+347499	NP
+347502	NP
+347504	NP
+347516	VP
+347520	PP
+347522	NP
+347524	NP
+347528	PP
+347530	NP
+347532	NP
+347538	NP
+347542	NP
+347563	NP
+347565	NP
+347578	NP
+347580	NP
+347585	NP
+347587	NP
+347597	NP
+347602	NP
+347604	NP
+347608	NP
+347612	NP
+347614	NP
+347626	NP
+347628	NP
+347633	NP
+347635	NP
+347639	NP
+NP
+347648	NP
+347650	NP
+347656	NP
+347658	NP
+347660	NP
+347666	NP
+347674	NP
+347676	NP
+347678	NP
+347693	NP
+347703	NP
+347707	NP
+347712	NP
+347714	NP
+347721	NP
+347723	NP
+347730	NP
+347740	NP
+347742	NP
+347752	NP
+347754	NP
+347764	NP
+347766	NP
+347768	NP
+347782	NP
+347811	NP
+347817	NP
+347819	NP
+347830	NP
+347832	PP
+347836	PP
+347840	PP
+347842	NP
+347848	NP
+347850	NP
+347854	NP
+347856	NP
+347860	PP
+347862	NP
+347864	NP
+347868	PP
+347870	NP
+347878	NP
+347882	PP
+347884	NP
+347888	PP
+347890	NP
+347895	NP
+347901	NP
+NP
+347908	NP
+347910	NP
+347912	NP
+NP
+347919	NP
+347922	NP
+347924	PP
+347931	NP
+347935	NP
+347939	NP
+347941	NP
+347943	NP
+NP
+347952	NP
+347954	NP
+347962	NP
+347972	NP
+347979	NP
+347981	NP
+347983	NP
+347990	NP
+347994	NP
+347996	NP
+347998	NP
+348001	NP
+348003	PP
+348007	NP
+348009	NP
+348014	NP
+348016	NP
+348023	NP
+348025	NP
+348029	NP
+348032	NP
+348034	PP
+348036	NP
+348042	NP
+348046	PP
+348048	NP
+AdjP
+348051	NP
+348056	PP
+348058	NP
+348065	NP
+348067	NP
+348069	NP
+348094	PP
+348097	PP
+348099	NP
+348101	PP
+348145	NP
+348153	NP
+348157	NP
+348159	NP
+348165	NP
+348168	NP
+348173	NP
+348175	NP
+348177	NP
+348182	NP
+348197	NP
+348202	NP
+348209	NP
+348220	NP
+348227	NP
+348232	NP
+348245	NP
+348247	NP
+348254	NP
+348256	NP
+348263	NP
+348265	NP
+348272	NP
+NP
+348280	NP
+348282	NP
+NP
+348288	NP
+348296	NP
+348298	NP
+348303	NP
+348305	NP
+348332	NP
+348336	NP
+348338	NP
+348342	NP
+348350	PP
+348354	PP
+348356	NP
+348376	NP
+348378	NP
+348383	NP
+348385	NP
+348392	NP
+348411	NP
+348415	NP
+348424	VP
+348438	NP
+348444	NP
+348459	NP
+348461	NP
+348477	NP
+348482	NP
+348484	NP
+348487	NP
+348494	NP
+NP
+348514	NP
+348524	NP
+NP
+348531	PP
+348536	NP
+348539	NP
+348541	PP
+348548	NP
+348563	NP
+348565	NP
+348569	NP
+348578	NP
+348580	NP
+348594	NP
+348602	NP
+348606	NP
+348611	NP
+348615	VP
+348621	NP
+348625	NP
+348639	NP
+348641	NP
+348643	NP
+348650	NP
+348652	NP
+348656	NP
+348658	NP
+348661	NP
+348663	NP
+348672	NP
+348674	NP
+348681	NP
+348683	NP
+348685	NP
+348689	NP
+348696	NP
+348700	NP
+348710	NP
+348712	NP
+348719	PP
+348721	NP
+348725	PP
+348727	NP
+348734	PP
+348736	NP
+348743	NP
+348748	NP
+348750	NP
+348752	NP
+NP
+348758	NP
+348768	NP
+348801	NP
+348807	NP
+348811	NP
+348816	NP
+348842	NP
+348853	NP
+348855	NP
+348857	NP
+348910	PP
+348912	NP
+348914	NP
+348917	NP
+348924	PP
+348926	NP
+348928	NP
+348930	NP
+348932	NP
+348959	NP
+348963	NP
+348980	NP
+348982	NP
+348987	NP
+348994	NP
+348996	NP
+349012	NP
+349027	NP
+349033	NP
+349035	NP
+349041	NP
+349045	NP
+349047	NP
+PP
+349051	NP
+349062	NP
+349064	NP
+349071	NP
+349075	NP
+349080	NP
+349091	NP
+349099	NP
+349108	NP
+349112	NP
+349130	NP
+349137	NP
+349139	NP
+349151	NP
+349163	NP
+349167	NP
+349182	NP
+349197	NP
+349199	NP
+349221	NP
+349223	NP
+349227	NP
+349232	NP
+349234	NP
+349238	NP
+349244	NP
+349252	NP
+349256	NP
+349260	NP
+349288	NP
+NP
+349302	NP
+349306	NP
+349315	NP
+349322	NP
+349338	NP
+349349	NP
+349351	NP
+349373	VP
+349399	NP
+349401	NP
+NP
+349410	NP
+349418	NP
+349426	NP
+349429	NP
+349433	NP
+349437	NP
+349442	NP
+349446	NP
+349452	NP
+349459	NP
+349461	NP
+NP
+349470	NP
+349481	NP
+349483	NP
+349490	NP
+349492	NP
+349497	NP
+349499	NP
+349504	NP
+349506	NP
+349510	NP
+349518	NP
+349527	NP
+349539	NP
+349541	NP
+349549	NP
+349567	NP
+349569	NP
+349572	NP
+349585	PP
+349589	PP
+349597	NP
+349635	NP
+349648	NP
+349650	NP
+349664	NP
+349674	NP
+349676	NP
+349679	NP
+349686	NP
+349691	NP
+349693	NP
+349700	NP
+349706	NP
+349711	NP
+349718	NP
+349720	NP
+349725	NP
+349735	NP
+NP
+349739	NP
+349745	NP
+349759	NP
+349761	NP
+349765	NP
+349767	NP
+349769	NP
+349782	NP
+349788	NP
+349790	NP
+349792	NP
+349800	NP
+349805	NP
+349807	NP
+349836	NP
+349841	NP
+349846	NP
+349855	NP
+349857	NP
+349865	PP
+349867	NP
+349876	NP
+349883	NP
+349896	NP
+349910	NP
+349919	NP
+349923	NP
+349939	PP
+349943	PP
+349950	PP
+349976	NP
+350006	NP
+350016	NP
+350018	NP
+350023	NP
+350028	NP
+350033	NP
+350036	PP
+350038	NP
+350042	PP
+350044	NP
+350049	NP
+350051	NP
+350056	NP
+350058	NP
+350063	NP
+350065	NP
+350074	NP
+350076	NP
+350083	NP
+350122	NP
+350131	NP
+350137	NP
+350143	NP
+350145	NP
+350160	NP
+350164	NP
+350169	NP
+350173	NP
+350178	NP
+350180	NP
+350184	NP
+350186	NP
+350188	NP
+350194	NP
+350196	NP
+350198	NP
+350210	NP
+350212	NP
+350216	NP
+350218	PP
+350226	NP
+350237	NP
+350242	NP
+350265	NP
+350273	NP
+350279	NP
+350283	NP
+350285	NP
+350290	NP
+350297	NP
+350304	NP
+350308	NP
+350315	NP
+350319	NP
+350321	NP
+350326	NP
+350330	NP
+350341	NP
+350349	NP
+350351	NP
+350353	NP
+350358	NP
+350360	NP
+350364	NP
+350366	NP
+350382	NP
+350385	NP
+350397	NP
+350410	NP
+350420	NP
+350424	NP
+350430	NP
+350466	AdvP
+350471	NP
+350476	NP
+350484	NP
+350488	NP
+350506	NP
+350510	NP
+350514	NP
+350521	NP
+350525	NP
+350533	NP
+350553	NP
+350555	NP
+350561	PP
+350563	NP
+350567	PP
+350569	NP
+350589	NP
+350596	NP
+350603	NP
+350621	NP
+350623	NP
+350632	NP
+350637	NP
+350642	NP
+350647	NP
+350649	NP
+350652	NP
+350654	PP
+350658	NP
+350660	NP
+350665	NP
+350671	NP
+350675	NP
+350679	NP
+350681	NP
+350687	NP
+350689	NP
+350695	NP
+350703	NP
+350705	NP
+350715	NP
+350717	NP
+350721	NP
+350725	NP
+350728	NP
+350734	NP
+350739	NP
+350765	NP
+350770	NP
+350774	NP
+350792	NP
+350799	NP
+350801	NP
+350803	NP
+350812	NP
+350818	NP
+350826	NP
+350834	NP
+350840	NP
+350843	NP
+350853	NP
+350855	NP
+350864	NP
+350873	NP
+350875	NP
+350879	NP
+350881	NP
+350888	NP
+350890	NP
+350908	NP
+350912	NP
+350914	NP
+350929	NP
+350931	NP
+350933	NP
+350939	NP
+350944	PP
+350946	NP
+350952	NP
+350968	NP
+350972	NP
+350982	NP
+350989	NP
+350998	NP
+351005	NP
+351010	NP
+351021	NP
+351024	NP
+NP
+351030	NP
+351065	NP
+NP
+351068	NP
+351073	NP
+351080	NP
+351087	NP
+351100	NP
+351115	NP
+351120	NP
+351124	NP
+351128	NP
+351130	PP
+351138	NP
+351141	NP
+351146	NP
+351160	NP
+351162	NP
+351167	PP
+351172	NP
+351175	NP
+351179	NP
+351183	NP
+351186	NP
+351191	NP
+NP
+351197	NP
+351199	NP
+351205	NP
+351212	NP
+351218	NP
+351236	NP
+351259	PP
+351271	NP
+351291	NP
+NP
+351341	PP
+351345	PP
+351349	PP
+351356	NP
+351358	NP
+351382	NP
+351389	VP
+351397	NP
+351406	NP
+351408	NP
+351417	NP
+351424	NP
+351426	NP
+351428	NP
+351438	NP
+351443	NP
+351451	NP
+351458	NP
+351465	NP
+351467	NP
+351473	NP
+351475	NP
+351494	NP
+351517	NP
+351521	PP
+351525	PP
+351527	NP
+351530	NP
+351543	NP
+351550	NP
+351557	NP
+351562	NP
+351585	NP
+351587	NP
+351589	NP
+351608	PP
+351614	NP
+351619	PP
+351630	NP
+351663	NP
+351665	NP
+351667	NP
+351669	NP
+351675	NP
+351682	NP
+351690	NP
+351700	NP
+351702	NP
+351718	NP
+351727	PP
+351748	NP
+351750	NP
+351754	NP
+351762	NP
+351764	NP
+351768	NP
+351776	NP
+351787	NP
+351798	NP
+351800	NP
+351805	NP
+351807	NP
+351814	NP
+351816	NP
+351819	NP
+351821	PP
+351831	NP
+351833	NP
+NP
+351836	NP
+351839	PP
+351853	PP
+351868	NP
+351872	NP
+351874	NP
+351879	NP
+351881	NP
+351886	NP
+351890	NP
+351900	NP
+351904	NP
+351906	NP
+351916	NP
+NP
+351923	VP
+351932	NP
+351940	PP
+351948	NP
+351952	PP
+351954	NP
+351959	NP
+351961	NP
+351965	NP
+351969	NP
+351971	NP
+351985	NP
+351989	NP
+351998	NP
+352002	NP
+352004	NP
+352007	NP
+352010	NP
+352015	NP
+352017	NP
+352033	NP
+352035	NP
+352049	NP
+352062	NP
+352064	NP
+352073	NP
+352075	NP
+352109	NP
+352119	NP
+352121	NP
+352130	NP
+352139	NP
+352153	NP
+352157	NP
+352164	NP
+NP
+352171	NP
+352186	NP
+352188	NP
+352190	NP
+352214	NP
+352216	NP
+352221	NP
+352224	NP
+352228	NP
+352241	NP
+352247	NP
+352255	NP
+352262	NP
+352268	NP
+352270	NP
+352274	NP
+352276	NP
+352278	NP
+352295	PP
+352298	PP
+352300	NP
+352303	PP
+352305	NP
+352307	NP
+352317	NP
+352322	NP
+352328	NP
+352333	NP
+352337	NP
+352347	NP
+352352	NP
+352357	NP
+352359	NP
+352366	NP
+352368	NP
+352373	NP
+352382	NP
+352384	NP
+352391	NP
+NP
+352399	NP
+352401	NP
+352403	NP
+352408	NP
+352416	NP
+352419	NP
+352421	PP
+352423	NP
+352428	NP
+352430	NP
+352436	NP
+352453	NP
+352489	NP
+352506	NP
+352520	NP
+352527	NP
+352534	NP
+352542	NP
+352551	NP
+352553	NP
+352558	NP
+352569	NP
+352573	NP
+352579	NP
+352581	NP
+352591	NP
+352595	NP
+352597	NP
+352601	NP
+352608	NP
+352610	NP
+352619	NP
+352621	NP
+PP
+352624	NP
+352628	NP
+352633	NP
+352639	NP
+352641	NP
+352649	NP
+352652	NP
+352659	NP
+352663	NP
+352672	NP
+NP
+352678	PP
+352680	NP
+352686	NP
+352689	NP
+352691	NP
+352693	NP
+352701	NP
+NP
+352708	NP
+352710	NP
+352720	NP
+352729	NP
+352737	NP
+352739	NP
+352746	NP
+352749	NP
+352751	NP
+352755	NP
+352757	NP
+352762	NP
+352764	NP
+352766	NP
+352772	PP
+352774	NP
+352778	NP
+352782	NP
+352788	NP
+352790	NP
+352796	NP
+352800	NP
+352802	NP
+352808	NP
+352810	NP
+352819	NP
+352821	NP
+352826	NP
+352828	NP
+352830	NP
+352837	NP
+352845	NP
+352849	NP
+352856	NP
+352858	NP
+352863	NP
+352878	NP
+352880	NP
+352886	VP
+352894	NP
+352901	NP
+352918	NP
+352922	NP
+PP
+352931	NP
+352934	NP
+352939	NP
+352941	NP
+352943	NP
+352948	NP
+352953	NP
+352957	PP
+352959	NP
+352963	PP
+352965	NP
+352969	NP
+352995	NP
+352997	NP
+353000	NP
+353002	NP
+353008	NP
+353031	NP
+353045	NP
+353051	NP
+353060	NP
+353062	NP
+353065	NP
+353067	PP
+353074	NP
+353076	NP
+NP
+353105	NP
+353114	PP
+353137	NP
+353139	NP
+353143	NP
+353145	NP
+353152	NP
+353154	NP
+353164	NP
+353169	NP
+353199	NP
+353204	NP
+353211	NP
+353216	NP
+353220	NP
+353242	NP
+NP
+353247	NP
+353249	PP
+353251	NP
+353263	NP
+353276	NP
+353290	NP
+353295	NP
+353300	NP
+353305	NP
+353309	NP
+353311	NP
+353313	NP
+353320	NP
+353325	NP
+353327	NP
+353333	NP
+353339	NP
+353344	NP
+353346	NP
+353348	NP
+353354	NP
+353362	PP
+353366	PP
+353373	PP
+353376	PP
+353382	PP
+353385	PP
+353394	VP
+353401	NP
+353403	NP
+353424	PP
+353428	PP
+353432	NP
+353436	NP
+353438	NP
+353445	NP
+353456	NP
+353458	NP
+353461	PP
+353463	NP
+353467	PP
+353471	NP
+353478	NP
+353482	NP
+353490	PP
+353495	NP
+353499	NP
+353503	NP
+353505	NP
+353521	NP
+353523	NP
+353532	NP
+353536	NP
+353538	NP
+353543	NP
+353545	NP
+353547	NP
+353549	NP
+353556	NP
+353558	NP
+353566	NP
+353568	NP
+353574	NP
+353576	NP
+353582	NP
+353584	NP
+353588	NP
+353590	NP
+353611	NP
+353613	NP
+353619	NP
+353623	NP
+353625	NP
+353630	NP
+353635	NP
+353637	NP
+353641	NP
+353645	NP
+353647	NP
+353649	NP
+353651	NP
+353663	NP
+353665	NP
+353682	NP
+353690	NP
+353694	NP
+353703	NP
+353708	NP
+353717	NP
+353719	NP
+353727	NP
+353729	NP
+353734	NP
+353736	NP
+353740	NP
+353742	NP
+353746	NP
+353751	VP
+353755	NP
+353760	VP
+353766	NP
+353768	NP
+NP
+353774	NP
+353776	NP
+353782	NP
+353784	NP
+353786	NP
+353788	NP
+353790	NP
+353792	NP
+353796	NP
+353817	NP
+353819	NP
+353823	NP
+353825	NP
+353827	NP
+353829	NP
+353831	NP
+353833	NP
+353837	NP
+353841	NP
+353846	NP
+353851	NP
+353853	NP
+353868	NP
+353870	NP
+353874	NP
+353879	NP
+353881	NP
+353883	NP
+353887	NP
+353889	NP
+353901	NP
+353903	NP
+353905	NP
+353909	NP
+353911	NP
+353913	NP
+353928	NP
+353930	NP
+353932	NP
+353943	NP
+353963	NP
+353969	NP
+353971	NP
+353973	NP
+353980	NP
+353982	NP
+353984	NP
+353989	NP
+353997	NP
+353999	NP
+354001	NP
+354004	PP
+354007	PP
+354011	NP
+354027	NP
+354029	NP
+354031	NP
+354033	NP
+354039	NP
+NP
+354045	NP
+354050	PP
+354053	NP
+354055	NP
+354058	NP
+354060	PP
+354069	NP
+354082	NP
+354088	NP
+354094	NP
+354096	NP
+354103	NP
+354107	NP
+354114	PP
+354120	NP
+354125	NP
+354134	NP
+354140	NP
+354142	NP
+354144	NP
+354149	PP
+354151	NP
+354159	NP
+354161	NP
+354167	PP
+354169	NP
+354171	NP
+354195	NP
+354197	NP
+354222	NP
+354245	NP
+354253	NP
+354255	NP
+354260	VP
+354266	NP
+354273	NP
+354275	NP
+354302	NP
+354304	NP
+354312	NP
+354332	NP
+354335	PP
+354337	NP
+354340	PP
+354343	PP
+354346	PP
+354349	PP
+354352	PP
+354355	PP
+354358	PP
+354361	PP
+354364	PP
+354367	PP
+354370	PP
+354373	PP
+354376	PP
+354379	PP
+354381	NP
+354384	PP
+354386	NP
+354389	PP
+354391	NP
+354394	PP
+354396	NP
+354399	PP
+354401	NP
+354403	NP
+354405	NP
+354407	NP
+354409	NP
+354415	PP
+354421	PP
+354442	NP
+354449	NP
+354456	NP
+354458	NP
+354463	NP
+354469	VP
+354494	NP
+354511	NP
+354530	NP
+354535	NP
+354537	NP
+354544	NP
+354552	NP
+354554	NP
+354571	NP
+354573	NP
+354575	NP
+354584	NP
+354594	NP
+354598	NP
+354600	NP
+354604	PP
+354607	PP
+354609	NP
+354611	NP
+354615	PP
+354617	PP
+354619	NP
+354624	NP
+354626	NP
+354629	NP
+354631	NP
+354634	NP
+354636	NP
+354638	NP
+354640	PP
+354647	NP
+354652	NP
+354676	NP
+PP
+354681	NP
+354683	PP
+354689	NP
+NP
+354696	NP
+354725	PP
+354729	PP
+354733	PP
+354736	NP
+354738	NP
+354741	NP
+354743	PP
+354749	NP
+354756	NP
+354758	NP
+354764	NP
+354766	NP
+354771	NP
+354775	NP
+354789	NP
+354791	NP
+NP
+354795	PP
+354800	NP
+354806	NP
+NP
+354824	NP
+354826	NP
+354828	NP
+354833	NP
+354835	NP
+354837	NP
+354842	NP
+354844	NP
+354847	NP
+354849	NP
+354851	NP
+354853	NP
+354857	NP
+354859	NP
+PP
+354863	NP
+354867	NP
+354869	NP
+354871	NP
+354873	NP
+354877	PP
+354881	PP
+354885	NP
+354888	NP
+354892	NP
+354894	NP
+354897	NP
+354900	NP
+354902	PP
+354904	NP
+354910	NP
+354912	NP
+354918	NP
+354928	NP
+NP
+354943	NP
+354947	NP
+354949	NP
+354951	PP
+354954	PP
+354960	PP
+354962	NP
+354964	NP
+354972	NP
+354974	NP
+354978	NP
+354980	NP
+NP
+354983	NP
+354989	NP
+354992	NP
+354994	NP
+355005	NP
+355013	NP
+355017	NP
+355028	NP
+355050	NP
+355052	NP
+355056	NP
+355060	NP
+355062	NP
+355067	NP
+355069	NP
+355073	NP
+355075	NP
+355088	NP
+355093	NP
+355099	NP
+355101	NP
+355118	NP
+355120	NP
+355122	PP
+355124	NP
+355128	NP
+355130	NP
+355137	NP
+355144	NP
+NP
+355153	NP
+355156	NP
+NP
+355159	NP
+355164	NP
+355170	NP
+NP
+355180	PP
+355182	PP
+355186	PP
+355188	PP
+355193	NP
+355199	NP
+355202	NP
+355204	PP
+355210	NP
+355214	NP
+PP
+355220	NP
+355223	NP
+355226	NP
+355231	NP
+355234	NP
+355236	NP
+355240	NP
+355242	NP
+355244	PP
+355250	NP
+355252	NP
+355259	NP
+355262	NP
+355264	PP
+355266	NP
+355272	NP
+355282	NP
+355291	NP
+355293	NP
+355296	NP
+355298	PP
+355302	NP
+NP
+355309	VP
+355320	NP
+NP
+355333	NP
+NP
+355337	PP
+355341	PP
+355343	PP
+355357	PP
+355361	PP
+355382	NP
+355384	NP
+355391	NP
+355395	NP
+355408	NP
+355413	NP
+355415	NP
+355417	NP
+355423	NP
+355432	NP
+355434	NP
+NP
+355439	VP
+355443	NP
+355445	NP
+355450	NP
+355456	NP
+355458	NP
+355460	NP
+NP
+355468	NP
+355471	NP
+NP
+355474	NP
+355476	NP
+355479	PP
+355481	NP
+355483	NP
+355485	NP
+355489	NP
+NP
+355492	NP
+355496	PP
+355500	PP
+355505	PP
+355509	NP
+355511	NP
+NP
+NP
+355515	NP
+355518	PP
+355524	NP
+355526	NP
+355528	NP
+355531	NP
+355537	NP
+355539	NP
+355544	NP
+355560	NP
+355573	NP
+355575	NP
+355577	NP
+355584	NP
+355590	NP
+355592	NP
+355595	NP
+355597	NP
+355599	NP
+355606	NP
+355608	NP
+355610	NP
+355620	NP
+355624	PP
+355640	NP
+355642	NP
+355647	PP
+355651	PP
+355653	PP
+355655	NP
+355662	NP
+355674	NP
+355676	NP
+355686	NP
+355688	PP
+355705	NP
+355710	NP
+355712	NP
+355714	NP
+355720	NP
+355729	NP
+355733	NP
+355735	NP
+355737	NP
+355741	NP
+355745	NP
+355750	NP
+355756	NP
+355758	NP
+355764	NP
+355766	PP
+355770	NP
+355774	NP
+355789	NP
+355810	NP
+355812	NP
+355816	NP
+355822	NP
+355826	NP
+355829	NP
+355831	PP
+355841	NP
+355845	NP
+355850	NP
+355873	NP
+NP
+355881	NP
+355883	NP
+355892	NP
+355910	NP
+355917	NP
+355919	NP
+355921	NP
+355932	NP
+355944	NP
+355948	NP
+355954	NP
+355958	NP
+355964	NP
+355966	NP
+355970	NP
+355974	NP
+355978	NP
+355980	NP
+355997	NP
+355999	NP
+356001	NP
+356003	NP
+356045	PP
+356049	NP
+356086	NP
+356091	NP
+356093	PP
+356096	NP
+356098	NP
+356100	NP
+356102	NP
+356109	NP
+356111	NP
+356114	NP
+356116	NP
+356122	NP
+356128	NP
+356135	NP
+356139	NP
+356143	NP
+356152	NP
+356157	NP
+356163	NP
+356169	NP
+356171	PP
+356175	NP
+356183	NP
+356191	NP
+356195	NP
+356197	NP
+356206	NP
+356213	NP
+356217	NP
+356221	NP
+356229	NP
+356244	NP
+356246	NP
+356248	NP
+356268	NP
+356278	NP
+356285	NP
+356287	NP
+356291	PP
+356294	PP
+356297	PP
+356300	PP
+356315	NP
+356323	NP
+356325	NP
+356331	NP
+356342	NP
+356344	NP
+356352	NP
+356385	NP
+356387	NP
+356405	NP
+356410	NP
+356423	NP
+356425	NP
+356443	NP
+356453	NP
+356466	NP
+356469	NP
+356485	NP
+NP
+356493	AdvP
+356498	NP
+356500	NP
+356514	NP
+356526	NP
+356533	NP
+356549	NP
+356567	NP
+356572	NP
+356579	NP
+356581	NP
+356588	NP
+356593	PP
+356597	PP
+356599	PP
+356607	NP
+356609	NP
+356618	NP
+356621	NP
+356625	NP
+356627	NP
+356630	NP
+356637	NP
+356639	NP
+356641	NP
+356645	NP
+356647	NP
+356649	NP
+356651	NP
+356655	NP
+356660	NP
+356665	PP
+356669	PP
+356673	PP
+356688	NP
+356690	NP
+PP
+356694	NP
+356698	NP
+356700	NP
+356710	NP
+356722	NP
+356724	NP
+356729	NP
+356731	NP
+356737	NP
+356739	NP
+356741	NP
+356743	NP
+356752	NP
+356754	NP
+356756	NP
+356764	NP
+356768	NP
+356775	NP
+356777	NP
+356785	NP
+356787	PP
+356798	NP
+356808	NP
+356825	NP
+356832	NP
+356834	NP
+NP
+356838	PP
+356840	NP
+356848	NP
+356850	NP
+356856	NP
+356860	NP
+356862	NP
+356864	PP
+356866	NP
+356868	NP
+356872	NP
+356874	NP
+356876	NP
+356883	NP
+356885	NP
+356890	NP
+356892	NP
+356896	NP
+356903	NP
+356914	NP
+356916	NP
+PP
+356928	NP
+356940	NP
+356945	NP
+356947	NP
+356949	NP
+356954	NP
+356959	NP
+356961	NP
+356964	NP
+356968	NP
+356971	VP
+356977	NP
+356979	NP
+356981	NP
+356984	NP
+356986	PP
+356990	VP
+356995	NP
+357004	NP
+357020	NP
+357036	NP
+357038	PP
+357043	NP
+357045	NP
+357049	NP
+357063	NP
+357065	NP
+357082	NP
+357084	NP
+357093	NP
+357095	NP
+357101	NP
+357105	NP
+357123	NP
+357128	NP
+357143	VP
+357152	NP
+357160	PP
+357165	NP
+357167	NP
+357174	NP
+357181	NP
+357183	NP
+357185	NP
+357195	AdvP
+357206	NP
+357211	NP
+357224	NP
+357229	NP
+357234	NP
+357264	NP
+357267	NP
+357269	NP
+357271	NP
+357279	NP
+357281	NP
+357288	NP
+357290	NP
+357301	PP
+357303	NP
+357309	PP
+357311	NP
+357322	PP
+357324	NP
+357328	PP
+357330	NP
+357341	NP
+357343	PP
+357364	NP
+357369	PP
+357373	NP
+357375	NP
+357380	NP
+357391	NP
+357393	NP
+357395	NP
+357404	NP
+357422	NP
+357424	NP
+357426	NP
+357438	NP
+357442	NP
+357444	NP
+357453	NP
+357455	NP
+357459	NP
+357466	NP
+357471	NP
+357478	NP
+357480	NP
+357485	NP
+357496	NP
+357498	NP
+357504	NP
+357508	NP
+357510	NP
+357539	NP
+357545	NP
+357551	NP
+357564	NP
+357566	NP
+357568	NP
+357591	NP
+357605	NP
+357607	NP
+357628	NP
+357630	NP
+357632	PP
+357659	NP
+357667	NP
+357681	NP
+357683	NP
+357685	NP
+357692	NP
+357694	NP
+357696	NP
+357699	VP
+357705	NP
+357707	NP
+357713	NP
+357722	PP
+357733	NP
+357735	NP
+357737	NP
+357741	NP
+357743	NP
+357747	NP
+357770	NP
+357772	NP
+357798	NP
+357800	NP
+357808	NP
+NP
+357812	PP
+357814	NP
+357816	NP
+357832	NP
+357839	NP
+357856	NP
+357867	NP
+357880	NP
+357884	NP
+357886	PP
+357888	NP
+357892	NP
+357894	PP
+357896	NP
+357902	PP
+357904	NP
+357911	PP
+357913	NP
+357923	NP
+357934	NP
+357939	NP
+357944	NP
+357946	NP
+357951	NP
+357963	NP
+357965	NP
+357984	PP
+357990	NP
+357994	NP
+357996	NP
+358003	NP
+358005	NP
+358009	NP
+358011	NP
+358013	NP
+358019	NP
+358023	NP
+358039	NP
+358043	NP
+358078	NP
+358098	NP
+358100	NP
+358108	AdvP
+358114	NP
+358116	NP
+358121	NP
+358126	NP
+358129	PP
+358131	NP
+358134	PP
+358138	NP
+358160	NP
+358167	NP
+358179	NP
+358181	NP
+358183	NP
+358203	NP
+358205	AdjP
+358217	NP
+358219	NP
+358232	NP
+358237	NP
+358246	NP
+358250	NP
+358257	NP
+358261	NP
+358267	NP
+358274	NP
+358279	NP
+358281	NP
+358288	NP
+358298	NP
+358303	NP
+358312	NP
+358320	NP
+358322	NP
+358326	NP
+358332	NP
+358336	NP
+358356	NP
+358358	NP
+358360	NP
+358366	NP
+358373	NP
+358375	NP
+358386	NP
+358388	NP
+358394	NP
+358396	NP
+358399	NP
+358401	NP
+358416	NP
+358420	NP
+358425	PP
+358431	PP
+358433	NP
+358435	NP
+358437	NP
+358444	NP
+358446	NP
+358450	NP
+358452	NP
+358456	NP
+358459	NP
+358461	NP
+358468	NP
+358470	NP
+358476	NP
+NP
+358482	PP
+358484	NP
+358495	NP
+358497	PP
+358509	NP
+358518	NP
+358520	NP
+358526	NP
+358528	NP
+358536	NP
+358538	NP
+358542	NP
+358551	NP
+358570	NP
+358572	NP
+358574	NP
+358576	NP
+358580	NP
+358582	NP
+358584	NP
+358586	NP
+358593	NP
+358595	NP
+358597	PP
+358599	NP
+358601	NP
+358604	NP
+358606	NP
+358608	NP
+358612	NP
+358614	NP
+358616	NP
+358618	NP
+358624	NP
+358631	NP
+358633	NP
+358635	NP
+358639	NP
+358641	NP
+358647	NP
+358649	NP
+358651	NP
+358653	NP
+358659	NP
+358662	NP
+358664	PP
+358666	NP
+358670	NP
+358672	PP
+358674	NP
+358682	NP
+358688	NP
+358690	NP
+358692	NP
+358694	NP
+358701	NP
+358703	NP
+358708	NP
+358715	NP
+358717	NP
+358719	NP
+358722	NP
+358724	NP
+358726	NP
+358728	NP
+358733	NP
+358735	NP
+NP
+358738	NP
+358741	NP
+358745	NP
+358747	NP
+358751	NP
+358753	NP
+358757	NP
+358759	NP
+358761	NP
+358766	NP
+358768	NP
+NP
+PP
+358774	PP
+358776	NP
+358783	NP
+358786	NP
+358788	PP
+358790	NP
+358792	NP
+358798	NP
+358800	NP
+358804	NP
+358806	NP
+358809	NP
+358811	NP
+358817	NP
+358819	NP
+358821	NP
+358830	NP
+358834	NP
+358836	NP
+358838	NP
+358844	NP
+358846	NP
+358848	NP
+358852	NP
+358854	NP
+358856	NP
+358858	NP
+358860	NP
+NP
+358864	PP
+358866	NP
+358871	NP
+NP
+358874	NP
+358876	NP
+NP
+358880	PP
+358886	NP
+358888	NP
+358890	NP
+358892	NP
+358894	NP
+358896	NP
+358900	NP
+358907	NP
+358911	NP
+358916	NP
+358927	NP
+358929	NP
+358931	AdvP
+358934	PP
+358936	NP
+NP
+358942	PP
+358944	PP
+358949	NP
+358951	NP
+358956	PP
+358959	NP
+358962	NP
+358964	NP
+358967	NP
+358969	NP
+358978	NP
+358982	NP
+358989	NP
+358991	NP
+358993	NP
+NP
+359000	NP
+359002	NP
+359004	NP
+359006	NP
+359008	NP
+359012	NP
+359017	NP
+359019	NP
+359021	NP
+359027	NP
+359031	NP
+359033	NP
+359035	NP
+359037	NP
+359041	NP
+359044	NP
+359048	NP
+359056	NP
+359065	NP
+359067	NP
+NP
+359076	VP
+359082	NP
+359092	NP
+359097	NP
+NP
+359100	NP
+359102	NP
+NP
+359106	PP
+359108	NP
+NP
+359111	PP
+359114	PP
+359122	VP
+359131	NP
+359145	NP
+359157	NP
+NP
+359161	PP
+359167	NP
+359169	PP
+359174	NP
+359182	NP
+359184	NP
+359188	AdjP
+359190	NP
+359192	NP
+359194	NP
+359199	AdjP
+359201	PP
+359203	NP
+359214	NP
+359216	NP
+359218	NP
+359222	NP
+359224	NP
+359231	NP
+359233	NP
+359235	NP
+359238	NP
+359242	NP
+359244	NP
+359248	NP
+359250	NP
+359252	NP
+359254	PP
+359263	NP
+359265	NP
+359272	NP
+359278	NP
+359287	NP
+359301	NP
+359305	NP
+359316	NP
+359318	NP
+359322	NP
+359324	NP
+359328	NP
+359330	NP
+359332	NP
+359338	NP
+359348	NP
+359358	NP
+359360	NP
+359370	NP
+NP
+359373	NP
+359378	PP
+359382	NP
+359388	NP
+359391	NP
+359393	NP
+359395	NP
+359412	NP
+NP
+359416	PP
+359418	NP
+359420	NP
+359422	NP
+359428	NP
+359430	NP
+359436	NP
+NP
+359451	NP
+359453	NP
+359461	NP
+359467	NP
+359469	NP
+359472	NP
+359474	NP
+359476	NP
+359481	NP
+359483	NP
+359485	NP
+359487	NP
+359491	NP
+359493	AdjP
+359495	NP
+359498	NP
+359505	NP
+NP
+359509	NP
+359514	NP
+359517	NP
+359522	NP
+359527	NP
+359535	NP
+359539	NP
+359542	PP
+359544	NP
+359548	NP
+359552	NP
+NP
+359556	NP
+359560	NP
+359562	NP
+359567	NP
+359572	NP
+359574	NP
+359587	NP
+359589	NP
+359594	NP
+359596	NP
+NP
+359600	PP
+359608	NP
+359612	NP
+359617	NP
+359621	PP
+359625	PP
+359630	NP
+359632	NP
+359634	NP
+359636	NP
+359640	NP
+359642	NP
+359646	NP
+359648	NP
+359654	NP
+359658	NP
+359660	NP
+359670	NP
+359672	NP
+359686	NP
+359689	NP
+359691	NP
+359696	NP
+359698	NP
+359700	NP
+359702	NP
+359708	NP
+359715	NP
+359723	PP
+359725	NP
+359729	PP
+359735	NP
+359737	NP
+359739	NP
+359741	NP
+359743	NP
+359745	NP
+359751	NP
+359753	NP
+359755	PP
+359761	NP
+359772	NP
+359774	NP
+359778	NP
+359780	NP
+359782	NP
+359785	NP
+359789	NP
+359794	NP
+359796	NP
+359798	NP
+359800	NP
+359803	NP
+359806	NP
+359809	NP
+359813	NP
+359818	NP
+359821	NP
+359824	PP
+359828	PP
+359832	PP
+359835	NP
+359843	NP
+359845	NP
+359847	NP
+359849	NP
+359851	NP
+359865	NP
+359867	NP
+359869	NP
+359871	NP
+359879	NP
+359881	NP
+359888	NP
+359892	NP
+359896	NP
+359900	NP
+359908	NP
+359910	NP
+NP
+NP
+359914	NP
+359917	PP
+359919	NP
+359922	PP
+359924	NP
+359926	NP
+359928	NP
+359930	NP
+359936	PP
+359938	NP
+359940	NP
+359943	NP
+359947	NP
+359949	NP
+359951	NP
+359953	NP
+359955	NP
+359958	PP
+359960	NP
+359963	PP
+359965	NP
+359967	NP
+359969	NP
+359971	NP
+359973	NP
+359982	NP
+359984	NP
+359988	NP
+359990	NP
+NP
+359993	NP
+359996	PP
+359998	NP
+360000	PP
+360002	NP
+360004	NP
+360006	NP
+360023	NP
+360030	NP
+360034	NP
+360038	NP
+NP
+360041	PP
+360045	NP
+360050	NP
+360052	NP
+360056	NP
+NP
+360060	PP
+360071	NP
+360073	NP
+360075	NP
+360078	VP
+360084	NP
+360086	NP
+360091	NP
+360098	NP
+360100	NP
+360102	NP
+360104	NP
+360110	NP
+NP
+360113	NP
+360116	PP
+360129	NP
+360133	NP
+360135	NP
+360138	NP
+360140	NP
+360145	NP
+360147	NP
+360149	NP
+360154	NP
+360156	NP
+360158	NP
+360162	NP
+360164	NP
+360171	NP
+360176	NP
+360183	NP
+360185	NP
+360195	NP
+360203	NP
+360211	NP
+360215	NP
+360217	NP
+360223	NP
+360225	NP
+360232	NP
+360235	NP
+360237	NP
+360239	NP
+360245	NP
+360262	NP
+360272	NP
+360279	NP
+360290	NP
+360296	NP
+360301	NP
+360304	PP
+360306	NP
+360312	NP
+360330	NP
+360339	NP
+360341	NP
+360343	NP
+360355	NP
+360357	NP
+360361	NP
+360363	NP
+360365	NP
+360380	NP
+360382	NP
+360386	NP
+360397	NP
+360400	NP
+360402	NP
+360404	NP
+360416	NP
+360426	NP
+360447	NP
+360449	NP
+360465	NP
+360472	NP
+360480	NP
+360483	NP
+360485	NP
+360497	NP
+360500	NP
+360504	NP
+360512	NP
+360517	NP
+360521	NP
+360525	NP
+360535	NP
+360542	NP
+360549	NP
+360559	NP
+360561	NP
+360576	NP
+360578	NP
+360587	NP
+360591	NP
+360596	NP
+360601	NP
+360606	NP
+360615	NP
+360622	NP
+360624	NP
+360629	NP
+360633	NP
+360638	NP
+360640	NP
+360647	NP
+360650	NP
+360655	PP
+360659	PP
+360661	NP
+360668	NP
+360670	PP
+360674	NP
+360684	NP
+360688	NP
+360694	NP
+360696	NP
+360700	NP
+360703	NP
+360706	PP
+360712	NP
+360716	NP
+360722	NP
+360727	NP
+360733	NP
+360737	NP
+PP
+360748	NP
+360750	NP
+360752	NP
+360768	NP
+360770	NP
+360791	NP
+360806	NP
+360816	PP
+360820	PP
+360822	NP
+360824	NP
+360826	NP
+360828	NP
+360832	NP
+360834	NP
+360840	NP
+360842	NP
+360844	NP
+360850	NP
+360853	PP
+360861	PP
+360863	NP
+360866	PP
+360868	NP
+360871	PP
+360873	NP
+360875	NP
+360877	NP
+360879	NP
+360882	PP
+360884	NP
+360886	NP
+NP
+360889	NP
+360892	PP
+360894	NP
+360900	NP
+360902	NP
+360907	NP
+360909	NP
+360911	NP
+360917	NP
+360924	NP
+360926	NP
+360933	NP
+360935	NP
+360937	NP
+360939	NP
+360944	NP
+360946	NP
+360948	NP
+360955	NP
+360957	NP
+360959	NP
+360965	NP
+360967	NP
+360969	NP
+360973	NP
+360975	NP
+360977	NP
+360983	NP
+360990	NP
+360999	NP
+361005	PP
+361007	NP
+361009	NP
+361013	PP
+361018	NP
+361020	NP
+361022	NP
+361028	NP
+361030	NP
+361045	NP
+361047	PP
+361052	NP
+361055	NP
+361059	NP
+NP
+361063	PP
+361069	NP
+361074	PP
+361079	NP
+361103	NP
+361108	NP
+361120	NP
+361127	NP
+361129	AdjP
+361131	PP
+361151	NP
+361161	NP
+361165	NP
+361167	NP
+361169	NP
+361173	NP
+361175	NP
+NP
+361179	PP
+361181	NP
+361189	NP
+361191	NP
+NP
+NP
+361196	PP
+361198	NP
+361202	PP
+361204	NP
+361206	NP
+361209	PP
+361211	NP
+361223	NP
+361230	NP
+361236	NP
+361239	PP
+361242	NP
+361244	NP
+361248	PP
+361250	NP
+361252	NP
+361257	NP
+361260	NP
+361263	NP
+361277	NP
+361285	NP
+361295	NP
+361306	NP
+361309	NP
+361312	NP
+361314	PP
+361320	NP
+361330	PP
+361334	NP
+361336	NP
+361341	NP
+361348	NP
+361350	NP
+361354	NP
+NP
+361361	NP
+361363	NP
+361369	NP
+361376	PP
+361384	PP
+361394	NP
+361396	NP
+361405	NP
+361427	NP
+361429	NP
+361433	NP
+361435	NP
+361437	NP
+361444	NP
+361446	NP
+361457	NP
+361463	NP
+361465	NP
+361469	PP
+361473	PP
+361490	NP
+361516	NP
+361518	NP
+361522	NP
+361524	NP
+361529	NP
+361539	NP
+361541	NP
+361543	NP
+NP
+361547	PP
+361551	NP
+361553	NP
+361561	PP
+361566	NP
+361572	NP
+361574	NP
+361591	NP
+361593	PP
+361597	AdvP
+361604	NP
+361609	NP
+361611	NP
+361627	NP
+361632	NP
+361642	NP
+361649	NP
+361654	PP
+361658	PP
+361669	NP
+361679	NP
+361687	NP
+361695	NP
+361701	NP
+361705	NP
+361708	NP
+361710	PP
+361712	NP
+361717	NP
+361719	NP
+361723	NP
+361738	NP
+361744	NP
+361752	NP
+361754	NP
+361761	NP
+361763	NP
+361772	NP
+361784	NP
+361797	NP
+NP
+361803	NP
+361816	NP
+361820	NP
+361834	NP
+361836	NP
+361841	NP
+361843	NP
+361862	PP
+361869	PP
+361883	NP
+361891	NP
+361900	PP
+361912	NP
+361914	NP
+361922	NP
+361927	NP
+361929	NP
+361931	NP
+361937	VP
+361954	NP
+361959	NP
+361971	NP
+361979	NP
+361981	NP
+361990	NP
+NP
+361994	NP
+361996	NP
+PP
+362003	NP
+362015	NP
+362037	PP
+362046	NP
+362052	PP
+362064	NP
+362066	PP
+362071	NP
+362077	NP
+362079	NP
+362081	NP
+362087	NP
+362089	NP
+362103	NP
+362106	NP
+362108	PP
+362113	NP
+362115	PP
+362117	NP
+362120	NP
+362122	NP
+PP
+362126	NP
+362128	PP
+362130	NP
+362136	NP
+362138	NP
+362140	NP
+362142	NP
+362146	NP
+362148	NP
+362152	NP
+362159	NP
+362162	NP
+362164	PP
+362189	NP
+362191	NP
+362193	NP
+362195	NP
+362197	NP
+NP
+362200	NP
+362203	PP
+362228	NP
+362230	NP
+362232	NP
+362234	NP
+362238	NP
+362242	NP
+362251	NP
+362253	NP
+362261	NP
+362276	NP
+362278	NP
+362280	NP
+362284	NP
+362286	NP
+362288	NP
+362290	NP
+362294	NP
+362296	NP
+362302	NP
+NP
+362310	NP
+362327	NP
+362332	NP
+362340	NP
+362342	NP
+362344	NP
+362348	NP
+362352	NP
+362358	NP
+362368	NP
+362372	NP
+362378	NP
+362382	NP
+362386	NP
+362390	NP
+362396	NP
+362398	NP
+362402	NP
+362404	NP
+362411	NP
+362431	NP
+362433	NP
+362454	PP
+362458	PP
+362471	NP
+362480	NP
+362482	NP
+362491	NP
+362502	PP
+362510	NP
+362512	NP
+362520	NP
+362525	NP
+362532	NP
+362534	PP
+362538	NP
+362541	NP
+362544	NP
+362546	NP
+362551	NP
+362555	NP
+362559	NP
+362561	NP
+NP
+362565	PP
+362567	NP
+362569	PP
+362576	NP
+362585	NP
+362587	NP
+362589	NP
+362600	NP
+PP
+362606	NP
+362611	PP
+362613	NP
+362615	NP
+362619	NP
+362622	NP
+362629	NP
+362631	NP
+362636	NP
+NP
+362642	PP
+362644	NP
+362650	NP
+362654	NP
+NP
+PP
+362659	NP
+362665	PP
+362674	NP
+362677	NP
+362680	NP
+362683	NP
+362685	NP
+362693	NP
+362695	NP
+NP
+362699	PP
+362705	NP
+362709	NP
+362711	NP
+362716	NP
+362721	NP
+362725	NP
+362727	NP
+362730	NP
+362734	NP
+362742	PP
+362744	NP
+362746	NP
+362749	VP
+362757	PP
+362761	NP
+362767	NP
+362769	NP
+362778	NP
+362780	NP
+NP
+362785	NP
+362787	NP
+PP
+362791	NP
+362793	NP
+362798	NP
+362800	NP
+362802	PP
+362819	NP
+362821	NP
+362823	NP
+362827	NP
+362832	NP
+362838	NP
+362842	NP
+362844	NP
+362849	NP
+362851	NP
+362855	NP
+362859	NP
+362861	NP
+362863	NP
+362865	NP
+362869	NP
+362878	NP
+362883	NP
+362885	NP
+362887	NP
+362889	NP
+362891	NP
+362895	NP
+362899	NP
+362901	NP
+362903	NP
+362908	NP
+362910	NP
+362912	NP
+362914	NP
+362916	NP
+362918	NP
+362923	NP
+362926	NP
+362928	NP
+362930	NP
+362933	NP
+362935	NP
+362937	NP
+362939	NP
+362942	NP
+362944	NP
+362950	NP
+362952	NP
+362955	PP
+362957	NP
+362961	PP
+362963	NP
+362968	NP
+362972	NP
+362988	PP
+362992	PP
+363005	NP
+363008	NP
+363011	NP
+363015	NP
+363017	PP
+363019	NP
+363029	NP
+363040	NP
+363042	NP
+363044	NP
+363046	NP
+363052	NP
+363054	PP
+363056	NP
+363060	NP
+363062	PP
+363064	NP
+363073	NP
+363075	NP
+363077	NP
+363082	NP
+363084	NP
+363086	NP
+363088	NP
+363092	NP
+363109	NP
+363111	NP
+363114	NP
+363119	NP
+363123	NP
+363125	PP
+363127	NP
+363135	NP
+363142	NP
+363144	NP
+363146	NP
+363148	NP
+363152	NP
+363154	NP
+363158	NP
+363160	NP
+363163	NP
+363170	NP
+363172	NP
+363174	NP
+363180	NP
+363182	NP
+363184	NP
+363188	NP
+363192	PP
+363194	NP
+363198	PP
+363200	NP
+363204	NP
+363206	NP
+363212	NP
+363214	NP
+363216	NP
+363218	NP
+NP
+363224	NP
+363228	PP
+363232	NP
+363234	NP
+363243	NP
+363255	NP
+363257	NP
+363272	NP
+363274	PP
+363279	NP
+363286	NP
+363289	PP
+363293	PP
+363295	NP
+363297	NP
+363299	NP
+363301	NP
+363303	NP
+363307	NP
+363310	NP
+363312	NP
+363314	NP
+363321	NP
+363323	NP
+363325	NP
+363337	NP
+363346	NP
+363348	NP
+363352	NP
+363354	NP
+363356	NP
+363358	NP
+PP
+363362	NP
+363367	NP
+363389	NP
+363394	NP
+363397	PP
+363399	NP
+363401	NP
+363403	NP
+363406	PP
+363408	NP
+363410	NP
+363412	NP
+363416	PP
+363418	PP
+363425	NP
+363427	NP
+363429	NP
+363433	VP
+363439	NP
+363441	NP
+363451	PP
+363453	NP
+363455	NP
+363457	NP
+363459	NP
+363461	NP
+363464	PP
+363466	NP
+363468	NP
+363470	NP
+363474	NP
+363480	NP
+363482	NP
+363484	NP
+363486	NP
+363489	NP
+363496	NP
+363500	NP
+363502	NP
+363504	NP
+363506	NP
+363512	NP
+363515	NP
+363517	NP
+PP
+363521	NP
+363523	NP
+363530	NP
+363535	NP
+363539	NP
+363547	PP
+363551	PP
+363555	PP
+363557	NP
+363576	NP
+363578	NP
+363582	NP
+363584	NP
+363586	NP
+363588	NP
+363592	NP
+363598	NP
+363602	NP
+363612	NP
+363614	NP
+363621	NP
+363623	NP
+363625	NP
+363638	PP
+363640	NP
+363642	NP
+363646	NP
+363648	NP
+363653	NP
+363665	NP
+363669	NP
+363673	NP
+363675	NP
+363686	VP
+363689	NP
+363691	NP
+363698	PP
+363700	NP
+363706	NP
+363710	NP
+363714	NP
+363718	NP
+363721	NP
+363723	NP
+363734	NP
+363737	NP
+363739	PP
+363741	NP
+363748	NP
+363752	NP
+363758	NP
+363760	NP
+363772	NP
+363782	NP
+363784	NP
+363790	NP
+363794	NP
+363796	NP
+363800	NP
+363807	NP
+363831	NP
+NP
+363834	NP
+363840	NP
+363853	NP
+363859	NP
+363866	NP
+363871	NP
+363873	NP
+363877	NP
+363879	NP
+363885	NP
+363890	NP
+363892	NP
+363898	NP
+363906	NP
+363910	NP
+363914	NP
+363916	NP
+363922	NP
+363926	PP
+363930	PP
+363934	NP
+363939	NP
+363945	NP
+363953	NP
+363961	NP
+363971	NP
+363975	NP
+363979	NP
+363985	NP
+PP
+363997	NP
+364007	NP
+364011	NP
+364018	NP
+364020	NP
+364023	NP
+364030	NP
+364033	NP
+364037	NP
+364054	PP
+364061	NP
+364064	NP
+364066	NP
+364068	NP
+364078	NP
+364084	NP
+364092	NP
+PP
+364099	NP
+364101	NP
+364103	NP
+364107	NP
+364112	PP
+364118	NP
+364123	PP
+364128	NP
+364134	NP
+364136	NP
+364145	NP
+364151	NP
+364153	NP
+364159	NP
+364161	NP
+364179	NP
+364181	NP
+364183	NP
+364188	NP
+364190	PP
+364193	NP
+364201	NP
+364207	NP
+364209	NP
+364211	NP
+364222	NP
+364224	PP
+364228	NP
+364230	PP
+364235	NP
+364237	NP
+364239	NP
+364244	NP
+364246	NP
+PP
+364254	NP
+364256	NP
+PP
+364259	NP
+364271	PP
+364273	NP
+364275	NP
+364280	PP
+364295	NP
+364297	NP
+364301	NP
+364314	NP
+NP
+364318	PP
+364336	NP
+364340	NP
+364342	NP
+364347	NP
+364349	NP
+364351	NP
+364355	NP
+364357	NP
+364359	NP
+364363	NP
+364365	NP
+364367	NP
+364369	NP
+364372	NP
+364374	NP
+364381	NP
+364383	NP
+364389	NP
+364392	NP
+364396	NP
+364401	NP
+364407	PP
+PP
+364413	PP
+364416	PP
+364420	PP
+364423	NP
+364427	NP
+364440	NP
+364446	NP
+364450	NP
+364452	NP
+364457	NP
+364460	PP
+364462	NP
+364466	PP
+364468	NP
+364475	NP
+364477	NP
+364482	NP
+364489	NP
+364492	NP
+364494	NP
+364497	NP
+364499	PP
+364501	NP
+364514	NP
+364518	NP
+364526	NP
+364528	NP
+364532	NP
+364536	NP
+364544	NP
+364550	NP
+364552	NP
+364555	NP
+364557	PP
+364571	NP
+364573	NP
+364579	NP
+364581	NP
+364585	NP
+364590	NP
+364593	PP
+364597	PP
+364601	PP
+364607	NP
+364620	NP
+364628	NP
+364634	NP
+364641	PP
+364645	PP
+364655	NP
+364661	NP
+364665	NP
+364667	NP
+364669	NP
+364671	NP
+364675	NP
+364677	NP
+364679	NP
+364685	NP
+364687	NP
+364691	NP
+364704	NP
+364706	NP
+364711	NP
+364725	NP
+364740	NP
+364745	NP
+364747	NP
+364761	NP
+364763	NP
+364765	PP
+364768	NP
+364772	NP
+364777	NP
+364788	NP
+364790	NP
+364792	NP
+364797	NP
+364810	NP
+364812	NP
+364820	NP
+364826	NP
+364831	NP
+364845	NP
+364860	NP
+364864	NP
+364868	NP
+364872	NP
+364895	NP
+364904	NP
+364906	NP
+364911	NP
+364913	NP
+364917	NP
+364919	NP
+364923	NP
+364932	NP
+364934	NP
+364938	NP
+NP
+364941	NP
+364944	PP
+364946	NP
+364948	NP
+364950	NP
+364960	NP
+364962	NP
+364967	NP
+NP
+364990	NP
+365000	NP
+365009	NP
+365013	NP
+365015	NP
+365020	NP
+365033	NP
+365035	NP
+365037	NP
+365044	NP
+365046	NP
+365061	NP
+365063	NP
+365069	NP
+365071	NP
+365080	NP
+365085	NP
+365087	NP
+365089	NP
+365092	NP
+365095	NP
+365097	NP
+365105	NP
+365107	NP
+365112	NP
+365124	NP
+365127	PP
+365131	PP
+365142	NP
+365148	NP
+365150	NP
+365157	NP
+365159	NP
+NP
+365163	NP
+365165	NP
+365169	PP
+365171	NP
+365173	NP
+365175	NP
+365200	NP
+365206	NP
+365209	NP
+365211	NP
+365215	NP
+365221	NP
+365230	NP
+365236	NP
+365247	NP
+365251	NP
+365256	NP
+365277	NP
+365282	NP
+NP
+365286	NP
+365293	NP
+365303	NP
+365305	NP
+365307	NP
+365309	PP
+365311	NP
+365313	NP
+365324	NP
+365330	NP
+365344	NP
+365358	NP
+365365	NP
+365374	NP
+365376	NP
+365378	NP
+365386	NP
+365389	PP
+365392	PP
+365394	NP
+365398	PP
+365400	NP
+365407	NP
+365409	PP
+365421	NP
+NP
+365424	NP
+365427	PP
+365435	NP
+NP
+365443	NP
+365447	NP
+365484	NP
+365488	NP
+365508	NP
+365515	NP
+365517	NP
+365528	NP
+365534	NP
+365536	NP
+365569	NP
+365571	NP
+365593	PP
+365597	PP
+365617	NP
+365619	NP
+365624	NP
+365626	NP
+365628	NP
+365633	NP
+365636	NP
+365640	NP
+365644	NP
+365648	NP
+365650	NP
+365653	NP
+365655	NP
+365665	NP
+365670	NP
+365678	NP
+365682	NP
+365685	NP
+365687	NP
+365701	NP
+NP
+365705	PP
+365710	NP
+365741	NP
+365746	NP
+NP
+365749	NP
+NP
+365753	NP
+365756	PP
+365765	NP
+365767	NP
+365769	NP
+365774	NP
+365776	NP
+365780	NP
+365782	PP
+365784	NP
+365787	NP
+365789	NP
+365793	NP
+365797	NP
+365799	NP
+365801	NP
+365803	NP
+365809	NP
+365811	NP
+365826	NP
+365828	NP
+NP
+NP
+NP
+365834	NP
+365838	PP
+365841	PP
+365843	NP
+365845	NP
+365848	PP
+365850	NP
+365858	NP
+365861	NP
+365863	NP
+365868	NP
+365871	PP
+365873	NP
+365875	NP
+365879	PP
+365881	NP
+365883	NP
+365885	NP
+365887	NP
+365892	NP
+365894	NP
+365899	NP
+365904	NP
+365910	NP
+NP
+365923	NP
+365929	NP
+365933	NP
+365940	NP
+365943	NP
+365945	NP
+365955	NP
+365957	NP
+365959	NP
+365962	NP
+365975	NP
+365977	NP
+365980	NP
+365982	NP
+365989	NP
+NP
+365993	PP
+365999	NP
+366005	PP
+366009	PP
+366013	PP
+366015	NP
+366017	PP
+366019	PP
+366025	NP
+366027	NP
+366031	NP
+366041	NP
+366043	NP
+366045	NP
+366048	NP
+366050	NP
+366052	NP
+366060	NP
+366067	NP
+366069	NP
+366071	NP
+366083	NP
+366085	NP
+366090	NP
+366092	NP
+366100	NP
+366103	NP
+366108	NP
+366110	NP
+366112	NP
+366117	NP
+366119	NP
+366121	NP
+366125	NP
+366129	NP
+366131	NP
+366134	PP
+366136	NP
+366143	NP
+366147	PP
+366149	NP
+366151	NP
+366157	NP
+366159	NP
+366189	NP
+366200	NP
+366204	NP
+366210	NP
+366212	NP
+366216	NP
+366218	NP
+366221	NP
+366223	NP
+366236	PP
+366240	PP
+366242	NP
+366245	NP
+366249	NP
+366251	NP
+366260	NP
+366263	NP
+366265	NP
+366270	NP
+366274	NP
+366280	NP
+366285	NP
+366287	NP
+366300	NP
+366302	NP
+366308	PP
+366314	NP
+366316	NP
+366326	NP
+366331	NP
+366349	NP
+366352	PP
+366354	NP
+366356	NP
+366358	NP
+366362	PP
+366364	NP
+366366	NP
+366368	NP
+366374	NP
+366377	NP
+366384	NP
+366386	NP
+366390	NP
+366451	NP
+366459	NP
+NP
+366463	PP
+366465	NP
+366477	NP
+366479	NP
+366481	NP
+366489	NP
+366495	NP
+366501	NP
+366503	NP
+366507	NP
+366511	NP
+366514	NP
+366516	NP
+366523	NP
+366527	NP
+NP
+366533	PP
+366535	NP
+366540	NP
+366548	NP
+366550	NP
+366554	NP
+NP
+366558	PP
+366574	NP
+366576	NP
+366589	NP
+366593	NP
+366596	NP
+366598	PP
+366603	NP
+366605	NP
+366609	PP
+366612	NP
+366616	NP
+366620	NP
+366665	NP
+NP
+366668	PP
+366670	NP
+366672	NP
+366674	NP
+366676	NP
+366678	NP
+366680	NP
+366688	NP
+366690	NP
+366709	NP
+366711	NP
+366713	NP
+366722	NP
+366724	PP
+366733	AdjP
+NP
+366742	NP
+366758	NP
+366762	NP
+366768	NP
+366771	NP
+366774	NP
+366776	NP
+366779	NP
+366789	NP
+366791	NP
+366793	NP
+366798	NP
+366804	NP
+366806	NP
+366814	NP
+366819	NP
+366823	NP
+366840	PP
+366842	NP
+366845	PP
+366850	NP
+366862	NP
+366872	NP
+366875	NP
+366883	NP
+366889	NP
+366914	NP
+NP
+366918	PP
+366928	NP
+366940	NP
+366949	PP
+366958	NP
+366962	PP
+366965	NP
+366971	NP
+366989	NP
+367012	NP
+NP
+367023	NP
+367034	NP
+367040	NP
+367046	NP
+367053	NP
+367055	NP
+367062	NP
+367070	NP
+367072	NP
+367076	AdjP
+367081	AdjP
+367085	NP
+367087	NP
+367091	NP
+367098	AdjP
+367102	AdjP
+367104	PP
+367107	NP
+367113	NP
+367115	NP
+367128	NP
+367130	PP
+367141	NP
+367144	NP
+367146	NP
+367148	NP
+367153	NP
+367158	NP
+NP
+367178	NP
+367183	NP
+367187	NP
+367191	NP
+367193	NP
+367196	NP
+367203	NP
+NP
+367206	PP
+367209	NP
+367218	NP
+367227	NP
+367235	NP
+367241	NP
+367244	NP
+367248	NP
+367250	NP
+367255	NP
+367266	NP
+367277	NP
+367280	NP
+367289	AdjP
+NP
+367302	NP
+367306	NP
+367309	NP
+367316	NP
+367321	NP
+367324	PP
+367327	PP
+367330	PP
+367333	PP
+367336	PP
+367340	NP
+367343	NP
+367346	NP
+367349	NP
+367351	NP
+PP
+367359	NP
+367361	NP
+367363	NP
+367365	NP
+367372	NP
+367377	NP
+367395	NP
+367399	NP
+367401	NP
+367412	NP
+367420	NP
+367425	NP
+367433	NP
+367437	NP
+367454	NP
+367461	NP
+367463	NP
+367466	NP
+367471	NP
+367482	NP
+367494	NP
+367520	NP
+367531	NP
+367535	NP
+367553	NP
+367561	NP
+367572	NP
+367577	NP
+367585	NP
+367587	NP
+367604	NP
+367608	NP
+367610	NP
+367612	NP
+367615	NP
+367618	NP
+367626	NP
+367628	NP
+367630	NP
+367638	NP
+367641	NP
+367646	NP
+367648	NP
+367650	NP
+367654	NP
+367676	NP
+367678	NP
+367681	NP
+367683	NP
+367690	NP
+367692	NP
+PP
+367708	NP
+367711	NP
+367713	NP
+367726	NP
+367728	PP
+367733	NP
+367749	NP
+NP
+367766	NP
+367768	NP
+367771	NP
+367775	NP
+367782	NP
+367784	NP
+367795	NP
+367797	NP
+367799	NP
+367802	NP
+367804	NP
+367811	NP
+367815	NP
+367821	NP
+367838	NP
+367846	NP
+367848	NP
+367851	NP
+367853	NP
+367863	NP
+367865	NP
+367871	NP
+367874	NP
+367878	NP
+367881	NP
+367883	NP
+367892	NP
+367897	AdjP
+367899	PP
+367901	NP
+367903	NP
+367910	NP
+367921	NP
+367930	NP
+367933	NP
+367940	NP
+367944	NP
+367946	NP
+367948	NP
+367952	NP
+367960	NP
+NP
+NP
+367967	PP
+367969	NP
+367972	PP
+367974	NP
+367978	NP
+367980	PP
+367986	NP
+368002	NP
+368004	NP
+368007	NP
+368013	NP
+368018	NP
+PP
+368024	NP
+368026	NP
+368033	NP
+368038	NP
+368040	NP
+PP
+368044	NP
+368050	NP
+368052	NP
+368058	NP
+368060	NP
+368067	PP
+368071	NP
+368074	NP
+368076	NP
+368078	NP
+368084	NP
+368086	NP
+368088	NP
+368090	NP
+368109	NP
+368111	NP
+368113	NP
+368115	NP
+368121	NP
+368123	NP
+368130	NP
+368139	PP
+368141	NP
+368143	NP
+368147	PP
+368149	NP
+368162	NP
+368167	NP
+368169	NP
+368172	NP
+368174	NP
+368177	NP
+368189	NP
+368200	NP
+368211	NP
+368215	NP
+368217	NP
+368221	NP
+368231	NP
+368233	PP
+368239	NP
+368244	NP
+368251	NP
+368253	NP
+368255	PP
+368257	NP
+368266	NP
+368273	NP
+368286	NP
+368288	NP
+368295	NP
+368300	NP
+368303	NP
+368305	PP
+368314	NP
+368317	NP
+368323	NP
+368325	NP
+368331	NP
+NP
+368342	NP
+368352	NP
+NP
+NP
+368358	PP
+368360	NP
+368363	PP
+368365	NP
+368367	NP
+368377	NP
+368379	NP
+368385	NP
+368392	NP
+368394	PP
+368400	NP
+368412	NP
+368417	NP
+368421	NP
+368424	AdjP
+368426	NP
+368429	NP
+NP
+368434	NP
+368436	NP
+368441	NP
+368445	NP
+368451	NP
+368461	NP
+368466	NP
+368471	NP
+368473	NP
+368475	NP
+368478	NP
+368489	NP
+368493	NP
+368498	NP
+368500	NP
+368507	NP
+368525	NP
+NP
+NP
+368529	PP
+368532	AdjP
+368534	NP
+368538	NP
+368540	NP
+368545	NP
+368558	NP
+368563	NP
+368574	AdjP
+368576	PP
+368587	NP
+368592	NP
+368594	NP
+NP
+368602	NP
+368604	NP
+368610	NP
+368623	AdjP
+368641	NP
+368651	NP
+368655	NP
+368661	NP
+368672	NP
+368676	AdjP
+368678	PP
+368680	NP
+368688	NP
+368693	NP
+368697	NP
+368700	NP
+368703	NP
+368706	NP
+368709	NP
+368712	NP
+368715	NP
+368718	NP
+368722	NP
+368725	NP
+368728	PP
+368731	PP
+368734	PP
+368745	NP
+368753	NP
+368760	NP
+368777	NP
+368786	NP
+368788	PP
+368797	AdjP
+368800	PP
+368803	PP
+368806	PP
+368809	PP
+368813	NP
+368815	PP
+368820	NP
+NP
+368826	NP
+368828	NP
+368831	PP
+368834	NP
+368847	NP
+368849	NP
+368853	NP
+368855	NP
+368863	NP
+368873	NP
+368878	NP
+368880	NP
+368889	NP
+368896	NP
+368905	NP
+368911	NP
+368913	NP
+368915	NP
+368919	NP
+368926	NP
+368928	NP
+NP
+368933	NP
+368937	NP
+368939	NP
+368942	NP
+368944	NP
+368948	NP
+368953	NP
+368955	NP
+368959	NP
+368966	NP
+368993	NP
+368996	NP
+368998	NP
+369002	NP
+369010	NP
+369012	NP
+369019	NP
+369023	NP
+369025	NP
+369027	NP
+369042	NP
+369047	NP
+369053	NP
+369055	NP
+369060	NP
+369062	NP
+NP
+369066	NP
+369072	NP
+369074	NP
+369076	NP
+369084	NP
+369086	NP
+369104	NP
+NP
+369112	NP
+369114	NP
+369123	NP
+369126	NP
+369134	NP
+369136	NP
+369140	NP
+369144	NP
+369146	PP
+369150	NP
+369152	NP
+369156	NP
+369160	NP
+369167	NP
+369173	NP
+369175	NP
+369178	NP
+369183	NP
+NP
+369187	PP
+369189	NP
+369205	NP
+369207	NP
+369222	NP
+NP
+369227	NP
+369232	PP
+369234	NP
+369244	NP
+369249	AdjP
+369252	AdjP
+369255	AdjP
+369258	AdjP
+369270	NP
+PP
+369273	NP
+369276	NP
+369285	NP
+369299	NP
+369301	NP
+369303	PP
+369305	NP
+369310	NP
+369314	NP
+369316	PP
+369319	NP
+369321	NP
+369325	NP
+369328	NP
+369331	NP
+369336	NP
+369341	NP
+369344	NP
+369348	NP
+369350	NP
+369365	NP
+369369	NP
+369379	AdjP
+PP
+369382	NP
+369384	NP
+369390	NP
+369395	NP
+369398	NP
+369401	NP
+369407	AdjP
+369423	NP
+369428	NP
+369430	NP
+369438	NP
+369442	NP
+369447	NP
+NP
+369454	PP
+369467	NP
+369471	NP
+369474	NP
+369476	NP
+369479	NP
+369487	NP
+369489	NP
+369493	NP
+369497	NP
+369501	NP
+369503	NP
+369512	NP
+369514	NP
+369519	NP
+369523	NP
+369525	NP
+369527	NP
+369530	NP
+369533	NP
+369547	NP
+369551	NP
+369554	NP
+369556	NP
+369564	NP
+369570	NP
+369572	NP
+369578	NP
+369600	NP
+369604	NP
+369607	NP
+369610	NP
+369615	PP
+369619	NP
+369621	PP
+369625	PP
+369627	NP
+369629	NP
+369634	NP
+369638	NP
+369640	NP
+369650	NP
+369652	NP
+369657	NP
+369661	NP
+369663	NP
+369680	NP
+369689	NP
+369699	NP
+369724	NP
+369732	NP
+369738	NP
+369740	NP
+369744	NP
+369746	PP
+369756	NP
+369761	NP
+369769	NP
+369774	NP
+369776	NP
+369785	NP
+369791	NP
+369793	NP
+369797	NP
+369799	NP
+PP
+369802	NP
+369813	NP
+369823	NP
+369829	NP
+369831	NP
+369834	NP
+369837	NP
+369841	NP
+369844	PP
+369847	NP
+369852	PP
+369854	NP
+369856	NP
+369861	NP
+369863	NP
+369865	NP
+369869	NP
+369871	NP
+369875	NP
+369878	PP
+369881	PP
+369884	NP
+369891	NP
+369893	NP
+369898	NP
+369900	NP
+369908	NP
+PP
+369915	NP
+369924	NP
+369930	NP
+369932	NP
+369937	NP
+369942	NP
+369945	AdjP
+369947	AdjP
+369950	AdjP
+369953	AdjP
+369963	NP
+369972	NP
+369974	NP
+369976	NP
+369981	NP
+369983	NP
+369990	PP
+369994	NP
+370007	PP
+370011	PP
+370020	PP
+370024	PP
+370036	NP
+370048	NP
+370054	NP
+370059	PP
+370067	NP
+370069	NP
+370074	NP
+370076	NP
+NP
+370080	PP
+370091	NP
+370093	NP
+370097	NP
+370100	NP
+370107	NP
+370109	NP
+370120	NP
+370124	NP
+370126	NP
+NP
+370139	NP
+370141	NP
+370145	NP
+370147	NP
+370149	NP
+370156	NP
+370158	NP
+370160	NP
+370164	NP
+370168	NP
+370170	NP
+370183	NP
+370199	NP
+370204	NP
+370211	NP
+370216	NP
+370221	NP
+370228	NP
+370232	NP
+370235	NP
+370239	NP
+370241	NP
+370243	NP
+370248	NP
+370250	NP
+370254	NP
+370256	NP
+370262	NP
+370265	NP
+370267	NP
+370273	NP
+370275	NP
+370286	NP
+370288	NP
+370304	NP
+370308	NP
+370311	NP
+370315	NP
+370321	NP
+370325	NP
+370327	NP
+370332	NP
+370344	NP
+370356	NP
+370360	NP
+370374	NP
+370378	NP
+NP
+370384	NP
+370386	NP
+370391	NP
+370411	NP
+370413	NP
+370434	NP
+370436	NP
+370438	NP
+370465	NP
+370467	NP
+370469	NP
+370479	PP
+370484	NP
+370488	NP
+370492	NP
+370496	NP
+370500	VP
+370508	NP
+370526	NP
+370531	NP
+370533	NP
+370543	NP
+370567	PP
+370569	NP
+370575	NP
+370577	NP
+370584	NP
+370587	NP
+NP
+370592	NP
+370594	NP
+370599	NP
+370601	NP
+370604	NP
+370611	NP
+370613	NP
+370615	NP
+370641	NP
+370643	NP
+370645	NP
+370651	NP
+370658	NP
+370660	NP
+370666	NP
+370670	NP
+370672	NP
+370674	NP
+370680	NP
+370682	NP
+370687	NP
+370691	NP
+370696	NP
+370700	NP
+370702	NP
+370704	NP
+370708	NP
+370712	NP
+370719	NP
+370725	NP
+370734	NP
+370739	NP
+370741	NP
+370746	NP
+370748	NP
+370753	NP
+370756	NP
+370763	NP
+370767	NP
+370775	PP
+370779	NP
+370784	NP
+370789	NP
+370791	NP
+370800	NP
+370804	NP
+370809	NP
+370827	NP
+370831	NP
+370836	NP
+370838	NP
+370849	NP
+370851	NP
+370855	PP
+370859	VP
+370865	NP
+370867	NP
+370875	NP
+370882	NP
+370884	NP
+370889	NP
+370891	NP
+370898	NP
+370903	NP
+370910	NP
+370912	NP
+370914	NP
+370918	NP
+370920	NP
+370922	NP
+370930	NP
+370932	NP
+370943	NP
+370950	NP
+370956	NP
+370960	NP
+370967	NP
+370974	NP
+370976	NP
+370982	NP
+370984	NP
+370987	NP
+370991	NP
+370993	NP
+370998	NP
+371005	NP
+371007	NP
+371012	NP
+371014	NP
+371016	NP
+371018	NP
+371023	NP
+371025	NP
+371031	AdjP
+371033	PP
+371035	NP
+371037	NP
+371042	NP
+371055	AdjP
+371057	NP
+371070	NP
+371078	NP
+NP
+371086	NP
+371088	NP
+371090	NP
+371099	NP
+371113	NP
+371115	NP
+371121	NP
+371126	NP
+371133	PP
+371135	NP
+371157	NP
+371161	PP
+371173	NP
+371180	NP
+371191	PP
+371195	NP
+371199	NP
+371201	NP
+371205	NP
+371207	NP
+371209	NP
+371211	NP
+371224	NP
+371231	NP
+371242	NP
+371246	NP
+371250	PP
+371252	NP
+371254	NP
+371267	NP
+371273	NP
+371275	NP
+371277	NP
+371279	NP
+371281	NP
+371283	NP
+371290	NP
+371292	NP
+371299	NP
+371306	NP
+371311	NP
+371317	NP
+371326	NP
+NP
+371329	NP
+371331	NP
+371336	NP
+371339	NP
+371342	NP
+371344	PP
+371346	NP
+371350	NP
+371352	PP
+371355	NP
+371360	NP
+371365	NP
+371369	NP
+371380	NP
+371382	NP
+371387	NP
+371391	NP
+371393	NP
+371396	NP
+371399	NP
+371405	NP
+371407	NP
+371415	NP
+371426	NP
+371437	NP
+371454	NP
+371456	NP
+371460	NP
+371464	NP
+371466	NP
+371478	NP
+371482	NP
+371484	NP
+371486	NP
+371509	NP
+371522	NP
+371526	NP
+371539	NP
+371541	NP
+371545	NP
+371547	NP
+371549	NP
+371554	NP
+371556	NP
+371564	NP
+371566	NP
+371569	NP
+NP
+371572	NP
+371583	NP
+371585	NP
+371587	NP
+371595	NP
+371597	NP
+371601	NP
+371605	NP
+371610	NP
+371613	NP
+371616	NP
+371619	NP
+371622	NP
+371627	NP
+371629	NP
+371631	NP
+371644	NP
+371654	NP
+371658	NP
+371663	NP
+371665	NP
+371669	NP
+371676	NP
+371679	NP
+371687	NP
+371689	NP
+371694	NP
+371698	NP
+371702	NP
+371707	NP
+371709	NP
+371722	NP
+371728	NP
+371747	NP
+371749	NP
+371751	NP
+371759	NP
+371761	NP
+371770	NP
+371772	NP
+371779	NP
+371781	NP
+371790	NP
+371807	NP
+371811	NP
+371821	NP
+371823	NP
+371826	NP
+371830	PP
+371832	NP
+371834	NP
+371838	PP
+371840	NP
+371842	NP
+371848	NP
+371852	NP
+371854	NP
+371861	NP
+371864	NP
+371866	NP
+371877	NP
+371905	NP
+371911	NP
+NP
+371929	NP
+371936	NP
+371948	NP
+371951	NP
+371958	NP
+371967	NP
+371971	NP
+371973	NP
+371977	NP
+371985	NP
+371989	NP
+371992	NP
+371994	PP
+371996	NP
+372000	NP
+372005	PP
+372012	NP
+372014	NP
+372016	NP
+372018	NP
+372022	NP
+372025	NP
+372027	NP
+372032	NP
+372034	NP
+372036	NP
+372039	NP
+372042	NP
+372074	NP
+372083	NP
+372088	NP
+372094	NP
+372099	NP
+372104	NP
+372113	PP
+372115	NP
+372117	NP
+372121	PP
+372123	NP
+372125	NP
+372131	NP
+372135	NP
+372141	NP
+372145	NP
+372150	NP
+372152	NP
+372159	NP
+372163	NP
+NP
+372171	NP
+372173	NP
+372178	NP
+372191	NP
+372196	NP
+372202	PP
+372205	PP
+372207	NP
+372212	NP
+372217	NP
+372235	NP
+372238	NP
+372241	NP
+NP
+372247	NP
+372250	NP
+372255	NP
+372260	NP
+372264	NP
+372266	NP
+372268	NP
+372273	NP
+372275	NP
+372283	NP
+372287	NP
+NP
+372290	NP
+372292	NP
+372297	NP
+NP
+372305	NP
+372307	NP
+372312	NP
+372314	NP
+372316	NP
+372322	NP
+372335	NP
+372337	NP
+372348	NP
+372352	NP
+372358	PP
+372365	NP
+372367	NP
+NP
+372373	NP
+372375	NP
+372379	NP
+NP
+372385	NP
+372390	NP
+372409	NP
+372412	NP
+372416	NP
+372421	NP
+372423	NP
+372425	NP
+372428	PP
+372430	NP
+372432	NP
+NP
+372439	AdjP
+372443	NP
+372447	PP
+372449	NP
+372455	PP
+372458	NP
+372460	NP
+372464	NP
+372471	NP
+372473	NP
+372480	NP
+372485	NP
+372487	NP
+NP
+372495	NP
+372497	NP
+372501	NP
+372507	NP
+372511	NP
+372520	NP
+372526	NP
+372528	NP
+372530	NP
+PP
+372533	NP
+372535	NP
+372540	NP
+372543	NP
+372545	NP
+372566	NP
+372572	NP
+372576	NP
+372579	NP
+372583	NP
+372590	NP
+372595	NP
+372598	NP
+372602	NP
+372604	NP
+372608	NP
+372610	NP
+372618	NP
+372623	NP
+372625	NP
+372627	NP
+372629	NP
+372638	NP
+372647	NP
+372649	NP
+372651	PP
+372653	NP
+372658	NP
+372661	AdjP
+372664	PP
+372669	PP
+372672	NP
+372675	NP
+372677	NP
+372681	PP
+372683	NP
+372685	NP
+372689	NP
+372691	NP
+372701	NP
+372707	NP
+372712	NP
+372717	NP
+372719	NP
+372723	NP
+372725	NP
+372729	NP
+372731	NP
+372743	NP
+372757	NP
+372762	NP
+372764	NP
+372766	NP
+372768	NP
+372770	NP
+372772	NP
+372774	NP
+372780	NP
+372784	NP
+372811	NP
+372820	PP
+372825	NP
+372831	NP
+372835	NP
+372845	PP
+372858	NP
+372867	NP
+372870	VP
+372874	NP
+372876	NP
+372878	NP
+372880	NP
+372893	NP
+372902	NP
+372906	NP
+372908	NP
+372915	NP
+372919	NP
+372921	NP
+372928	NP
+372934	NP
+372936	NP
+372938	NP
+372949	NP
+NP
+372957	NP
+372961	PP
+372963	NP
+372965	NP
+372969	NP
+372971	NP
+372975	NP
+372977	NP
+372986	PP
+372992	PP
+372994	NP
+372996	NP
+372998	NP
+373002	NP
+373004	NP
+373012	NP
+373016	NP
+373023	NP
+373025	NP
+373027	NP
+373031	NP
+373035	NP
+373041	NP
+373050	NP
+373052	NP
+373059	NP
+373064	NP
+373069	NP
+373082	NP
+373084	NP
+373089	NP
+373092	NP
+373094	NP
+373098	NP
+NP
+373109	NP
+373119	NP
+373121	NP
+373125	NP
+373127	NP
+373129	NP
+373136	NP
+373138	NP
+373145	NP
+373150	NP
+373152	NP
+373155	NP
+373157	NP
+373163	NP
+373176	NP
+373181	NP
+373183	NP
+373185	NP
+373194	NP
+373196	NP
+373206	NP
+373208	NP
+373222	NP
+373230	NP
+373237	NP
+373239	PP
+373243	NP
+373245	PP
+373247	NP
+373251	NP
+373253	NP
+NP
+373270	NP
+373273	PP
+373281	NP
+373283	NP
+373298	NP
+373316	NP
+373318	NP
+373320	NP
+373328	NP
+373330	NP
+PP
+373342	NP
+373344	NP
+373357	NP
+373359	NP
+373361	NP
+373363	NP
+373365	NP
+373369	NP
+373371	NP
+373383	NP
+373387	NP
+373391	PP
+373393	NP
+373400	PP
+373408	NP
+373410	NP
+373417	NP
+373420	NP
+373422	PP
+373424	NP
+373426	NP
+373428	NP
+373450	NP
+373487	PP
+373494	PP
+373498	PP
+373500	NP
+373504	NP
+373508	NP
+373510	NP
+373515	NP
+373517	NP
+373519	NP
+373521	NP
+373525	NP
+373527	NP
+373529	NP
+373531	NP
+373536	NP
+373538	NP
+373542	NP
+373544	NP
+373552	NP
+373554	NP
+373558	NP
+373562	NP
+373564	NP
+373573	NP
+373577	NP
+373579	NP
+373584	NP
+373588	NP
+373590	NP
+373597	NP
+373601	NP
+373603	NP
+373605	NP
+373613	NP
+373617	PP
+373619	NP
+373627	NP
+373631	NP
+373635	NP
+373660	NP
+373680	NP
+373702	NP
+373705	PP
+373708	PP
+373710	NP
+373723	NP
+373725	NP
+373727	NP
+373734	NP
+373752	NP
+NP
+373756	NP
+373760	NP
+373762	NP
+373768	NP
+373772	NP
+373774	NP
+NP
+373784	NP
+373786	NP
+373789	NP
+373792	NP
+373794	NP
+373796	NP
+373802	NP
+PP
+373805	NP
+373808	NP
+PP
+373815	NP
+373821	NP
+373825	NP
+373829	NP
+373857	NP
+373862	NP
+NP
+373865	NP
+373873	NP
+373875	NP
+373883	NP
+373894	NP
+373905	NP
+373913	NP
+373915	NP
+373918	NP
+373920	NP
+373926	NP
+373937	NP
+373946	NP
+373948	NP
+373950	NP
+373955	NP
+373964	NP
+373966	PP
+373970	NP
+373974	NP
+373989	NP
+373998	NP
+374002	NP
+374022	NP
+374024	NP
+374026	NP
+374031	NP
+374036	NP
+374038	NP
+374044	NP
+374049	NP
+374051	NP
+374055	NP
+NP
+374062	NP
+NP
+374067	NP
+374083	PP
+374087	NP
+374096	NP
+374098	NP
+374102	NP
+374104	NP
+374109	AdvP
+374113	NP
+374134	NP
+374136	NP
+374179	NP
+374181	NP
+374184	NP
+374186	NP
+374190	NP
+374192	NP
+374194	NP
+374208	NP
+374230	NP
+374234	NP
+374240	NP
+374244	NP
+374248	NP
+374252	NP
+374260	NP
+374262	NP
+374268	NP
+374275	NP
+374279	NP
+374291	NP
+374299	NP
+374302	NP
+374317	NP
+374322	NP
+374324	NP
+374343	NP
+374346	NP
+374348	NP
+374354	NP
+374356	NP
+NP
+374359	NP
+374362	NP
+374366	NP
+374368	NP
+374372	NP
+374374	NP
+374379	NP
+374385	NP
+374401	NP
+374403	NP
+374405	NP
+374412	NP
+374414	NP
+374419	PP
+374422	NP
+374424	NP
+374431	NP
+374433	NP
+374435	NP
+374438	NP
+374440	NP
+374444	PP
+374446	NP
+374452	NP
+374456	NP
+374468	NP
+374471	NP
+374473	PP
+374475	NP
+374480	NP
+374488	NP
+374490	NP
+374492	NP
+374511	NP
+374513	NP
+374522	NP
+374528	NP
+374534	NP
+374540	NP
+374542	NP
+374544	NP
+374549	NP
+374551	NP
+374555	NP
+374557	NP
+374564	NP
+374566	NP
+374577	NP
+374585	NP
+374590	NP
+374592	NP
+374594	NP
+374598	NP
+374602	NP
+374604	NP
+374609	NP
+374611	NP
+374613	NP
+374626	NP
+374628	NP
+374639	NP
+NP
+374644	NP
+374646	NP
+374650	NP
+374652	NP
+374656	NP
+374658	NP
+374660	NP
+374667	NP
+374674	NP
+374677	NP
+374679	NP
+374682	NP
+NP
+374706	NP
+374711	NP
+374713	NP
+374718	NP
+374732	NP
+374734	NP
+374736	NP
+374749	NP
+374752	NP
+374754	NP
+374759	NP
+374763	NP
+374767	NP
+374769	NP
+374780	NP
+374783	NP
+374789	PP
+374791	NP
+374802	NP
+374804	NP
+374808	NP
+374811	NP
+374817	NP
+374819	NP
+374821	NP
+374823	NP
+374829	NP
+374835	NP
+374838	NP
+374841	PP
+374843	NP
+374848	NP
+374850	PP
+374852	NP
+374859	NP
+374861	NP
+374870	NP
+374872	NP
+374880	NP
+374883	NP
+NP
+374892	NP
+374894	NP
+374897	NP
+374899	PP
+374903	NP
+374905	NP
+374919	NP
+374921	NP
+374932	NP
+374936	NP
+374943	NP
+374949	NP
+374967	NP
+374976	NP
+374990	NP
+374995	PP
+375003	NP
+375005	NP
+375011	NP
+375019	NP
+375023	NP
+375027	NP
+375029	NP
+375038	NP
+375043	NP
+375045	NP
+375052	NP
+375056	NP
+375058	NP
+375065	NP
+375067	NP
+375071	NP
+375078	NP
+375083	NP
+375089	NP
+375112	NP
+375116	PP
+375134	NP
+375144	NP
+375149	NP
+375151	NP
+375156	NP
+375159	NP
+375163	NP
+375169	NP
+375171	NP
+375173	NP
+375178	NP
+375183	NP
+375187	NP
+375191	NP
+375195	NP
+375210	NP
+375212	NP
+375218	NP
+375220	NP
+375225	NP
+375230	NP
+375232	NP
+375237	NP
+375242	NP
+375257	NP
+375259	NP
+375269	AdjP
+375271	NP
+375284	NP
+375289	NP
+375293	NP
+375295	NP
+375301	NP
+375308	NP
+375310	NP
+375313	NP
+375317	NP
+375321	NP
+375334	NP
+375336	NP
+375340	NP
+375344	NP
+375349	NP
+375355	NP
+375357	NP
+375363	NP
+375368	NP
+375381	NP
+375383	NP
+375388	NP
+375394	AdjP
+375399	NP
+375415	PP
+375418	NP
+375420	NP
+375425	NP
+375427	NP
+375440	NP
+375442	NP
+375449	NP
+375451	NP
+375455	NP
+375461	NP
+375465	NP
+375503	NP
+375520	NP
+375527	NP
+375549	NP
+375551	NP
+375561	NP
+375584	NP
+375586	NP
+375589	NP
+375595	NP
+375600	NP
+375602	NP
+375607	NP
+375612	NP
+375615	NP
+375617	NP
+375621	NP
+375626	NP
+375633	NP
+375639	NP
+375643	NP
+375645	NP
+375648	NP
+375653	NP
+375661	NP
+375665	NP
+375667	NP
+375669	NP
+375673	NP
+375678	NP
+375682	NP
+375693	NP
+375695	NP
+375697	NP
+375704	NP
+375706	NP
+375708	NP
+375720	NP
+375725	NP
+375727	NP
+375738	NP
+375744	NP
+375748	NP
+375751	NP
+375755	NP
+375757	NP
+375763	NP
+375768	NP
+375780	NP
+375784	NP
+375788	NP
+375792	NP
+375797	NP
+375807	PP
+375811	PP
+375815	NP
+375817	NP
+375824	NP
+375826	NP
+375828	NP
+375833	NP
+375835	NP
+375843	VP
+375856	AdjP
+375863	NP
+375866	NP
+375870	NP
+375881	NP
+375884	NP
+375889	PP
+375893	NP
+375900	NP
+375902	NP
+375913	NP
+375919	NP
+NP
+375922	NP
+375932	PP
+375934	NP
+375939	PP
+375941	NP
+375944	PP
+375949	NP
+375951	NP
+375959	NP
+375961	NP
+375967	NP
+375969	NP
+375977	NP
+375979	NP
+375981	NP
+375985	NP
+375988	NP
+NP
+375994	PP
+375998	NP
+NP
+376014	NP
+376020	NP
+376024	NP
+376031	NP
+376036	NP
+NP
+376039	NP
+376041	NP
+376044	AdjP
+376060	NP
+376072	NP
+376074	NP
+376076	NP
+376079	NP
+376083	NP
+376092	NP
+376094	NP
+PP
+376103	NP
+376107	NP
+PP
+376111	NP
+376114	NP
+376116	NP
+PP
+376122	NP
+376124	NP
+PP
+376138	NP
+NP
+376148	NP
+376150	NP
+376152	NP
+376156	NP
+376158	NP
+376161	NP
+376172	NP
+PP
+376175	PP
+376177	NP
+376179	NP
+376185	NP
+376187	NP
+376192	NP
+376201	NP
+376203	NP
+376209	NP
+NP
+376212	NP
+376225	NP
+376227	NP
+376229	NP
+376231	NP
+376238	NP
+376244	NP
+376248	NP
+376253	NP
+376255	NP
+376261	NP
+376263	NP
+PP
+376267	NP
+376269	PP
+376280	NP
+376288	NP
+376292	NP
+376294	NP
+376296	NP
+376300	NP
+376306	PP
+376308	NP
+376314	NP
+NP
+376327	NP
+376331	NP
+376341	NP
+376345	NP
+376349	NP
+376356	NP
+376360	NP
+376368	NP
+376372	NP
+376376	NP
+376378	NP
+376393	NP
+NP
+376407	NP
+376412	NP
+376415	NP
+376429	NP
+NP
+376450	NP
+376454	NP
+376458	NP
+376466	NP
+376469	NP
+376472	NP
+376475	NP
+376477	PP
+376482	NP
+376488	NP
+376490	NP
+376492	NP
+376506	NP
+376510	NP
+376514	NP
+376518	NP
+376525	NP
+376527	NP
+376533	NP
+376536	NP
+376538	NP
+376542	NP
+376547	NP
+376549	PP
+376558	NP
+376561	NP
+376567	NP
+376569	NP
+376573	NP
+NP
+376576	NP
+376586	NP
+376601	NP
+376605	NP
+376608	NP
+376613	NP
+376615	NP
+376622	NP
+376624	NP
+376630	NP
+376655	NP
+376660	NP
+376662	NP
+376669	NP
+376674	NP
+376676	NP
+376680	NP
+376689	NP
+376694	NP
+376698	NP
+376700	NP
+376705	NP
+376707	NP
+376712	NP
+376722	NP
+376724	NP
+NP
+376732	NP
+NP
+PP
+376737	NP
+376742	NP
+376744	NP
+376746	NP
+376748	NP
+376752	NP
+376756	NP
+376761	NP
+376763	NP
+NP
+376766	NP
+NP
+376771	PP
+376773	NP
+376775	NP
+376777	NP
+376779	NP
+376786	NP
+376792	NP
+376794	NP
+376801	NP
+376812	NP
+376824	NP
+376826	NP
+376832	NP
+376879	NP
+376889	NP
+376899	NP
+376905	NP
+376909	NP
+376911	NP
+376919	PP
+376921	NP
+376923	NP
+PP
+376940	NP
+376942	NP
+376944	NP
+PP
+376952	NP
+376954	NP
+376972	NP
+376974	NP
+376976	NP
+PP
+376983	NP
+NP
+376989	NP
+377007	NP
+377009	NP
+377013	NP
+NP
+NP
+377019	PP
+377023	NP
+377029	NP
+377043	NP
+377051	NP
+377055	NP
+377059	NP
+377061	NP
+PP
+377068	NP
+377071	NP
+377073	NP
+377085	NP
+377091	NP
+377093	NP
+377095	NP
+NP
+377118	NP
+377130	NP
+PP
+377134	NP
+377149	NP
+377151	NP
+377153	NP
+377175	NP
+377179	NP
+377183	NP
+377185	NP
+377187	NP
+377195	NP
+PP
+377206	NP
+NP
+377213	PP
+377215	NP
+377217	NP
+377219	NP
+377221	NP
+377226	NP
+377230	NP
+377232	NP
+377236	NP
+377238	NP
+NP
+377248	PP
+377257	PP
+377270	NP
+NP
+377282	NP
+377284	NP
+377286	NP
+377294	NP
+377298	NP
+NP
+377316	NP
+377318	NP
+377320	NP
+377326	NP
+377333	PP
+377336	NP
+377341	NP
+377343	NP
+377345	NP
+NP
+377350	NP
+377353	NP
+NP
+377356	NP
+377360	NP
+PP
+377364	NP
+377366	NP
+377385	NP
+377392	NP
+377394	NP
+NP
+377409	NP
+377411	NP
+377413	NP
+377415	NP
+377422	NP
+377424	NP
+377432	NP
+377434	NP
+377441	NP
+377445	NP
+377447	NP
+377451	NP
+PP
+377454	NP
+NP
+377458	NP
+377461	NP
+377463	NP
+377468	NP
+377470	NP
+377472	NP
+377481	NP
+377487	NP
+377489	NP
+377497	NP
+377499	NP
+377504	NP
+377506	NP
+PP
+377514	NP
+377516	NP
+377520	NP
+377524	NP
+377526	NP
+377528	PP
+377534	NP
+377546	NP
+377549	NP
+377564	NP
+377567	NP
+377573	NP
+377575	NP
+377581	NP
+377583	NP
+377586	NP
+377588	PP
+377595	NP
+377597	NP
+377600	NP
+377609	NP
+377618	NP
+377623	NP
+PP
+377626	NP
+377629	NP
+PP
+377636	NP
+377643	NP
+377645	NP
+377652	NP
+377659	NP
+377666	NP
+377673	NP
+377680	NP
+377687	NP
+377701	NP
+377703	NP
+377705	NP
+377707	NP
+377716	NP
+377718	NP
+377720	NP
+377722	NP
+377724	NP
+377730	NP
+377741	NP
+377743	PP
+377745	NP
+377747	NP
+377749	NP
+377752	NP
+377755	NP
+377771	NP
+377773	NP
+377778	NP
+377780	NP
+377787	NP
+377789	NP
+377791	NP
+377797	NP
+377799	NP
+377809	NP
+377811	NP
+377815	NP
+377823	NP
+377825	NP
+377827	NP
+377839	NP
+377841	NP
+377855	NP
+377857	NP
+377860	NP
+377862	NP
+377865	NP
+377867	NP
+377874	NP
+377882	NP
+377884	NP
+377889	NP
+377895	NP
+377901	NP
+377903	NP
+377908	NP
+377920	NP
+377929	NP
+377934	PP
+377941	NP
+377943	NP
+377949	NP
+377955	NP
+377957	NP
+377969	NP
+377989	NP
+378006	NP
+378008	NP
+NP
+NP
+378013	PP
+378026	PP
+378037	NP
+378045	NP
+378062	NP
+378064	NP
+378073	NP
+378075	NP
+378081	NP
+PP
+378090	NP
+378092	NP
+378097	AdjP
+378101	AdjP
+378112	NP
+378114	NP
+378118	NP
+378125	NP
+378131	NP
+378135	NP
+NP
+378140	NP
+378144	NP
+378149	NP
+378151	NP
+378159	NP
+378168	NP
+378175	NP
+378177	NP
+378181	NP
+378184	NP
+378200	NP
+378202	NP
+378207	NP
+378209	NP
+NP
+378214	NP
+378216	NP
+378220	NP
+378222	NP
+378227	NP
+378232	NP
+378240	NP
+378242	NP
+378245	NP
+378247	NP
+378250	NP
+378252	NP
+378256	NP
+378258	NP
+NP
+378261	NP
+378264	NP
+378266	NP
+378274	NP
+378276	NP
+378282	NP
+378284	NP
+378286	NP
+378291	NP
+378293	NP
+378295	NP
+378303	NP
+378309	PP
+378313	PP
+378317	NP
+NP
+378325	NP
+378328	NP
+378331	NP
+378335	NP
+378339	NP
+378342	VP
+378346	NP
+378348	NP
+378353	NP
+378355	NP
+378368	NP
+378375	NP
+378402	NP
+378404	NP
+PP
+378413	NP
+378422	NP
+378424	NP
+378426	NP
+NP
+378434	NP
+378439	NP
+378443	NP
+378445	NP
+378459	NP
+NP
+378462	NP
+378469	NP
+378471	NP
+378473	NP
+378478	NP
+378480	NP
+378484	PP
+378486	NP
+378503	NP
+378505	NP
+378509	NP
+378511	NP
+378513	NP
+378520	NP
+NP
+378526	NP
+378531	NP
+378537	NP
+378540	NP
+378553	PP
+378555	NP
+378561	NP
+378566	NP
+378570	NP
+378572	NP
+378574	NP
+378584	NP
+378586	NP
+378588	NP
+378592	NP
+378607	NP
+378609	NP
+378612	NP
+378615	PP
+378617	NP
+378621	PP
+378624	NP
+378626	NP
+378635	NP
+378638	VP
+378661	NP
+378669	NP
+378674	NP
+378681	NP
+378685	NP
+378687	NP
+378691	NP
+378703	NP
+378714	NP
+378721	NP
+378726	NP
+378734	NP
+378744	NP
+378746	NP
+378750	PP
+PP
+378753	NP
+378759	PP
+378761	PP
+378763	NP
+378765	NP
+378774	NP
+378781	NP
+378792	NP
+378798	NP
+378800	NP
+378816	NP
+378820	NP
+378826	NP
+378828	NP
+378835	PP
+378839	PP
+378847	NP
+378849	NP
+378854	NP
+378859	NP
+378863	NP
+378870	NP
+378874	NP
+378884	NP
+378888	NP
+378893	NP
+378901	NP
+378909	NP
+378911	NP
+378917	PP
+378931	PP
+378939	NP
+378941	NP
+378949	NP
+378953	NP
+378955	PP
+378957	NP
+378964	NP
+378966	NP
+378975	NP
+378977	PP
+378979	NP
+378983	NP
+378985	NP
+378987	NP
+378991	NP
+378993	NP
+378995	NP
+378999	NP
+379001	NP
+379003	NP
+379008	NP
+379013	NP
+379017	NP
+379021	NP
+379023	NP
+379029	NP
+379031	NP
+379035	NP
+379071	NP
+379086	NP
+379096	NP
+379100	NP
+379104	NP
+379117	NP
+379132	PP
+379134	NP
+379138	PP
+379140	NP
+379147	NP
+379149	NP
+379167	NP
+379188	NP
+379190	NP
+379197	NP
+379228	NP
+379240	NP
+379272	NP
+379283	NP
+379285	NP
+379290	NP
+379292	NP
+379298	NP
+379309	NP
+379314	NP
+379316	NP
+379318	NP
+379322	NP
+379324	NP
+379326	NP
+379332	NP
+379338	NP
+379350	NP
+379355	NP
+379363	NP
+379368	NP
+379370	NP
+379379	NP
+379383	NP
+379391	NP
+379397	NP
+379404	NP
+379417	NP
+379422	NP
+379430	NP
+379432	NP
+379437	NP
+379442	NP
+379448	NP
+379450	NP
+379460	NP
+379464	PP
+379474	NP
+379481	NP
+379487	NP
+379494	NP
+379503	NP
+379512	NP
+379522	NP
+379527	NP
+379530	NP
+379532	NP
+379543	NP
+379558	NP
+379571	NP
+379578	NP
+379584	NP
+379586	NP
+379596	NP
+379605	NP
+379609	NP
+379611	NP
+379617	NP
+379621	NP
+379628	PP
+379633	PP
+379635	NP
+379639	NP
+379645	NP
+379652	NP
+379659	NP
+379664	NP
+379666	NP
+379668	NP
+379672	NP
+379674	NP
+379676	NP
+379684	NP
+379691	NP
+379706	NP
+379708	NP
+379715	NP
+NP
+379719	NP
+379725	NP
+379744	NP
+379748	PP
+379750	NP
+379752	NP
+379768	NP
+379773	VP
+379786	NP
+379788	NP
+379801	NP
+379807	NP
+379809	NP
+379818	NP
+379836	NP
+379840	NP
+379856	NP
+379858	NP
+379860	NP
+379868	NP
+NP
+379874	NP
+379879	NP
+379890	NP
+379900	NP
+379906	NP
+379913	NP
+379923	NP
+379925	NP
+379934	NP
+379948	NP
+379950	NP
+379958	NP
+379963	NP
+379965	NP
+379970	NP
+379975	NP
+379982	NP
+379988	NP
+379995	NP
+380005	NP
+380007	NP
+380020	NP
+380024	PP
+380026	NP
+380030	PP
+380032	NP
+380046	NP
+380050	NP
+380054	NP
+380061	NP
+380066	NP
+380068	NP
+380072	NP
+380074	NP
+380079	NP
+380081	NP
+380086	NP
+380088	NP
+380093	NP
+380095	NP
+380097	NP
+380109	NP
+380115	NP
+380117	NP
+380130	NP
+380134	NP
+380136	NP
+380146	NP
+380148	NP
+380160	NP
+380162	NP
+380164	NP
+380166	NP
+380168	NP
+380179	NP
+380181	NP
+380195	NP
+380199	PP
+380201	PP
+380208	PP
+380212	PP
+380222	PP
+380224	PP
+380231	NP
+380237	NP
+380245	NP
+380249	NP
+380254	NP
+380260	NP
+380262	NP
+380270	PP
+380272	NP
+380275	PP
+380278	NP
+380280	NP
+380286	NP
+380288	NP
+380292	NP
+380297	NP
+380303	NP
+380307	NP
+380309	NP
+380318	NP
+380322	NP
+380324	NP
+380331	NP
+380341	NP
+380351	PP
+380357	PP
+380363	NP
+380365	NP
+380367	NP
+380377	NP
+380379	NP
+380386	NP
+380404	NP
+380406	NP
+380418	NP
+380422	NP
+380430	NP
+380434	NP
+380447	NP
+380449	NP
+380451	NP
+380456	NP
+380460	NP
+380464	NP
+380472	NP
+380481	NP
+NP
+380485	NP
+380498	PP
+380503	NP
+380506	VP
+380510	NP
+380512	NP
+380514	NP
+NP
+380518	NP
+380523	NP
+380525	NP
+380538	NP
+380544	NP
+380554	NP
+380562	NP
+380568	NP
+380577	NP
+380581	NP
+380598	NP
+380600	NP
+380616	NP
+380628	NP
+380634	PP
+380638	PP
+380640	NP
+380642	NP
+380651	NP
+380663	PP
+380674	NP
+380679	NP
+380684	NP
+380702	NP
+380704	NP
+380706	NP
+380710	NP
+380716	NP
+380721	NP
+380723	NP
+380728	NP
+NP
+380731	NP
+380740	NP
+380745	NP
+380754	NP
+380764	NP
+380769	NP
+380773	NP
+380775	NP
+380787	NP
+380789	NP
+PP
+380795	NP
+380800	NP
+380803	NP
+380809	NP
+380816	NP
+380820	NP
+380827	NP
+380829	NP
+380842	NP
+380850	NP
+380852	NP
+380857	NP
+380859	NP
+380861	NP
+380866	NP
+380868	NP
+380872	NP
+PP
+380875	NP
+380877	NP
+380881	NP
+NP
+380887	NP
+NP
+NP
+NP
+380894	NP
+NP
+NP
+380901	NP
+380908	NP
+380910	NP
+380918	NP
+380920	PP
+380926	NP
+380928	NP
+380936	PP
+380938	NP
+380940	NP
+380942	NP
+NP
+380948	PP
+380950	NP
+380952	NP
+380959	NP
+380963	NP
+380965	NP
+380970	NP
+380977	NP
+380982	NP
+380984	NP
+380987	NP
+380989	NP
+380997	NP
+380999	NP
+381002	NP
+381004	NP
+381006	NP
+381008	NP
+381016	NP
+381018	NP
+381022	NP
+381026	NP
+381030	NP
+381033	NP
+381035	NP
+381042	NP
+381055	NP
+381057	NP
+381059	NP
+381063	NP
+381068	NP
+381070	NP
+381076	NP
+381079	NP
+381087	NP
+381089	NP
+381097	PP
+381099	NP
+381101	NP
+381107	PP
+381109	NP
+381111	NP
+381115	NP
+381123	NP
+381130	NP
+381132	NP
+381136	NP
+381138	NP
+381143	NP
+381145	NP
+381147	NP
+381151	NP
+381153	NP
+381162	NP
+381164	NP
+381174	NP
+381176	NP
+381179	NP
+381181	PP
+381183	NP
+381189	PP
+381198	PP
+381200	NP
+381202	NP
+381206	NP
+381208	NP
+381212	PP
+381219	NP
+381221	NP
+381223	NP
+381227	NP
+381229	NP
+381231	NP
+381235	NP
+381237	NP
+381239	NP
+381241	NP
+381243	NP
+381249	NP
+381251	NP
+381255	NP
+381257	NP
+381262	NP
+381264	NP
+381266	NP
+381272	NP
+381276	NP
+381280	NP
+381282	NP
+381284	NP
+381290	NP
+381294	NP
+381302	NP
+381304	NP
+381306	NP
+381311	NP
+381315	NP
+381319	NP
+381328	NP
+381334	NP
+381337	NP
+381341	NP
+381343	PP
+381345	NP
+381347	NP
+381354	PP
+381359	NP
+381365	NP
+381367	NP
+381369	NP
+381373	NP
+381375	NP
+381381	NP
+381383	NP
+381397	NP
+381399	NP
+381402	PP
+381406	PP
+381410	PP
+381414	PP
+381418	PP
+381422	PP
+381426	PP
+381436	NP
+381441	NP
+381443	NP
+381447	NP
+NP
+381453	NP
+381459	NP
+381462	NP
+381466	NP
+381473	NP
+381477	NP
+381482	NP
+381491	NP
+381496	NP
+381501	NP
+381503	NP
+381505	NP
+381512	NP
+381514	NP
+381517	NP
+381523	NP
+381530	NP
+381532	NP
+381538	NP
+381540	NP
+381547	NP
+381552	NP
+381556	NP
+381564	VP
+381568	NP
+381570	NP
+381572	NP
+381577	NP
+381580	NP
+381584	NP
+381592	NP
+381594	NP
+381596	NP
+381598	NP
+381602	NP
+381604	NP
+381608	NP
+381610	NP
+381612	NP
+381614	NP
+381618	NP
+381622	NP
+381624	NP
+381629	NP
+381631	NP
+381637	NP
+381639	NP
+381641	NP
+PP
+381648	NP
+381652	NP
+381654	NP
+381659	NP
+381661	NP
+381663	NP
+381665	NP
+381667	NP
+381670	NP
+381672	NP
+381676	NP
+381680	NP
+381682	NP
+381694	NP
+381696	NP
+381705	NP
+NP
+381709	NP
+381717	NP
+381724	NP
+381728	NP
+381730	NP
+381736	NP
+381738	NP
+381740	NP
+381750	NP
+381752	NP
+381754	NP
+381758	NP
+381760	NP
+381762	NP
+381767	NP
+381769	NP
+381771	NP
+PP
+381777	NP
+381781	NP
+381787	NP
+381791	NP
+381797	NP
+381799	PP
+381807	NP
+381820	NP
+381827	NP
+381829	NP
+381841	NP
+381843	NP
+381845	NP
+381850	NP
+381852	NP
+381854	NP
+PP
+381861	NP
+NP
+381864	NP
+381867	NP
+381871	NP
+381873	NP
+381878	NP
+381883	NP
+381887	PP
+381889	NP
+381891	NP
+381896	NP
+381898	NP
+381901	NP
+381903	NP
+381915	NP
+381921	NP
+381923	NP
+381930	NP
+381932	NP
+381942	NP
+381944	NP
+381946	NP
+381948	NP
+381957	NP
+381962	NP
+381966	NP
+381968	NP
+381971	NP
+381978	NP
+381980	NP
+381982	NP
+PP
+381987	NP
+381989	NP
+381991	NP
+381996	NP
+382000	NP
+382005	NP
+382009	NP
+382011	NP
+382016	NP
+382020	NP
+382024	NP
+382028	NP
+382030	NP
+382035	NP
+NP
+382039	NP
+382049	NP
+382059	NP
+382067	NP
+382069	NP
+382080	NP
+382085	NP
+382087	NP
+382092	NP
+382099	NP
+382111	NP
+382113	NP
+382120	NP
+382123	NP
+382125	PP
+382128	NP
+382133	NP
+382135	NP
+382153	NP
+382157	PP
+382159	NP
+382164	NP
+382169	NP
+382171	NP
+382176	NP
+382178	NP
+382183	NP
+382185	NP
+382195	NP
+382197	NP
+382199	NP
+PP
+382205	NP
+382207	NP
+382209	NP
+382211	NP
+382215	NP
+382217	NP
+382221	NP
+382227	VP
+382231	NP
+382238	NP
+382240	NP
+382266	NP
+382277	NP
+382284	NP
+382288	NP
+382290	NP
+382292	NP
+382297	NP
+382300	PP
+382302	NP
+382304	NP
+382308	PP
+382310	NP
+382312	NP
+382322	NP
+382324	NP
+382326	NP
+PP
+382333	NP
+382336	NP
+382341	NP
+382349	NP
+382355	NP
+382365	NP
+382370	NP
+382374	PP
+382376	NP
+382378	NP
+382380	NP
+382391	NP
+382393	NP
+382400	NP
+382402	NP
+382404	NP
+382409	NP
+382411	NP
+382413	NP
+382418	NP
+NP
+382425	NP
+382430	NP
+382435	NP
+382437	NP
+382439	NP
+382441	NP
+382450	NP
+382452	NP
+382454	NP
+382456	NP
+382460	NP
+382462	NP
+382466	NP
+382468	NP
+382470	NP
+382472	NP
+382475	NP
+382477	NP
+382482	NP
+382486	NP
+382488	NP
+382492	NP
+382494	NP
+NP
+382498	NP
+382508	NP
+382510	NP
+382512	NP
+PP
+382518	NP
+382521	NP
+382523	NP
+382525	NP
+382531	NP
+382533	NP
+382535	NP
+382537	NP
+382539	NP
+382543	NP
+382561	NP
+382563	NP
+382598	NP
+382600	NP
+382602	NP
+382607	NP
+382619	NP
+382625	NP
+382643	NP
+382645	NP
+382651	NP
+382653	NP
+382657	NP
+382659	NP
+382672	NP
+382677	NP
+382679	NP
+382694	NP
+382699	NP
+382711	PP
+382713	NP
+382719	NP
+382728	NP
+382736	NP
+382741	NP
+382743	NP
+382750	NP
+382760	NP
+382764	NP
+382768	NP
+382770	NP
+382772	NP
+382777	NP
+382781	NP
+NP
+382786	PP
+382788	NP
+382790	NP
+382794	NP
+382796	NP
+382800	NP
+382808	NP
+382810	NP
+382815	NP
+382820	NP
+382824	NP
+382826	PP
+382831	NP
+382837	NP
+382841	PP
+382843	NP
+382861	NP
+382864	NP
+382884	NP
+382889	NP
+382891	NP
+382893	NP
+382897	NP
+382905	NP
+382911	NP
+382913	NP
+382915	NP
+382920	NP
+382924	NP
+382927	NP
+382929	NP
+382933	NP
+382937	NP
+382941	NP
+382945	NP
+382953	NP
+382955	NP
+382963	NP
+382965	NP
+382969	NP
+382972	NP
+382983	NP
+382990	NP
+382996	PP
+382998	NP
+383002	PP
+383004	NP
+383008	PP
+383010	NP
+383025	PP
+383027	NP
+383032	NP
+383035	NP
+383037	PP
+383039	NP
+383041	NP
+383044	NP
+383046	NP
+383049	NP
+383053	NP
+383055	NP
+383057	NP
+383061	PP
+383063	NP
+383066	NP
+383070	NP
+383072	NP
+383076	PP
+383078	NP
+383080	NP
+383084	NP
+383088	NP
+383092	NP
+383094	NP
+NP
+383097	NP
+383101	NP
+383103	NP
+383109	NP
+383111	NP
+383115	NP
+383122	NP
+383124	NP
+383128	NP
+383130	NP
+383136	NP
+383141	NP
+NP
+383147	NP
+383149	NP
+383159	NP
+383168	NP
+383170	NP
+383174	NP
+383186	NP
+383194	NP
+383200	NP
+383205	NP
+383209	NP
+383213	NP
+383218	NP
+383221	NP
+383225	NP
+383230	NP
+383251	NP
+383253	PP
+383255	NP
+383259	PP
+383261	NP
+383265	PP
+383267	NP
+383271	PP
+383273	NP
+383277	NP
+383279	NP
+PP
+383286	NP
+383290	NP
+383293	NP
+383297	NP
+383301	NP
+383305	NP
+383309	NP
+383311	NP
+383313	NP
+383318	NP
+383331	PP
+383333	NP
+383335	NP
+383340	PP
+383342	NP
+383344	NP
+383348	NP
+383366	NP
+383368	NP
+383372	NP
+383377	NP
+383387	NP
+383398	NP
+383400	NP
+383404	NP
+383416	NP
+383418	NP
+383424	NP
+383426	NP
+383428	NP
+383435	NP
+383439	NP
+383443	NP
+383449	NP
+383451	NP
+383455	NP
+383457	NP
+383477	NP
+383479	NP
+383481	NP
+383484	PP
+383488	PP
+383492	PP
+383496	PP
+383498	NP
+383500	NP
+383502	NP
+383508	NP
+383512	NP
+383516	NP
+383519	PP
+383521	NP
+383523	NP
+383525	NP
+383529	PP
+383531	NP
+383539	NP
+383541	NP
+383543	NP
+383551	NP
+383557	NP
+383573	NP
+383575	NP
+383579	NP
+383581	NP
+383591	NP
+383593	NP
+383604	NP
+383608	NP
+383616	NP
+383618	NP
+383622	NP
+383627	NP
+383631	NP
+383645	NP
+383647	NP
+383651	NP
+383653	NP
+383655	NP
+383659	NP
+383663	NP
+383667	NP
+383671	NP
+383675	NP
+383681	PP
+383683	NP
+383687	PP
+383689	NP
+383691	NP
+383693	NP
+383697	NP
+383701	NP
+383707	PP
+383709	NP
+383713	NP
+383717	PP
+383719	NP
+383721	NP
+383723	NP
+383728	NP
+NP
+383731	NP
+383734	NP
+383736	NP
+383745	NP
+383747	NP
+383749	NP
+383751	NP
+383755	NP
+383757	NP
+383759	NP
+383763	PP
+383765	NP
+383769	PP
+383771	NP
+383775	PP
+383777	NP
+383784	NP
+383788	NP
+383794	NP
+383799	NP
+383803	NP
+383806	NP
+383810	NP
+383814	NP
+383819	NP
+383821	NP
+383823	NP
+383827	NP
+383829	NP
+383833	NP
+383835	NP
+383838	NP
+NP
+383846	NP
+383848	NP
+383850	NP
+383854	NP
+383860	NP
+383866	NP
+383872	NP
+383878	NP
+383884	NP
+383890	NP
+383896	NP
+383902	NP
+383908	NP
+383914	NP
+383920	NP
+383929	NP
+383934	PP
+383936	NP
+383946	PP
+383948	NP
+383952	PP
+383954	NP
+383961	NP
+383963	NP
+383972	NP
+383974	NP
+383979	NP
+383983	NP
+383988	NP
+383993	NP
+383997	NP
+384001	NP
+384003	NP
+384008	NP
+384012	NP
+384014	NP
+384021	NP
+384025	NP
+384029	NP
+384033	NP
+384037	NP
+384041	NP
+384045	NP
+384049	NP
+384053	NP
+384055	NP
+384057	NP
+384063	PP
+384065	NP
+384071	NP
+384073	NP
+384078	NP
+384084	NP
+384086	NP
+384088	NP
+384093	NP
+384098	NP
+384100	NP
+384102	NP
+384108	NP
+384110	NP
+384112	NP
+384120	NP
+384122	NP
+384128	NP
+384137	NP
+384141	NP
+384145	NP
+384148	NP
+384150	PP
+384152	NP
+384154	NP
+384159	NP
+384161	NP
+384170	NP
+384172	NP
+384178	NP
+384180	NP
+384184	NP
+384191	NP
+384195	NP
+384206	NP
+384216	NP
+384218	NP
+NP
+384225	NP
+384227	NP
+384229	NP
+384232	NP
+384234	PP
+384236	NP
+384241	NP
+384243	NP
+384247	NP
+384249	NP
+384253	NP
+384255	NP
+384259	NP
+384270	NP
+384272	NP
+384274	NP
+384279	NP
+384291	NP
+384293	NP
+384298	NP
+384313	NP
+384319	NP
+384321	NP
+384326	NP
+384328	NP
+384333	NP
+384338	NP
+384343	NP
+NP
+384348	NP
+384354	NP
+384356	NP
+384361	NP
+384365	NP
+384368	NP
+384370	PP
+384372	NP
+384378	NP
+384380	NP
+384385	NP
+384390	NP
+384397	PP
+384399	NP
+384401	NP
+384403	NP
+384407	PP
+384409	NP
+384411	NP
+384413	NP
+384418	NP
+384420	NP
+384427	NP
+384429	NP
+384436	NP
+384440	NP
+384446	NP
+384450	NP
+384452	NP
+384454	NP
+384458	NP
+384460	NP
+384462	NP
+384466	NP
+384468	NP
+384470	NP
+384475	NP
+384482	NP
+384501	NP
+384505	NP
+384507	NP
+384509	NP
+384511	NP
+384513	NP
+384516	NP
+384518	NP
+384524	NP
+384529	NP
+384533	NP
+384538	NP
+384540	NP
+384542	NP
+384544	NP
+384549	NP
+384551	NP
+384556	NP
+384561	NP
+384565	NP
+384569	NP
+384573	NP
+384575	NP
+384577	NP
+384582	NP
+384586	NP
+384592	NP
+384594	NP
+384599	NP
+384601	NP
+384603	NP
+384607	NP
+384611	NP
+384618	NP
+384620	NP
+384624	NP
+384637	NP
+384641	NP
+384647	NP
+NP
+384668	NP
+384670	NP
+384678	NP
+384680	NP
+384687	NP
+384691	NP
+384696	PP
+384698	NP
+384703	NP
+384710	PP
+384712	NP
+384717	NP
+384719	NP
+384721	NP
+384725	NP
+384727	NP
+384729	NP
+NP
+384741	NP
+384743	NP
+384747	NP
+384757	NP
+384759	NP
+384761	NP
+384768	NP
+384772	NP
+384774	NP
+384784	NP
+384791	NP
+384793	NP
+384795	NP
+384798	NP
+384800	NP
+384802	NP
+384805	NP
+384807	PP
+384809	NP
+384812	NP
+384814	NP
+384820	NP
+384822	NP
+384828	NP
+384830	NP
+384832	NP
+384837	NP
+384839	NP
+384844	NP
+384856	NP
+384858	NP
+384863	NP
+384865	NP
+384867	NP
+384869	NP
+384875	NP
+384882	NP
+384898	NP
+384900	NP
+384904	NP
+384909	NP
+384911	NP
+384919	PP
+384921	NP
+NP
+384924	NP
+384929	NP
+384931	NP
+384934	PP
+384938	NP
+384942	NP
+384946	NP
+384951	NP
+384953	NP
+384958	NP
+384960	NP
+384963	PP
+384965	NP
+384967	NP
+384971	PP
+384973	NP
+384975	NP
+384980	NP
+384988	NP
+384990	NP
+384994	NP
+NP
+385000	NP
+385002	NP
+385004	NP
+385006	NP
+385010	NP
+385014	NP
+385016	NP
+385019	NP
+385023	NP
+385027	NP
+385031	NP
+385035	NP
+385046	PP
+385048	NP
+385050	NP
+385054	PP
+385056	NP
+385058	NP
+385062	PP
+385064	NP
+385066	NP
+385070	PP
+385072	NP
+385074	NP
+385079	NP
+385083	NP
+385091	NP
+385093	NP
+385098	NP
+385102	NP
+385107	NP
+385111	NP
+385116	NP
+385118	NP
+385124	NP
+NP
+385128	NP
+385132	NP
+385139	NP
+385149	NP
+385153	NP
+385159	NP
+385164	NP
+385168	NP
+385175	PP
+385177	NP
+385181	PP
+385183	NP
+385187	NP
+NP
+385191	NP
+385195	NP
+385202	NP
+385204	NP
+385206	NP
+385210	NP
+385214	NP
+385216	PP
+385221	NP
+385225	NP
+385227	PP
+385232	NP
+385236	NP
+385238	PP
+385244	NP
+385246	NP
+385248	NP
+385250	NP
+385252	NP
+385254	NP
+385259	NP
+385261	NP
+385265	NP
+385267	NP
+385270	NP
+385277	NP
+385283	NP
+385288	NP
+385290	NP
+385293	NP
+385297	PP
+385299	NP
+385303	PP
+385305	NP
+385310	NP
+385319	NP
+385324	NP
+385326	NP
+385334	NP
+385336	NP
+385338	NP
+385344	NP
+385346	NP
+385354	NP
+385359	NP
+385372	NP
+385374	NP
+385376	NP
+385380	NP
+385388	NP
+385391	NP
+AdvP
+385395	NP
+385404	NP
+385406	NP
+385415	NP
+385417	NP
+385427	NP
+385429	NP
+385433	NP
+385435	NP
+385440	NP
+385442	NP
+385444	NP
+385450	NP
+385452	NP
+385457	NP
+385468	NP
+385470	NP
+385472	NP
+385477	NP
+385486	NP
+385494	NP
+385497	NP
+385502	NP
+385511	NP
+385515	NP
+385517	NP
+385519	NP
+385521	NP
+385523	NP
+385530	NP
+385532	NP
+385538	NP
+385548	NP
+385558	NP
+385566	NP
+385575	NP
+385577	NP
+385582	NP
+385587	NP
+385589	NP
+385598	NP
+385605	NP
+385607	NP
+385619	NP
+385624	NP
+385628	NP
+385633	NP
+385638	NP
+385640	NP
+385647	NP
+385649	NP
+385654	NP
+385657	NP
+385660	NP
+385668	NP
+385670	NP
+385674	NP
+385676	NP
+385681	NP
+385683	NP
+385688	NP
+385695	NP
+385699	NP
+385701	NP
+385704	NP
+385706	NP
+385710	NP
+385712	NP
+385717	NP
+385719	NP
+385721	NP
+385725	NP
+385727	NP
+385734	NP
+385738	NP
+385740	NP
+385744	NP
+385746	NP
+385755	NP
+385758	NP
+385767	NP
+NP
+385771	NP
+385780	NP
+385785	NP
+385787	NP
+385793	NP
+385795	NP
+385799	NP
+385803	NP
+385809	NP
+385812	NP
+385816	NP
+385824	NP
+385826	NP
+385828	NP
+385831	NP
+385833	PP
+385835	NP
+385840	NP
+385842	NP
+385844	NP
+385848	NP
+385850	NP
+385862	NP
+385869	NP
+385879	NP
+385881	NP
+385886	NP
+385888	NP
+385892	NP
+385904	NP
+385909	NP
+385913	NP
+385917	NP
+385922	NP
+385924	NP
+385931	NP
+385935	NP
+385937	NP
+385939	NP
+385941	NP
+385946	NP
+385954	NP
+385961	NP
+385965	NP
+385969	NP
+385973	NP
+385978	NP
+385981	PP
+385983	NP
+385987	PP
+385989	NP
+385991	NP
+385998	NP
+386003	NP
+386014	NP
+386017	NP
+386021	NP
+386023	NP
+386028	NP
+386032	NP
+386036	NP
+386038	NP
+386045	NP
+386051	NP
+386053	NP
+386055	NP
+386058	NP
+386060	NP
+386062	NP
+386068	NP
+386072	NP
+386077	NP
+386082	NP
+386091	NP
+386094	NP
+386098	NP
+386102	NP
+386104	NP
+386106	NP
+386108	NP
+386112	NP
+386114	NP
+386116	NP
+386118	NP
+386122	NP
+386124	NP
+386126	NP
+386128	NP
+386133	NP
+386135	NP
+386142	PP
+386144	NP
+386146	NP
+386148	NP
+386152	PP
+386154	NP
+386156	NP
+386158	NP
+386160	NP
+386165	NP
+386177	NP
+386181	NP
+386200	NP
+386211	NP
+386213	NP
+386215	NP
+386217	NP
+386219	NP
+386224	NP
+386228	NP
+386230	NP
+386237	NP
+386241	NP
+386243	NP
+386250	NP
+386252	NP
+386256	NP
+386270	NP
+386279	NP
+386281	NP
+386288	NP
+386294	NP
+386296	NP
+386298	NP
+386300	NP
+386305	NP
+386307	NP
+386312	NP
+386317	NP
+386319	NP
+386321	NP
+386326	NP
+386329	NP
+386333	NP
+386338	NP
+386340	NP
+386347	NP
+386349	NP
+386359	NP
+386366	NP
+386370	NP
+386376	NP
+386378	NP
+386382	NP
+386384	NP
+386388	NP
+386393	PP
+386395	NP
+386397	NP
+386405	NP
+386407	NP
+386409	NP
+386414	NP
+386418	NP
+386450	NP
+386454	NP
+386456	PP
+386458	NP
+386461	NP
+386463	NP
+386468	NP
+386470	NP
+386475	NP
+386480	NP
+386486	NP
+386500	NP
+386504	NP
+386506	NP
+386510	NP
+386512	NP
+386514	NP
+386516	NP
+386519	NP
+386524	NP
+386539	NP
+386543	NP
+386546	NP
+386553	NP
+386564	NP
+386566	NP
+386568	NP
+386570	NP
+386577	NP
+386585	NP
+386587	NP
+386589	NP
+386593	NP
+386595	NP
+386597	NP
+386605	NP
+386609	NP
+386613	NP
+386619	NP
+386623	NP
+386627	NP
+386632	NP
+386638	NP
+386640	NP
+386646	NP
+386648	NP
+386653	NP
+386655	NP
+386662	NP
+386664	NP
+386671	NP
+386675	NP
+386680	NP
+386684	NP
+386689	NP
+386693	NP
+386697	PP
+386699	NP
+386701	NP
+NP
+386705	NP
+386709	PP
+386711	NP
+386713	NP
+386721	NP
+386725	NP
+386727	NP
+386729	NP
+386733	NP
+386735	NP
+386737	NP
+386739	NP
+386746	NP
+386748	NP
+386756	NP
+386768	NP
+386770	NP
+386776	NP
+386782	NP
+386784	NP
+386788	NP
+386790	NP
+386792	NP
+386794	NP
+386798	NP
+386800	NP
+386805	NP
+386810	NP
+386816	NP
+386824	NP
+386826	NP
+386832	PP
+386834	NP
+386838	PP
+386841	NP
+386843	NP
+386847	NP
+386854	NP
+386856	NP
+386864	NP
+386875	NP
+386880	NP
+386884	NP
+386889	NP
+386891	NP
+386901	PP
+386905	NP
+386909	PP
+386911	NP
+386922	NP
+386930	NP
+386932	NP
+386934	NP
+386939	NP
+386943	NP
+386949	NP
+386953	NP
+386957	NP
+386959	NP
+386963	NP
+386965	NP
+386967	NP
+386969	NP
+386971	NP
+386973	NP
+386977	NP
+386981	NP
+386986	NP
+386990	NP
+386994	NP
+386996	NP
+387000	PP
+387002	NP
+387004	NP
+387008	PP
+387010	NP
+387012	NP
+387019	NP
+387021	NP
+387023	NP
+387025	NP
+387027	NP
+387032	NP
+387034	NP
+387036	NP
+387038	NP
+387047	PP
+387049	NP
+387053	PP
+387055	NP
+387060	NP
+387062	NP
+387064	NP
+387068	NP
+387076	NP
+387080	NP
+387082	NP
+387088	NP
+387090	NP
+387092	NP
+387096	NP
+387099	NP
+387103	NP
+387105	NP
+387107	NP
+387111	NP
+387113	NP
+387118	NP
+387121	NP
+387132	NP
+387134	NP
+387139	NP
+387151	NP
+387155	NP
+387159	NP
+387161	NP
+387168	NP
+387170	NP
+387179	NP
+387183	NP
+387188	NP
+387192	NP
+387201	NP
+387203	NP
+387209	NP
+387213	NP
+387217	NP
+387228	NP
+387231	NP
+387233	PP
+387235	NP
+387243	NP
+387247	NP
+387252	NP
+387260	NP
+387262	NP
+387266	NP
+387268	NP
+387270	NP
+387275	NP
+387277	NP
+387279	NP
+387281	NP
+387286	NP
+387293	NP
+387297	NP
+387302	NP
+387304	NP
+387309	NP
+387311	NP
+NP
+387314	NP
+387316	NP
+387318	NP
+387321	NP
+387328	NP
+387333	NP
+387337	NP
+387339	NP
+387341	NP
+387345	NP
+387347	AdjP
+387351	NP
+NP
+387354	NP
+387356	PP
+387358	NP
+387367	NP
+387370	NP
+387377	NP
+387379	NP
+387384	NP
+387389	PP
+387391	NP
+387395	PP
+387397	NP
+387399	NP
+387403	PP
+387405	NP
+387407	NP
+387409	NP
+387411	NP
+387415	NP
+387417	NP
+387419	NP
+387423	NP
+387427	NP
+387429	NP
+387433	NP
+387435	NP
+387437	NP
+387441	NP
+387443	NP
+387445	NP
+387452	NP
+387457	NP
+387460	NP
+387467	NP
+387470	NP
+387472	NP
+387474	NP
+387482	NP
+387488	NP
+387496	NP
+387504	NP
+NP
+387507	NP
+387509	NP
+387511	NP
+387514	PP
+387516	NP
+387520	NP
+387522	NP
+387527	NP
+387531	NP
+387534	NP
+387540	NP
+387547	PP
+387549	NP
+387551	NP
+387555	NP
+387559	NP
+NP
+387564	NP
+387567	NP
+387572	NP
+387574	NP
+387576	NP
+387582	PP
+387584	NP
+387586	NP
+387588	NP
+387592	PP
+387594	NP
+387596	NP
+387601	NP
+387606	NP
+387608	NP
+387610	NP
+387612	NP
+387619	NP
+387623	NP
+387628	NP
+387630	NP
+387632	NP
+387634	NP
+387636	NP
+387640	NP
+387648	NP
+387652	NP
+387663	NP
+387669	NP
+387671	NP
+387677	NP
+387684	NP
+387688	NP
+387693	PP
+387697	NP
+387699	NP
+387702	NP
+387704	PP
+387706	NP
+387713	NP
+387718	NP
+387722	NP
+387724	NP
+387726	NP
+387732	NP
+387734	NP
+387741	NP
+387758	NP
+387761	NP
+387768	NP
+387775	NP
+387779	NP
+387794	NP
+387797	NP
+387804	NP
+NP
+387814	NP
+387818	NP
+387820	NP
+387822	NP
+387827	NP
+387832	NP
+387836	NP
+387841	NP
+387843	NP
+387846	PP
+387848	NP
+387850	NP
+387854	PP
+387856	NP
+387858	NP
+387863	NP
+387865	NP
+387872	NP
+387877	NP
+387880	NP
+387882	NP
+387887	NP
+387892	NP
+387895	NP
+387898	NP
+387900	PP
+387902	NP
+387906	PP
+387908	NP
+387910	NP
+387912	NP
+387916	PP
+387918	NP
+387920	NP
+387922	NP
+387926	PP
+387928	NP
+387930	NP
+387932	NP
+387935	NP
+NP
+387940	PP
+387944	NP
+NP
+387949	NP
+387951	NP
+387953	NP
+NP
+387959	NP
+387961	NP
+387963	NP
+387965	NP
+NP
+387968	NP
+387972	NP
+387975	NP
+387983	NP
+387989	NP
+387995	NP
+388003	NP
+388007	NP
+388014	NP
+388018	NP
+388032	NP
+388039	NP
+388041	NP
+388045	NP
+388050	NP
+388052	NP
+388057	NP
+388061	NP
+388065	NP
+388067	NP
+388069	NP
+388071	NP
+388073	NP
+388075	NP
+388077	NP
+388085	NP
+388088	AdjP
+388092	NP
+388096	NP
+388105	NP
+388107	NP
+388109	NP
+388114	NP
+388119	PP
+388122	NP
+388124	NP
+388129	NP
+388136	NP
+388139	NP
+388141	NP
+388143	NP
+388148	NP
+388154	NP
+388156	NP
+388164	NP
+388166	NP
+388168	NP
+388170	NP
+388180	NP
+NP
+NP
+388187	NP
+388191	NP
+388203	NP
+388208	NP
+388212	NP
+388214	NP
+388219	NP
+388221	NP
+388223	NP
+388225	NP
+388230	NP
+388232	NP
+388239	NP
+388241	NP
+388244	NP
+388246	NP
+388249	NP
+388253	NP
+388255	NP
+388257	NP
+388263	PP
+388265	NP
+388267	NP
+388269	NP
+388273	PP
+388275	NP
+388277	NP
+388279	NP
+388281	NP
+388293	NP
+388296	NP
+388302	NP
+388307	NP
+388309	NP
+388313	NP
+388315	NP
+388323	NP
+388332	NP
+388336	NP
+388340	NP
+388342	NP
+388344	NP
+388348	NP
+388357	NP
+388362	NP
+388383	NP
+388391	NP
+388399	NP
+388402	NP
+388411	NP
+388418	NP
+388427	NP
+388434	NP
+388438	NP
+388443	PP
+388464	NP
+388466	NP
+388470	NP
+388480	NP
+388490	NP
+388492	NP
+388496	NP
+388504	NP
+388511	NP
+388513	NP
+388519	NP
+388521	NP
+388523	NP
+388528	NP
+388530	NP
+388532	NP
+388540	NP
+388549	NP
+388551	NP
+388556	NP
+388560	NP
+388564	NP
+388568	NP
+388570	NP
+388572	NP
+388576	NP
+388578	NP
+388580	NP
+388588	NP
+388590	NP
+388592	NP
+388594	NP
+388596	NP
+388598	NP
+388602	NP
+388607	NP
+388609	NP
+388616	NP
+388618	NP
+388622	NP
+388624	NP
+388626	NP
+388628	NP
+388635	NP
+388638	NP
+388640	NP
+388647	NP
+388652	NP
+388654	NP
+388660	NP
+388664	NP
+388671	NP
+388681	NP
+388683	NP
+388687	NP
+388698	NP
+388700	NP
+388711	NP
+388714	NP
+388716	NP
+388731	NP
+388741	NP
+388743	NP
+388745	NP
+388756	NP
+388758	NP
+388760	NP
+388766	NP
+388768	NP
+388770	NP
+388772	NP
+388777	NP
+388779	NP
+388781	NP
+388786	NP
+388788	NP
+388790	NP
+388797	NP
+388802	NP
+388804	NP
+388813	NP
+388815	NP
+388819	NP
+388826	NP
+388841	NP
+388843	NP
+388847	NP
+388849	NP
+388853	NP
+388855	NP
+388857	PP
+388860	NP
+388901	NP
+388906	NP
+388908	NP
+388910	NP
+388912	NP
+388914	NP
+388922	NP
+388926	NP
+388934	NP
+388936	NP
+388945	NP
+388947	NP
+388949	NP
+388951	NP
+388957	NP
+388959	NP
+388961	NP
+388975	NP
+388984	NP
+388988	NP
+388992	NP
+389006	NP
+389008	NP
+389010	NP
+389014	NP
+389016	NP
+389021	NP
+389023	NP
+389030	NP
+389032	NP
+389034	NP
+389044	NP
+389048	NP
+389050	NP
+389061	NP
+389065	NP
+389069	NP
+389076	NP
+389083	NP
+389087	PP
+389089	NP
+389094	NP
+389098	NP
+389100	NP
+389123	NP
+389125	NP
+389158	NP
+389162	NP
+389164	NP
+389169	NP
+389171	NP
+389175	NP
+389187	NP
+389191	NP
+389197	NP
+NP
+389201	NP
+389205	NP
+389209	NP
+389213	NP
+389217	NP
+389221	NP
+389229	NP
+389234	NP
+389236	NP
+389242	NP
+389244	NP
+389249	NP
+389251	NP
+389253	NP
+389257	NP
+389264	NP
+389268	NP
+389270	NP
+389272	NP
+389276	NP
+389278	NP
+389280	NP
+389282	NP
+389286	NP
+389288	NP
+389292	NP
+389297	NP
+389304	NP
+389308	NP
+389312	NP
+389314	NP
+389316	NP
+389321	NP
+389325	NP
+389329	PP
+389331	NP
+389333	NP
+389337	PP
+389339	NP
+389341	NP
+389345	PP
+389347	NP
+389349	NP
+389356	NP
+389358	NP
+389361	NP
+389370	NP
+389372	NP
+389377	NP
+389383	AdjP
+389390	NP
+389392	NP
+389398	NP
+389400	NP
+389402	NP
+389404	NP
+389406	NP
+389411	NP
+NP
+389415	NP
+389420	NP
+389422	NP
+389431	NP
+389433	NP
+389438	NP
+389445	NP
+389449	NP
+389451	NP
+389475	NP
+389482	NP
+389484	NP
+389489	NP
+389496	NP
+389500	NP
+389502	NP
+389506	NP
+389509	NP
+389511	PP
+389513	NP
+389517	NP
+389520	NP
+389526	NP
+389528	NP
+389540	NP
+389545	NP
+389547	NP
+389549	NP
+389551	NP
+389553	NP
+389555	NP
+389557	NP
+389560	NP
+389563	NP
+389567	PP
+389569	NP
+389573	PP
+389575	NP
+389577	NP
+389580	NP
+389583	NP
+389587	NP
+389594	NP
+389599	NP
+389604	NP
+389611	NP
+389613	NP
+NP
+389616	NP
+389619	NP
+389623	NP
+389627	NP
+389631	NP
+389635	NP
+389644	NP
+389646	NP
+389660	NP
+389664	NP
+389666	NP
+389668	NP
+389672	NP
+389674	NP
+389679	PP
+389683	NP
+389687	PP
+389689	NP
+389691	NP
+389700	NP
+389712	NP
+389714	NP
+389720	NP
+389726	NP
+389728	NP
+389731	NP
+389742	NP
+389744	NP
+389748	NP
+389753	NP
+389755	NP
+389760	NP
+389764	NP
+389766	NP
+389771	NP
+389774	NP
+389776	NP
+389778	NP
+389782	NP
+389786	NP
+389788	NP
+389793	NP
+389796	NP
+389798	NP
+389800	NP
+389805	NP
+389813	NP
+389825	NP
+389839	NP
+389842	PP
+389844	NP
+389846	NP
+389850	PP
+389852	NP
+389854	NP
+389856	NP
+389860	NP
+389864	NP
+389866	NP
+389872	PP
+389874	NP
+389878	PP
+389880	NP
+389882	NP
+389888	NP
+389894	NP
+389896	NP
+389901	NP
+389905	NP
+389907	NP
+389915	NP
+389917	NP
+389919	NP
+389925	NP
+389931	NP
+389935	NP
+389942	NP
+389948	NP
+389954	NP
+389956	NP
+389961	NP
+389964	NP
+389966	PP
+389968	NP
+389970	NP
+389972	NP
+389974	NP
+389977	NP
+389984	NP
+389988	NP
+389990	NP
+389994	NP
+389996	NP
+389998	NP
+390003	NP
+390005	NP
+390007	NP
+390011	NP
+390013	NP
+390015	NP
+390020	NP
+390026	NP
+390031	NP
+390036	NP
+390038	NP
+390040	NP
+390047	NP
+390051	NP
+390059	NP
+390061	NP
+390063	NP
+390067	NP
+NP
+390076	NP
+390079	NP
+390082	NP
+390086	NP
+390091	NP
+390095	NP
+390099	NP
+390103	NP
+390118	NP
+390122	NP
+390124	NP
+390130	NP
+390133	NP
+390135	PP
+390139	NP
+390143	NP
+390146	NP
+390149	NP
+390151	PP
+390156	NP
+390158	NP
+390162	NP
+390166	NP
+390170	NP
+390172	NP
+390174	NP
+390177	NP
+390179	NP
+390181	NP
+390184	NP
+390186	NP
+390188	NP
+390194	NP
+390196	NP
+390198	NP
+390202	NP
+390204	NP
+390206	NP
+390210	NP
+390214	NP
+390217	NP
+390220	NP
+390224	NP
+390226	NP
+390233	NP
+390235	NP
+390237	NP
+390240	NP
+390244	NP
+390248	NP
+390252	NP
+390255	NP
+390262	NP
+390267	NP
+390269	NP
+390273	NP
+390284	NP
+390293	NP
+390295	NP
+390313	NP
+390320	NP
+390328	NP
+390332	NP
+390336	NP
+390340	NP
+390345	NP
+390347	NP
+390349	NP
+390351	NP
+390353	NP
+390359	NP
+390375	NP
+390377	NP
+390381	NP
+390386	NP
+390394	NP
+390396	NP
+390401	PP
+390404	NP
+390406	NP
+390410	NP
+390412	NP
+390417	NP
+390419	NP
+390421	NP
+390427	NP
+390430	NP
+390432	NP
+390434	NP
+390441	NP
+390448	NP
+390450	NP
+390452	NP
+390457	NP
+390461	NP
+390465	NP
+390467	NP
+390471	NP
+390489	NP
+390497	NP
+390499	NP
+390501	NP
+390525	NP
+390527	NP
+390536	NP
+390538	NP
+390540	NP
+390542	NP
+390544	NP
+390552	NP
+390556	NP
+390560	NP
+390562	NP
+390566	NP
+390568	NP
+390576	NP
+390589	NP
+390593	NP
+390597	NP
+390601	NP
+390607	NP
+390615	NP
+390620	NP
+390622	NP
+390624	NP
+390635	NP
+390637	NP
+390639	NP
+390641	NP
+390645	NP
+390649	NP
+390651	NP
+390678	NP
+390684	NP
+390686	NP
+390690	NP
+390695	NP
+390697	NP
+390703	NP
+390710	NP
+390715	NP
+390718	NP
+390724	NP
+390732	NP
+390736	NP
+390742	NP
+390744	NP
+390749	NP
+390758	NP
+390760	NP
+390765	NP
+390767	NP
+390771	NP
+390778	NP
+390786	NP
+390790	NP
+390793	NP
+390814	NP
+390816	NP
+390818	NP
+390820	NP
+390822	NP
+390826	NP
+390828	NP
+390831	AdjP
+390833	PP
+390837	NP
+390839	NP
+390842	NP
+390846	NP
+390850	NP
+390853	NP
+390855	NP
+390859	NP
+390865	NP
+NP
+390872	NP
+390876	NP
+390881	NP
+390883	NP
+390887	NP
+390889	NP
+390897	NP
+390900	NP
+390904	NP
+390911	NP
+390916	NP
+390921	NP
+390925	NP
+390927	NP
+390934	NP
+390938	NP
+390943	NP
+390950	NP
+390952	NP
+390954	NP
+390959	NP
+390966	NP
+390969	NP
+390971	NP
+390973	NP
+390975	NP
+390977	NP
+390981	NP
+390985	NP
+390994	NP
+390996	NP
+390998	NP
+391000	NP
+NP
+391015	NP
+391017	NP
+391020	NP
+391030	NP
+391032	NP
+391035	NP
+391041	NP
+391043	NP
+NP
+391052	NP
+391054	NP
+391056	NP
+391058	NP
+NP
+391079	NP
+391086	NP
+391090	NP
+391094	NP
+391098	NP
+391102	NP
+391106	NP
+391110	NP
+391115	NP
+391120	NP
+391124	NP
+391126	NP
+391128	NP
+391135	NP
+391138	NP
+391142	NP
+391146	NP
+391150	NP
+391154	NP
+391158	NP
+391166	NP
+391170	NP
+391173	NP
+391175	NP
+391179	NP
+391183	NP
+391185	NP
+NP
+391188	NP
+391191	NP
+391195	NP
+391199	NP
+391212	NP
+391214	NP
+391216	NP
+391218	NP
+NP
+391230	NP
+391235	NP
+NP
+391243	NP
+391245	NP
+391247	NP
+391249	NP
+391251	NP
+NP
+391259	NP
+391263	PP
+391265	NP
+391267	NP
+391269	NP
+391273	PP
+391275	NP
+391277	NP
+391279	NP
+391284	NP
+NP
+391295	NP
+391298	NP

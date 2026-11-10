@@ -1,0 +1,84086 @@
+@node
+@author=Evangelists and apostles
+@converterVersion=0.0.14 (November 10, 2026)
+@converters=Saulo de Oliveira Cantanhêde, Tony Jurg, Dirk Roorda
+@dataSource=MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/tree/main/Nestle1904/lowfat
+@dataSourceFormat=XML lowfat tree data
+@datasetName=Nestle 1904 GNT Text-Fabric
+@datasetSource=https://github.com/CenterBLC/N1904
+@datasetVersion=1.0.0
+@description=syntactic role (imported from N1904)
+@editors=Eberhart Nestle (1904)
+@institute=ETCBC (Eep Talstra Centre for Bible and Computer) at Vrije Universiteit Amsterdam, CBLC (Center of Biblical Languages and Computing) at Andrews University
+@valueType=str
+@version=0.0.14
+@writtenBy=Text-Fabric
+@dateWritten=2026-11-10T20:05:15Z
+
+147149	apposition
+apposition
+147158	adv
+147161	o
+147163	adv
+147166	o
+o
+147169	topic
+adv
+o
+147174	aux
+o
+147178	s
+147183	adv
+147189	s
+147191	adv
+o
+147196	apposition
+p
+147202	adv
+147213	adv
+o
+147221	adv
+147225	adv
+147228	adv
+o
+147231	o
+147235	adv
+147238	aux
+147242	apposition
+147244	adv
+147247	adv
+o
+147250	adv
+147258	adv
+147261	adv
+147263	adv
+apposition
+147266	adv
+147269	adv
+147271	adv
+147273	adv
+147275	adv
+147277	adv
+o
+147282	adv
+o
+147285	adv
+147294	o
+adv
+147299	adv
+147304	s
+147306	adv
+o
+147309	adv
+adv
+147313	adv
+apposition
+s
+147317	adv
+o
+o
+147322	o
+adv
+147328	adv
+o
+147332	adv
+147336	s
+147340	adv
+147343	adv
+o
+147346	o
+147349	adv
+147351	adv
+147353	adv
+147355	s
+147357	s
+147360	adv
+adv
+o
+147367	p
+147369	adv
+147372	o
+147382	adv
+147384	adv
+147386	o
+147388	o
+147392	o
+o
+adv
+147396	o
+147398	o
+147406	s
+147408	adv
+adv
+147415	adv
+147418	adv
+o
+147421	adv
+147424	adv
+o
+147429	p
+s
+147432	adv
+147436	o
+adv
+147439	adv
+o
+adv
+adv
+147444	adv
+147446	adv
+s
+147449	o
+147453	o
+147456	adv
+o
+147465	o
+147470	adv
+147473	o2
+147476	o
+o
+147482	o
+147486	adv
+o
+147490	o
+147498	adv
+o
+147503	adv
+adv
+147507	s
+147509	adv
+o
+aux
+147513	apposition
+147516	aux
+147518	o
+147521	o
+147526	adv
+o
+apposition
+147532	o
+147536	adv
+147538	adv
+o
+147542	adv
+147558	adv
+147563	adv
+adv
+adv
+147567	s
+147569	adv
+147571	adv
+147573	s
+147575	v
+adv
+147578	adv
+147580	adv
+147585	s
+147587	adv
+147594	adv
+147601	adv
+147603	adv
+147605	adv
+o
+adv
+147614	adv
+147618	adv
+147620	adv
+147622	adv
+147627	o
+147632	adv
+147636	s
+147647	adv
+147649	adv
+147651	adv
+147653	o
+147656	s
+147659	adv
+147664	s
+147668	s
+147672	adv
+147676	o
+147683	adv
+147690	o
+147695	o
+147697	o
+147699	o
+147711	s
+147721	s
+147726	adv
+s
+147730	adv
+147735	o
+147737	s
+147739	o
+adv
+147742	o
+147746	o
+147760	adv
+147762	o
+147764	p
+147768	adv
+147770	o
+147774	o
+147776	adv
+147778	io
+147780	o
+147785	adv
+147787	io
+147790	o
+147792	o
+adv
+147795	o
+147799	o
+147813	adv
+147815	o
+147819	adv
+147823	adv
+147826	o
+147830	adv
+147849	o
+147853	apposition
+147862	o
+adv
+adv
+147875	adv
+147877	apposition
+147881	adv
+adv
+147886	o
+147892	o
+147896	aux
+147901	adv
+147906	adv
+147909	adv
+147916	adv
+147923	o
+147930	adv
+147934	o
+147937	apposition
+147939	apposition
+147942	v
+147944	apposition
+147947	v
+147952	adv
+147955	adv
+147958	adv
+147961	o
+147969	o
+147972	o
+147974	o
+147978	o
+147982	adv
+147990	adv
+o
+147993	o
+147997	adv
+147999	adv
+148004	adv
+148011	adv
+148017	o
+148026	adv
+148031	adv
+148033	s
+148039	o
+148046	adv
+148053	adv
+148069	s
+148072	io
+148075	apposition
+apposition
+adv
+148080	o
+148085	adv
+o
+148088	io
+148094	adv
+148097	adv
+148102	apposition
+148105	s
+148107	adv
+148112	apposition
+148115	s
+148117	apposition
+148126	o
+148128	o
+148139	s
+148141	o2
+148150	o
+148152	o
+aux
+148159	apposition
+148173	apposition
+148187	adv
+148197	adv
+adv
+o
+148204	o
+148206	adv
+adv
+o
+148213	o
+148215	o
+o
+148221	apposition
+148225	adv
+148228	o
+148230	adv
+o
+adv
+148234	adv
+o
+148238	o
+148248	o
+148262	adv
+148264	io
+148266	o
+148271	adv
+148277	o
+148285	adv
+o
+v
+148304	s
+148306	adv
+o
+148311	adv
+o
+148314	adv
+o
+148317	adv
+148320	o
+148325	o
+148327	o
+148329	o
+148333	o
+148336	o
+148341	adv
+148345	adv
+adv
+o
+148352	o
+148355	adv
+148358	adv
+o
+148371	o
+148373	adv
+o
+148378	adv
+148382	adv
+o
+148388	o
+148390	adv
+148396	s
+148399	adv
+148405	adv
+adv
+148410	adv
+148415	adv
+o
+148421	o
+148423	adv
+o
+148426	adv
+148431	o
+148433	o
+148438	o
+148440	adv
+o
+148447	adv
+148450	adv
+148452	apposition
+148456	adv
+148460	o
+148462	adv
+148468	adv
+148470	adv
+o
+148473	adv
+148475	s
+148477	s
+148481	adv
+148483	s
+148487	adv
+148489	adv
+o
+148494	o
+148496	o
+148500	adv
+148509	adv
+148517	topic
+adv
+adv
+adv
+148525	adv
+148529	adv
+148533	adv
+148535	o
+148540	adv
+148543	o
+148549	adv
+148552	o
+148555	o
+148565	adv
+148571	adv
+148574	o
+148581	o
+o
+148584	o
+148588	adv
+o
+148592	adv
+o
+o
+148596	adv
+148605	adv
+o
+148608	o
+148614	adv
+adv
+148624	adv
+148627	adv
+adv
+148634	apposition
+148637	apposition
+148639	adv
+adv
+o
+148645	apposition
+148648	adv
+adv
+o
+148653	o
+148663	adv
+148672	adv
+148674	adv
+148677	adv
+148685	adv
+148691	adv
+148695	adv
+148697	o
+148715	s
+148717	p
+148720	p
+148731	aux
+148734	adv
+148739	o
+148746	s
+148755	apposition
+apposition
+o
+148759	o
+148765	o
+148767	o
+148769	o
+148775	adv
+148780	o
+148782	adv
+148784	adv
+148792	s
+148795	s
+148798	s
+148802	s
+148805	s
+148808	s
+148811	s
+148813	o
+148816	s
+148819	s
+148824	o
+148833	o
+148835	adv
+148837	v
+148839	adv
+adv
+o
+148843	p
+148847	adv
+o
+adv
+o
+v
+148859	s
+148864	o
+o2
+148867	adv
+148871	adv
+o
+148874	s
+148881	adv
+148884	p
+adv
+adv
+148899	o
+148901	apposition
+148903	o
+s
+148908	apposition
+topic
+adv
+148919	adv
+148921	o
+148923	adv
+148927	o
+148931	o
+apposition
+adv
+148939	adv
+148941	adv
+148943	apposition
+148947	o
+148954	adv
+148956	apposition
+148960	adv
+148964	adv
+o
+148967	aux
+148980	adv
+148983	adv
+148987	o
+149007	o
+149011	adv
+o
+o
+s
+149016	adv
+149018	o
+149024	o
+149028	apposition
+apposition
+149031	s
+149036	adv
+149041	o
+149046	o
+s
+149054	adv
+149056	aux
+149059	adv
+o
+149062	s
+adv
+149066	o
+apposition
+149070	adv
+149077	s
+o
+149082	adv
+149085	adv
+adv
+149089	adv
+149095	o
+149098	s
+149100	adv
+o
+aux
+apposition
+apposition
+149120	adv
+149122	v
+149126	o
+149129	adv
+o
+149135	adv
+o
+149142	adv
+149146	adv
+149149	adv
+149154	o
+149161	s
+149164	s
+149166	o
+149187	o
+adv
+149193	adv
+149196	apposition
+149200	adv
+o
+149203	o
+149205	adv
+o
+149209	adv
+149212	adv
+149227	adv
+149233	adv
+149235	o
+149239	adv
+149246	adv
+149248	topic
+adv
+o
+149253	o
+adv
+o
+149257	adv
+io
+149260	o
+149264	adv
+o
+149269	adv
+149271	adv
+149274	adv
+149276	adv
+149279	adv
+o
+s
+149283	adv
+149286	adv
+149292	adv
+149320	s
+149323	adv
+o
+149326	adv
+adv
+149330	s
+149334	adv
+149341	adv
+149344	adv
+149346	adv
+v
+149349	apposition
+149351	o
+149357	adv
+149380	adv
+149384	o
+o
+149389	o
+149400	o
+149402	p
+149405	aux
+149407	p
+149416	adv
+149418	aux
+149421	p
+149426	aux
+149432	apposition
+149438	adv
+o
+149447	adv
+149452	adv
+o
+149458	o
+149460	adv
+149464	adv
+149466	o
+149469	adv
+o
+149472	o
+149479	adv
+o
+apposition
+adv
+149485	adv
+149493	apposition
+adv
+149498	adv
+149500	s
+149502	adv
+o
+o
+o
+adv
+149508	adv
+o
+149511	adv
+o
+s
+149521	apposition
+149527	adv
+149537	adv
+149539	s
+149542	apposition
+149544	adv
+149547	o
+149552	adv
+adv
+149559	apposition
+149561	adv
+149563	adv
+149573	o
+149575	apposition
+149583	adv
+adv
+149599	o
+149606	o
+149613	adv
+149616	o
+s
+149620	adv
+o
+149632	o
+o
+149636	adv
+o
+149640	adv
+149643	o
+149645	adv
+149650	adv
+149653	adv
+149655	adv
+149657	adv
+149660	adv
+149667	adv
+o
+149674	adv
+149676	adv
+149678	o
+149680	adv
+149682	o
+149684	o
+149689	o
+149692	adv
+o
+adv
+adv
+149698	adv
+149707	s
+149710	o
+149715	adv
+adv
+149722	adv
+149726	adv
+149729	adv
+o
+adv
+o
+149736	adv
+o
+149743	adv
+o
+149749	o
+149751	o
+149754	adv
+149758	adv
+149760	adv
+o
+adv
+o
+149767	adv
+149769	o
+149775	adv
+o
+149778	adv
+149782	adv
+149787	o
+149790	s
+adv
+o
+149794	adv
+149797	adv
+o
+149800	o
+149803	s
+149806	adv
+s
+149809	adv
+s
+149814	adv
+o
+149819	adv
+149821	adv
+o
+149827	s
+149830	aux
+149832	adv
+o
+o
+149836	adv
+149838	adv
+adv
+apposition
+149842	adv
+149845	adv
+o
+149848	o
+149850	adv
+149858	s
+149863	p
+149866	s
+149869	adv
+149871	adv
+adv
+o
+149875	aux
+149879	adv
+adv
+o
+149886	adv
+o
+149891	apposition
+149894	adv
+adv
+o
+149899	adv
+o
+s
+149905	o
+149910	apposition
+149912	adv
+o
+149916	o
+149923	adv
+149925	adv
+149929	adv
+149932	adv
+149934	adv
+149941	adv
+o
+149949	o
+149951	o
+o
+149955	adv
+149958	o
+149962	adv
+o
+149965	adv
+149976	s
+149980	adv
+149983	adv
+adv
+o
+149987	adv
+o
+149991	o
+149996	o
+150000	adv
+150002	o
+150006	adv
+150009	adv
+150011	adv
+o
+150014	o
+v
+150017	adv
+o
+150021	adv
+o
+150024	o
+150032	adv
+150036	adv
+150038	o
+150041	adv
+adv
+o
+o
+150049	adv
+150051	o
+150053	adv
+o
+apposition
+150058	adv
+o
+150061	aux
+150067	adv
+150074	s
+150077	s
+150082	o
+150084	o
+adv
+150087	s
+150093	adv
+o
+adv
+o
+150101	adv
+o
+150110	o
+150113	o
+150119	s
+150121	o
+150123	s
+150127	adv
+150134	o
+150137	adv
+150141	apposition
+adv
+150145	o
+150155	o
+150157	adv
+o
+150161	s
+150163	adv
+150169	topic
+150172	adv
+o
+150175	adv
+150179	adv
+150184	adv
+o
+150189	adv
+adv
+150195	adv
+o
+150199	adv
+adv
+150202	o
+150204	s
+150206	adv
+150211	adv
+150217	o
+150219	o
+o
+150225	adv
+150228	o
+150243	o
+150245	adv
+o
+150257	adv
+o
+o
+150261	o
+150273	o
+150280	o
+150288	s
+150291	o
+150297	adv
+o
+150301	o
+150308	adv
+150311	adv
+150314	adv
+150318	adv
+150320	adv
+adv
+adv
+150326	adv
+150328	o
+150331	o
+150338	adv
+150340	s
+150345	apposition
+150348	s
+150354	s
+150356	apposition
+150363	s
+150365	adv
+150372	s
+150374	adv
+o
+150378	o
+150380	adv
+150387	adv
+o
+150393	s
+150396	adv
+150400	apposition
+150402	s
+150425	adv
+150428	apposition
+150430	s
+150433	s
+150436	adv
+150440	apposition
+150444	adv
+adv
+o
+150450	adv
+150454	apposition
+o
+150458	o
+150462	o
+150464	o
+150469	adv
+adv
+o
+150476	adv
+150480	adv
+apposition
+150483	adv
+adv
+o
+150490	adv
+adv
+o
+150497	o
+150499	adv
+150502	o
+150506	adv
+o
+150510	adv
+150513	adv
+o
+150520	s
+adv
+150524	adv
+150528	adv
+150542	adv
+150545	o
+150547	s
+150549	adv
+adv
+150552	adv
+150554	s
+150557	o
+150565	o
+adv
+150568	o
+150571	adv
+150574	o
+150577	adv
+150579	s
+150583	o2
+150587	s
+150592	apposition
+150594	apposition
+150596	apposition
+s
+150599	o
+150607	o
+150611	o
+150615	adv
+150617	adv
+o
+150624	o
+150626	o
+o
+150630	o
+150636	apposition
+150644	adv
+150646	o2
+150649	o2
+150652	o
+150667	adv
+adv
+adv
+150672	o
+150674	o
+150677	o
+150679	s
+150682	adv
+adv
+adv
+150686	o
+150688	adv
+o
+150692	adv
+o
+150700	o
+150702	adv
+150704	aux
+apposition
+150707	adv
+150709	adv
+150718	apposition
+adv
+150721	adv
+150723	adv
+150726	o
+150729	o
+150733	adv
+150736	adv
+o
+150739	o
+adv
+150742	o
+150746	o
+150749	adv
+150751	adv
+150753	adv
+o
+150758	adv
+adv
+o
+150763	apposition
+150766	adv
+o2
+150775	o
+adv
+150779	s
+o
+150782	adv
+150788	o
+150790	o
+150804	adv
+150808	o
+o
+adv
+150812	adv
+150816	adv
+o
+o
+o
+o
+apposition
+o
+o
+150827	s
+150829	p
+150832	adv
+150834	adv
+o
+adv
+150842	apposition
+150844	s
+150846	o
+150848	s
+150850	o
+150852	adv
+150862	adv
+o
+150865	adv
+o
+aux
+150869	adv
+150872	adv
+o
+aux
+150877	adv
+150879	o
+o
+o
+150886	adv
+150896	adv
+o
+150901	o
+150905	adv
+150910	o
+150917	s
+150919	adv
+o
+o
+150924	adv
+150942	adv
+o
+150945	o
+p
+s
+150953	adv
+o
+150956	o
+150961	v
+150966	o
+150968	o
+150975	adv
+apposition
+apposition
+150981	o
+150983	o
+150987	o
+150989	adv
+150994	adv
+150997	adv
+151001	adv
+151003	adv
+151006	o
+151009	adv
+adv
+o
+151013	adv
+o
+151017	o
+151026	o
+151033	adv
+151037	adv
+adv
+o
+151043	adv
+o
+o2
+151049	o
+apposition
+151054	adv
+o
+151059	o
+151061	adv
+151063	o
+151067	o
+151072	adv
+o
+o
+o
+151077	adv
+o
+151084	adv
+151089	adv
+151092	adv
+o
+151097	o2
+151100	adv
+151110	adv
+adv
+151113	apposition
+151121	adv
+151123	adv
+151132	adv
+o
+151135	adv
+o
+151145	adv
+151148	adv
+151150	o
+151154	apposition
+o
+apposition
+apposition
+aux
+apposition
+s
+151164	adv
+151171	s
+151178	adv
+o
+151183	adv
+o
+151188	adv
+adv
+o
+apposition
+151194	adv
+o
+151198	o
+adv
+o
+io
+151203	o
+151210	adv
+151214	adv
+v
+151218	adv
+151222	s
+151227	o
+151230	adv
+151233	o
+151235	adv
+adv
+o
+151241	o
+151243	adv
+151245	o
+adv
+151250	adv
+adv
+151254	adv
+o
+151258	adv
+151262	adv
+151266	o
+o
+151269	s
+151272	adv
+o
+151277	o
+o
+adv
+151285	adv
+151287	adv
+151290	o
+151292	adv
+o
+151295	o
+151298	adv
+151305	adv
+151307	adv
+151314	adv
+o
+adv
+151326	o
+151328	adv
+o
+151333	adv
+151335	adv
+adv
+151339	adv
+o
+151343	o
+apposition
+adv
+151352	adv
+o
+o
+o
+adv
+151358	adv
+o
+o
+151371	o
+151373	o
+adv
+o
+151380	v
+151390	o
+151401	adv
+151406	adv
+151408	adv
+151413	s
+151415	s
+151418	aux
+adv
+151425	o
+s
+151428	aux
+adv
+151432	adv
+151434	adv
+151436	aux
+apposition
+151439	apposition
+151441	s
+151444	s
+151446	aux
+151448	apposition
+151451	apposition
+151455	s
+151458	s
+151462	apposition
+151465	apposition
+151468	s
+151471	s
+151476	s
+151481	aux
+151487	s
+151490	aux
+apposition
+151495	aux
+adv
+151505	aux
+151509	apposition
+151515	aux
+151522	o
+151528	o
+151533	aux
+151535	o
+151537	v
+151543	apposition
+apposition
+151551	aux
+151555	o
+151559	o
+adv
+151563	o
+151568	o
+p
+s
+151574	adv
+151576	adv
+151578	adv
+o
+151586	apposition
+151590	adv
+o
+o
+151596	adv
+o
+151603	adv
+o
+151607	o
+o
+151612	s
+151634	aux
+151643	o
+apposition
+151647	s
+151651	adv
+151653	adv
+151660	adv
+151663	apposition
+151667	adv
+151673	o
+151680	adv
+151682	adv
+151689	o
+151692	o
+151698	adv
+151703	adv
+151712	o
+151722	o
+151724	adv
+151726	o
+151729	adv
+151731	adv
+151742	adv
+151750	adv
+151755	apposition
+151758	apposition
+151765	o
+151767	adv
+151771	o
+151777	o
+151783	apposition
+adv
+151786	apposition
+o
+adv
+151790	o
+151798	o
+151801	o
+151803	v
+151808	apposition
+apposition
+151813	apposition
+adv
+151819	adv
+151827	o
+151829	aux
+151834	o2
+151839	adv
+o
+151849	adv
+151855	adv
+o
+151861	adv
+o
+151875	adv
+151879	o
+151886	adv
+s
+151890	s
+151894	s
+151896	adv
+151902	adv
+s
+151905	adv
+o
+151910	o2
+151913	o
+151915	o
+151917	adv
+151920	o
+151924	o2
+151927	o
+151929	o
+151932	adv
+151935	o
+151939	adv
+151943	adv
+151945	adv
+151947	adv
+adv
+151951	adv
+o
+151955	adv
+151958	adv
+151960	adv
+151964	s
+151967	adv
+151971	io
+151980	aux
+151985	adv
+151992	adv
+151997	o
+152008	o
+152024	adv
+o
+152031	o
+152040	o
+152048	o
+152052	adv
+o
+152055	adv
+152057	o
+adv
+apposition
+152065	o
+152077	adv
+o
+152082	o
+152086	adv
+o
+152089	adv
+152100	o
+adv
+152108	apposition
+152111	adv
+152116	o
+152124	adv
+152129	adv
+adv
+o
+152133	o
+152137	adv
+o
+152146	adv
+152152	adv
+152155	adv
+apposition
+152158	o
+o
+o
+152163	adv
+152166	adv
+o
+152170	adv
+152172	o
+152175	o
+o
+152191	o
+152193	o
+152196	adv
+o
+o
+152202	adv
+o
+aux
+152211	apposition
+adv
+152215	adv
+apposition
+152218	o
+152221	o
+152226	adv
+152230	adv
+o
+152237	adv
+152240	adv
+o
+152245	apposition
+152248	o
+apposition
+152252	adv
+o
+152255	adv
+152257	o
+152264	adv
+o
+152269	o
+152271	o
+152273	adv
+152275	o2
+152278	s
+152283	o
+152285	adv
+152287	adv
+o
+152291	o
+152297	adv
+adv
+v
+o
+152303	adv
+152313	o
+152315	o
+o
+152324	adv
+adv
+o
+152330	o
+adv
+152336	adv
+o
+152341	adv
+adv
+adv
+152346	o
+152359	s
+152362	topic
+152366	s
+152368	adv
+apposition
+adv
+p
+152375	adv
+o
+152380	o
+152383	adv
+152387	adv
+152389	adv
+o2
+152397	adv
+152400	o
+152403	o
+152405	s
+o
+152412	adv
+152415	adv
+152417	o
+152421	adv
+152424	s
+152430	adv
+adv
+152434	adv
+152436	o
+152440	adv
+o
+o
+o
+152447	adv
+o
+o
+152452	o
+apposition
+152455	o
+152457	adv
+152459	o
+152462	o
+o
+152466	adv
+o
+152469	o
+152471	o
+152473	adv
+o
+152479	adv
+o
+152484	s
+152488	adv
+o
+152491	adv
+o
+o
+152499	o
+152501	o
+152504	adv
+s
+152507	o
+152511	o
+152514	o
+152519	o
+152521	adv
+152524	adv
+152528	adv
+152532	adv
+152534	adv
+apposition
+152537	o
+152539	adv
+adv
+o
+adv
+152544	o
+152549	adv
+152551	adv
+152553	adv
+o
+152556	s
+152560	adv
+152562	s
+152564	adv
+adv
+152570	apposition
+152577	adv
+o
+152580	o
+152584	o
+o
+152587	o
+152590	o
+apposition
+152598	o
+o
+152602	apposition
+152606	o
+152611	adv
+o
+152617	adv
+152622	adv
+o
+o
+152627	adv
+152629	apposition
+152631	o
+152633	adv
+152636	adv
+o
+152639	adv
+o
+152644	adv
+adv
+o
+152650	adv
+o
+152654	adv
+adv
+152657	adv
+152659	adv
+152661	adv
+152664	adv
+adv
+o
+152669	adv
+152682	adv
+152684	adv
+152687	adv
+152689	apposition
+o
+152693	adv
+o
+152697	adv
+adv
+152700	adv
+152703	o
+apposition
+152708	s
+152710	adv
+152713	o
+aux
+152723	adv
+o
+152727	o
+152732	o
+152737	o
+152740	apposition
+152744	adv
+o
+152752	p
+152760	adv
+o
+152769	o
+152775	adv
+152777	adv
+152786	adv
+152791	adv
+152794	adv
+o
+152798	apposition
+adv
+apposition
+152804	apposition
+apposition
+adv
+o
+152809	adv
+152811	apposition
+152813	adv
+152816	apposition
+adv
+o
+152820	o
+152822	adv
+o
+152825	o
+o
+152829	adv
+152831	o
+152833	o2
+152842	adv
+adv
+152845	adv
+152847	adv
+152851	adv
+152860	s
+152864	adv
+o
+152869	o
+152871	apposition
+152881	apposition
+152883	adv
+aux
+152891	adv
+adv
+152894	adv
+o
+152898	adv
+152900	o2
+152906	o
+152912	adv
+152916	adv
+152919	adv
+o
+o
+152924	adv
+152934	adv
+152941	apposition
+152943	adv
+152946	adv
+adv
+o
+152950	adv
+adv
+adv
+o
+apposition
+152958	o
+152960	adv
+152963	o
+152967	apposition
+152969	adv
+152973	adv
+152975	p
+152981	adv
+o
+adv
+adv
+adv
+152994	adv
+o
+152999	o
+153005	adv
+153012	adv
+153015	adv
+153024	adv
+o
+153028	o
+153031	o
+153033	adv
+153036	adv
+153040	adv
+153043	adv
+153045	adv
+153047	o
+153056	adv
+o
+153060	aux
+153062	adv
+153064	o2
+153068	o
+153072	adv
+153076	adv
+153078	adv
+o
+153088	adv
+153091	adv
+153094	adv
+adv
+153115	o
+adv
+153120	adv
+153129	o
+153132	o
+153141	adv
+153145	adv
+153148	adv
+adv
+153151	adv
+153153	o
+153156	adv
+adv
+153159	o
+153167	adv
+153169	o
+153171	o
+o
+153177	o
+153180	adv
+o
+153184	adv
+153186	o
+153192	o
+153196	adv
+153200	adv
+153204	adv
+o
+apposition
+153208	adv
+apposition
+153211	adv
+o
+153215	p
+153218	o
+153220	o
+o
+153223	o
+153227	adv
+o
+153230	o
+153232	o2
+153239	o
+153246	o
+153248	adv
+o
+o2
+153258	adv
+adv
+153263	adv
+o
+153272	adv
+o
+153275	o
+153277	adv
+153280	s
+153288	adv
+o
+153291	adv
+153294	adv
+153296	s
+153298	s
+153301	adv
+153307	o
+153311	o
+153314	o
+adv
+o
+153319	adv
+153340	s
+153342	o
+adv
+153345	o
+o
+153348	o
+o
+153359	apposition
+adv
+s
+153367	o
+153374	o2
+153383	apposition
+153385	o
+153387	o
+s
+153397	adv
+adv
+o
+153404	adv
+adv
+153410	adv
+o
+153414	o
+153419	adv
+153421	adv
+153423	s
+153426	adv
+153429	adv
+o
+153433	adv
+153439	o
+153448	adv
+153451	adv
+153457	aux
+153459	apposition
+153461	apposition
+153464	adv
+153466	o
+153468	adv
+adv
+adv
+153472	o
+153475	apposition
+153477	o
+153483	adv
+o
+o
+153487	adv
+153489	o
+153491	adv
+153493	o
+153500	o
+153504	o
+adv
+adv
+153510	adv
+153512	apposition
+153515	apposition
+153517	s
+153521	o
+153525	adv
+adv
+153530	o
+153532	adv
+o
+153535	adv
+o
+153538	o
+153545	o
+153548	adv
+153550	adv
+153555	o
+s
+153558	adv
+153577	adv
+153594	v
+153597	adv
+s
+adv
+153605	o
+153607	o2
+153609	adv
+153613	adv
+153617	adv
+153623	o
+153626	s
+153630	apposition
+o
+153637	apposition
+153640	s
+153642	apposition
+153644	adv
+153649	adv
+153651	s
+153654	p
+153658	adv
+153661	s
+153663	apposition
+153670	adv
+153678	adv
+153688	adv
+153691	o
+153695	s
+153699	adv
+153705	o
+153712	v
+153715	v
+153718	apposition
+153723	adv
+153725	adv
+153728	o
+153731	adv
+apposition
+153734	adv
+153737	adv
+153742	adv
+153744	o
+153746	adv
+153748	o
+153754	adv
+153758	adv
+adv
+153765	adv
+153768	adv
+153772	o
+153775	s
+153779	adv
+153781	o
+153788	o
+153794	adv
+153796	adv
+153802	apposition
+153805	o
+153813	o
+153820	adv
+153824	adv
+o
+153827	aux
+153829	o
+153832	o
+153835	o
+153837	o
+adv
+153841	adv
+153846	adv
+o
+153854	adv
+153860	s
+153864	adv
+153867	s
+153873	o
+153876	adv
+153879	apposition
+153884	s
+153886	o
+adv
+153891	o
+o
+153896	s
+153898	adv
+153902	o
+153905	o
+153912	o
+o
+153925	adv
+153927	adv
+adv
+153930	adv
+153932	adv
+adv
+153949	adv
+adv
+153952	adv
+153954	adv
+153959	o
+153962	adv
+o
+adv
+o
+153967	o
+153969	o
+153971	o
+153973	adv
+o
+153977	v
+adv
+o
+153983	o
+153987	adv
+adv
+o
+153994	adv
+o
+o
+154000	o
+adv
+154008	v
+154010	adv
+o
+154013	v
+154020	adv
+154022	adv
+154024	adv
+o
+o
+154028	p
+154030	o
+154040	o
+154043	o
+s
+154053	o
+154055	adv
+adv
+154059	apposition
+154067	adv
+154069	adv
+154072	o
+adv
+154075	adv
+154078	adv
+154081	o
+154084	adv
+154087	adv
+154098	o
+154103	adv
+154112	adv
+154114	adv
+adv
+154123	adv
+154126	adv
+154129	apposition
+154133	o
+154136	o
+154138	adv
+154141	adv
+apposition
+aux
+154147	adv
+154149	adv
+154152	o
+154154	s
+154159	o
+154164	adv
+154168	adv
+154171	apposition
+154173	adv
+154181	o
+154183	o2
+154187	adv
+154193	adv
+o
+154197	apposition
+154200	adv
+adv
+o
+o
+154206	adv
+154209	o
+154211	adv
+o
+154215	adv
+154222	adv
+154233	o
+154244	o
+154249	o
+154255	adv
+154262	o
+154266	adv
+adv
+154271	adv
+154273	adv
+o
+154276	adv
+o
+o
+154280	o
+154282	adv
+154284	o
+154286	o
+154291	adv
+154294	o
+154298	adv
+adv
+154301	o2
+154313	s
+154316	o
+154319	adv
+154322	adv
+adv
+154330	adv
+154332	o
+154337	adv
+154339	o
+154343	adv
+o
+o
+154355	o
+154370	adv
+154376	adv
+154378	o
+o
+154381	adv
+154388	adv
+154391	o
+154394	adv
+154397	s
+154400	adv
+154403	o2
+154405	apposition
+154407	adv
+154409	adv
+154411	adv
+154414	adv
+adv
+154417	o
+154421	o
+adv
+154424	adv
+154430	adv
+adv
+154433	o
+adv
+154437	o
+154440	s
+154443	o
+154446	adv
+apposition
+s
+154451	o
+adv
+apposition
+154456	adv
+o
+154460	o
+154463	apposition
+o
+154466	s
+154468	p
+154476	o
+154479	adv
+154484	o
+154492	o
+154494	aux
+154497	aux
+154501	adv
+154504	adv
+o
+154507	o
+154509	adv
+apposition
+adv
+154516	o
+154519	o
+154521	o
+154524	s
+154530	o
+154534	o
+o
+154537	adv
+o
+154542	adv
+154546	o
+154549	adv
+154551	adv
+154554	adv
+154556	o
+adv
+p
+154561	adv
+154565	o
+154568	adv
+154570	adv
+o
+154574	o
+154580	o
+154582	adv
+o
+154589	o
+154591	adv
+154595	o
+154597	o
+154599	o
+154603	o
+154607	adv
+adv
+o
+154616	adv
+o
+154626	adv
+154630	o
+adv
+adv
+154634	adv
+o
+154641	adv
+adv
+154645	o
+154647	adv
+154650	adv
+o
+o
+154654	o
+154657	adv
+o
+o
+154661	v
+o2
+154664	adv
+154666	adv
+154668	o
+adv
+154672	adv
+154677	o
+154682	o
+154686	adv
+154688	adv
+adv
+o
+154693	adv
+o
+154698	o
+154704	adv
+o
+154708	adv
+o
+o
+154712	adv
+adv
+154719	o
+154722	adv
+154724	o
+adv
+o
+154728	o
+154731	o
+adv
+154734	s
+154742	adv
+o
+154746	adv
+154750	o
+154757	adv
+o
+154761	o
+154766	s
+154768	o
+154770	s
+154773	s
+154780	o
+154785	o
+154787	adv
+154791	apposition
+adv
+154795	o
+154803	adv
+o
+154809	adv
+o
+154813	s
+154820	o
+adv
+154825	adv
+154827	o
+154832	adv
+154837	o
+154839	o
+adv
+154845	adv
+o
+s
+154850	adv
+o
+o
+154854	s
+154856	o
+154859	adv
+154861	adv
+154866	adv
+154871	o
+154875	adv
+o
+154881	adv
+154883	adv
+154885	o
+154887	o
+154889	adv
+154891	adv
+154898	o
+154902	adv
+o
+154912	adv
+154914	adv
+adv
+154917	o2
+154922	o
+154931	adv
+154933	adv
+154935	o
+aux
+154939	adv
+154941	adv
+o
+154946	adv
+o
+154949	adv
+o
+154952	o
+154956	adv
+154960	adv
+154962	o
+154966	adv
+154971	o
+o
+154974	o
+154976	o
+154980	adv
+154982	o
+154987	adv
+154991	adv
+154995	o
+154998	adv
+o
+155001	adv
+155003	o
+155006	adv
+155008	o
+155011	o
+155015	adv
+155017	adv
+apposition
+155020	s
+155024	s
+155026	o
+155028	o
+155031	o
+o2
+155037	o
+155041	s
+155044	o
+155046	s
+155050	adv
+155054	o
+155059	apposition
+155061	o
+155068	adv
+155071	s
+155073	adv
+155075	adv
+155078	s
+155080	adv
+155082	adv
+155085	s
+155087	adv
+apposition
+155093	adv
+155099	adv
+155108	adv
+o
+155111	s
+155114	adv
+o
+155117	o
+o
+155122	o
+155129	o
+155132	apposition
+155134	s
+155139	adv
+155141	adv
+155143	adv
+155148	adv
+155150	o
+155153	o
+155158	adv
+s
+155161	adv
+155164	adv
+adv
+155169	adv
+155172	o
+155178	o
+155180	o2
+155185	o
+155193	o
+155197	adv
+155199	o
+155204	apposition
+155206	o
+155213	adv
+adv
+adv
+155218	adv
+o
+s
+155224	adv
+o
+155228	s
+155231	s
+155234	adv
+adv
+155237	o
+adv
+o
+155245	o
+o
+155249	o
+155253	s
+adv
+155258	apposition
+155266	adv
+155271	s
+155274	adv
+o
+o
+155278	o
+aux
+155291	adv
+o
+155294	o
+155296	o
+155299	o
+o
+155302	o
+o
+155305	adv
+155309	o
+o
+o
+155313	apposition
+155315	apposition
+155317	o
+155319	apposition
+155322	apposition
+155324	apposition
+155327	s
+155329	p
+155332	adv
+o
+155335	adv
+o
+adv
+155340	s
+155342	o
+155348	s
+155350	o
+155352	s
+155354	o
+155358	adv
+155369	adv
+o
+155372	o
+155375	o
+aux
+155378	o
+155381	o
+155384	adv
+o
+155387	adv
+o
+155393	adv
+adv
+155396	adv
+o
+o
+155400	o
+155404	o
+155416	o
+155420	adv
+o
+apposition
+155429	o
+155431	o
+155438	o
+155443	o
+adv
+155446	adv
+155457	adv
+155463	o
+155466	p
+s
+155470	p
+155476	adv
+155483	adv
+o
+adv
+155490	adv
+adv
+155496	adv
+o
+155501	adv
+o
+155511	o
+155516	o
+155519	o
+155524	o
+155526	o
+155533	adv
+155536	adv
+o
+155539	adv
+o
+155542	apposition
+155544	adv
+o
+o
+155548	adv
+155553	adv
+155558	o
+155560	s
+155562	apposition
+155565	v
+155567	o
+155574	adv
+o
+155587	o
+155590	adv
+155593	o
+155598	o
+155604	adv
+o
+155609	o
+155611	adv
+155613	o
+155615	o
+o
+155620	o2
+155623	adv
+o
+155626	o
+o
+155629	o
+155637	adv
+155641	adv
+155651	apposition
+155654	adv
+o
+155658	adv
+155660	apposition
+155667	adv
+155673	apposition
+apposition
+aux
+apposition
+s
+155684	o
+155688	o
+155691	adv
+155697	adv
+o
+155701	adv
+155705	adv
+155708	o
+155711	s
+155717	adv
+o
+155721	adv
+155725	o
+155727	o
+155729	o
+155735	apposition
+o
+155738	adv
+o
+155741	adv
+155743	adv
+155753	adv
+155757	adv
+155761	adv
+155765	adv
+155767	adv
+155777	apposition
+155779	adv
+155781	adv
+o
+155786	adv
+adv
+o
+o
+adv
+155792	o
+adv
+155795	p
+155801	apposition
+adv
+155805	o2
+155809	adv
+155819	adv
+155822	adv
+adv
+155825	o
+155827	o
+155829	adv
+adv
+o
+o
+155834	o
+o
+155844	o
+apposition
+155848	o
+155850	o
+aux
+155857	adv
+155861	adv
+apposition
+155864	adv
+o
+155867	o
+155880	o
+155885	o
+apposition
+155890	o
+o
+155894	o
+155896	o
+155898	o
+o
+155904	adv
+o
+155913	s
+155927	s
+155931	adv
+155934	o
+o2
+155941	p
+155953	aux
+155959	o
+adv
+155962	s
+155964	o
+155970	adv
+155972	adv
+155979	o
+155982	apposition
+155984	apposition
+155987	adv
+155991	apposition
+155995	o2
+156006	adv
+156014	o
+156024	o
+156026	adv
+156028	o
+o
+156032	o
+156047	o
+156050	adv
+156054	o
+156061	o
+156064	adv
+o
+156067	adv
+o
+156073	adv
+156075	o
+156083	adv
+adv
+156089	o
+156094	o
+156099	adv
+156101	o
+156103	o
+o
+156109	adv
+156113	adv
+156117	adv
+156119	o
+156121	o
+156123	adv
+156125	o2
+156127	adv
+156129	adv
+156134	o
+156140	adv
+156142	o
+156144	o
+apposition
+156162	v
+156164	o
+156166	o
+156168	apposition
+156170	o
+156173	o
+156176	o
+156178	apposition
+156186	apposition
+adv
+156192	adv
+adv
+156196	o
+156201	adv
+adv
+156205	o
+apposition
+156209	o
+156211	apposition
+156214	adv
+156216	adv
+156219	adv
+156221	o
+156228	o
+156234	o
+156236	adv
+156238	adv
+156242	o
+156245	s
+156250	apposition
+156252	o
+156258	o
+156262	o
+156269	adv
+156272	o
+156274	adv
+156277	o
+aux
+156285	o
+156287	o
+156289	o
+156298	adv
+adv
+156303	adv
+o
+156308	o
+156312	o
+156321	s
+156325	adv
+156328	s
+156330	adv
+o
+adv
+s
+156339	adv
+adv
+156350	adv
+156353	adv
+o
+156358	adv
+156360	adv
+156365	adv
+156368	adv
+156372	adv
+156390	adv
+adv
+adv
+156394	o
+adv
+156401	adv
+adv
+o
+o
+156410	o
+156412	o
+156415	o
+156419	adv
+o
+156422	o
+156425	o
+156432	o
+156439	adv
+o
+adv
+o
+156444	adv
+o
+156451	adv
+o
+io
+156455	o
+156459	s
+156461	o
+156466	o
+156469	o
+156471	apposition
+156474	adv
+156476	o
+156478	adv
+156480	adv
+156483	adv
+adv
+156490	adv
+o
+156494	adv
+o
+o
+156498	adv
+156501	apposition
+156503	s
+156505	apposition
+156507	adv
+o
+adv
+156512	adv
+o
+o
+156516	o
+156519	adv
+156522	adv
+adv
+156525	adv
+156527	o
+156529	adv
+156532	o
+156535	adv
+o
+156538	adv
+adv
+156543	apposition
+156548	adv
+156550	o
+o
+156556	adv
+156564	o
+156571	adv
+156574	apposition
+156583	adv
+156591	apposition
+156595	s
+156597	adv
+156600	o
+156602	aux
+156606	adv
+adv
+o
+156611	o
+156618	s
+156624	o
+156630	apposition
+p
+156639	adv
+o
+156642	adv
+156645	adv
+adv
+o
+156653	adv
+156655	adv
+156658	adv
+apposition
+156661	o
+156663	o
+156666	apposition
+apposition
+156669	adv
+156672	apposition
+156679	apposition
+156682	adv
+apposition
+adv
+156692	adv
+o
+156696	adv
+156698	adv
+adv
+156701	apposition
+156704	o
+156706	topic
+adv
+156709	adv
+156714	o
+156717	adv
+o
+156724	adv
+o
+adv
+156729	o
+apposition
+156736	apposition
+156740	o
+156749	adv
+156753	adv
+156761	adv
+apposition
+adv
+io
+156766	adv
+156769	adv
+adv
+156775	adv
+adv
+adv
+o
+156781	adv
+156783	adv
+156785	o
+156787	o
+156789	o
+adv
+156792	s
+156797	s
+156800	o
+156805	o2
+156820	adv
+o
+156828	o
+156830	adv
+156832	s
+156835	adv
+s
+156843	apposition
+156848	adv
+156850	adv
+156859	adv
+156861	adv
+156864	adv
+156867	adv
+156870	o
+156884	adv
+156891	o
+156896	adv
+o
+156899	apposition
+156902	adv
+156906	p
+156909	o
+156912	apposition
+156920	adv
+o
+156923	o
+156936	adv
+o
+156939	apposition
+adv
+156943	apposition
+156945	apposition
+156948	adv
+o
+156951	adv
+156956	o
+156958	o
+156974	o
+156979	adv
+o
+156988	aux
+156990	apposition
+156995	o
+157002	adv
+157014	o
+157016	p
+157018	p
+157020	o
+157027	s
+157029	o
+157031	adv
+157034	o
+157044	p
+157053	o
+157055	o
+157057	adv
+157070	o
+157077	adv
+157080	adv
+o
+157085	o
+157087	apposition
+157089	o
+157092	o
+157094	adv
+adv
+o
+157103	adv
+157111	adv
+adv
+157114	adv
+157119	adv
+o
+adv
+157132	adv
+157135	apposition
+adv
+157138	o
+adv
+157142	adv
+157144	adv
+adv
+157147	apposition
+adv
+io
+157151	adv
+157161	adv
+adv
+157164	adv
+157167	apposition
+157170	adv
+apposition
+157189	adv
+157198	o2
+157202	apposition
+o
+157205	apposition
+157207	o
+o
+157212	adv
+157215	o
+157224	adv
+157228	apposition
+157230	apposition
+157233	adv
+157237	adv
+apposition
+157246	adv
+157248	adv
+v
+157251	adv
+v
+157257	adv
+157261	p
+157269	adv
+157274	o
+157277	aux
+157284	o
+157287	adv
+157290	s
+adv
+157300	adv
+157307	o
+157309	adv
+157311	apposition
+157318	o
+157327	o
+157331	p
+adv
+157334	adv
+157337	adv
+157347	adv
+157363	adv
+o
+157367	adv
+adv
+157380	adv
+157382	o
+157386	adv
+157388	o
+157390	s
+157393	o
+157395	s
+157397	apposition
+157409	adv
+adv
+157414	o
+157426	adv
+o
+157429	o
+157433	o
+o
+adv
+157437	o
+157439	o
+157446	adv
+adv
+157450	adv
+o
+157453	s
+157455	io
+157458	s
+157462	adv
+157464	o
+157467	o
+157472	adv
+o
+157475	o
+157484	o
+157486	adv
+157489	apposition
+adv
+apposition
+apposition
+157494	adv
+157500	adv
+157502	adv
+apposition
+o
+157512	s
+157516	o
+157520	adv
+157527	adv
+157534	o2
+157538	o
+157541	o
+o
+157545	adv
+157547	o2
+157553	io
+157556	adv
+157559	adv
+o
+o
+157569	o
+157574	o
+157577	adv
+157584	adv
+o
+157587	o
+157589	adv
+157593	adv
+157596	apposition
+157602	adv
+157606	adv
+apposition
+o
+o
+adv
+adv
+adv
+157617	o
+157620	adv
+adv
+157624	o
+o
+157631	apposition
+157634	o
+157637	o
+o
+o
+157641	o
+o
+157644	o
+157646	o
+157649	o
+157656	adv
+157661	adv
+157665	adv
+157668	adv
+157670	apposition
+adv
+157674	adv
+157678	adv
+157684	o
+157688	aux
+157690	adv
+157692	o2
+157696	adv
+o
+157701	adv
+adv
+157706	adv
+o
+adv
+157714	adv
+157720	adv
+157723	adv
+157725	adv
+157727	o
+157729	adv
+157731	adv
+157734	o
+157737	adv
+o
+adv
+157741	o
+157745	adv
+157751	adv
+157754	adv
+157756	s
+adv
+157769	o
+157771	adv
+157774	adv
+apposition
+o
+157778	adv
+157782	o
+157784	o
+157788	adv
+o
+157792	adv
+157796	adv
+157799	adv
+157801	adv
+157805	adv
+157808	adv
+adv
+o
+adv
+157816	apposition
+157818	apposition
+157820	o
+157824	adv
+adv
+157832	aux
+157834	adv
+adv
+adv
+o
+157842	o
+157844	adv
+adv
+o
+o
+157851	o
+157854	adv
+157856	adv
+157861	adv
+157872	apposition
+157878	apposition
+157880	o
+157884	adv
+o
+adv
+157888	adv
+o
+157892	o
+adv
+o
+apposition
+o
+157898	o
+157902	adv
+adv
+o
+157906	o
+157910	o
+157912	o
+157917	o
+157919	adv
+io
+157922	o
+o
+157926	adv
+157928	adv
+adv
+o
+adv
+157937	adv
+o
+157944	o
+157947	o
+157949	adv
+adv
+157953	apposition
+157955	adv
+o
+v
+157959	adv
+157961	s
+157963	s
+157966	adv
+157969	o
+157976	v
+157978	o
+157980	o
+o
+157986	adv
+157989	o
+157991	adv
+157993	adv
+158008	adv
+158011	o
+158014	s
+158016	v
+adv
+158019	o
+o
+158022	adv
+o
+apposition
+adv
+158029	adv
+158033	adv
+158035	apposition
+adv
+s
+158040	o
+158043	s
+158056	o
+158060	apposition
+158062	o
+158066	adv
+158068	o
+adv
+158071	s
+158079	adv
+o
+158087	adv
+158091	s
+adv
+158100	apposition
+apposition
+apposition
+158104	apposition
+158107	adv
+158109	apposition
+adv
+158114	s
+158118	o
+158124	adv
+o
+158129	s
+158131	adv
+158133	s
+158135	adv
+158145	adv
+158154	adv
+158156	aux
+158158	adv
+158161	aux
+158173	apposition
+158175	o
+158178	io
+158181	o
+158187	io
+158198	adv
+158200	o
+158204	adv
+158206	o
+158210	o
+158214	adv
+158216	o
+158224	o
+158226	o
+158235	adv
+158241	adv
+158258	s
+158261	o
+158269	o
+o
+158272	o
+adv
+158277	adv
+158292	o2
+158296	o
+158303	o
+158305	apposition
+158314	o
+158318	s
+158323	apposition
+158331	adv
+o
+adv
+158335	adv
+adv
+adv
+158339	adv
+158341	adv
+adv
+adv
+158346	s
+158355	adv
+o
+158361	o
+158364	adv
+158375	o
+158389	adv
+158391	adv
+158393	o
+o
+158396	adv
+s
+158399	o
+158417	adv
+158419	o
+158423	adv
+158425	s
+158428	o
+158430	o
+158435	o
+158440	adv
+o
+158449	adv
+adv
+o
+158453	p
+158457	adv
+o
+adv
+o
+158462	p
+158467	o
+158469	adv
+o
+adv
+o
+v
+158483	s
+158486	adv
+o
+o
+158490	adv
+158494	adv
+o
+158499	adv
+o
+158502	o
+158506	p
+adv
+adv
+o
+158512	adv
+adv
+158515	adv
+158519	apposition
+158523	apposition
+adv
+158533	adv
+158537	o
+158539	adv
+158543	o
+158548	o
+158551	adv
+158554	aux
+apposition
+158557	adv
+o
+158560	adv
+158563	adv
+o
+158569	adv
+apposition
+158572	adv
+o
+158579	o
+apposition
+158584	adv
+o
+158587	o
+158592	o
+158595	apposition
+158600	o
+158604	adv
+o
+o
+158609	o
+158611	adv
+o
+158622	o
+158625	adv
+158630	s
+158632	o
+158634	s
+158636	o
+o
+adv
+158640	o
+o
+158646	adv
+v
+158649	apposition
+apposition
+158652	apposition
+apposition
+158661	o
+s
+158664	adv
+158674	adv
+158680	adv
+158684	adv
+adv
+o
+s
+158689	adv
+158691	o
+158693	o
+158695	s
+158697	adv
+158700	adv
+158702	adv
+158706	p
+158714	adv
+158717	p
+adv
+158721	o
+158725	aux
+158727	p
+158730	adv
+158734	p
+158736	adv
+158741	adv
+158744	adv
+158746	s
+158750	apposition
+158752	apposition
+158756	o
+158763	adv
+158766	o
+158770	o
+158772	o
+adv
+o
+158776	adv
+o
+aux
+p
+158781	v
+158789	o
+158800	adv
+adv
+o
+158808	adv
+158813	o
+158815	adv
+adv
+adv
+158825	apposition
+158827	adv
+158836	adv
+adv
+158839	o
+158841	aux
+158843	o
+158845	o
+158848	adv
+158850	adv
+158852	o
+158855	o
+158859	o
+158861	o
+158865	o
+158867	o
+158871	adv
+158877	adv
+s
+158880	o
+158885	adv
+o
+158890	o
+apposition
+adv
+158897	s
+158899	o
+s
+158903	o
+adv
+158907	adv
+158909	apposition
+o2
+158912	adv
+o
+158916	o
+158918	adv
+o
+158928	apposition
+158931	adv
+o
+adv
+158943	apposition
+o
+adv
+158948	o
+s
+158952	topic
+o
+158958	o
+158962	o
+158965	adv
+adv
+158968	adv
+158971	adv
+o
+158975	o
+158977	o
+adv
+adv
+o
+158985	adv
+o
+158992	adv
+o
+adv
+158997	v
+158999	o
+159004	adv
+o
+159008	adv
+adv
+o
+159017	o
+s
+159021	o
+o
+159026	adv
+159029	adv
+159033	o
+159052	adv
+159054	adv
+adv
+v
+159065	o
+159068	o
+159071	o
+159074	o
+159077	apposition
+159079	o
+159081	adv
+o
+159084	adv
+159087	adv
+159090	adv
+159092	o
+159095	o
+159097	adv
+o
+159100	adv
+159103	adv
+159108	o
+o
+159111	o
+159118	adv
+159121	o
+159126	adv
+adv
+159130	adv
+159139	o
+159144	adv
+o
+o
+159148	adv
+159152	o
+159155	adv
+159157	o
+159159	adv
+o
+159162	adv
+o
+adv
+adv
+159167	s
+159173	o
+159176	o
+159181	s
+159183	o
+159185	adv
+159188	adv
+159191	v
+159195	o
+159200	o
+159203	apposition
+adv
+159210	adv
+adv
+159213	adv
+159218	adv
+159220	adv
+adv
+adv
+apposition
+o
+159227	adv
+apposition
+159235	o
+159238	s
+159244	adv
+o
+159247	topic
+159254	adv
+o
+apposition
+159258	o
+159272	adv
+o
+159276	o2
+adv
+159284	adv
+159287	o
+159291	adv
+o
+159312	o
+adv
+159315	o
+159320	adv
+159323	o
+159325	apposition
+159330	adv
+adv
+159333	apposition
+apposition
+159336	s
+159339	s
+159341	o
+159344	aux
+159347	adv
+o
+159352	o
+159357	o
+159361	s
+159368	adv
+159372	adv
+adv
+159376	adv
+159379	adv
+o
+159384	o
+159388	adv
+159393	o
+adv
+159397	o
+159402	o
+159404	o
+159406	o
+adv
+o
+159410	o
+159412	o
+159414	adv
+159416	o
+159420	o
+159422	o
+adv
+159429	apposition
+o
+159435	adv
+159439	adv
+159452	adv
+159458	adv
+v
+159468	o
+159472	o
+159479	adv
+o
+159482	apposition
+159485	o
+159487	adv
+159495	adv
+159497	adv
+159499	apposition
+159502	adv
+159510	s
+159513	s
+159516	s
+159518	o
+159521	adv
+o
+159525	o
+o
+adv
+159530	adv
+159544	o
+159548	aux
+159553	o
+159561	o
+159572	o
+159574	adv
+o
+159577	apposition
+159579	o
+159582	adv
+159586	o
+o
+159591	o
+159594	adv
+adv
+o
+159598	adv
+159600	o
+o
+159603	adv
+o
+159607	adv
+159610	o
+o
+159615	adv
+o
+adv
+159619	adv
+o
+159623	adv
+adv
+159627	adv
+159631	adv
+159633	adv
+159637	adv
+159639	adv
+159642	adv
+adv
+159646	adv
+159650	adv
+159652	o
+159655	apposition
+159659	s
+159663	s
+159666	o
+159676	apposition
+adv
+159680	adv
+o
+159684	o
+159686	o
+159689	o
+159692	adv
+o2
+159700	v
+159704	adv
+159706	o
+159712	o
+159714	o
+adv
+159718	o
+159722	o
+159736	o
+159738	adv
+159742	o
+adv
+o
+159750	o
+adv
+o
+159755	adv
+159760	adv
+o
+o2
+159778	s
+159781	io
+159785	o
+159788	o
+159792	adv
+o
+159795	io
+159807	o
+159809	adv
+159811	adv
+o
+159823	o
+159825	adv
+159828	adv
+159831	adv
+159833	adv
+159839	adv
+159842	o
+159845	s
+159848	s
+159854	adv
+159856	adv
+o
+apposition
+159860	adv
+o
+159867	adv
+159870	o
+159873	adv
+o
+apposition
+159877	apposition
+159879	adv
+159887	o
+o
+159894	adv
+159907	adv
+159918	adv
+159920	o
+159924	s
+159926	adv
+159929	adv
+159936	adv
+159938	adv
+adv
+159945	adv
+159948	adv
+159950	adv
+adv
+159954	o
+159959	s
+159963	o
+159967	adv
+159972	s
+159983	apposition
+159986	adv
+o
+159989	adv
+159991	o
+adv
+159996	adv
+160007	o
+160009	o2
+160011	v
+160014	apposition
+160016	apposition
+160019	o
+adv
+160022	o
+160025	o
+160029	o
+160032	adv
+adv
+adv
+adv
+160037	o
+o
+apposition
+160042	apposition
+apposition
+160047	s
+160049	s
+160051	o
+160056	o
+160058	o
+o
+160063	adv
+160065	o
+160070	apposition
+160075	s
+160081	io
+160091	o2
+s
+160094	o
+160096	o
+160098	o
+160101	o
+160112	adv
+o
+160115	adv
+o
+160120	o
+160122	o
+160131	o
+160134	apposition
+160140	o
+160144	s
+s
+160150	o
+o
+160153	o
+160155	o
+160160	adv
+160163	adv
+160166	adv
+o
+160169	adv
+160171	o
+160174	o
+160181	adv
+160187	o
+160193	o
+160199	adv
+160201	o
+160207	apposition
+160216	p
+160218	p
+160222	adv
+160224	apposition
+160227	apposition
+o
+adv
+160231	adv
+160235	adv
+160242	adv
+160246	o
+160249	o
+160253	adv
+160255	o
+160260	adv
+160262	apposition
+adv
+160265	apposition
+o
+adv
+o
+160276	o
+o
+160279	o
+160284	apposition
+apposition
+160290	apposition
+160294	v
+160296	s
+160305	adv
+160307	adv
+160309	adv
+160313	adv
+160316	o
+160318	adv
+o
+160324	apposition
+160338	o
+160342	o
+160344	o
+160352	o
+160357	o
+160362	adv
+160364	adv
+160368	o
+160373	adv
+apposition
+160376	adv
+o
+o
+160380	adv
+160384	adv
+160386	adv
+160389	aux
+apposition
+160393	o
+160395	apposition
+160398	adv
+160400	adv
+160404	adv
+160407	adv
+160410	o
+160415	adv
+160418	adv
+o
+160429	adv
+160437	p
+160439	o
+160442	adv
+160444	o
+160452	adv
+adv
+o
+160456	adv
+160459	adv
+s
+160464	adv
+160469	o
+160474	adv
+160476	s
+160478	apposition
+o
+160482	adv
+160486	apposition
+160489	o
+160492	apposition
+160494	adv
+160499	o
+apposition
+adv
+160504	adv
+160508	o
+160511	s
+160514	o
+160516	adv
+160519	o
+160521	o
+160530	o
+160533	adv
+o
+160537	adv
+o
+o
+o
+o
+160547	adv
+o
+160550	o
+160553	adv
+160555	o
+160563	apposition
+160565	apposition
+adv
+o
+160569	v
+160572	o
+160574	o
+adv
+o
+160578	v
+160583	s
+160586	adv
+160588	s
+160592	aux
+160596	o
+160600	o
+adv
+160604	o
+160611	o
+p
+s
+160619	adv
+160623	adv
+adv
+o
+160627	s
+160633	adv
+160636	o
+160641	o
+160645	adv
+o
+adv
+o
+160657	adv
+s
+160660	o
+160662	o
+160668	adv
+160674	s
+160677	o
+160687	s
+160692	o
+160706	adv
+160708	o
+160712	adv
+160715	o
+s
+160718	o
+160723	adv
+io
+160726	o
+160731	o
+o
+160736	adv
+adv
+160739	o
+o
+160742	o
+160746	adv
+160748	o
+o
+160751	o
+160754	o
+160756	adv
+adv
+o
+160762	o
+160765	s
+160768	o
+160771	o
+adv
+160775	o
+160777	apposition
+160782	adv
+o
+160789	o
+s
+160793	o
+160797	adv
+o
+adv
+o
+160807	o
+160811	o
+adv
+adv
+160816	o
+160818	o
+160821	adv
+adv
+adv
+o
+160826	adv
+o
+160835	adv
+160837	apposition
+o
+160841	adv
+160843	s
+160845	adv
+160847	adv
+160849	adv
+adv
+160855	adv
+o
+160866	adv
+160870	adv
+adv
+160873	adv
+adv
+o
+160879	apposition
+160881	adv
+160886	apposition
+160898	adv
+adv
+o
+160904	apposition
+160907	o
+160910	o
+160912	o
+160918	adv
+160920	adv
+160926	o
+160929	adv
+160931	adv
+160934	o
+apposition
+160938	adv
+o
+160943	adv
+160945	o
+160950	adv
+o
+160956	adv
+160962	adv
+160965	o
+160969	adv
+160971	o
+160983	adv
+160993	o
+160999	adv
+161002	adv
+o
+161006	adv
+161010	adv
+161012	o2
+161016	o
+161018	adv
+161020	adv
+o
+161025	o
+161030	adv
+161032	apposition
+161035	o
+161040	s
+161043	adv
+161052	o
+o
+161056	adv
+161061	adv
+o
+o2
+161067	o
+161069	o
+161074	o
+161076	o
+o
+adv
+161080	adv
+161083	adv
+o
+161088	o
+161091	adv
+adv
+161096	o
+161101	o
+161106	o2
+161110	adv
+161123	o
+161131	o
+161136	adv
+161139	o
+161142	p
+161151	s
+161159	s
+161161	o
+161165	adv
+161168	adv
+161171	o
+161175	adv
+161177	s
+161185	adv
+adv
+161189	adv
+o
+aux
+161194	adv
+161201	o
+161203	o
+161211	adv
+161214	s
+161216	o
+161219	adv
+161231	adv
+161234	o
+161238	o
+161240	aux
+161242	adv
+161245	o
+161249	adv
+161252	o
+161254	s
+161257	io
+161259	adv
+161269	o
+161278	adv
+o
+161282	o
+161284	o
+161290	o
+161300	apposition
+adv
+adv
+adv
+161310	adv
+adv
+161316	v
+161318	adv
+161320	o
+161322	adv
+161326	o
+161328	adv
+o
+o
+161340	apposition
+161342	adv
+o
+161349	adv
+o
+adv
+161359	adv
+o
+161362	adv
+161364	adv
+161367	adv
+o
+161374	s
+adv
+adv
+161379	o
+161381	adv
+161385	adv
+o
+161388	o
+161392	o
+161398	o
+161402	o
+161406	o
+161408	aux
+161410	aux
+161415	adv
+161417	adv
+161419	s
+161423	adv
+161426	v
+161443	adv
+161446	s
+161448	s
+161451	adv
+161454	s
+161456	o
+161458	s
+161460	o
+161465	apposition
+161469	adv
+o
+161473	o
+161479	s
+161482	adv
+o
+adv
+161490	adv
+o
+161495	o
+161504	adv
+161506	adv
+161508	o
+o
+161514	apposition
+161517	o
+161527	o
+161530	adv
+o
+161534	adv
+o
+161537	adv
+161539	p
+161549	adv
+o
+161552	adv
+o
+161555	o
+161557	adv
+161564	s
+161567	adv
+161570	adv
+161572	adv
+o
+161576	o
+161581	adv
+s
+161584	adv
+161587	adv
+o
+161590	adv
+161592	o2
+161594	o2
+161599	o
+161606	o
+161608	adv
+o
+apposition
+161622	adv
+161626	adv
+o
+161629	s
+161634	s
+161637	s
+161639	adv
+161641	o
+161643	o
+161645	o
+adv
+161648	o
+161650	adv
+161653	apposition
+161656	apposition
+161659	adv
+o
+161665	adv
+161673	adv
+161678	o
+161685	adv
+161687	adv
+o
+o
+161691	o
+161694	adv
+o
+aux
+161698	s
+161700	o
+161703	o
+161706	adv
+o
+161711	o
+o
+161714	o
+161718	o
+161724	adv
+161726	adv
+161728	adv
+161737	o
+161740	adv
+161743	adv
+adv
+161746	adv
+161748	o
+161753	adv
+o
+161757	adv
+161760	s
+161763	adv
+161765	adv
+161767	adv
+adv
+o
+161771	adv
+161773	adv
+o
+161784	adv
+161786	adv
+161789	adv
+v
+o
+161796	adv
+161801	o
+161803	o
+161805	o
+adv
+161811	adv
+161813	o
+161818	adv
+o
+o
+161825	adv
+161827	o
+apposition
+adv
+161831	o
+161833	adv
+o
+161837	o
+161844	p
+161846	adv
+o
+161850	o
+161852	adv
+o
+161856	aux
+apposition
+adv
+161861	adv
+161863	apposition
+161865	o
+161867	o
+o
+161873	adv
+161877	o
+161879	o
+o
+161884	adv
+161886	io
+161888	o
+161891	io
+161894	o
+161896	adv
+161907	apposition
+161909	o
+161912	adv
+adv
+161919	apposition
+161922	adv
+o
+apposition
+161926	adv
+o
+apposition
+161930	adv
+161934	o
+161936	o
+161940	adv
+s
+161948	o
+161950	o
+161955	adv
+161962	adv
+o
+161965	adv
+o
+p
+161970	o
+161974	o
+161977	adv
+o
+o
+161987	adv
+adv
+adv
+161994	adv
+161996	o
+162005	adv
+o
+o
+162009	adv
+o
+162012	adv
+162018	o
+162022	o
+162026	adv
+162036	adv
+o
+o
+162041	s
+162044	adv
+o
+162048	o
+162052	adv
+adv
+162058	o
+162060	o
+o
+162065	o
+162069	o
+162071	o
+o
+162074	o
+o
+162077	o
+162082	adv
+162085	adv
+162087	o
+162089	adv
+v
+162092	o
+162094	adv
+162096	o
+162102	adv
+adv
+o
+162107	adv
+162110	adv
+162117	adv
+o
+162120	adv
+adv
+162125	apposition
+apposition
+aux
+apposition
+s
+162135	adv
+162140	o
+162144	o
+162148	adv
+162150	o
+162153	adv
+162156	adv
+o
+162160	adv
+162163	v
+162168	s
+162171	adv
+o
+o
+162177	adv
+162183	o
+162185	adv
+162187	adv
+apposition
+162190	o
+adv
+o
+162194	o
+adv
+162198	adv
+162205	adv
+162216	o
+162218	v
+162220	s
+162222	o
+162227	o
+162232	adv
+162234	o
+162236	adv
+162245	adv
+o
+162249	o
+162251	o
+o
+162254	o
+o
+162266	o
+apposition
+162270	o
+162272	apposition
+162275	o
+162277	adv
+162281	o
+162283	o
+o
+162291	apposition
+162294	adv
+162297	apposition
+aux
+apposition
+adv
+apposition
+162303	adv
+o
+162309	o
+162311	o
+162313	o
+162317	adv
+o
+162327	s
+162329	o
+162338	adv
+adv
+162341	o
+o
+adv
+162345	apposition
+o
+162358	o
+162360	o
+162367	adv
+162392	o
+162395	o
+162399	adv
+162405	adv
+o
+162408	adv
+162410	o
+o
+162414	adv
+162416	adv
+162422	apposition
+162425	adv
+162431	adv
+adv
+162434	o
+162436	apposition
+162438	o
+162443	adv
+apposition
+162447	adv
+162449	apposition
+162453	o
+162458	apposition
+162462	adv
+o
+162468	o
+162472	adv
+162475	apposition
+s
+162478	adv
+o
+162481	adv
+162485	o
+162489	o
+162493	apposition
+162495	o
+o2
+162503	adv
+162513	o
+o
+162518	o
+162522	adv
+adv
+o
+162528	o
+162532	adv
+adv
+162535	adv
+o
+162538	apposition
+162544	adv
+o
+162548	apposition
+162558	apposition
+162560	o
+o
+162564	s
+162566	o
+162568	apposition
+162570	o
+162572	o
+162575	s
+162582	s
+162587	adv
+162593	s
+162599	p
+162603	adv
+162607	v
+162609	adv
+162614	adv
+162620	o
+162623	adv
+162625	o
+162627	adv
+162629	o
+162632	o
+162636	o
+162638	o
+162646	adv
+162648	s
+162653	s
+162657	adv
+162659	s
+162662	apposition
+162666	o
+162669	o
+162671	adv
+162674	adv
+o
+adv
+162680	adv
+adv
+o
+162692	adv
+162694	adv
+162697	adv
+162700	adv
+adv
+o
+162704	o
+162707	adv
+adv
+162710	topic
+162712	aux
+162718	adv
+162720	o
+162723	adv
+o
+162726	o
+162733	adv
+o
+162736	adv
+162739	o
+162748	adv
+162752	apposition
+162756	adv
+162758	o
+162760	o
+162762	adv
+o
+162766	adv
+o
+162769	o
+162774	adv
+o
+162780	o
+162782	o
+162784	adv
+162787	adv
+162792	o
+162794	adv
+162797	adv
+162800	apposition
+162802	adv
+162804	adv
+adv
+o
+o
+s
+162811	adv
+162818	adv
+o
+162824	o
+162834	adv
+162837	o
+o
+162841	o
+adv
+162845	adv
+162847	o
+adv
+o
+162852	o
+162854	o
+162856	adv
+o
+162859	adv
+o
+162862	o
+162864	adv
+adv
+162867	adv
+adv
+162870	adv
+o
+162874	adv
+o
+162880	adv
+162884	o
+162888	o
+o
+162893	adv
+162895	adv
+162898	adv
+162903	p
+162905	adv
+o
+162908	o2
+162912	adv
+162914	o2
+162920	adv
+162922	adv
+o
+162926	adv
+162929	adv
+o
+162932	adv
+o
+162937	o
+162944	adv
+162947	adv
+o
+162951	o
+162956	apposition
+162959	adv
+162961	adv
+162963	adv
+162965	apposition
+v
+162968	adv
+o
+162977	apposition
+adv
+apposition
+apposition
+o
+162983	o
+o
+162988	adv
+162991	adv
+162995	apposition
+162998	apposition
+163002	o
+163007	o
+163009	adv
+163011	adv
+163013	adv
+o
+163021	adv
+adv
+163025	o
+163030	o
+163033	o2
+163038	adv
+adv
+o
+163042	adv
+163051	o
+163053	adv
+163056	o
+163068	adv
+o
+163072	adv
+163074	adv
+o
+163077	adv
+o
+163081	adv
+o
+163084	adv
+163086	apposition
+163088	adv
+163090	aux
+163093	apposition
+apposition
+163096	adv
+163099	adv
+163101	apposition
+163107	adv
+apposition
+163112	adv
+163116	adv
+163120	o
+163122	adv
+163134	o
+o
+163139	o
+163141	adv
+adv
+adv
+163145	s
+163152	adv
+163159	adv
+163161	adv
+o
+163164	adv
+o
+163170	apposition
+163182	adv
+163184	adv
+163187	o
+apposition
+adv
+163192	adv
+163194	o
+163197	o
+163202	apposition
+163207	o
+163209	p
+163211	o
+163216	adv
+163219	adv
+o
+adv
+o
+163232	apposition
+163238	s
+163242	adv
+163245	apposition
+163247	o
+163249	adv
+o
+163257	adv
+163265	adv
+163267	adv
+163273	o
+163283	adv
+163285	o
+adv
+adv
+163295	topic
+163300	adv
+163303	o
+163305	o
+163308	o2
+163314	adv
+163316	o
+163318	adv
+163324	o
+163327	adv
+163329	o
+apposition
+adv
+adv
+163334	s
+163337	adv
+163340	adv
+163342	s
+163347	adv
+163354	adv
+163356	adv
+163363	adv
+163370	apposition
+163380	adv
+163387	apposition
+163394	adv
+adv
+apposition
+163398	apposition
+163406	adv
+o
+p
+adv
+163411	s
+163419	o
+163424	adv
+163429	o
+163433	o
+163436	o2
+163441	o
+163445	o
+163450	io
+163453	o
+163455	o
+adv
+163459	s
+163463	adv
+163465	adv
+163467	adv
+o
+163474	apposition
+adv
+163477	apposition
+163479	o
+163481	o
+163486	apposition
+163489	p
+adv
+apposition
+adv
+163496	o2
+163500	adv
+163502	adv
+adv
+163506	o
+163510	aux
+163512	adv
+o2
+163516	o
+v
+163519	p
+163523	o
+163527	adv
+o
+o
+163534	o
+163537	adv
+163540	o
+o
+163543	apposition
+aux
+apposition
+adv
+163548	o
+163555	o
+163557	apposition
+163563	o
+apposition
+adv
+o
+apposition
+163569	o
+163573	o
+163577	apposition
+adv
+o
+163583	o
+o
+o
+163589	o
+163591	o
+apposition
+o
+163596	o
+163599	o
+o
+163606	o
+163609	o
+163613	adv
+163616	o
+o
+163620	v
+163628	o
+163630	o2
+163634	adv
+apposition
+163639	o
+163642	o
+163653	o
+163655	apposition
+163660	o
+163664	adv
+163678	o
+163683	adv
+163689	io
+163691	o2
+163694	o
+163696	o
+163700	o
+adv
+163705	o
+163709	o
+163718	o
+163721	apposition
+163726	adv
+apposition
+163735	o
+163739	o
+163745	o
+163748	o
+163752	o
+apposition
+adv
+163758	adv
+163761	o
+163765	o
+o
+163768	o
+adv
+163772	o
+163775	adv
+163778	o
+163782	o
+163784	s
+163787	s
+163792	o
+s
+163795	adv
+163799	o
+163806	o
+s
+163810	o
+163815	adv
+163819	o
+163821	o
+163828	adv
+163831	adv
+163840	s
+163857	adv
+163861	s
+163863	s
+163865	adv
+163868	adv
+163887	s
+163891	adv
+163899	adv
+163909	o
+163911	apposition
+163918	o
+163920	o
+163923	adv
+163925	o
+163929	s
+163932	apposition
+163937	s
+163940	s
+163943	s
+163946	s
+163949	adv
+v
+163952	s
+163954	o
+163957	adv
+s
+163962	s
+163966	s
+163972	o
+163974	adv
+163977	v
+163987	s
+163990	apposition
+163993	adv
+adv
+o
+o
+163998	adv
+164002	o
+164004	o
+164010	o
+164014	s
+164016	o
+o
+164024	o
+164031	apposition
+164034	apposition
+164041	o
+164047	s
+164049	apposition
+164051	apposition
+164053	o
+164055	adv
+164059	adv
+o
+164067	o
+o2
+164071	o
+164077	s
+164079	o
+164082	o
+164087	o
+164089	apposition
+s
+o
+164093	o
+164095	adv
+164097	o
+o
+adv
+164109	o2
+164113	s
+s
+164116	o2
+164118	o
+164120	apposition
+164122	o
+164126	o
+apposition
+164136	o
+164144	o
+164148	apposition
+164154	adv
+o
+164158	o
+o
+adv
+164162	o
+164164	adv
+o
+p
+164173	adv
+164177	o
+164180	o2
+164183	s
+164193	adv
+164196	p
+164199	p
+164201	adv
+o
+164207	o
+164214	o
+164219	adv
+164221	adv
+164225	o
+164229	o
+164233	adv
+164235	adv
+164240	apposition
+164242	apposition
+164244	adv
+o
+164247	o
+164249	adv
+164255	o
+164257	o
+164261	o
+164263	adv
+164265	o2
+164269	apposition
+164274	adv
+o
+164278	adv
+164280	o
+164284	o
+164286	apposition
+adv
+164290	adv
+164294	apposition
+164301	adv
+adv
+164304	o
+164306	o
+164308	o
+o
+s
+164312	o
+164315	adv
+164317	adv
+164321	o2
+164333	io
+164335	o
+164338	s
+164340	o
+aux
+164343	o
+164346	o
+apposition
+164353	s
+164355	o
+adv
+164362	o
+apposition
+adv
+164368	o
+164370	s
+164373	adv
+164376	o
+164381	o
+164385	adv
+164389	adv
+164392	o
+164394	o
+164397	o
+164399	adv
+164407	adv
+164415	o
+164421	adv
+164423	s
+164425	apposition
+164429	adv
+164432	s
+164436	o
+164443	adv
+164452	s
+164455	adv
+164457	o
+164459	adv
+adv
+164465	apposition
+164468	o
+164470	s
+164473	s
+164475	o
+apposition
+164478	adv
+164481	adv
+164490	s
+164493	o
+164495	apposition
+164501	adv
+164504	apposition
+164509	o
+164511	adv
+164513	adv
+apposition
+164517	apposition
+164525	o
+adv
+164528	adv
+adv
+164531	o
+164533	p
+164536	o
+adv
+164541	o
+164549	o
+adv
+164552	o
+164554	s
+164556	apposition
+164573	apposition
+164581	adv
+164584	o
+164586	o
+164591	adv
+adv
+164594	o
+o
+o2
+164600	o
+164602	adv
+164604	o
+o
+164614	adv
+io
+164618	adv
+164623	o
+164631	adv
+adv
+164635	adv
+164637	o
+164639	apposition
+164642	adv
+adv
+164645	o
+164648	adv
+164655	adv
+164661	adv
+164664	adv
+o
+164670	o
+164675	o
+164677	apposition
+164679	apposition
+164684	adv
+164690	apposition
+164696	o
+164702	adv
+164704	adv
+o
+164709	adv
+164712	o
+164721	apposition
+164723	apposition
+164725	apposition
+164729	o
+164735	o
+o
+164740	o
+164743	adv
+164751	o
+adv
+164754	adv
+164760	p
+164765	o
+164767	o
+164769	s
+164772	s
+164775	adv
+164778	apposition
+164782	o
+164794	adv
+164801	adv
+164811	adv
+164813	o
+apposition
+164817	o
+164820	apposition
+164822	o
+164826	o
+164828	o
+adv
+164831	apposition
+164834	adv
+164842	adv
+164845	aux
+164849	o
+s
+164854	apposition
+164856	adv
+164860	apposition
+164862	apposition
+164864	adv
+164867	apposition
+164869	adv
+o
+o
+adv
+164874	adv
+164877	o
+164885	s
+164894	s
+164899	adv
+164907	apposition
+164909	adv
+164914	s
+164916	adv
+164918	adv
+o
+o
+o
+164923	adv
+o
+164926	o
+164929	o
+adv
+164932	p
+164936	apposition
+164939	apposition
+adv
+164942	o
+164944	s
+164947	s
+164950	o
+adv
+164953	o
+adv
+164959	adv
+164961	o
+o
+164970	o
+164972	o
+164977	adv
+164980	o
+164986	o
+adv
+164989	o
+164992	o
+164998	apposition
+165002	o
+165008	o
+165013	o
+165017	o
+165019	adv
+165022	adv
+165030	o
+165033	o
+165036	o
+165046	adv
+o
+adv
+165052	o
+165054	p
+165058	o
+165060	o
+165063	s
+165066	aux
+165074	o
+o
+165078	o
+165081	o
+165085	adv
+165094	o
+165101	o
+165103	p
+o
+165108	o
+165112	o
+165118	o
+165121	adv
+165123	o
+165126	o
+165132	apposition
+165134	adv
+165139	o
+165141	adv
+165146	o
+165152	adv
+165156	o
+165161	o
+165170	o
+adv
+165173	o
+165175	o
+165179	o
+165182	apposition
+adv
+165188	o
+adv
+165193	adv
+o
+165200	aux
+165207	apposition
+o
+s
+165211	adv
+165213	adv
+165216	adv
+o
+o
+165220	adv
+165224	adv
+165226	apposition
+165230	o
+165235	o
+o
+165238	adv
+165244	apposition
+165246	apposition
+165248	adv
+adv
+165251	adv
+165255	o
+165258	adv
+165262	o
+165269	adv
+165274	adv
+o
+165277	adv
+165279	o
+165282	adv
+adv
+165285	o
+165287	adv
+165291	o
+165293	adv
+o
+165300	adv
+165304	adv
+165306	o
+165311	o
+165314	o2
+165320	adv
+o
+165325	s
+165329	o
+o
+165333	o
+165340	o
+165344	o
+165347	o
+165360	o
+165363	p
+165368	o
+165375	adv
+165377	adv
+165380	o
+165385	o
+adv
+165388	o
+165393	o
+o
+adv
+165397	o
+165406	o
+165412	o
+165416	o
+adv
+apposition
+165420	o
+v
+165423	o
+s
+165426	adv
+o
+165430	o
+165434	adv
+165444	s
+165446	apposition
+adv
+165449	adv
+165452	o
+165460	o
+165465	o
+165467	o
+165470	o
+165478	adv
+165480	o
+165484	o
+165487	o
+165489	o
+165492	o
+o2
+165498	o
+apposition
+adv
+o
+o
+165505	o2
+165507	adv
+165511	adv
+165517	adv
+165519	o
+165522	o
+165525	adv
+165543	s
+165545	adv
+165549	adv
+165551	adv
+165555	o
+165561	s
+165567	o
+165571	o
+o
+165578	o
+165583	apposition
+165585	o
+165589	o
+s
+165592	adv
+165600	o
+165607	adv
+165613	o
+165616	o
+165619	o
+adv
+165623	adv
+165629	adv
+165631	adv
+o
+165635	adv
+165638	o
+165643	s
+165646	adv
+165648	adv
+165650	o
+adv
+165654	adv
+165658	o
+165661	apposition
+p
+165668	adv
+165672	adv
+165674	adv
+165676	p
+165680	o
+165682	o
+165685	o
+165688	adv
+165690	o
+165692	apposition
+165696	adv
+165702	adv
+165706	o
+o
+165713	o
+165715	o
+165721	o
+165725	o
+o
+165729	o
+adv
+165733	o
+165736	o
+165742	apposition
+165745	adv
+o
+apposition
+adv
+165750	adv
+165755	o
+o
+165765	o
+165768	o2
+165772	adv
+165776	adv
+165781	o
+165787	adv
+165789	o
+o
+o
+165794	o
+165800	o
+165802	adv
+165804	o
+165807	o
+165813	o
+165816	o
+165820	o
+165824	o
+165827	o
+165830	adv
+165832	o
+165835	o
+165838	o
+165840	o
+165846	o
+165849	adv
+165851	o
+165854	o
+165859	o
+165862	adv
+o
+165866	adv
+165872	adv
+165876	p
+165879	o
+165883	o
+165888	s
+165891	s
+165894	apposition
+165897	adv
+165899	o2
+165906	o
+165911	o
+aux
+165919	s
+165942	o
+s
+165945	o
+165948	o
+165956	adv
+165963	adv
+165969	adv
+165973	apposition
+165977	apposition
+o
+165997	adv
+165999	s
+166003	adv
+166005	adv
+166010	adv
+166012	adv
+166014	o
+166019	o
+p
+o
+166023	o
+166029	o
+o2
+166034	o
+166039	apposition
+166041	adv
+166044	o
+o
+166052	s
+166054	o
+adv
+166057	o
+o
+o
+166065	adv
+o
+166068	o
+166070	o
+adv
+166074	adv
+166076	o
+apposition
+adv
+adv
+166084	o
+166100	apposition
+166105	o
+166109	apposition
+166114	adv
+166122	p
+166126	adv
+166128	adv
+o
+166131	s
+166133	adv
+o
+166144	o
+166149	o
+o
+166153	o
+166155	o
+166157	adv
+166159	adv
+166162	adv
+166164	adv
+166168	o
+166175	o
+166177	adv
+166181	o
+166184	o
+166191	o
+166195	apposition
+166197	o
+166202	adv
+o
+166206	adv
+166212	o
+166216	o
+166224	adv
+166226	o
+166228	o
+o
+o
+166232	o
+166234	s
+166236	adv
+166243	o
+166247	o
+166249	apposition
+166253	adv
+166255	adv
+o
+166261	adv
+166266	apposition
+166268	apposition
+166272	adv
+o2
+166277	adv
+o
+166280	adv
+166283	adv
+166285	adv
+adv
+adv
+o
+166290	adv
+166297	o
+166306	o
+o
+166312	o
+166314	adv
+166318	o
+166323	adv
+166327	o
+166330	o
+166335	adv
+166337	adv
+166346	o
+166350	adv
+166353	o
+166356	apposition
+166358	adv
+166360	o
+166363	adv
+o
+166367	s
+166369	adv
+166371	o
+166374	o
+166376	apposition
+166380	o
+166384	o
+166388	o
+166400	adv
+o
+166404	adv
+166406	s
+166413	adv
+adv
+166416	o
+166421	apposition
+166424	o
+166430	o
+166434	adv
+166439	adv
+o
+o
+166444	adv
+166449	o
+166454	apposition
+apposition
+166465	adv
+166469	apposition
+166471	o
+o
+166482	adv
+o
+166486	o
+166488	adv
+166496	o
+166502	apposition
+166505	adv
+166512	apposition
+166514	adv
+o
+166519	o
+166521	p
+166526	adv
+166529	o
+166533	adv
+166535	o2
+166539	o
+166544	apposition
+166546	adv
+166553	apposition
+166555	o
+166557	o
+166569	adv
+o
+166572	o
+166578	adv
+o
+166585	o
+166587	adv
+166589	adv
+166591	adv
+166594	s
+166597	s
+166600	adv
+166605	adv
+166615	apposition
+166619	o
+o
+166627	adv
+166630	adv
+o
+o
+166634	o2
+166637	o
+166640	o
+166642	s
+166645	o
+166649	adv
+166652	s
+166654	o
+166663	adv
+166666	adv
+166669	apposition
+adv
+166674	o
+adv
+166677	o
+166688	adv
+166694	o
+166696	adv
+166700	o
+166705	o
+166708	s
+166714	s
+166716	o
+166737	s
+166741	o
+166743	apposition
+apposition
+166746	apposition
+166752	o
+166756	o
+166759	adv
+166764	adv
+o
+166767	adv
+166769	adv
+166774	adv
+166777	adv
+o
+166787	adv
+166790	o
+166793	apposition
+166795	o
+166799	apposition
+166801	o
+166803	o
+o
+166808	o
+166813	o
+166816	s
+166818	adv
+166826	o
+166828	o
+o
+166837	o
+o
+166840	aux
+166842	adv
+166849	o
+166852	adv
+166854	adv
+166858	o
+166861	adv
+166865	o
+166869	o
+166872	o
+s
+166877	adv
+166882	o
+166886	o
+166888	s
+166890	o
+166893	s
+166895	o
+166898	adv
+166902	o
+166905	o
+166907	adv
+o
+adv
+166913	o
+s
+adv
+o
+166919	o
+apposition
+166925	adv
+166929	adv
+o
+166932	o
+166936	adv
+166938	o
+166940	o
+166942	o
+166946	adv
+166952	o
+166964	o
+166966	o
+adv
+166970	o
+166973	adv
+166977	o
+166981	o
+166983	o
+166985	o
+adv
+166988	o
+166990	o
+o
+166994	o
+167003	o
+167005	adv
+167013	adv
+167015	p
+167017	adv
+o
+167020	o
+o
+o
+adv
+167025	adv
+167030	o
+167034	o
+167038	s
+167040	o
+adv
+167045	apposition
+167047	adv
+adv
+167058	o
+167060	aux
+167063	apposition
+167068	apposition
+aux
+apposition
+167081	o
+167085	apposition
+adv
+o
+167091	adv
+167104	adv
+167109	aux
+167113	p
+167117	s
+167123	o
+167126	o
+167128	o
+167133	o
+167143	s
+167147	apposition
+167150	adv
+167152	aux
+apposition
+167159	adv
+167164	o
+167166	o
+167169	adv
+167172	adv
+167174	adv
+167177	adv
+167179	adv
+167184	adv
+167190	adv
+167211	apposition
+167214	adv
+167216	o
+adv
+167219	adv
+167223	aux
+167227	adv
+167229	o
+adv
+167232	adv
+167234	ellipsis
+167244	o
+167247	o
+167262	adv
+167266	o
+167268	adv
+167270	o2
+167275	o
+adv
+167278	o
+167280	adv
+167286	o2
+167297	apposition
+167299	adv
+167304	o
+167306	adv
+167315	apposition
+o
+adv
+167323	adv
+167325	o
+167333	s
+167335	adv
+167337	adv
+167341	apposition
+167343	o
+167347	apposition
+apposition
+167351	adv
+167353	adv
+167356	o
+167360	o
+167368	adv
+167373	o
+167376	adv
+167383	o
+167389	o2
+167391	s
+167396	adv
+167399	adv
+167402	adv
+167407	o
+167413	o
+167418	o
+167420	o
+167430	o
+167432	o
+167439	adv
+167441	adv
+167452	o
+apposition
+167463	o
+apposition
+o
+o
+167468	o
+167470	o
+167472	o
+o
+167475	o
+167484	adv
+167494	adv
+167496	adv
+167499	adv
+167501	adv
+167512	o
+o
+167526	o
+167534	o
+167542	o
+167545	adv
+167549	o
+167551	o
+167553	o
+167556	apposition
+167561	adv
+167563	adv
+167571	adv
+o
+167574	adv
+167576	adv
+167578	adv
+167583	o
+167586	adv
+apposition
+adv
+167592	apposition
+167595	apposition
+167601	o
+167607	apposition
+167610	o
+167613	o
+167629	apposition
+adv
+167632	adv
+167639	apposition
+167641	o
+167651	adv
+167653	o
+167655	o2
+167659	adv
+167662	o
+167666	adv
+167672	adv
+167682	adv
+167687	adv
+167691	o
+167696	apposition
+167699	adv
+167701	apposition
+167708	adv
+167712	adv
+167715	apposition
+apposition
+adv
+o
+167720	p
+167722	apposition
+167730	o
+167732	o
+167738	adv
+apposition
+adv
+apposition
+apposition
+167744	apposition
+167746	adv
+167749	adv
+167752	adv
+167756	o
+167758	o
+167760	apposition
+167765	o
+167770	o
+167774	o
+167776	o
+167780	adv
+167782	o
+167785	apposition
+adv
+167788	adv
+167791	adv
+167797	o
+apposition
+167800	apposition
+167809	apposition
+167811	p
+167813	o
+167815	s
+167828	adv
+167830	o
+167833	adv
+adv
+167839	o
+167841	apposition
+167843	o
+167845	o
+o
+167848	adv
+167850	adv
+o
+o
+167857	o
+167862	o2
+167865	adv
+167869	o
+167872	o
+167874	o
+167880	adv
+167887	o
+167890	o
+167896	o
+167899	o
+s
+167902	adv
+adv
+o
+o
+167911	o
+o
+167915	o
+167921	o
+167925	adv
+167928	adv
+167932	adv
+167934	o
+167936	o
+167938	o
+167948	o
+167951	adv
+167953	o
+167955	s
+167957	adv
+167959	o
+167961	adv
+167971	adv
+167976	o
+167982	o
+167986	o
+167989	adv
+167991	o
+167998	adv
+o
+168002	o2
+168008	o
+168011	o
+adv
+168022	o
+168025	o2
+168030	adv
+168033	adv
+168035	adv
+o
+168038	adv
+168041	s
+168043	o
+168045	adv
+o
+168056	adv
+168065	o
+168069	o
+168074	o
+o
+168080	adv
+168084	adv
+168087	apposition
+apposition
+168097	aux
+168099	adv
+168110	o
+adv
+o
+168129	o
+168132	o
+168138	adv
+o
+adv
+o
+168145	o
+168149	adv
+adv
+168152	adv
+168154	o
+168156	adv
+168161	o
+168163	adv
+168165	adv
+168167	adv
+168172	adv
+168179	apposition
+168182	topic
+168185	o
+168192	s
+168196	o
+168204	o
+168206	o
+168209	adv
+168212	o
+168219	apposition
+168221	adv
+168225	adv
+168227	s
+168230	apposition
+168232	apposition
+168234	adv
+168241	o
+168246	apposition
+168248	o
+168251	o
+168262	adv
+o
+168267	adv
+168270	o
+168274	apposition
+168279	apposition
+168285	o
+168287	s
+168290	adv
+168296	o
+apposition
+168300	adv
+168302	o
+168304	adv
+168308	o
+168310	adv
+168313	o
+168315	o
+168317	o
+168321	adv
+o
+168324	o
+168330	o
+168333	adv
+aux
+apposition
+168337	o
+168345	o
+adv
+adv
+168355	adv
+168363	adv
+168365	adv
+168367	o2
+168375	adv
+168377	o
+168379	adv
+168382	adv
+168385	apposition
+168387	o
+168391	o
+168393	o
+168409	o
+168421	aux
+o2
+168428	s
+168433	adv
+168435	o
+168438	o
+168442	adv
+168444	apposition
+168446	o
+adv
+o
+168457	o
+168460	o
+168465	o
+168471	o
+168473	apposition
+o
+168477	adv
+o
+168480	adv
+168488	tail
+168490	adv
+168495	o
+apposition
+168502	o2
+168505	o
+o
+adv
+o
+168516	apposition
+adv
+168522	o
+168524	o
+168527	o
+168529	o
+o
+168532	o
+168535	o
+168537	o
+o
+168543	o
+168545	o
+168547	o
+o
+168550	o
+168553	o
+168559	adv
+168561	adv
+168566	adv
+168568	adv
+o
+168571	adv
+o
+adv
+o
+168576	apposition
+168580	o
+168582	s
+168585	adv
+o
+168589	o2
+168591	adv
+168593	o
+adv
+168598	o
+168601	o
+168603	o
+168606	o
+adv
+168616	o
+168620	apposition
+168625	o
+168630	o
+168632	adv
+adv
+apposition
+o2
+168638	adv
+168642	adv
+o
+168646	apposition
+adv
+168652	adv
+adv
+o
+168657	o
+s
+apposition
+168667	adv
+adv
+168677	o
+adv
+168684	adv
+168686	apposition
+168688	adv
+o
+apposition
+168692	apposition
+adv
+168695	adv
+168702	adv
+168704	o
+168709	s
+apposition
+apposition
+168713	adv
+168715	adv
+168724	adv
+168729	adv
+168731	apposition
+168733	o
+168737	s
+168741	s
+168744	apposition
+v
+adv
+apposition
+168749	apposition
+168751	apposition
+168753	adv
+o
+aux
+168757	adv
+apposition
+adv
+168770	adv
+168773	apposition
+168777	adv
+adv
+168784	o
+adv
+168787	o
+168797	o
+168801	adv
+o
+168804	apposition
+168807	apposition
+168811	o
+168815	adv
+o
+o
+168819	adv
+o
+168824	adv
+168826	o
+aux
+168840	p
+168842	o
+168864	o
+168871	aux
+168873	apposition
+adv
+168877	adv
+apposition
+adv
+adv
+168882	s
+168884	o
+168888	adv
+168899	o
+o
+168905	p
+s
+adv
+168912	adv
+168915	o
+168917	o
+adv
+adv
+168922	o
+168924	adv
+168927	apposition
+168931	o
+o
+168938	adv
+168940	apposition
+168943	adv
+168945	o
+168960	apposition
+168964	adv
+o
+168969	s
+168983	adv
+168987	adv
+168990	adv
+168994	o
+168998	o
+169000	apposition
+169002	adv
+169006	adv
+adv
+o
+o
+o
+169012	adv
+o
+169015	adv
+o
+169018	o
+169022	adv
+169025	adv
+169031	adv
+169040	o
+169044	o2
+169046	p
+169054	apposition
+169057	adv
+o
+169065	adv
+169067	adv
+169069	apposition
+169073	adv
+o
+169079	o
+169081	o
+adv
+169085	apposition
+v
+169090	adv
+169092	adv
+169096	apposition
+169098	v
+169101	adv
+169107	apposition
+s
+169110	apposition
+169112	o
+169114	adv
+169119	adv
+apposition
+169123	apposition
+apposition
+adv
+adv
+169128	adv
+adv
+169134	adv
+adv
+169154	s
+169158	adv
+o
+adv
+o
+aux
+169168	o
+169170	apposition
+apposition
+apposition
+apposition
+169175	apposition
+169181	apposition
+169183	apposition
+s
+169187	adv
+169190	adv
+169195	o2
+169198	adv
+o
+apposition
+169202	o
+169204	adv
+o
+adv
+o
+169211	s
+169216	o
+169221	o
+169223	adv
+o
+v
+169227	adv
+o
+169232	s
+169238	o
+o
+v
+169242	adv
+adv
+o
+169246	adv
+169251	apposition
+169254	adv
+169256	o
+169259	adv
+169261	o
+169265	apposition
+169267	o
+169275	apposition
+adv
+o
+o
+169283	o
+169289	topic
+169291	apposition
+169300	o
+169310	s
+adv
+169316	adv
+169320	aux
+apposition
+169323	adv
+169327	adv
+169333	o2
+169337	adv
+169339	o
+169341	adv
+169346	adv
+169348	adv
+s
+169354	adv
+adv
+169361	adv
+169363	adv
+169367	adv
+o
+169371	o
+o
+169375	o
+169381	s
+169383	s
+169394	adv
+o
+169397	adv
+169405	o
+169408	adv
+adv
+169419	adv
+169421	apposition
+169424	adv
+apposition
+169433	adv
+o
+169437	adv
+169440	adv
+169444	adv
+169446	adv
+169450	adv
+adv
+adv
+169455	o
+169459	adv
+169464	adv
+169467	adv
+aux
+169471	apposition
+169475	adv
+169479	o
+169482	adv
+169484	adv
+o
+169487	o
+169491	o
+169493	adv
+o
+169496	s
+169498	apposition
+adv
+adv
+169507	apposition
+io
+169512	adv
+169514	o
+169517	adv
+169519	o
+169521	o
+169526	o
+o
+169529	adv
+o
+adv
+adv
+169547	o
+169556	o
+169558	adv
+169560	o
+169566	adv
+adv
+o
+169573	adv
+169576	o
+169578	o
+169581	o
+169589	adv
+o
+s
+adv
+169596	apposition
+169600	apposition
+169602	adv
+169611	apposition
+169613	adv
+169615	o
+apposition
+169618	adv
+169620	o
+169625	adv
+169630	o
+o
+adv
+169634	o
+adv
+169639	apposition
+169641	adv
+169644	adv
+169647	o
+169650	o
+169653	aux
+169656	adv
+adv
+169661	o
+169664	apposition
+169666	adv
+169670	apposition
+169676	o
+169679	adv
+169681	adv
+169685	v
+169688	adv
+apposition
+169703	adv
+169711	o2
+169718	adv
+o
+169725	adv
+169732	apposition
+169736	apposition
+169738	v
+169740	apposition
+adv
+adv
+169762	s
+169765	adv
+o
+169768	io
+169770	adv
+169773	o
+o
+169780	adv
+169782	adv
+o
+169788	s
+169790	adv
+o
+169795	o
+adv
+169800	apposition
+169805	adv
+169807	topic
+adv
+o
+169811	adv
+o
+169814	o2
+169818	apposition
+169821	adv
+169824	adv
+169828	aux
+apposition
+adv
+o
+apposition
+169834	adv
+apposition
+169837	o
+169843	apposition
+169845	apposition
+169847	adv
+apposition
+169850	o
+169854	adv
+o
+169857	apposition
+169860	aux
+apposition
+o
+169872	adv
+169875	o
+169879	apposition
+adv
+169882	adv
+169884	s
+169886	o
+apposition
+adv
+adv
+apposition
+apposition
+169894	o
+169900	o
+169908	aux
+apposition
+adv
+169913	o
+169915	apposition
+169922	adv
+169926	adv
+adv
+169930	o
+o
+169937	adv
+169940	adv
+169944	adv
+169947	o
+aux
+169950	adv
+o
+169954	adv
+169963	adv
+169965	adv
+169967	s
+169969	adv
+169971	adv
+169973	o
+169979	apposition
+169985	adv
+169991	adv
+169994	adv
+o
+adv
+adv
+o
+apposition
+170007	adv
+170014	adv
+170016	adv
+o
+170019	adv
+o
+170022	apposition
+adv
+adv
+170032	adv
+o
+170035	adv
+o
+170040	s
+170043	o
+170047	o
+170059	o
+170061	adv
+o
+adv
+170069	adv
+v
+170073	adv
+o
+170077	apposition
+170079	o
+170081	adv
+170084	apposition
+apposition
+adv
+170090	o
+170095	adv
+o
+170098	adv
+170101	o
+170103	adv
+170106	adv
+170109	o
+adv
+170112	adv
+apposition
+170125	o
+170128	adv
+170131	adv
+o
+o
+170136	adv
+170145	o
+170147	aux
+170149	o
+170152	o
+170158	adv
+170164	adv
+170168	adv
+170172	adv
+adv
+adv
+170176	adv
+170179	adv
+170184	s
+170188	adv
+o
+o
+170196	o
+170199	o
+apposition
+170206	s
+170209	apposition
+170219	adv
+170223	v
+170230	o
+aux
+170237	adv
+apposition
+170245	o
+170248	o
+170253	o
+170255	apposition
+170258	adv
+170262	o
+170267	adv
+170271	o
+s
+170278	adv
+o
+aux
+adv
+apposition
+170284	apposition
+170292	adv
+170296	adv
+170298	adv
+170302	o
+170309	adv
+170312	p
+170314	o
+170316	o
+170320	adv
+170324	apposition
+170326	adv
+o
+170333	o
+170336	adv
+170339	adv
+adv
+170342	adv
+o
+170345	adv
+o
+170350	adv
+170352	o
+170359	adv
+o
+170362	o
+170365	adv
+170370	adv
+170372	adv
+170374	s
+adv
+apposition
+170381	apposition
+p
+170384	o
+170392	o
+170397	apposition
+adv
+apposition
+170401	s
+adv
+170404	adv
+170408	adv
+o
+170411	adv
+o
+o
+170415	adv
+apposition
+170418	adv
+170420	adv
+170423	apposition
+adv
+170427	adv
+170431	adv
+o
+170437	adv
+170440	adv
+170442	adv
+o2
+170448	s
+170451	apposition
+170456	o
+170461	adv
+170464	o
+170467	o
+170471	apposition
+apposition
+170476	apposition
+170479	adv
+170485	adv
+170488	adv
+170492	o
+170498	o
+170501	adv
+170503	adv
+adv
+170506	o
+adv
+170509	v
+170511	o
+170517	adv
+o
+170525	o
+170527	apposition
+170530	apposition
+170532	adv
+170534	adv
+o
+170537	apposition
+170540	topic
+o
+170546	adv
+170548	adv
+170552	adv
+o
+170555	p
+170557	apposition
+170559	o
+170562	adv
+170566	adv
+170569	adv
+170573	adv
+170575	adv
+170577	adv
+170579	adv
+adv
+170582	adv
+o
+170589	adv
+170591	o
+170593	o
+o
+s
+v
+o
+170599	adv
+170601	o
+170603	o
+170608	o
+170615	apposition
+170619	adv
+170621	adv
+170625	adv
+o
+adv
+170630	s
+170634	adv
+apposition
+adv
+apposition
+apposition
+adv
+apposition
+apposition
+170643	apposition
+adv
+adv
+170652	apposition
+adv
+adv
+170657	o
+apposition
+170660	apposition
+v
+170665	o
+170668	adv
+170672	o
+170675	adv
+170679	apposition
+adv
+170683	o
+170686	adv
+170688	o
+adv
+170691	apposition
+adv
+170695	o
+o
+170698	apposition
+170700	adv
+170706	adv
+adv
+170713	adv
+adv
+o
+170720	adv
+170724	adv
+170727	o
+o
+adv
+170731	v
+170733	o
+170739	adv
+o
+170745	apposition
+adv
+170748	o
+adv
+170754	adv
+170756	o
+170759	o
+170762	apposition
+170764	apposition
+adv
+170769	o
+adv
+170773	adv
+170783	adv
+o
+170786	p
+170790	adv
+170792	adv
+adv
+170797	s
+170799	apposition
+170801	adv
+adv
+170805	o
+adv
+adv
+170811	apposition
+170815	apposition
+170818	o
+apposition
+170821	adv
+170825	o
+170830	adv
+170832	adv
+170834	s
+170841	adv
+170843	o
+o
+adv
+170851	o
+170853	adv
+adv
+170856	adv
+170859	o
+170861	adv
+o
+170864	o
+170866	adv
+adv
+adv
+adv
+o
+170876	o
+170879	adv
+170885	adv
+adv
+o
+170890	o
+170895	o
+170900	adv
+170902	o
+170904	s
+170907	o
+170911	adv
+apposition
+170914	apposition
+170916	adv
+170919	adv
+o
+adv
+170926	adv
+apposition
+170929	apposition
+170933	adv
+170937	adv
+170939	adv
+o
+170942	o
+170944	o
+170946	o
+170948	o
+170951	adv
+170955	adv
+adv
+o
+170959	o
+170961	adv
+170963	topic
+adv
+170968	adv
+170971	adv
+o
+170974	adv
+170979	adv
+170983	adv
+adv
+170986	o
+170993	adv
+170995	v
+170997	adv
+adv
+apposition
+171003	apposition
+171010	adv
+171012	apposition
+171020	adv
+171023	adv
+171026	adv
+apposition
+apposition
+adv
+o
+171032	apposition
+171034	adv
+o
+171037	adv
+adv
+o
+171046	o
+171048	adv
+171051	adv
+171055	adv
+adv
+o
+171059	adv
+171061	adv
+171063	adv
+171066	adv
+171068	adv
+171070	adv
+o
+171080	adv
+171087	aux
+171099	adv
+171106	adv
+171108	adv
+adv
+apposition
+adv
+171116	o
+o
+171120	s
+adv
+171125	aux
+171132	adv
+171135	apposition
+171137	adv
+171139	adv
+o2
+171147	adv
+171149	o
+171152	apposition
+171155	adv
+171158	adv
+171161	o
+171165	o
+171167	adv
+o
+o
+171172	o
+o
+171175	adv
+171179	s
+171185	o
+171189	apposition
+o
+171197	s
+171199	o
+171206	o
+apposition
+adv
+171213	o
+171218	apposition
+adv
+o
+171223	adv
+171226	adv
+171228	io
+171230	adv
+171232	adv
+o
+s
+171241	o
+adv
+171247	adv
+171250	s
+171260	adv
+171263	s
+171266	adv
+171270	v
+171272	adv
+apposition
+171275	adv
+o
+171284	adv
+v
+o
+171288	adv
+171291	apposition
+adv
+adv
+o
+apposition
+adv
+adv
+171300	adv
+171302	adv
+171308	adv
+o
+adv
+o
+adv
+171315	o2
+171322	apposition
+171324	adv
+o
+171327	adv
+adv
+adv
+171332	o
+171334	adv
+adv
+171337	apposition
+apposition
+171340	o
+171342	adv
+171349	adv
+adv
+171355	adv
+171358	adv
+o
+171363	adv
+171366	adv
+171369	adv
+171372	o
+171376	s
+171378	adv
+adv
+apposition
+171383	adv
+171385	adv
+apposition
+apposition
+171389	adv
+171392	o
+171398	adv
+adv
+171404	o
+171406	adv
+o
+171411	adv
+adv
+171416	adv
+171418	o
+171421	adv
+adv
+171424	s
+171427	o
+171429	adv
+171431	topic
+adv
+o
+171438	adv
+171440	o
+171445	adv
+adv
+171449	adv
+171451	adv
+adv
+o
+171455	o
+171460	o
+apposition
+171465	adv
+o
+171471	adv
+171473	adv
+171475	adv
+171477	o
+171484	apposition
+171493	o
+apposition
+171502	adv
+171505	o
+171507	adv
+s
+171510	adv
+171512	apposition
+171516	o
+171521	o
+171523	adv
+adv
+171526	adv
+adv
+s
+171535	s
+apposition
+adv
+adv
+171542	adv
+171544	adv
+171546	adv
+171548	adv
+171551	adv
+171555	adv
+v
+171558	adv
+171560	adv
+apposition
+o
+171564	o
+apposition
+171568	o
+aux
+171574	adv
+171578	adv
+171581	adv
+adv
+171584	adv
+171588	apposition
+171590	o
+171592	adv
+apposition
+171595	adv
+171597	o
+171603	o
+apposition
+171611	adv
+o
+171615	adv
+o
+171619	adv
+171621	adv
+171624	o
+adv
+171630	o
+adv
+o
+171634	o
+171637	adv
+171640	adv
+171643	apposition
+171647	apposition
+o
+171650	adv
+171655	adv
+adv
+o
+171665	adv
+o
+171669	o
+171671	adv
+171674	adv
+s
+171677	adv
+adv
+adv
+adv
+o
+o
+171685	adv
+171688	o
+o
+171693	adv
+o
+171696	adv
+171698	adv
+o
+171701	adv
+171703	apposition
+s
+v
+adv
+171711	adv
+o
+171714	adv
+adv
+o
+apposition
+171719	adv
+171723	adv
+171727	adv
+171733	adv
+171736	o
+adv
+o
+adv
+o
+171742	adv
+o
+171750	adv
+171752	adv
+171754	adv
+o
+171757	s
+adv
+171761	o
+171766	adv
+171769	adv
+171771	adv
+171775	adv
+o
+171778	adv
+171781	adv
+171785	adv
+171787	o
+171790	adv
+adv
+171797	adv
+171802	adv
+o
+171806	adv
+171808	adv
+o
+171812	adv
+171815	adv
+171818	adv
+apposition
+171825	adv
+v
+o
+171830	s
+171835	apposition
+171844	adv
+171850	adv
+o
+171853	adv
+adv
+adv
+171857	aux
+171859	adv
+171861	adv
+o
+171865	adv
+171867	adv
+171869	adv
+adv
+171872	o
+adv
+o
+171883	o
+171886	adv
+v
+171889	adv
+171893	s
+171896	adv
+o
+171904	o
+171913	o
+171916	adv
+171918	o
+o
+171922	o
+171926	adv
+adv
+o
+171930	o
+o
+171933	adv
+171938	o
+o
+o
+171948	adv
+o
+171951	o
+171953	adv
+171956	apposition
+s
+171959	adv
+adv
+aux
+apposition
+171965	adv
+171967	adv
+adv
+171970	adv
+adv
+171973	adv
+adv
+171980	adv
+171986	adv
+171989	adv
+o
+o
+171994	adv
+o
+adv
+171998	apposition
+o
+apposition
+adv
+adv
+172004	topic
+172007	o
+172009	adv
+adv
+172012	adv
+172015	adv
+172021	o
+172029	o
+172034	adv
+o
+172041	adv
+o
+172047	adv
+172050	apposition
+172055	adv
+172058	o
+172062	adv
+172066	adv
+172068	adv
+172071	adv
+172077	adv
+o
+172080	adv
+172082	topic
+o
+172096	o
+172099	adv
+172104	adv
+adv
+172116	adv
+172118	topic
+o
+172122	adv
+172125	o
+172130	adv
+adv
+172135	adv
+adv
+adv
+172144	adv
+v
+adv
+172149	o
+172152	adv
+172157	o
+172159	adv
+o
+apposition
+adv
+adv
+172167	adv
+o
+172173	s
+172175	adv
+172178	o
+172180	adv
+172185	o
+172188	adv
+172193	o
+adv
+o
+172199	o
+p
+172202	adv
+172212	adv
+adv
+v
+172218	v
+adv
+172221	adv
+adv
+172224	adv
+172232	adv
+172242	o
+172245	adv
+o
+apposition
+172250	adv
+o
+172257	adv
+apposition
+adv
+adv
+172265	apposition
+172273	adv
+v
+172278	adv
+172282	v
+172287	o
+adv
+adv
+adv
+172294	s
+172296	adv
+172302	adv
+apposition
+adv
+adv
+172308	o
+172311	v
+adv
+172314	adv
+adv
+o
+172318	s
+172321	adv
+172325	o
+s
+172328	adv
+172331	adv
+o
+172336	adv
+172338	adv
+o
+172342	adv
+o
+172346	adv
+172350	o
+172355	adv
+o
+172358	adv
+o
+172361	adv
+172365	adv
+o
+172369	s
+o
+172372	adv
+s
+172375	p
+172387	o
+172392	o
+adv
+adv
+o
+172397	adv
+172401	adv
+172404	adv
+adv
+172408	adv
+172411	o
+172415	adv
+o
+172418	apposition
+172422	adv
+172430	adv
+172433	adv
+o
+172437	apposition
+172440	adv
+172442	adv
+172445	adv
+172449	adv
+172451	adv
+o
+172463	o2
+172467	adv
+adv
+o
+172472	adv
+o
+172475	adv
+172479	adv
+172481	adv
+adv
+172486	adv
+172490	o
+adv
+172493	s
+172499	s
+172501	adv
+172506	o
+o
+apposition
+adv
+apposition
+172515	adv
+172520	adv
+172524	adv
+adv
+o
+172528	adv
+172531	adv
+adv
+172535	adv
+172538	apposition
+172543	o
+172545	apposition
+adv
+172549	o
+172553	adv
+172555	apposition
+adv
+apposition
+adv
+172561	adv
+172563	adv
+o
+adv
+172568	adv
+adv
+172571	o
+172573	apposition
+172575	o
+172580	adv
+172584	adv
+172586	adv
+s
+172589	o
+172592	adv
+172594	o
+172596	s
+172599	adv
+adv
+172604	adv
+adv
+apposition
+adv
+172609	o
+172614	s
+adv
+172617	adv
+172622	adv
+172624	adv
+172627	adv
+172635	o
+adv
+o
+172641	s
+172645	adv
+adv
+172648	adv
+adv
+172655	adv
+172657	adv
+172660	adv
+172662	adv
+172672	adv
+172675	adv
+o
+apposition
+172679	apposition
+172685	adv
+172687	o
+172689	adv
+172697	adv
+adv
+o
+172701	adv
+172703	adv
+172710	adv
+172714	adv
+172718	adv
+172720	o
+172729	adv
+172731	adv
+o
+172736	o
+172739	o
+172743	adv
+172745	adv
+172748	adv
+172751	s
+172753	adv
+172756	adv
+o
+adv
+172760	adv
+adv
+adv
+172766	o
+172769	adv
+172771	adv
+o
+172780	apposition
+172787	o
+172789	o
+172797	adv
+172801	o
+172803	o
+172805	adv
+adv
+172808	adv
+o
+172811	adv
+172813	o
+172815	o
+172820	adv
+o
+o
+172828	s
+172831	adv
+o
+172834	adv
+o
+o
+172838	s
+172840	o
+adv
+172843	apposition
+172852	o
+o
+172857	adv
+172859	adv
+adv
+172863	aux
+172866	adv
+o
+172870	o
+adv
+172874	adv
+adv
+adv
+172878	apposition
+adv
+adv
+v
+172885	adv
+adv
+adv
+172890	o2
+adv
+172895	adv
+172898	s
+172902	o
+o
+172909	o
+172912	o
+apposition
+172915	s
+172921	o
+172924	o
+172926	adv
+172929	s
+172931	adv
+172933	adv
+172939	adv
+172942	o
+172948	o
+172952	adv
+172955	v
+172958	adv
+172960	adv
+172962	adv
+172965	s
+172968	o
+o
+172975	o
+172977	adv
+172979	o
+172991	o
+172998	adv
+o
+173003	s
+173011	o
+adv
+o
+adv
+173016	o
+173022	adv
+173024	s
+173026	adv
+adv
+adv
+o
+173031	o
+173035	adv
+o
+o
+173041	o
+173043	adv
+173046	s
+173048	o
+173050	adv
+173059	adv
+o
+apposition
+173065	o
+173067	adv
+173069	adv
+o
+173076	io
+173078	o
+o
+173081	o
+173086	adv
+173088	adv
+o
+173091	s
+173093	o
+173095	o
+173098	o
+173102	o
+173105	adv
+adv
+173110	o
+173128	o
+173133	adv
+adv
+o
+173142	adv
+adv
+173147	o
+173149	adv
+173153	adv
+o
+173161	s
+173165	adv
+adv
+o
+173172	apposition
+adv
+adv
+o
+173179	adv
+173181	adv
+173183	o
+173187	adv
+173190	adv
+adv
+173195	adv
+o
+173200	o
+173204	adv
+173206	o
+adv
+o
+adv
+o
+173212	adv
+173215	o
+s
+o
+173219	o
+173221	o
+173223	adv
+173225	adv
+173227	o
+173229	adv
+173232	apposition
+o
+173236	adv
+173239	adv
+o
+o
+173245	adv
+o
+173248	adv
+173251	adv
+173253	adv
+173258	adv
+173261	o
+adv
+adv
+o
+173267	adv
+o
+apposition
+o
+173274	adv
+s
+adv
+o
+173282	adv
+173284	adv
+o
+adv
+adv
+173294	o
+173296	o
+173298	o
+173303	o
+173305	adv
+173307	adv
+o
+adv
+o
+173320	o
+173322	o
+o
+173325	adv
+o
+adv
+adv
+o
+o
+173332	adv
+o
+173336	adv
+o
+173339	adv
+o
+adv
+o
+o
+173347	adv
+173350	o
+173354	o
+173357	adv
+173359	apposition
+adv
+173363	adv
+apposition
+apposition
+o
+o
+173370	adv
+173372	adv
+o
+173376	adv
+s
+v
+173382	o
+173386	apposition
+adv
+adv
+173391	adv
+adv
+o
+173397	adv
+o
+173403	o
+173406	adv
+173410	adv
+apposition
+173413	adv
+o
+173416	adv
+173419	adv
+adv
+o
+173424	adv
+173430	adv
+o
+o2
+173435	adv
+173439	adv
+adv
+173442	adv
+adv
+173446	o
+173449	o
+173451	o
+adv
+adv
+173456	adv
+adv
+adv
+o
+173465	adv
+adv
+o
+173469	o
+173472	adv
+o
+adv
+o
+o
+adv
+173479	o
+173482	s
+173492	o
+173497	s
+173499	o
+adv
+o
+173507	adv
+173512	adv
+o
+o
+173516	adv
+adv
+adv
+adv
+173521	s
+173527	s
+173533	adv
+adv
+o
+adv
+173538	adv
+173544	apposition
+o
+173547	adv
+o
+173550	o
+173555	o
+173557	o
+173562	o
+o
+173572	o
+aux
+173575	apposition
+adv
+o
+s
+173581	o
+173585	o
+adv
+o
+173590	aux
+173595	o
+173597	s
+adv
+173600	o
+s
+adv
+o
+173605	adv
+173607	aux
+adv
+o
+173612	o
+173615	apposition
+173617	adv
+adv
+173620	o
+o
+173625	adv
+adv
+o
+adv
+173630	adv
+173634	o
+s
+o
+173640	adv
+173646	adv
+o
+173649	adv
+173651	adv
+173653	o
+173659	o
+o
+173667	s
+173669	o
+173672	o
+apposition
+173678	adv
+173681	adv
+adv
+adv
+adv
+173686	adv
+173691	aux
+173694	o
+173697	adv
+adv
+o
+173701	adv
+adv
+adv
+173705	o
+o
+o2
+173714	o
+173716	topic
+o
+173722	o
+173729	apposition
+adv
+adv
+173733	o
+adv
+173736	aux
+o
+173742	adv
+173744	adv
+173746	o
+173749	apposition
+173754	adv
+adv
+adv
+173759	o2
+173761	o
+173767	s
+173773	adv
+173775	o
+173779	adv
+o
+adv
+173783	adv
+173787	adv
+adv
+173799	adv
+173801	apposition
+173809	adv
+o
+173812	adv
+173814	o
+173817	io
+173822	adv
+adv
+173826	o
+adv
+173832	adv
+o
+adv
+173836	apposition
+173839	apposition
+173842	o
+adv
+173846	adv
+173848	o
+adv
+adv
+adv
+173853	adv
+173857	adv
+173864	apposition
+173872	adv
+o
+173876	s
+173878	adv
+173881	o
+adv
+173885	apposition
+apposition
+adv
+o
+173893	s
+173902	o
+173906	s
+173913	o
+173916	adv
+173918	adv
+173922	adv
+173926	adv
+o
+173931	o
+173933	adv
+173935	o
+173937	o
+173941	o
+173944	o
+173947	o
+o
+adv
+o
+adv
+adv
+173955	o
+adv
+173962	adv
+173966	adv
+o
+173969	adv
+173972	adv
+adv
+173980	o
+173982	adv
+o
+173987	adv
+adv
+173990	adv
+io
+173995	adv
+173997	adv
+174000	p
+174002	o
+174004	adv
+174007	adv
+o
+174010	o
+174012	s
+174014	o
+adv
+174017	o
+174021	s
+174023	o
+adv
+174031	adv
+apposition
+174035	apposition
+174038	adv
+174042	o
+174044	o
+apposition
+o
+adv
+174050	adv
+174052	o
+174054	o
+174060	o
+174062	adv
+o
+174066	apposition
+adv
+174069	o
+s
+adv
+adv
+174075	adv
+174080	apposition
+174083	adv
+174086	adv
+174092	adv
+174094	adv
+174100	adv
+o
+174103	adv
+adv
+adv
+adv
+174108	adv
+174110	s
+174113	s
+o
+174119	o
+174121	o
+174125	adv
+adv
+o
+174131	adv
+o
+adv
+174136	o
+174138	adv
+174141	adv
+174146	adv
+v
+174149	o
+o
+adv
+174154	s
+174157	adv
+adv
+adv
+174163	adv
+174167	adv
+o
+adv
+174171	adv
+o
+174182	adv
+174195	s
+174204	adv
+174208	apposition
+apposition
+174213	apposition
+adv
+174218	adv
+174221	apposition
+adv
+174224	adv
+adv
+174227	adv
+174230	o
+174237	p
+174239	o
+174241	adv
+174245	o
+174249	adv
+174251	p
+174253	adv
+174258	adv
+174260	adv
+174263	apposition
+174265	adv
+174269	adv
+174275	adv
+v
+174280	adv
+o
+174284	adv
+174286	apposition
+174289	v
+174292	apposition
+174296	adv
+adv
+174300	apposition
+174304	o
+174306	adv
+o
+174309	adv
+174314	adv
+o
+174317	s
+174320	adv
+174327	adv
+174330	s
+174333	o
+174338	aux
+apposition
+174342	o
+174345	o
+174349	adv
+o
+174353	apposition
+174355	io
+174358	io
+174365	apposition
+174373	s
+174375	s
+174381	apposition
+174385	adv
+174390	apposition
+174398	o
+174400	adv
+174402	o
+adv
+174406	aux
+174408	aux
+174410	o
+aux
+174413	o
+aux
+174416	s
+174418	adv
+174424	o
+174434	adv
+174441	adv
+174447	s
+174460	adv
+174472	apposition
+174485	o
+o
+174488	adv
+174490	adv
+174497	o
+adv
+174500	adv
+174506	s
+174508	o
+s
+174511	o
+174513	s
+174521	adv
+174524	adv
+174528	adv
+174530	adv
+s
+174536	adv
+174540	adv
+174548	adv
+174561	o
+174568	apposition
+174575	o
+174577	adv
+174585	io
+174588	io
+174594	adv
+174596	apposition
+o
+174600	apposition
+174603	o
+174621	apposition
+174632	adv
+adv
+174637	apposition
+adv
+174640	o
+174643	apposition
+174647	o
+174654	o
+174658	adv
+adv
+adv
+174665	adv
+174668	adv
+174670	p
+174672	o
+174675	o
+174678	apposition
+o
+apposition
+174684	apposition
+174688	adv
+apposition
+174691	apposition
+174695	adv
+adv
+174701	adv
+174703	apposition
+174707	adv
+174710	o
+174712	o
+174717	adv
+174719	adv
+174721	adv
+adv
+174725	apposition
+174739	adv
+174743	apposition
+174747	adv
+174751	adv
+174758	adv
+174760	s
+174764	adv
+174767	adv
+174770	adv
+174773	adv
+adv
+174776	adv
+174779	adv
+174781	s
+174783	o
+174785	s
+174787	adv
+174789	adv
+174792	adv
+174795	o
+174797	adv
+174799	adv
+174802	s
+174808	adv
+174810	o
+174813	adv
+174817	adv
+174819	adv
+o
+174823	p
+174844	o
+174846	apposition
+adv
+adv
+174852	adv
+174857	adv
+174859	adv
+174862	adv
+174869	adv
+174878	adv
+174880	io
+o
+174894	adv
+174900	adv
+174902	adv
+174907	apposition
+174909	adv
+174918	adv
+174920	adv
+174925	adv
+174930	adv
+174932	o
+174934	adv
+174939	topic
+174945	adv
+174957	adv
+174961	adv
+174964	adv
+174966	o
+174968	adv
+174970	adv
+174974	adv
+174976	o
+174983	o
+174985	apposition
+174988	s
+174991	s
+174996	aux
+175001	adv
+175006	apposition
+175008	o
+o
+175014	o
+175017	apposition
+175025	aux
+apposition
+175028	adv
+175031	apposition
+175035	s
+175038	s
+175051	s
+175053	o
+175055	adv
+175058	adv
+175061	adv
+175066	adv
+175070	s
+175078	adv
+175082	adv
+175084	o
+175086	adv
+175089	adv
+175092	apposition
+aux
+o
+175097	adv
+175101	adv
+175103	adv
+175106	o
+175109	o
+175118	adv
+175120	v
+175124	adv
+175129	o
+175131	adv
+175133	o
+175137	o
+175139	adv
+175143	s
+175145	o
+adv
+175150	o
+175153	io
+175155	io
+175160	o
+175164	adv
+175166	adv
+175168	adv
+175170	adv
+175173	s
+175176	p
+175178	p
+175180	apposition
+175184	apposition
+apposition
+175191	o
+175199	adv
+175203	o
+175205	o
+175207	adv
+175212	o
+apposition
+apposition
+175221	o
+175227	adv
+175235	o
+175250	o
+175253	o
+175259	o
+175261	o
+175264	o
+175274	adv
+175285	o
+175287	o
+175289	o
+adv
+175294	apposition
+175297	io
+175299	o
+175302	adv
+apposition
+175309	adv
+o
+175316	apposition
+apposition
+175319	o
+175322	o
+175324	o2
+175326	apposition
+175328	o
+175332	o
+175337	v
+175340	o
+175350	apposition
+175353	adv
+175362	o
+175365	s
+175370	adv
+175375	adv
+175378	o
+175383	o
+175385	aux
+175388	o
+o
+175392	p
+175396	p
+175398	o2
+175401	o
+175403	apposition
+175410	o
+175417	o
+175424	adv
+175433	o
+175437	adv
+175440	o
+175445	o
+175451	o
+175457	o
+175459	o
+175465	o
+175467	adv
+175470	adv
+175473	o
+175477	o
+175480	apposition
+175482	o
+adv
+175485	o
+175493	apposition
+175496	adv
+175498	adv
+175501	o
+175503	adv
+175509	o
+175515	adv
+175519	o
+175528	adv
+175535	adv
+175542	adv
+175544	adv
+175547	adv
+175550	adv
+175558	adv
+175567	o
+175578	adv
+175585	adv
+175587	adv
+175590	adv
+175593	adv
+175595	adv
+175600	o
+175602	adv
+175604	o
+175610	o
+175612	s
+175616	adv
+175622	adv
+175626	adv
+175629	adv
+175645	o
+175648	o
+175653	o
+175655	apposition
+175661	s
+175665	adv
+175676	apposition
+175683	o
+175689	s
+175693	s
+175696	s
+175699	s
+175702	s
+175716	o
+175718	o
+175727	adv
+175734	o
+175740	adv
+175742	adv
+175745	adv
+175751	adv
+175754	s
+175758	s
+175761	s
+175765	o
+175770	adv
+175776	adv
+175779	s
+175784	adv
+175791	adv
+175793	o
+175796	s
+175800	aux
+175811	adv
+175816	o
+175818	s
+175821	adv
+175838	o
+175842	o
+175844	s
+175848	s
+175850	o
+175853	s
+175855	o
+175859	aux
+175861	v
+175866	o
+175869	s
+175873	s
+175879	s
+175899	v
+adv
+175907	o
+175910	o
+175918	aux
+175920	v
+o
+175927	aux
+175929	o
+175931	adv
+175933	adv
+175939	s
+175947	apposition
+175949	s
+175954	apposition
+s
+175962	s
+175970	o
+175976	o
+175980	adv
+s
+175985	o
+175993	o
+175998	adv
+176000	o
+176004	o
+176013	o
+176016	adv
+176024	adv
+176026	adv
+adv
+o
+176030	adv
+176032	apposition
+176036	adv
+adv
+176039	adv
+176042	o
+176044	adv
+176047	o
+176049	adv
+176053	o
+176055	s
+176057	s
+176059	adv
+176065	adv
+176067	adv
+176072	adv
+o
+176076	adv
+176079	adv
+176081	o
+176086	adv
+176088	o
+176090	adv
+176094	o
+176096	adv
+176099	o
+176101	adv
+176109	adv
+176114	adv
+adv
+176123	apposition
+apposition
+apposition
+apposition
+apposition
+apposition
+apposition
+176131	apposition
+176133	apposition
+176136	o
+176138	o
+176140	apposition
+176151	o
+176155	apposition
+176158	aux
+176161	o
+176168	apposition
+176173	o
+o
+apposition
+176178	adv
+176180	adv
+176182	adv
+apposition
+apposition
+176187	adv
+176195	o
+176198	adv
+176207	o
+176215	o
+176218	o
+176223	o
+adv
+176227	adv
+176233	o
+176242	o
+o
+176260	o
+176267	adv
+176270	adv
+176275	apposition
+176277	adv
+176279	o
+176284	apposition
+adv
+176288	o
+s
+176291	adv
+176293	adv
+176295	o
+adv
+176301	adv
+176306	apposition
+176309	apposition
+176311	apposition
+apposition
+adv
+176321	adv
+p
+176326	s
+io
+176334	adv
+176336	adv
+176345	apposition
+adv
+176349	adv
+176352	o
+adv
+176359	adv
+176383	o
+o
+176391	apposition
+adv
+176400	s
+176402	s
+176417	apposition
+176424	o
+176427	apposition
+176435	adv
+176438	o
+176441	adv
+176443	apposition
+176445	adv
+176451	adv
+176455	adv
+176458	adv
+176462	o
+176468	p
+176473	o
+176485	adv
+176487	o
+176490	o
+176498	s
+176501	adv
+176504	apposition
+176514	o
+176521	apposition
+176526	adv
+176529	adv
+176531	adv
+176534	o
+adv
+176545	adv
+176547	adv
+176549	adv
+176551	adv
+176554	adv
+176565	o
+apposition
+apposition
+adv
+176571	adv
+176581	adv
+176586	apposition
+apposition
+176592	adv
+176594	s
+176599	adv
+176601	o
+176603	adv
+adv
+adv
+176607	o
+176609	adv
+176611	adv
+176615	o
+176618	adv
+176621	o
+176623	o
+176631	s
+176634	adv
+o
+176639	o
+176642	adv
+176644	o
+176646	adv
+176650	adv
+176652	aux
+176655	apposition
+o
+176662	s
+176666	v
+176669	o
+176688	o
+176691	adv
+176693	o
+176695	s
+176698	o
+176700	s
+176703	apposition
+176706	s
+176709	adv
+176712	adv
+176717	apposition
+176719	s
+176737	adv
+176746	o
+176752	o
+176758	adv
+176763	s
+176766	io
+176768	o
+176782	o
+176785	aux
+apposition
+176789	o
+176798	adv
+176803	o
+176807	o
+176818	adv
+176823	apposition
+adv
+176828	o
+176832	adv
+176836	o
+176841	adv
+176843	o
+176845	o
+176847	s
+176850	adv
+176853	adv
+176860	adv
+o
+176865	p
+176868	s
+176870	p
+176873	s
+176875	p
+176878	s
+176880	p
+176883	s
+176885	p
+176889	o
+176895	s
+176899	adv
+176903	s
+176911	apposition
+176915	o
+176919	o
+o
+176924	s
+176926	adv
+176930	o
+176932	s
+176935	s
+176939	adv
+176941	adv
+io
+adv
+176950	o
+176952	o
+176958	o
+176960	adv
+176962	s
+176968	o
+176973	adv
+176979	adv
+176985	apposition
+176989	apposition
+176995	adv
+176998	adv
+177001	adv
+177004	adv
+177014	o
+apposition
+177019	adv
+177025	apposition
+177027	adv
+177032	adv
+177034	adv
+177040	adv
+177045	adv
+177048	v
+177050	adv
+adv
+177054	adv
+177064	o
+177069	adv
+177072	o
+s
+177076	s
+177078	adv
+177080	adv
+177082	adv
+177094	o
+177097	s
+177100	s
+177102	io
+177104	o
+177108	adv
+177113	s
+177125	adv
+177128	adv
+177132	adv
+177136	adv
+adv
+177145	adv
+adv
+177150	adv
+177152	adv
+177154	adv
+177157	adv
+177159	adv
+177161	aux
+177165	adv
+177173	adv
+177179	adv
+177181	o
+adv
+177191	adv
+177193	o
+177195	adv
+177212	adv
+177221	o
+177223	v
+177225	adv
+177227	adv
+177232	adv
+177237	adv
+177244	apposition
+177246	s
+177248	o
+o
+177251	adv
+177254	apposition
+177256	o
+177259	adv
+177261	o
+177265	o
+apposition
+apposition
+177269	adv
+177274	s
+177284	o
+177286	o
+o
+177290	o
+177304	adv
+177311	o
+177315	adv
+177319	o
+177325	adv
+177336	adv
+177339	adv
+177342	adv
+177345	adv
+177353	o
+adv
+177358	adv
+v
+adv
+177362	adv
+v
+177365	adv
+177368	adv
+177371	adv
+177373	s
+v
+177376	o
+adv
+177383	o
+177388	adv
+177391	p
+s
+177394	adv
+177396	adv
+177399	adv
+177406	o
+177411	adv
+adv
+177420	o
+177424	s
+177431	s
+177442	v
+177446	o
+177449	o
+adv
+177452	apposition
+177454	adv
+177456	o
+177462	adv
+o
+177466	adv
+177478	s
+177480	v
+177489	s
+v
+v
+adv
+177501	adv
+adv
+177506	adv
+177509	adv
+177511	adv
+177514	adv
+177519	o
+adv
+177525	adv
+177529	adv
+177533	o
+177535	o
+o
+adv
+177548	apposition
+177564	adv
+177568	adv
+177574	adv
+177577	adv
+177582	o
+177591	o
+177597	adv
+177599	adv
+177602	adv
+177605	adv
+177611	o
+o
+o2
+177619	o
+177621	adv
+o
+177626	adv
+io
+177629	adv
+177645	s
+p
+177677	adv
+177682	apposition
+177690	adv
+177713	o
+177717	o
+177725	adv
+177733	adv
+177740	adv
+177753	s
+177761	s
+177763	s
+177766	s
+177770	o
+177776	s
+177778	s
+177782	adv
+177789	adv
+177796	adv
+177806	adv
+177812	s
+177825	adv
+177828	s
+177835	o
+177838	s
+177840	adv
+177862	s
+177866	o
+177871	o
+177874	o
+adv
+177882	adv
+177904	o
+177917	adv
+adv
+o
+177952	o
+adv
+177966	s
+177975	o
+177979	s
+177984	o
+177986	adv
+o
+177996	o
+177999	o
+178004	apposition
+178009	o2
+178011	adv
+178017	o
+178028	apposition
+178034	adv
+178037	apposition
+adv
+adv
+178044	p
+178055	o
+178058	o
+178061	adv
+178069	o
+178071	adv
+178073	adv
+178075	apposition
+adv
+178080	adv
+178086	o
+178090	adv
+178096	adv
+178099	adv
+178104	adv
+178106	adv
+178109	s
+178115	o
+178118	s
+178123	adv
+178125	io
+178127	adv
+178130	s
+178132	adv
+178135	apposition
+adv
+178151	o
+178155	adv
+s
+178159	adv
+178161	apposition
+178165	adv
+178169	adv
+178192	adv
+178194	o
+178206	adv
+178208	adv
+178210	adv
+178214	o
+178217	o
+178227	s
+178236	apposition
+178238	o
+178249	apposition
+178253	adv
+adv
+adv
+178263	adv
+apposition
+178266	adv
+178268	adv
+178277	adv
+178279	adv
+178281	s
+178285	adv
+178291	adv
+178295	adv
+178299	o
+178302	o
+adv
+178309	s
+178312	adv
+178314	o
+178329	o
+178332	o
+178334	o
+178346	apposition
+178350	o
+178358	adv
+178367	apposition
+178369	apposition
+178371	apposition
+178375	o
+apposition
+adv
+178379	adv
+178382	adv
+178384	adv
+178386	apposition
+178388	apposition
+178390	adv
+adv
+178393	adv
+178396	o
+178398	apposition
+178400	adv
+178402	adv
+178411	apposition
+178413	apposition
+178416	apposition
+adv
+178425	adv
+178435	o
+178437	adv
+178439	o
+178441	adv
+178444	o
+178446	adv
+178452	adv
+178456	adv
+o
+178460	adv
+178464	apposition
+178470	s
+178474	apposition
+178479	o
+178481	adv
+178488	apposition
+178491	adv
+178493	p
+178495	adv
+178497	p
+178500	adv
+178502	adv
+178504	s
+adv
+o
+178513	apposition
+178519	adv
+178521	adv
+178523	v
+o
+178528	o
+178530	adv
+178532	adv
+178535	adv
+178539	adv
+178551	adv
+178554	adv
+178556	apposition
+178560	adv
+178571	adv
+178573	o
+178580	o
+178583	adv
+adv
+v
+adv
+178588	adv
+178595	adv
+178597	apposition
+178604	adv
+adv
+178607	o
+apposition
+178612	adv
+178615	s
+178619	adv
+178621	s
+178623	s
+178627	adv
+178637	adv
+adv
+178654	adv
+178657	adv
+adv
+178678	adv
+178681	apposition
+178691	o
+apposition
+178694	adv
+178711	o
+178717	apposition
+178725	adv
+178728	o
+adv
+178731	adv
+178733	adv
+adv
+178737	s
+178744	adv
+178754	o
+178756	o
+178760	s
+178763	s
+178766	adv
+178768	adv
+178771	adv
+o
+adv
+178776	adv
+178780	adv
+178782	o
+adv
+178786	s
+178788	apposition
+178795	o
+178797	adv
+178803	o
+178807	adv
+o
+178810	s
+adv
+178814	ellipsis
+178818	adv
+178822	o
+178832	o
+178834	o
+178836	adv
+adv
+178840	adv
+178843	adv
+178845	s
+178849	v
+178856	adv
+178862	apposition
+178869	adv
+178876	o
+o
+178879	adv
+178882	adv
+o
+adv
+178886	o
+178906	aux
+178924	o
+178945	adv
+178961	o
+178967	adv
+178969	adv
+178973	adv
+178975	adv
+178978	v
+178994	adv
+apposition
+adv
+adv
+179004	o
+179009	adv
+179011	adv
+179013	o
+179020	adv
+179025	apposition
+179027	adv
+179039	o
+179052	adv
+o2
+179060	apposition
+179062	adv
+179065	adv
+179067	adv
+179076	adv
+179078	adv
+179081	adv
+179087	o
+179089	adv
+adv
+179094	adv
+179102	adv
+179104	adv
+179113	adv
+179116	adv
+179120	adv
+179129	adv
+179131	adv
+179134	o
+179136	s
+179139	s
+179142	apposition
+179144	adv
+179147	adv
+179149	apposition
+179154	apposition
+179156	adv
+179160	apposition
+179164	apposition
+adv
+179177	s
+179179	adv
+179182	apposition
+adv
+179204	o
+179206	adv
+179210	o
+adv
+179216	adv
+179218	apposition
+179220	s
+179223	s
+179236	o
+179239	adv
+179242	o
+179248	s
+179251	io
+179254	v
+179256	apposition
+adv
+179265	adv
+179268	adv
+179270	o
+179272	adv
+apposition
+o
+179277	adv
+179282	adv
+179290	o2
+179292	o
+179297	o
+179299	adv
+179301	adv
+179308	apposition
+179312	adv
+179320	p
+adv
+179323	adv
+adv
+adv
+179327	o
+v
+179332	adv
+179338	apposition
+adv
+179342	adv
+179348	adv
+adv
+179354	s
+179357	aux
+179367	adv
+179381	s
+179383	apposition
+179385	apposition
+apposition
+179389	o
+179398	adv
+adv
+179404	adv
+179406	adv
+179410	adv
+179412	v
+179416	adv
+179419	apposition
+adv
+o
+179426	adv
+179430	adv
+179436	adv
+179438	adv
+o
+o
+179453	o
+179460	adv
+179474	adv
+179481	o
+179488	adv
+179500	apposition
+179521	s
+179523	apposition
+179525	o
+179528	adv
+179532	s
+179535	o
+179544	o
+179550	o
+179552	o
+179561	apposition
+s
+179565	adv
+179571	o
+179583	adv
+179585	apposition
+adv
+179588	adv
+179590	o
+179593	o
+179598	adv
+179602	adv
+179605	o
+179607	adv
+179611	s
+adv
+179617	adv
+179624	o
+179627	v
+adv
+179634	adv
+179636	aux
+apposition
+179645	o
+179656	adv
+o2
+179659	o
+179672	apposition
+v
+adv
+179680	adv
+179689	apposition
+179704	o
+179709	o
+179711	o
+179715	o
+179729	adv
+adv
+179732	adv
+apposition
+179744	apposition
+179746	apposition
+179751	apposition
+179753	apposition
+179760	apposition
+adv
+179763	p
+179767	o
+179780	o
+179788	o
+adv
+179794	apposition
+179796	o
+179803	adv
+179807	adv
+179811	s
+179815	o
+adv
+179820	o
+179825	adv
+179828	adv
+179835	adv
+179840	o
+179842	s
+179844	apposition
+179846	adv
+179850	apposition
+179852	io
+179854	adv
+179857	v
+179859	adv
+o
+179862	apposition
+adv
+apposition
+adv
+179867	apposition
+adv
+179874	o
+179878	s
+179882	s
+179885	adv
+179888	adv
+179890	adv
+179894	s
+179897	apposition
+179899	apposition
+179901	o
+adv
+179910	o
+179923	adv
+179925	v
+179927	adv
+179935	o
+179938	o2
+179941	adv
+179943	o
+179949	adv
+adv
+179952	adv
+179954	adv
+179961	adv
+179963	adv
+o
+179969	adv
+179972	adv
+179978	o
+apposition
+179988	o
+o
+179991	o
+179993	adv
+adv
+179997	s
+180001	adv
+180006	o
+180010	adv
+o
+180013	o
+180017	s
+180019	o
+180024	adv
+180027	s
+180029	adv
+180034	s
+180038	adv
+adv
+180041	o
+180050	v
+180054	aux
+180060	aux
+adv
+180063	o
+180076	apposition
+adv
+180085	apposition
+180087	o
+180091	adv
+180093	io
+180098	adv
+180100	o
+180102	adv
+180105	adv
+180108	s
+180121	apposition
+180123	adv
+adv
+180126	adv
+180133	adv
+adv
+adv
+180143	adv
+aux
+180147	adv
+180150	adv
+o
+180154	adv
+180157	apposition
+o
+o
+180175	adv
+180179	v
+180181	adv
+180183	adv
+180187	o
+180189	adv
+180191	adv
+180193	adv
+180196	o
+adv
+180200	s
+180204	aux
+apposition
+180209	o
+180215	aux
+180217	o
+180220	adv
+180225	adv
+p
+180230	adv
+adv
+180239	adv
+180241	o
+180244	aux
+apposition
+180250	aux
+180255	s
+180260	adv
+180262	s
+180265	o2
+180274	adv
+180276	adv
+180280	o
+180282	adv
+s
+o
+180290	o
+180293	o
+180296	s
+180298	adv
+180308	s
+180315	apposition
+adv
+180319	adv
+180321	v
+180326	o
+180333	adv
+180336	adv
+180343	apposition
+apposition
+adv
+180347	o
+180349	s
+180355	adv
+180357	adv
+adv
+180363	adv
+adv
+180371	o
+adv
+180381	s
+180383	adv
+180385	o
+180387	adv
+180389	adv
+180392	s
+180395	s
+180398	o
+180400	adv
+180410	apposition
+adv
+o
+o
+180418	o2
+180420	o
+180424	s
+adv
+180427	apposition
+adv
+180431	adv
+180437	apposition
+180439	apposition
+180444	adv
+adv
+apposition
+180449	apposition
+adv
+apposition
+adv
+180455	adv
+180460	apposition
+180462	adv
+adv
+apposition
+adv
+o
+adv
+adv
+180470	adv
+180477	apposition
+180479	adv
+180488	apposition
+180492	adv
+apposition
+180496	adv
+180498	adv
+180503	adv
+apposition
+adv
+180513	apposition
+180524	adv
+apposition
+adv
+180531	o
+180533	apposition
+180541	apposition
+180544	apposition
+180548	adv
+adv
+180552	adv
+180554	adv
+180558	adv
+180566	adv
+adv
+apposition
+adv
+apposition
+180576	apposition
+180580	adv
+180582	adv
+adv
+o
+apposition
+adv
+180588	s
+adv
+apposition
+180592	adv
+180595	o
+apposition
+180598	apposition
+180600	adv
+180602	apposition
+apposition
+180605	o
+apposition
+apposition
+adv
+180610	o
+adv
+adv
+v
+adv
+180616	o
+180618	o
+180621	adv
+180624	aux
+180626	o
+180628	v
+apposition
+180633	o2
+apposition
+adv
+adv
+o
+180643	o
+180645	adv
+180648	s
+180650	adv
+180658	adv
+180661	adv
+180663	adv
+180667	v
+180669	adv
+apposition
+apposition
+adv
+v
+180677	o
+180681	adv
+adv
+apposition
+180685	apposition
+adv
+180694	adv
+180697	apposition
+180701	apposition
+180704	adv
+adv
+180712	s
+180716	adv
+180719	o
+io
+180723	o
+180728	io
+180731	apposition
+180733	adv
+adv
+180738	adv
+180741	adv
+180748	adv
+180751	apposition
+180754	adv
+adv
+180757	apposition
+adv
+180765	adv
+180769	tail
+o
+180777	s
+180779	adv
+180781	adv
+adv
+180788	aux
+180793	o
+180799	adv
+adv
+180804	o
+180806	apposition
+180808	adv
+180811	v
+180815	adv
+180817	adv
+180819	adv
+180824	adv
+180835	adv
+adv
+180842	o
+adv
+180846	s
+180852	v
+adv
+180855	adv
+180865	adv
+180868	o
+180875	o
+180897	adv
+adv
+adv
+180903	adv
+adv
+180906	adv
+180913	adv
+adv
+adv
+180921	o
+adv
+180924	adv
+180926	o
+180929	adv
+180934	adv
+apposition
+o
+apposition
+180940	apposition
+adv
+180944	adv
+180946	adv
+apposition
+adv
+180950	adv
+180952	s
+180956	apposition
+180958	apposition
+adv
+180965	apposition
+180967	adv
+adv
+o
+180972	adv
+180974	s
+180977	adv
+180979	adv
+180982	adv
+180986	o
+180988	adv
+180990	adv
+180992	o
+180994	adv
+180996	adv
+181000	adv
+o
+181005	adv
+o
+181010	adv
+o
+181021	adv
+181029	s
+181032	s
+181035	adv
+s
+181039	o
+181042	adv
+181050	s
+181053	adv
+adv
+181056	v
+adv
+181060	adv
+181066	adv
+181072	apposition
+181083	adv
+apposition
+181098	o
+181101	adv
+adv
+181106	o2
+181109	o
+181113	adv
+o
+181117	adv
+adv
+181120	adv
+adv
+181123	adv
+181132	o
+181136	adv
+181138	adv
+181142	p
+181148	adv
+181151	apposition
+adv
+adv
+181155	adv
+181168	o
+adv
+181171	adv
+181174	adv
+181180	adv
+181186	o
+adv
+181191	adv
+181194	o
+adv
+181202	o
+181206	adv
+181209	adv
+181212	adv
+181220	adv
+adv
+181224	s
+181231	apposition
+181236	adv
+181240	o
+181248	p
+181251	adv
+181255	o
+181258	apposition
+181261	adv
+181265	adv
+adv
+181268	adv
+181277	adv
+181279	o
+181281	o
+181288	adv
+181294	apposition
+181299	o
+181306	o
+181309	adv
+o
+adv
+adv
+181315	p
+181318	adv
+apposition
+181322	o
+181324	aux
+181334	apposition
+apposition
+o
+181340	apposition
+181344	aux
+181357	adv
+181360	adv
+181362	o
+181364	apposition
+181367	s
+181369	adv
+181371	o
+adv
+o
+o
+o
+adv
+181384	adv
+181388	adv
+181393	adv
+181400	apposition
+181405	adv
+181411	adv
+adv
+apposition
+apposition
+181416	apposition
+apposition
+181419	adv
+181424	v
+181426	adv
+181428	apposition
+apposition
+181432	o
+v
+adv
+181436	adv
+adv
+181443	apposition
+181445	apposition
+181448	apposition
+apposition
+adv
+181456	o
+apposition
+adv
+181460	p
+181462	o
+181466	adv
+181472	adv
+adv
+181479	apposition
+apposition
+181482	apposition
+181485	apposition
+apposition
+apposition
+181489	adv
+apposition
+181493	apposition
+o
+o
+adv
+p
+apposition
+adv
+adv
+v
+181505	adv
+adv
+apposition
+181510	o
+o
+181513	adv
+181515	adv
+apposition
+adv
+181524	adv
+181531	adv
+181533	v
+181535	adv
+181537	adv
+181542	p
+181548	apposition
+apposition
+adv
+apposition
+apposition
+181556	adv
+adv
+adv
+apposition
+181561	adv
+adv
+adv
+181565	apposition
+181570	adv
+181573	o
+181577	apposition
+adv
+v
+181584	adv
+181587	o
+adv
+adv
+181592	adv
+181600	adv
+181603	apposition
+apposition
+181606	adv
+181609	adv
+181612	apposition
+181616	adv
+181624	adv
+181627	adv
+181629	adv
+181632	apposition
+181634	o
+181636	adv
+v
+adv
+181641	apposition
+181643	adv
+181645	adv
+181655	adv
+181659	adv
+181662	adv
+o
+181665	adv
+o
+181670	s
+181672	o
+181675	adv
+adv
+181678	adv
+adv
+181681	adv
+181683	adv
+apposition
+181687	adv
+181689	s
+adv
+adv
+adv
+o
+s
+apposition
+adv
+181700	apposition
+apposition
+adv
+181706	apposition
+181708	apposition
+181710	adv
+adv
+adv
+181717	adv
+181722	o
+181730	o
+181732	apposition
+181736	adv
+adv
+adv
+181743	adv
+181745	o
+181747	adv
+adv
+181755	adv
+181757	adv
+181759	o
+181762	adv
+181766	apposition
+apposition
+181769	apposition
+181773	adv
+181776	adv
+v
+adv
+181780	adv
+181783	o
+181786	adv
+181788	adv
+181790	apposition
+181793	adv
+181795	o
+181799	adv
+o
+adv
+181809	adv
+o
+181815	adv
+181819	o
+apposition
+181824	adv
+181826	adv
+181828	adv
+181831	apposition
+181834	o
+181836	adv
+181839	apposition
+apposition
+181845	apposition
+181852	apposition
+181860	o
+adv
+181868	adv
+o
+181871	o
+adv
+181883	adv
+o
+181888	v
+181892	o
+181900	o
+181902	o
+181908	adv
+181911	adv
+181915	s
+181925	adv
+o
+adv
+181933	adv
+181936	o
+apposition
+adv
+181945	v
+adv
+181952	v
+adv
+181955	adv
+181957	o
+181959	s
+181962	adv
+181966	o
+181970	apposition
+181974	o
+181980	apposition
+181982	adv
+181984	v
+181995	s
+181997	apposition
+182000	adv
+adv
+182011	o
+182014	adv
+182021	o
+182025	adv
+182027	adv
+182029	apposition
+182034	adv
+182036	v
+182038	o
+182042	o
+182046	apposition
+182048	o
+182053	o
+182058	apposition
+182064	adv
+adv
+182067	o
+182069	adv
+182075	adv
+182077	adv
+182083	adv
+182085	adv
+182099	s
+182102	s
+182105	adv
+adv
+adv
+182111	apposition
+182124	o
+182127	o
+182135	o
+182158	apposition
+182160	adv
+182162	o
+182164	adv
+182173	apposition
+182176	apposition
+adv
+182180	s
+182182	io
+182185	apposition
+182187	adv
+182192	apposition
+adv
+182195	adv
+182202	apposition
+adv
+182214	v
+182216	adv
+182219	adv
+182225	apposition
+182227	v
+182229	adv
+182231	adv
+o
+182234	o
+182236	adv
+182238	o
+182243	o
+182245	s
+182250	apposition
+182253	apposition
+adv
+182262	adv
+182270	o
+182275	adv
+182281	apposition
+182284	apposition
+182290	o
+182302	apposition
+182306	adv
+182308	o
+182312	o
+182316	apposition
+182319	o
+s
+182339	adv
+182341	adv
+182343	o
+182345	o
+182349	v
+o
+182352	adv
+182355	o
+182361	adv
+182369	adv
+182372	adv
+182375	o
+adv
+182379	o
+182382	apposition
+182386	apposition
+adv
+adv
+o
+adv
+182394	adv
+182396	adv
+182398	adv
+adv
+182406	apposition
+182409	adv
+182411	adv
+adv
+182418	adv
+182420	o
+182422	adv
+adv
+182425	o
+182429	o
+182432	aux
+182434	adv
+182436	adv
+apposition
+adv
+adv
+apposition
+adv
+182443	o
+182445	o
+182448	adv
+182450	apposition
+o
+v
+182458	apposition
+182460	apposition
+adv
+o
+182464	o
+adv
+adv
+182482	adv
+182487	adv
+182490	s
+adv
+182497	o
+182499	adv
+182501	adv
+182503	s
+adv
+182506	s
+182512	adv
+s
+adv
+182517	s
+182520	adv
+o
+182527	o
+s
+apposition
+182539	adv
+182541	adv
+182545	o
+182547	apposition
+adv
+182554	adv
+182557	adv
+adv
+apposition
+182565	adv
+182569	o
+v
+182573	apposition
+v
+182580	apposition
+182582	o
+182586	o
+182589	adv
+182600	adv
+182602	o
+182611	s
+182613	adv
+adv
+182622	adv
+adv
+o
+182633	o
+182641	o
+adv
+182648	adv
+182651	adv
+o
+182655	o
+v
+182661	io
+182668	adv
+182673	s
+182676	o
+182680	adv
+182683	o
+182685	adv
+182687	o
+182689	adv
+182695	adv
+182700	s
+182702	o
+adv
+s
+182707	s
+182709	adv
+182715	s
+182717	v
+182724	adv
+182727	apposition
+182732	o
+182735	adv
+182737	o
+182739	adv
+182741	s
+182743	o
+apposition
+182746	apposition
+182748	adv
+182756	apposition
+v
+182760	apposition
+182762	apposition
+182764	o
+apposition
+182773	apposition
+182776	o
+apposition
+182779	o
+182784	apposition
+182793	adv
+182796	adv
+apposition
+adv
+apposition
+adv
+182802	adv
+182804	o
+adv
+182808	adv
+apposition
+182812	adv
+182814	o
+apposition
+182820	apposition
+182824	apposition
+182831	apposition
+apposition
+182837	o
+182839	o
+182841	p
+182844	apposition
+apposition
+182847	adv
+182849	apposition
+182857	adv
+182859	o
+182861	o
+182866	adv
+apposition
+adv
+adv
+adv
+182872	o
+182875	adv
+182877	adv
+182879	s
+182881	o
+182884	apposition
+182886	adv
+182889	adv
+182892	adv
+182894	adv
+182905	o
+adv
+o
+182911	o
+182917	adv
+apposition
+182920	adv
+o
+182924	adv
+o
+182927	o
+182937	adv
+182947	adv
+o
+182951	s
+182954	adv
+o
+182957	o
+182960	adv
+182962	o
+182966	o
+182968	adv
+182974	s
+182984	o
+182986	apposition
+adv
+182991	adv
+182995	apposition
+apposition
+183001	o
+183003	v
+183006	v
+adv
+o
+183012	apposition
+183014	o
+adv
+183017	adv
+apposition
+183020	o
+183025	v
+183036	adv
+183050	apposition
+183055	o
+183060	adv
+183066	adv
+183071	apposition
+adv
+183074	adv
+183088	adv
+183094	adv
+o
+apposition
+183099	apposition
+183104	o
+183116	s
+183118	adv
+adv
+183121	p
+183123	apposition
+183126	o
+183129	apposition
+s
+apposition
+adv
+o
+o
+adv
+183137	adv
+183144	o
+183146	adv
+183148	o
+183153	adv
+183155	o
+183159	o2
+183165	adv
+o
+183170	adv
+183172	adv
+183177	adv
+adv
+183180	adv
+adv
+apposition
+adv
+183189	v
+o2
+183197	adv
+183204	adv
+183206	adv
+apposition
+apposition
+183210	adv
+183212	o
+o
+183215	o
+s
+183219	adv
+183221	adv
+adv
+183224	v
+adv
+183230	o
+183233	o
+adv
+183237	o
+adv
+183240	o
+183242	adv
+adv
+apposition
+adv
+183248	adv
+183252	adv
+adv
+o
+183256	adv
+183259	apposition
+apposition
+apposition
+apposition
+183264	o
+183268	o
+adv
+183273	adv
+183275	apposition
+183281	o
+183286	adv
+183290	o
+183294	adv
+183298	adv
+adv
+adv
+183307	o
+183309	adv
+apposition
+apposition
+apposition
+adv
+adv
+183317	adv
+adv
+183320	o2
+183324	apposition
+183331	adv
+183334	p
+183338	o
+183354	adv
+183358	adv
+183361	adv
+183367	o
+183376	o
+s
+adv
+183380	o
+183388	adv
+apposition
+adv
+adv
+adv
+183396	apposition
+183398	apposition
+183400	adv
+o
+183403	adv
+183406	adv
+183415	o
+183417	o
+183420	adv
+183423	apposition
+183426	s
+adv
+183433	adv
+adv
+o
+o
+183441	apposition
+aux
+apposition
+183445	adv
+183447	adv
+183452	apposition
+183454	apposition
+183462	o
+183469	adv
+o
+o
+183474	aux
+183476	adv
+183478	adv
+183481	adv
+s
+183487	s
+183493	apposition
+adv
+183498	o
+183501	o
+183505	apposition
+183512	o
+183517	adv
+183528	adv
+183536	o
+183539	o
+183544	adv
+183553	apposition
+183555	o
+adv
+183558	io
+183561	o
+183563	o
+183567	adv
+adv
+o
+183572	adv
+183575	adv
+adv
+183580	s
+183582	adv
+183584	adv
+183586	adv
+183591	adv
+183594	adv
+183600	s
+183602	s
+183605	adv
+adv
+183608	o
+183621	adv
+183625	o
+183635	apposition
+183637	adv
+183642	o
+183645	adv
+183651	adv
+183653	adv
+o
+adv
+v
+adv
+183661	o
+adv
+183666	adv
+183669	adv
+183671	s
+183673	o
+183678	o
+adv
+adv
+183684	o
+183686	adv
+183690	adv
+183693	adv
+183696	s
+adv
+183701	adv
+o
+183706	p
+183711	adv
+183714	apposition
+183716	o2
+183718	adv
+adv
+183721	adv
+183724	s
+o
+183733	adv
+183738	apposition
+183743	apposition
+183746	s
+183748	adv
+183752	adv
+183755	adv
+apposition
+adv
+v
+183760	o
+adv
+183768	adv
+adv
+183771	o
+adv
+adv
+183777	adv
+183779	adv
+183781	adv
+183785	adv
+adv
+o
+183789	apposition
+s
+s
+183793	adv
+183795	apposition
+183797	apposition
+adv
+183800	apposition
+183803	adv
+183805	apposition
+183808	apposition
+183813	o
+apposition
+183816	s
+183818	adv
+apposition
+adv
+183824	s
+183827	o
+183833	o
+183840	apposition
+183844	adv
+183854	adv
+183861	adv
+s
+183864	s
+183866	adv
+183868	adv
+183870	apposition
+183872	o
+183876	adv
+183879	apposition
+183881	apposition
+adv
+183887	o
+183895	s
+183900	o
+o
+183903	adv
+183911	apposition
+adv
+183917	adv
+183920	adv
+183922	adv
+183928	apposition
+apposition
+183934	s
+apposition
+183943	s
+183945	apposition
+adv
+183948	adv
+o
+adv
+183952	o
+o
+apposition
+183957	o
+apposition
+183960	adv
+183964	adv
+o
+183971	o
+183973	o2
+183975	apposition
+adv
+adv
+183985	apposition
+183987	o
+183998	adv
+o
+184013	apposition
+apposition
+184016	apposition
+184020	apposition
+184023	apposition
+184027	s
+184032	adv
+184034	apposition
+184036	o
+o
+adv
+apposition
+184041	apposition
+apposition
+adv
+adv
+o
+o
+184050	adv
+184052	apposition
+adv
+184055	adv
+184057	adv
+o
+184060	apposition
+184065	adv
+184069	s
+184072	adv
+s
+184077	adv
+184079	adv
+184081	s
+184085	adv
+adv
+adv
+o
+apposition
+184095	s
+184099	adv
+adv
+184102	adv
+184104	adv
+184106	s
+184109	apposition
+184111	s
+184113	adv
+184116	io
+184119	adv
+184121	apposition
+o
+o
+184125	adv
+184129	o
+184132	s
+184134	adv
+184137	s
+184139	adv
+o
+184146	o
+184149	adv
+184152	adv
+adv
+adv
+184156	o
+adv
+184159	adv
+184163	adv
+184166	apposition
+o
+184169	adv
+adv
+adv
+184174	o
+184179	adv
+184182	o
+apposition
+184185	adv
+184188	adv
+184190	adv
+184193	adv
+184195	apposition
+184197	adv
+184200	adv
+184202	s
+184206	adv
+184209	apposition
+o
+184212	topic
+184218	o
+adv
+o
+s
+184225	apposition
+184228	o
+184231	o
+184234	o
+184237	s
+184241	apposition
+adv
+184251	adv
+o
+184255	apposition
+184260	adv
+184263	s
+184268	o
+184277	o
+184281	s
+184283	apposition
+184285	adv
+s
+184288	adv
+184290	adv
+184292	o
+184298	o
+184300	s
+adv
+184303	s
+s
+184306	adv
+184310	adv
+184312	adv
+184315	adv
+apposition
+184320	adv
+adv
+apposition
+o
+184325	adv
+o
+adv
+184330	apposition
+adv
+184333	o
+184337	apposition
+184345	v
+184347	adv
+184350	s
+184352	o
+184355	adv
+184357	apposition
+184359	adv
+184361	apposition
+184363	adv
+184366	adv
+184370	apposition
+adv
+184373	adv
+adv
+184376	adv
+184380	adv
+184383	adv
+184385	adv
+adv
+184389	o
+184391	adv
+o
+adv
+o
+184397	adv
+adv
+184400	adv
+adv
+184403	adv
+184405	adv
+184407	s
+184409	adv
+adv
+adv
+adv
+184414	adv
+184417	o
+apposition
+184429	adv
+adv
+184439	adv
+184443	adv
+adv
+184447	adv
+adv
+184452	adv
+184454	adv
+184456	adv
+apposition
+184460	adv
+184463	o
+184465	adv
+184467	adv
+adv
+184470	apposition
+adv
+adv
+184477	adv
+184480	o
+184482	apposition
+adv
+184486	apposition
+184488	adv
+184490	apposition
+184514	io
+184525	apposition
+adv
+o
+184533	adv
+184537	apposition
+184539	adv
+184541	adv
+o
+adv
+184545	adv
+184550	apposition
+s
+184553	o
+184555	o
+184557	o
+184563	s
+184566	o
+184575	o
+184581	o
+184584	apposition
+184588	adv
+o
+184594	adv
+184596	s
+184599	adv
+apposition
+184606	adv
+184608	adv
+184611	o
+184613	adv
+184620	adv
+184624	o
+184629	adv
+o
+184635	apposition
+apposition
+adv
+184641	s
+apposition
+s
+184645	apposition
+adv
+s
+184653	adv
+184656	adv
+184660	o
+184663	apposition
+184675	adv
+184677	adv
+184682	adv
+184685	adv
+184687	o
+184689	adv
+o
+184692	o
+adv
+184696	apposition
+184700	adv
+184710	o
+adv
+adv
+184715	o
+184717	adv
+184719	adv
+o
+184723	adv
+184725	adv
+184736	adv
+184738	s
+184744	o
+184749	o
+184753	adv
+184763	apposition
+184766	adv
+apposition
+io
+184770	adv
+o
+184777	adv
+v
+184780	adv
+184782	adv
+184784	adv
+apposition
+adv
+184800	adv
+apposition
+184803	o
+184808	adv
+184817	adv
+184821	o
+184823	aux
+184827	adv
+184830	o
+184834	apposition
+184850	o
+184852	o
+184861	apposition
+io
+184869	apposition
+184874	apposition
+184883	adv
+adv
+184887	s
+184891	s
+184893	o
+o
+184906	o
+184909	adv
+184917	o
+184920	o
+184928	o2
+184935	adv
+184938	o
+o
+o
+o
+184946	o
+184948	o
+184950	aux
+184952	adv
+o
+184960	apposition
+184962	o
+184967	adv
+184972	adv
+184980	adv
+o
+184995	adv
+184998	adv
+185009	p
+185016	v
+185019	o
+185023	apposition
+185026	s
+185031	o
+185042	p
+185048	o
+185050	adv
+185055	apposition
+185063	o
+185073	adv
+185077	o
+185080	s
+185082	o
+185084	o
+185086	o
+apposition
+185090	o
+185113	s
+185122	apposition
+185124	v
+185126	aux
+185129	aux
+185132	o
+185137	apposition
+apposition
+adv
+185141	apposition
+185148	o
+185157	o
+185164	adv
+apposition
+185174	apposition
+185176	apposition
+185185	adv
+adv
+185190	adv
+185193	adv
+185196	apposition
+o
+185201	apposition
+185218	adv
+185221	o
+185233	adv
+185237	adv
+185251	o
+185254	s
+185257	apposition
+185261	apposition
+185263	adv
+apposition
+adv
+185267	s
+185269	apposition
+185274	adv
+185276	adv
+adv
+185279	adv
+v
+apposition
+185283	adv
+apposition
+adv
+adv
+185288	apposition
+185292	apposition
+o
+185295	adv
+185307	o
+185314	o
+185317	adv
+adv
+185320	o
+185327	apposition
+185331	adv
+185333	adv
+adv
+185347	apposition
+185351	adv
+adv
+185356	o
+185358	adv
+185364	adv
+185366	o
+185369	s
+185372	apposition
+185375	adv
+p
+185378	aux
+apposition
+s
+185383	apposition
+adv
+adv
+185388	adv
+185392	adv
+185397	p
+185399	p
+185401	o
+apposition
+185407	adv
+185409	adv
+185411	apposition
+185414	p
+adv
+185431	adv
+185434	adv
+185436	v
+185438	adv
+185440	v
+185442	adv
+185444	adv
+adv
+185450	adv
+adv
+adv
+185454	io
+185456	adv
+185458	adv
+185470	adv
+apposition
+185474	apposition
+185476	adv
+185479	adv
+adv
+adv
+185485	o
+185489	adv
+185499	adv
+185501	adv
+185506	s
+185508	o
+185512	adv
+185514	o
+185528	s
+185530	adv
+185533	adv
+185542	adv
+185549	s
+185554	s
+adv
+adv
+185563	adv
+185567	adv
+185569	o
+185573	apposition
+apposition
+apposition
+adv
+adv
+185584	s
+185590	adv
+adv
+adv
+adv
+adv
+adv
+io
+185598	adv
+185601	adv
+185606	v
+adv
+185612	adv
+185622	o
+185627	apposition
+185630	apposition
+185639	o
+185645	adv
+185662	adv
+185671	adv
+185678	o
+185687	adv
+185692	adv
+185694	adv
+185698	o
+o
+adv
+185703	adv
+o
+adv
+o
+185709	aux
+apposition
+185713	adv
+185719	apposition
+185721	adv
+185724	o
+adv
+io
+185731	apposition
+adv
+185734	adv
+185736	adv
+185744	adv
+v
+185747	s
+adv
+adv
+185752	o
+185754	adv
+185758	o
+185761	v
+185765	o
+adv
+adv
+185773	o
+o
+185776	adv
+185783	o
+adv
+185786	adv
+adv
+185789	o
+adv
+adv
+185797	adv
+o
+185802	adv
+185807	apposition
+adv
+185810	adv
+185812	o
+185824	adv
+adv
+185829	adv
+185832	adv
+adv
+185835	o
+185841	adv
+185843	o
+185847	adv
+185849	o
+185853	adv
+adv
+adv
+185858	adv
+185860	o
+adv
+adv
+185873	adv
+apposition
+185877	adv
+185879	adv
+185881	adv
+o
+185884	o
+185886	adv
+adv
+185889	adv
+185893	adv
+185899	s
+185901	adv
+185903	o
+185906	adv
+185908	adv
+adv
+185911	adv
+185913	adv
+185916	o
+adv
+185921	adv
+adv
+185926	adv
+adv
+185929	adv
+185932	o2
+185937	adv
+185940	adv
+185944	apposition
+185948	adv
+185952	s
+adv
+v
+apposition
+185957	adv
+185959	adv
+185961	adv
+185965	adv
+o
+185968	adv
+185971	adv
+185973	adv
+apposition
+adv
+185979	adv
+adv
+185982	adv
+185994	apposition
+185997	adv
+o
+v
+186003	adv
+186006	apposition
+186009	adv
+186016	o
+186025	adv
+186031	o
+186039	adv
+186045	o
+186051	adv
+186054	adv
+186060	o
+186062	adv
+186065	s
+186068	o
+186076	o
+186078	aux
+186080	o
+186084	o
+186086	apposition
+apposition
+apposition
+adv
+186093	s
+186096	o
+186099	s
+186104	s
+186108	o
+186112	adv
+186115	adv
+186118	adv
+186121	adv
+186124	adv
+186127	adv
+186131	adv
+186138	s
+186146	o
+186151	o
+186156	adv
+186161	o
+186173	adv
+186175	p
+186177	o
+186179	apposition
+186183	s
+186186	s
+adv
+186189	s
+186191	apposition
+o
+186198	apposition
+186200	o
+186215	adv
+186218	adv
+186223	o
+186226	adv
+186232	o
+186235	adv
+186240	s
+adv
+186243	adv
+186245	adv
+186247	adv
+186260	adv
+186263	adv
+186273	s
+186275	adv
+186277	s
+186279	adv
+186281	adv
+186289	o
+adv
+186296	s
+186300	apposition
+o
+186312	adv
+186314	o
+186316	adv
+186318	s
+186324	o
+186327	o
+186330	o
+186336	o
+186341	o
+186343	o
+186346	adv
+186358	adv
+o
+186365	adv
+186368	o2
+186374	s
+186378	o
+186380	apposition
+apposition
+186384	o2
+186391	apposition
+o
+186394	apposition
+186396	apposition
+186398	adv
+186410	s
+186412	adv
+s
+186424	s
+186426	adv
+186428	o
+186430	adv
+186439	adv
+186441	o
+186446	adv
+186450	o
+186453	v
+o
+186458	adv
+186464	v
+apposition
+186469	s
+186475	o
+186477	adv
+186485	s
+186487	adv
+186492	o
+186497	s
+186499	apposition
+o
+apposition
+186503	adv
+186505	s
+186510	o
+186515	o
+186517	o
+186520	o
+186527	o
+186530	adv
+186536	apposition
+186540	s
+186544	p
+186546	o
+186549	s
+186555	s
+186557	adv
+186561	s
+186563	o
+186571	o
+186573	s
+186575	s
+186577	adv
+186579	apposition
+186581	adv
+186585	s
+186587	s
+186589	adv
+186591	o
+186593	apposition
+186596	o
+apposition
+186605	adv
+186607	adv
+186610	o
+186612	apposition
+186616	o
+186619	apposition
+186621	o
+186625	adv
+186632	s
+186635	adv
+186640	adv
+186644	adv
+186649	apposition
+186652	apposition
+186658	o
+186664	adv
+186668	adv
+186671	o
+186673	adv
+186675	o
+186678	apposition
+186680	o
+adv
+186683	o
+186689	aux
+186698	o
+186700	s
+186702	o
+186704	adv
+o
+186707	o
+186710	adv
+186712	apposition
+186714	o
+v
+adv
+186726	o
+186728	o
+186731	adv
+186734	apposition
+apposition
+adv
+186738	adv
+186740	o
+adv
+186746	adv
+186748	apposition
+adv
+186754	o
+186760	s
+186762	s
+186767	o
+186770	o
+186772	o
+186775	o
+186781	adv
+adv
+adv
+adv
+o
+186788	apposition
+186790	adv
+186794	o
+186796	adv
+186800	adv
+o
+186804	apposition
+186808	adv
+186810	adv
+186813	adv
+186823	adv
+o
+186826	o
+186828	o
+186830	adv
+adv
+186838	adv
+186841	adv
+186846	apposition
+186848	adv
+o
+adv
+186853	apposition
+apposition
+186858	adv
+186861	apposition
+186864	o
+186871	adv
+adv
+adv
+186875	adv
+186877	adv
+186879	adv
+186883	o
+186887	apposition
+186889	adv
+o
+s
+186893	adv
+apposition
+apposition
+186902	o
+186904	adv
+186912	apposition
+186914	aux
+186937	apposition
+186941	adv
+apposition
+186944	o
+186947	adv
+apposition
+186951	adv
+186958	adv
+186972	o2
+186977	adv
+186980	adv
+o
+186994	o
+aux
+apposition
+187001	apposition
+187007	o
+187010	o
+187015	o
+187022	o
+187025	o
+187030	adv
+187033	adv
+187036	o2
+187038	apposition
+s
+187041	o
+aux
+187044	o
+apposition
+187047	apposition
+187057	o
+187060	o
+o
+187063	o
+adv
+187069	s
+187071	o
+s
+187075	s
+187079	apposition
+187082	apposition
+adv
+187088	o
+apposition
+o
+apposition
+187094	o
+187101	s
+187103	o
+aux
+187107	apposition
+187111	apposition
+adv
+187114	s
+187117	apposition
+187124	o
+187126	apposition
+187129	v
+o
+v
+187136	adv
+187139	o
+187142	o
+187144	adv
+187149	adv
+187151	p
+187155	apposition
+apposition
+adv
+187159	o
+187161	o
+187165	aux
+187173	adv
+187178	s
+187180	o
+187182	s
+187184	adv
+187187	o
+187193	apposition
+o
+187197	o
+187200	o
+v
+187211	o
+187214	adv
+187216	adv
+187219	s
+187223	s
+187225	o
+187227	apposition
+187229	apposition
+187237	o
+187240	apposition
+o
+187247	apposition
+187249	o
+187255	o2
+187260	o
+187265	apposition
+187267	o
+adv
+o
+187271	o
+adv
+187274	aux
+187279	apposition
+187281	s
+187283	o
+187285	adv
+187289	adv
+adv
+187294	o
+187298	adv
+187303	adv
+187308	adv
+187311	adv
+187316	adv
+adv
+187319	o
+187321	v
+187336	aux
+187338	o
+adv
+187343	s
+187345	o
+187350	apposition
+adv
+o
+187355	o
+s
+187363	s
+187368	adv
+187373	adv
+187384	adv
+187386	adv
+o
+187399	apposition
+187407	o
+187410	adv
+o
+187414	adv
+187419	v
+187426	o
+o
+adv
+187432	o
+187436	adv
+187438	adv
+187442	o
+adv
+187445	o
+adv
+187448	adv
+apposition
+187460	adv
+187462	apposition
+187464	adv
+o
+187467	adv
+187482	o
+apposition
+187485	adv
+187487	adv
+o
+apposition
+187503	o
+o
+187510	aux
+187512	s
+187518	adv
+187525	o
+o
+187530	aux
+187534	s
+187542	o
+o
+187548	aux
+187550	s
+187553	o
+187555	o
+187564	o
+o
+187570	aux
+187573	aux
+187577	adv
+187584	apposition
+187586	adv
+o
+187596	s
+187598	adv
+187600	apposition
+187602	o
+187615	adv
+187617	adv
+187619	adv
+187624	o
+187634	o
+o
+adv
+adv
+187641	o
+adv
+187645	apposition
+s
+adv
+o
+187671	apposition
+o
+adv
+187676	adv
+187678	apposition
+187685	adv
+o
+187690	adv
+o
+187693	apposition
+187697	o
+187700	o
+187702	p
+187711	s
+187716	adv
+187728	apposition
+187734	adv
+187745	apposition
+187747	adv
+187752	adv
+187762	apposition
+187768	adv
+187783	adv
+187791	o
+adv
+187794	adv
+187796	apposition
+187798	o
+187802	o
+187808	adv
+187814	adv
+187817	s
+187822	apposition
+187824	s
+187829	adv
+187837	o
+187842	apposition
+187851	apposition
+187853	apposition
+187858	adv
+apposition
+187861	o
+apposition
+187865	apposition
+187867	adv
+187873	s
+187878	apposition
+187883	adv
+187887	adv
+apposition
+187890	apposition
+o
+187895	o
+adv
+187908	adv
+187918	o
+187920	o
+o
+187923	o
+187927	apposition
+o
+187932	apposition
+adv
+187937	adv
+187939	o
+adv
+187944	apposition
+187946	o
+187949	apposition
+187951	apposition
+187954	adv
+o
+187957	o
+187964	adv
+187972	adv
+187975	o
+s
+187978	apposition
+adv
+o
+187995	adv
+apposition
+188001	o
+188008	o
+188010	s
+188013	adv
+188017	adv
+o2
+188028	apposition
+188034	apposition
+apposition
+188039	o
+188043	s
+188049	o
+188059	o
+o
+188075	adv
+o
+188081	apposition
+188084	adv
+o
+188087	aux
+188101	apposition
+188107	o
+188114	o
+188121	adv
+188124	adv
+188135	apposition
+188137	o
+adv
+188140	adv
+188143	apposition
+o
+188147	apposition
+188149	adv
+188154	adv
+188162	apposition
+188164	apposition
+188166	o
+188170	o
+o
+188175	apposition
+188180	aux
+188186	adv
+adv
+o
+188191	adv
+188193	o
+188195	apposition
+188197	adv
+188199	apposition
+188201	adv
+188203	adv
+188210	apposition
+188214	adv
+apposition
+188222	o
+adv
+188229	apposition
+188236	o2
+188243	adv
+188246	adv
+o
+188250	o
+188255	adv
+188257	adv
+apposition
+188262	s
+188269	apposition
+apposition
+188275	adv
+188277	adv
+188279	s
+188282	o
+188286	adv
+188292	adv
+188294	apposition
+188296	adv
+188298	o
+188300	o
+188302	apposition
+adv
+adv
+io
+188307	o
+apposition
+188313	s
+188317	o
+188321	s
+188331	o
+188336	s
+188338	s
+188340	adv
+188349	o
+188352	o
+188358	apposition
+188362	o
+adv
+188365	apposition
+188368	p
+188371	p
+188373	adv
+188378	o
+adv
+adv
+188383	adv
+o
+188392	o
+188395	adv
+o
+188399	apposition
+188401	adv
+o
+188409	apposition
+188419	apposition
+188422	o
+o
+o
+apposition
+188428	o
+188438	apposition
+188442	adv
+io
+188445	o
+188451	adv
+adv
+188456	s
+188460	adv
+188463	apposition
+188466	io
+188468	adv
+o
+188485	adv
+188492	s
+188494	adv
+188496	adv
+o
+aux
+188506	adv
+188517	apposition
+188519	adv
+188524	apposition
+188529	o
+adv
+188533	o
+o
+188552	o
+o
+188555	aux
+188562	adv
+188566	adv
+188568	o
+o
+188571	aux
+188574	s
+188579	apposition
+188582	adv
+188586	p
+188594	adv
+188597	o
+188600	apposition
+adv
+188605	s
+188609	adv
+188614	apposition
+188618	adv
+o
+188624	adv
+188631	adv
+188637	adv
+188641	apposition
+188644	adv
+o
+188648	apposition
+188650	apposition
+188653	s
+188657	o
+188662	p
+188670	o
+188672	adv
+188674	o
+apposition
+188677	apposition
+188681	apposition
+188685	o
+188690	apposition
+adv
+o2
+188696	apposition
+188706	adv
+188708	s
+188711	apposition
+188719	apposition
+apposition
+188733	adv
+apposition
+apposition
+188737	aux
+apposition
+188750	adv
+188753	apposition
+apposition
+188757	o
+adv
+188761	adv
+o
+188768	adv
+188773	o
+o
+188776	apposition
+188781	adv
+188786	adv
+188789	apposition
+apposition
+apposition
+188795	adv
+188805	apposition
+188809	v
+apposition
+188812	v
+188815	adv
+adv
+o
+188820	aux
+188824	v
+adv
+188832	apposition
+188834	adv
+188837	adv
+o
+188841	aux
+apposition
+188854	adv
+adv
+o
+188860	adv
+188863	adv
+o
+188867	aux
+apposition
+188873	aux
+adv
+188879	adv
+o
+188898	o
+o
+o
+188904	adv
+188907	apposition
+188910	o
+188916	apposition
+188918	adv
+188922	adv
+o
+aux
+apposition
+188928	o
+o
+188943	s
+188948	o
+o
+s
+188953	o
+188955	adv
+188957	o
+188961	o
+188963	apposition
+188970	o
+188973	aux
+188976	s
+188979	v
+188984	adv
+188987	apposition
+adv
+188994	adv
+188997	adv
+189004	o
+189007	adv
+apposition
+189010	o
+189019	o
+adv
+189026	apposition
+189028	adv
+189033	adv
+apposition
+189040	apposition
+189044	o
+adv
+189051	apposition
+189062	s
+189079	adv
+189081	s
+189093	adv
+adv
+adv
+189099	apposition
+189106	apposition
+189108	apposition
+189113	apposition
+189118	o
+189121	adv
+189134	o
+189143	o
+adv
+189147	o
+o
+189163	s
+189165	o
+189167	o
+adv
+189171	o
+io
+189175	s
+189181	aux
+189183	apposition
+189185	adv
+189188	apposition
+189190	apposition
+189193	adv
+o
+189200	o
+adv
+adv
+189211	apposition
+189220	s
+189222	adv
+189227	adv
+189230	apposition
+189258	adv
+189274	adv
+189276	s
+189279	o
+189296	adv
+189300	o
+189303	adv
+o
+s
+189307	s
+189309	p
+189311	v
+189318	adv
+apposition
+189322	o
+189325	o
+189331	o
+adv
+189336	s
+189344	adv
+adv
+189347	s
+189355	v
+adv
+189358	o
+189360	s
+189362	o
+189365	s
+189368	s
+189375	apposition
+189381	apposition
+189383	s
+189385	o
+189388	aux
+189436	o2
+189444	s
+189610	adv
+189616	adv
+189751	adv
+189785	p
+189879	p
+189890	adv
+189895	adv
+189904	adv
+189909	adv
+189916	adv
+190016	s
+190071	apposition
+190078	o
+190093	s
+190095	s
+190097	s
+190101	o
+190118	adv
+190207	apposition
+190285	adv
+190306	s
+190324	s
+190350	adv
+s
+190353	s
+190437	io
+190501	p
+190520	s
+190525	s
+190531	adv
+190552	o
+190650	o2
+190703	p
+190711	p
+190738	s
+190863	adv
+190877	p
+190879	adv
+190881	s
+190886	s
+190930	s
+191045	s
+191084	o
+191099	s
+191128	o
+191131	s
+191149	p
+191189	io
+191247	o
+191251	o
+191262	apposition
+191279	p
+s
+191295	io
+191308	s
+191327	o
+191363	s
+191373	apposition
+191386	o
+s
+191392	o
+191451	s
+191517	s
+191521	o
+191525	s
+191549	o
+191611	adv
+191651	adv
+191661	s
+191705	s
+191707	s
+191739	s
+191744	s
+191748	s
+191778	s
+191805	s
+191811	o
+191892	o
+191894	s
+191984	s
+191991	s
+192036	s
+192040	adv
+192044	adv
+192063	s
+192065	s
+192112	s
+192197	s
+192243	s
+192269	s
+s
+192278	s
+192339	s
+192353	o
+192397	io
+192409	apposition
+192443	o
+192450	s
+192479	o
+192497	s
+192539	s
+192542	s
+192546	io
+192560	apposition
+192563	s
+192579	p
+192587	p
+192595	o
+192628	o
+192671	adv
+192696	o
+192738	s
+192748	apposition
+192755	p
+192763	o
+192791	p
+192805	s
+192833	s
+192842	s
+192875	p
+192884	apposition
+192896	adv
+192926	p
+192960	s
+193043	s
+193060	o
+193112	p
+193133	o
+193169	o
+193195	s
+193251	s
+193308	p
+193338	s
+193396	s
+193405	p
+193423	o
+193447	p
+193455	o
+193461	o
+193467	adv
+193496	adv
+193510	o
+193556	o
+193561	o
+193564	o
+193567	o
+193593	s
+193603	s
+193621	s
+193646	o
+193667	o
+193671	s
+193685	o
+193689	o
+193753	s
+193775	p
+193780	o
+193822	o
+193832	s
+193855	p
+193895	o
+193898	p
+adv
+193903	o
+193917	o
+193948	o
+193967	s
+193969	s
+193985	o
+194044	o
+194047	s
+194061	o
+194066	adv
+194075	o
+194077	o
+194155	o
+194190	s
+194210	o
+194241	p
+194289	o
+194327	o
+194342	s
+194401	s
+194433	io
+194470	p
+194506	s
+194512	s
+194540	o
+194582	o
+194598	p
+194621	p
+194672	s
+194675	adv
+194763	adv
+194790	s
+194796	s
+194811	o
+194835	o
+194862	o
+194871	p
+194892	p
+194908	o
+194935	o
+194937	o
+195006	o
+195033	o
+o
+o
+195041	o
+195109	o
+195113	o
+195120	p
+195152	o
+195166	o
+195264	s
+195267	s
+195454	o
+195482	o
+195488	o
+195542	s
+195687	o
+195739	o
+195769	s
+195805	s
+p
+195827	adv
+195837	io
+195853	s
+195900	o
+195911	s
+195915	s
+195926	adv
+195958	o
+o
+195966	o
+s
+196008	o
+196053	o
+196057	adv
+196095	o
+196121	p
+196123	io
+196128	apposition
+196142	o
+196153	o
+196162	apposition
+196180	o
+s
+196264	p
+196295	s
+196307	io
+196323	s
+196342	s
+196356	adv
+196378	s
+196406	o
+196420	o
+196459	s
+196461	o
+196465	s
+196475	io
+196480	o
+196497	s
+196502	io
+196506	s
+196541	s
+196570	s
+196613	o
+196647	o
+196652	o
+196656	adv
+196663	o
+196665	o
+196678	o
+196717	io
+196730	o
+196735	s
+196743	s
+196745	o
+196751	s
+196761	s
+196769	o
+196785	s
+196847	o
+196850	o
+196857	o
+196868	o
+196875	o
+196877	o
+196879	s
+196900	o
+196904	s
+196937	o
+196942	o
+196948	o
+o
+196963	s
+o
+196979	p
+197064	o
+197096	o
+197154	s
+s
+197184	adv
+197201	s
+197242	s
+197250	o
+197319	p
+197359	io
+197374	io
+197378	adv
+197380	o
+197419	p
+197421	io
+o
+197487	o
+197489	s
+197498	o
+197521	io
+197529	o
+197541	o
+197620	o
+197831	s
+197890	o
+197940	o
+197973	s
+198027	p
+198052	s
+198061	p
+198185	o
+198208	o
+198276	s
+198286	adv
+198328	p
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+adv
+s
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+adv
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+v
+s
+vc
+p
+s
+p
+s
+p
+s
+p
+s
+p
+vc
+v
+s
+io
+v
+s
+v
+adv
+v
+adv
+s
+p
+vc
+adv
+v
+o
+v
+v
+adv
+v
+o
+o
+s
+v
+s
+adv
+v
+io
+v
+adv
+v
+v
+o
+o2
+adv
+v
+p
+vc
+v
+o
+v
+o
+o2
+s
+v
+o
+adv
+s
+v
+v
+v
+adv
+adv
+v
+s
+adv
+v
+v
+o
+v
+o
+s
+vc
+p
+s
+v
+s
+adv
+v
+v
+o
+s
+v
+o
+adv
+v
+o
+adv
+adv
+v
+o
+v
+o
+o2
+s
+v
+adv
+adv
+s
+adv
+v
+adv
+v
+p
+vc
+s
+v
+v
+o
+adv
+v
+v
+o
+v
+s
+v
+s
+adv
+v
+o
+v
+adv
+adv
+s
+v
+s
+v
+io
+adv
+adv
+v
+adv
+s
+adv
+p
+vc
+adv
+adv
+v
+v
+s
+v
+o
+adv
+s
+adv
+v
+o
+v
+adv
+o
+v
+v
+o
+adv
+v
+v
+v
+adv
+adv
+v
+v
+io
+s
+v
+v
+o
+s
+v
+o
+v
+s
+o
+v
+adv
+v
+o
+v
+v
+adv
+p
+vc
+s
+v
+o
+v
+adv
+adv
+v
+adv
+v
+o
+v
+v
+o
+v
+o
+v
+io
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+s
+v
+adv
+io
+v
+v
+v
+o
+v
+adv
+v
+adv
+v
+io
+v
+s
+v
+o
+v
+o
+s
+v
+v
+o
+adv
+v
+adv
+vc
+p
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+o
+adv
+s
+v
+v
+adv
+v
+adv
+v
+v
+o
+adv
+o
+v
+adv
+adv
+v
+v
+adv
+v
+s
+adv
+v
+s
+v
+adv
+adv
+v
+v
+adv
+v
+v
+s
+s
+v
+adv
+io
+adv
+v
+v
+v
+o
+v
+adv
+v
+v
+o
+s
+v
+v
+o
+v
+adv
+v
+s
+v
+adv
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+v
+v
+adv
+vc
+p
+v
+v
+adv
+p
+vc
+adv
+v
+s
+v
+adv
+v
+v
+v
+s
+s
+vc
+v
+adv
+v
+s
+v
+adv
+v
+o
+o2
+v
+o
+s
+v
+o
+adv
+o
+adv
+s
+vc
+p
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+o
+v
+o
+v
+adv
+v
+io
+s
+v
+io
+v
+adv
+v
+v
+o
+adv
+v
+v
+adv
+o2
+v
+o
+v
+io
+v
+s
+adv
+v
+o
+io
+adv
+s
+adv
+v
+s
+adv
+v
+o
+v
+adv
+v
+s
+o
+v
+adv
+adv
+adv
+v
+p
+adv
+vc
+adv
+adv
+vc
+p
+o
+v
+s
+o
+v
+adv
+s
+p
+v
+o
+v
+o
+adv
+o
+v
+adv
+adv
+v
+s
+adv
+adv
+adv
+v
+adv
+s
+v
+o
+v
+s
+o
+v
+adv
+v
+s
+v
+adv
+v
+s
+v
+io
+v
+adv
+adv
+v
+vc
+adv
+v
+o
+adv
+v
+o
+v
+s
+adv
+v
+adv
+v
+s
+v
+s
+v
+adv
+v
+adv
+s
+adv
+v
+s
+vc
+p
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+v
+v
+io
+p
+vc
+v
+s
+p
+vc
+s
+v
+v
+v
+o
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+o
+s
+adv
+v
+o
+adv
+v
+io
+p
+vc
+v
+o
+adv
+v
+io
+v
+adv
+adv
+v
+o
+198998	v
+adv
+o
+v
+io
+s
+adv
+v
+adv
+v
+o
+adv
+v
+o
+s
+adv
+v
+io
+o
+v
+io
+o
+io
+v
+v
+v
+o
+adv
+v
+io
+s
+v
+v
+o
+v
+o
+v
+adv
+v
+o
+s
+s
+v
+v
+o
+v
+s
+v
+v
+adv
+v
+o
+v
+v
+adv
+v
+v
+adv
+v
+s
+v
+adv
+o
+v
+v
+adv
+s
+v
+adv
+adv
+v
+s
+v
+v
+v
+v
+s
+v
+adv
+v
+s
+vc
+p
+v
+o
+adv
+vc
+p
+v
+io
+v
+adv
+v
+o
+o2
+s
+adv
+v
+o
+v
+o
+v
+adv
+v
+s
+adv
+adv
+v
+o
+v
+o
+s
+adv
+v
+o
+v
+o
+v
+adv
+adv
+v
+adv
+v
+o
+v
+o
+adv
+v
+s
+adv
+v
+io
+o
+adv
+v
+adv
+v
+v
+v
+v
+o
+v
+o
+s
+v
+o
+v
+adv
+v
+s
+v
+adv
+s
+v
+o
+v
+o
+v
+p
+s
+p
+vc
+s
+p
+v
+s
+v
+p
+s
+s
+v
+o
+p
+o
+s
+v
+p
+s
+s
+v
+p
+s
+s
+o
+v
+p
+s
+s
+p
+vc
+p
+v
+adv
+p
+vc
+s
+p
+vc
+v
+o
+v
+v
+o
+adv
+v
+adv
+v
+v
+s
+p
+adv
+adv
+v
+o
+s
+vc
+p
+s
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+s
+vc
+p
+adv
+v
+s
+v
+adv
+v
+v
+o
+v
+o
+adv
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+o
+v
+o
+adv
+v
+v
+v
+o
+v
+v
+v
+v
+io
+v
+s
+s
+adv
+v
+adv
+s
+v
+s
+v
+o
+v
+adv
+o
+p
+vc
+adv
+s
+v
+v
+s
+p
+vc
+adv
+v
+io
+adv
+v
+s
+adv
+adv
+adv
+v
+adv
+v
+v
+io
+adv
+v
+s
+v
+p
+vc
+adv
+s
+v
+io
+s
+v
+o
+p
+vc
+adv
+s
+v
+io
+p
+vc
+adv
+s
+v
+p
+vc
+adv
+v
+o
+adv
+adv
+v
+s
+v
+o
+adv
+v
+adv
+o
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+o
+adv
+adv
+adv
+adv
+vc
+p
+adv
+o
+199356	o
+v
+s
+io
+s
+io
+adv
+v
+v
+io
+adv
+v
+adv
+v
+o
+v
+v
+adv
+v
+s
+v
+io
+s
+v
+o
+adv
+v
+o
+adv
+v
+o
+adv
+s
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+s
+adv
+s
+v
+adv
+s
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+s
+adv
+s
+adv
+v
+v
+s
+v
+o
+v
+io
+o
+s
+v
+io
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+v
+v
+adv
+v
+v
+io
+adv
+v
+v
+io
+o
+s
+v
+io
+adv
+v
+adv
+adv
+p
+vc
+adv
+p
+vc
+adv
+p
+vc
+adv
+v
+adv
+v
+o
+o2
+v
+vc
+s
+s
+p
+s
+p
+s
+p
+vc
+v
+v
+o
+adv
+o
+adv
+s
+v
+io
+adv
+v
+o
+s
+o
+v
+adv
+v
+io
+o
+v
+adv
+v
+o
+v
+v
+io
+o
+s
+o
+v
+adv
+v
+adv
+adv
+v
+o
+v
+v
+adv
+v
+adv
+v
+v
+v
+v
+o
+v
+o
+s
+v
+io
+v
+o
+v
+adv
+v
+o
+vc
+p
+o
+v
+adv
+v
+adv
+v
+v
+o
+o
+v
+s
+o
+v
+v
+o
+adv
+o
+v
+s
+o
+v
+vc
+s
+p
+s
+p
+vc
+v
+o
+adv
+v
+adv
+adv
+v
+adv
+adv
+o
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+v
+io
+v
+o
+s
+v
+o
+adv
+v
+s
+o
+v
+s
+vc
+s
+p
+s
+v
+adv
+v
+io
+v
+adv
+vc
+p
+v
+adv
+v
+v
+v
+adv
+v
+io
+v
+o
+s
+v
+v
+adv
+v
+o
+v
+io
+s
+v
+adv
+v
+io
+v
+adv
+v
+s
+v
+adv
+v
+adv
+v
+adv
+v
+s
+o
+v
+adv
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+s
+v
+s
+adv
+adv
+o
+v
+io
+adv
+v
+io
+o
+s
+v
+io
+v
+o
+adv
+v
+o
+adv
+v
+io
+o
+v
+io
+s
+adv
+v
+io
+adv
+s
+v
+o
+v
+adv
+vc
+s
+p
+v
+o
+v
+io
+v
+v
+io
+v
+o
+s
+v
+v
+o
+o
+v
+v
+io
+v
+io
+s
+v
+adv
+v
+io
+adv
+v
+io
+o
+adv
+adv
+s
+v
+adv
+s
+v
+io
+o
+adv
+adv
+s
+v
+adv
+s
+adv
+p
+vc
+s
+p
+vc
+s
+s
+vc
+p
+vc
+s
+p
+s
+p
+vc
+s
+p
+vc
+s
+p
+vc
+s
+p
+vc
+s
+p
+s
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+o
+adv
+v
+io
+adv
+v
+adv
+o
+v
+o
+v
+adv
+o
+v
+s
+p
+vc
+adv
+s
+adv
+v
+adv
+adv
+v
+v
+v
+adv
+s
+v
+o
+s
+adv
+v
+adv
+s
+v
+v
+v
+adv
+o
+adv
+adv
+v
+v
+o
+adv
+v
+adv
+v
+v
+v
+io
+adv
+s
+adv
+v
+s
+o
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+o
+adv
+v
+v
+o
+o
+v
+o
+v
+o
+v
+o
+s
+v
+v
+s
+v
+o
+v
+adv
+o
+s
+v
+io
+adv
+v
+adv
+s
+v
+o
+p
+adv
+s
+adv
+v
+v
+adv
+v
+v
+adv
+v
+v
+io
+adv
+v
+o
+o
+adv
+v
+adv
+v
+io
+v
+v
+o
+adv
+s
+p
+v
+adv
+adv
+o
+adv
+v
+v
+o
+adv
+adv
+v
+o
+io
+v
+o
+adv
+199927	v
+o
+adv
+v
+v
+o
+v
+v
+io
+v
+v
+v
+v
+io
+s
+v
+v
+v
+v
+v
+v
+s
+vc
+p
+o
+v
+s
+o2
+o
+v
+io
+o
+v
+o
+v
+io
+s
+p
+vc
+v
+o
+v
+io
+adv
+s
+v
+o
+v
+o
+adv
+v
+v
+io
+s
+adv
+s
+v
+io
+s
+vc
+p
+v
+adv
+p
+s
+p
+s
+v
+adv
+p
+vc
+v
+adv
+p
+s
+p
+s
+v
+adv
+p
+vc
+v
+o
+v
+adv
+s
+v
+adv
+adv
+adv
+vc
+p
+adv
+v
+o
+v
+adv
+o
+adv
+o
+adv
+s
+o
+v
+s
+o
+v
+adv
+v
+s
+o
+v
+s
+o
+v
+s
+adv
+v
+o
+v
+adv
+v
+adv
+v
+o
+s
+v
+io
+v
+adv
+v
+o
+s
+v
+io
+adv
+adv
+v
+adv
+o
+v
+adv
+o
+v
+adv
+v
+io
+adv
+v
+o
+v
+adv
+v
+o
+s
+s
+v
+o
+v
+o
+v
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+s
+v
+o
+adv
+v
+v
+adv
+s
+v
+o
+adv
+v
+o
+v
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+s
+v
+o
+v
+vc
+s
+p
+v
+v
+s
+o
+v
+s
+adv
+o
+o
+v
+s
+v
+s
+adv
+v
+o
+s
+s
+v
+v
+o
+v
+v
+v
+o
+v
+v
+o
+v
+o
+v
+v
+v
+adv
+v
+s
+v
+io
+s
+v
+io
+v
+v
+o
+v
+io
+v
+o
+o
+v
+s
+adv
+v
+s
+adv
+v
+adv
+s
+v
+o
+v
+s
+v
+adv
+adv
+adv
+v
+v
+io
+s
+v
+v
+o
+v
+s
+v
+adv
+vc
+p
+adv
+v
+adv
+v
+adv
+v
+s
+s
+p
+vc
+v
+adv
+o
+v
+io
+v
+v
+io
+v
+v
+io
+v
+o
+v
+v
+s
+v
+v
+v
+v
+io
+adv
+o
+adv
+v
+v
+io
+s
+adv
+v
+v
+adv
+adv
+s
+v
+adv
+p
+vc
+s
+v
+s
+io
+v
+v
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+s
+v
+o
+v
+o
+s
+v
+v
+o
+s
+v
+v
+io
+o
+v
+v
+o
+adv
+o
+adv
+v
+v
+v
+v
+adv
+v
+s
+o
+v
+o
+v
+v
+s
+o
+adv
+v
+v
+adv
+v
+s
+v
+io
+v
+o
+adv
+v
+v
+io
+s
+s
+o
+v
+s
+o
+s
+adv
+v
+adv
+o
+v
+s
+v
+io
+v
+io
+adv
+v
+v
+o
+s
+v
+io
+v
+o
+v
+s
+v
+o
+v
+s
+adv
+v
+o
+s
+s
+v
+adv
+s
+v
+adv
+s
+v
+v
+v
+o
+v
+v
+v
+v
+io
+adv
+p
+vc
+adv
+v
+v
+o
+v
+s
+s
+v
+v
+p
+vc
+s
+s
+o
+v
+v
+s
+adv
+adv
+v
+o
+s
+v
+adv
+v
+adv
+v
+s
+v
+adv
+v
+v
+s
+p
+v
+adv
+adv
+v
+o
+vc
+p
+adv
+s
+v
+s
+v
+o
+v
+v
+o
+v
+o
+adv
+v
+io
+v
+s
+v
+v
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+v
+v
+adv
+v
+o
+v
+s
+v
+adv
+v
+o
+v
+v
+adv
+v
+adv
+v
+v
+adv
+v
+io
+o
+adv
+v
+v
+s
+o
+v
+io
+v
+v
+s
+s
+v
+adv
+s
+v
+v
+s
+o
+v
+adv
+v
+o
+adv
+s
+vc
+p
+v
+v
+s
+v
+v
+v
+v
+o
+v
+s
+adv
+v
+o
+adv
+v
+io
+v
+v
+o
+v
+adv
+v
+v
+adv
+v
+s
+v
+v
+o
+v
+o
+io
+v
+s
+adv
+v
+o
+v
+adv
+p
+vc
+v
+io
+v
+o
+v
+v
+o
+v
+s
+v
+adv
+s
+v
+v
+adv
+v
+s
+v
+io
+adv
+adv
+v
+s
+s
+v
+v
+o
+o
+v
+v
+adv
+v
+v
+v
+p
+vc
+o
+v
+adv
+o
+v
+v
+o
+o
+adv
+v
+adv
+s
+v
+adv
+s
+v
+s
+adv
+v
+v
+io
+s
+v
+s
+v
+adv
+adv
+p
+vc
+s
+v
+s
+v
+adv
+s
+adv
+v
+s
+v
+o
+adv
+v
+s
+adv
+s
+v
+v
+o
+adv
+adv
+v
+s
+s
+v
+s
+v
+v
+o
+adv
+s
+v
+o
+s
+v
+io
+s
+v
+v
+o
+v
+s
+adv
+v
+v
+v
+o
+adv
+v
+v
+s
+v
+o
+s
+s
+v
+adv
+v
+adv
+v
+o
+v
+adv
+adv
+v
+o
+v
+s
+v
+v
+o
+v
+v
+s
+v
+o
+v
+s
+adv
+v
+s
+adv
+v
+s
+s
+v
+v
+v
+v
+s
+v
+v
+o
+v
+s
+v
+v
+o
+v
+s
+v
+s
+adv
+v
+adv
+s
+v
+s
+v
+v
+v
+o
+v
+adv
+v
+adv
+s
+v
+io
+s
+v
+v
+o
+v
+v
+io
+adv
+v
+o
+v
+adv
+v
+io
+v
+s
+v
+io
+s
+v
+v
+s
+v
+s
+v
+v
+o
+adv
+s
+v
+v
+io
+o
+v
+v
+s
+v
+s
+v
+s
+v
+adv
+v
+adv
+adv
+s
+v
+adv
+v
+o
+v
+s
+o
+adv
+v
+adv
+v
+o
+v
+o
+v
+o
+v
+adv
+s
+adv
+v
+o
+adv
+v
+io
+o
+s
+p
+s
+p
+v
+o
+v
+o
+adv
+v
+o
+v
+io
+o
+v
+o
+v
+o
+s
+vc
+p
+p
+s
+vc
+p
+s
+adv
+v
+o
+o
+v
+s
+v
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+v
+v
+v
+v
+s
+v
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+adv
+o
+p
+s
+adv
+adv
+v
+v
+s
+adv
+p
+vc
+adv
+v
+v
+v
+adv
+v
+o
+vc
+s
+p
+v
+s
+adv
+adv
+vc
+p
+s
+adv
+v
+s
+adv
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+io
+p
+vc
+adv
+adv
+adv
+s
+v
+o
+o
+adv
+vc
+p
+s
+p
+s
+v
+adv
+v
+o
+adv
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+adv
+o
+v
+v
+io
+adv
+o
+v
+s
+vc
+v
+s
+v
+adv
+v
+s
+o
+adv
+s
+o
+v
+s
+adv
+v
+o
+adv
+adv
+v
+adv
+s
+v
+v
+o
+adv
+v
+adv
+v
+io
+adv
+v
+o
+v
+s
+adv
+vc
+s
+p
+s
+p
+p
+adv
+vc
+p
+s
+p
+o
+o2
+v
+adv
+o
+adv
+v
+o
+p
+vc
+s
+v
+s
+adv
+v
+s
+adv
+v
+o
+v
+io
+adv
+v
+adv
+o
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+o
+o
+adv
+v
+v
+v
+adv
+v
+o
+v
+adv
+s
+adv
+v
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+v
+s
+s
+v
+adv
+adv
+v
+s
+adv
+adv
+s
+v
+o
+adv
+v
+s
+o
+adv
+adv
+v
+v
+v
+o
+adv
+v
+v
+o
+o
+v
+adv
+v
+o
+adv
+o
+adv
+o
+adv
+s
+p
+v
+o
+adv
+adv
+vc
+adv
+p
+v
+o
+adv
+adv
+vc
+adv
+p
+s
+adv
+v
+o
+v
+adv
+adv
+vc
+adv
+p
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+v
+o
+o
+v
+o
+v
+v
+v
+o
+v
+o
+adv
+o
+v
+v
+o
+adv
+o
+v
+s
+v
+o
+o2
+adv
+adv
+v
+io
+adv
+v
+o
+v
+v
+s
+v
+io
+v
+adv
+adv
+s
+v
+adv
+o
+v
+adv
+v
+io
+s
+vc
+v
+o
+v
+v
+s
+v
+io
+v
+v
+io
+o
+s
+v
+s
+v
+s
+v
+s
+v
+s
+v
+s
+v
+p
+vc
+s
+adv
+v
+adv
+s
+v
+v
+s
+v
+io
+adv
+o
+v
+adv
+v
+o
+adv
+v
+o
+v
+v
+o
+adv
+v
+o
+v
+p
+adv
+v
+v
+o
+v
+io
+o
+s
+vc
+adv
+v
+s
+v
+o
+adv
+s
+v
+o
+adv
+v
+io
+adv
+v
+adv
+s
+s
+p
+adv
+vc
+adv
+s
+v
+s
+v
+o
+s
+adv
+v
+v
+v
+s
+vc
+p
+v
+v
+v
+o
+v
+adv
+v
+o
+p
+vc
+v
+adv
+s
+v
+o
+v
+v
+io
+adv
+v
+v
+adv
+v
+v
+s
+v
+o
+v
+v
+s
+v
+v
+v
+v
+p
+v
+s
+adv
+adv
+v
+v
+o
+adv
+v
+s
+adv
+v
+s
+io
+s
+io
+adv
+v
+s
+v
+adv
+adv
+adv
+v
+v
+io
+adv
+p
+vc
+adv
+adv
+s
+adv
+v
+adv
+v
+adv
+v
+s
+v
+adv
+v
+adv
+v
+io
+adv
+p
+vc
+adv
+adv
+adv
+v
+s
+v
+v
+o
+v
+o
+adv
+v
+o
+io
+adv
+s
+vc
+p
+s
+io
+v
+adv
+s
+v
+o
+adv
+s
+o
+s
+v
+adv
+s
+io
+v
+s
+v
+v
+adv
+v
+v
+s
+v
+o
+v
+o
+adv
+v
+adv
+p
+vc
+adv
+v
+o
+io
+s
+p
+s
+p
+vc
+adv
+v
+s
+adv
+adv
+s
+v
+v
+v
+o
+v
+s
+v
+v
+io
+s
+v
+o
+adv
+v
+v
+adv
+s
+v
+io
+v
+o
+v
+s
+v
+s
+v
+adv
+o
+v
+o
+adv
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+adv
+s
+adv
+o
+v
+p
+vc
+v
+io
+s
+vc
+p
+v
+p
+vc
+o
+v
+adv
+o
+adv
+v
+o
+p
+vc
+s
+v
+adv
+v
+adv
+v
+s
+o
+v
+o2
+v
+o
+v
+v
+adv
+v
+v
+o
+s
+v
+io
+s
+vc
+adv
+s
+v
+o
+v
+s
+adv
+adv
+v
+o
+v
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+io
+v
+o
+v
+v
+adv
+s
+v
+s
+o
+v
+adv
+o
+v
+s
+v
+v
+adv
+v
+o
+s
+v
+o
+v
+io
+adv
+o2
+o
+v
+v
+v
+adv
+v
+v
+s
+o
+v
+o
+v
+s
+v
+o
+adv
+o
+io
+v
+adv
+v
+v
+v
+s
+adv
+o
+o
+v
+adv
+v
+o
+v
+adv
+v
+v
+adv
+o
+o
+s
+v
+adv
+v
+io
+s
+v
+v
+o
+s
+v
+s
+v
+s
+vc
+p
+s
+v
+v
+s
+adv
+v
+o
+adv
+adv
+v
+o
+v
+io
+s
+v
+adv
+v
+s
+v
+adv
+adv
+v
+s
+o
+v
+adv
+v
+adv
+v
+s
+s
+adv
+v
+o
+s
+adv
+v
+adv
+s
+p
+vc
+adv
+s
+v
+o
+v
+adv
+s
+adv
+v
+s
+v
+adv
+o
+v
+adv
+adv
+v
+o
+adv
+o
+v
+adv
+vc
+p
+p
+vc
+adv
+v
+adv
+v
+adv
+v
+io
+s
+v
+io
+s
+adv
+v
+s
+v
+o
+adv
+v
+io
+s
+v
+adv
+adv
+v
+io
+adv
+v
+v
+o
+o2
+o
+o2
+v
+o
+o2
+o
+o2
+adv
+s
+v
+adv
+v
+o
+v
+p
+vc
+adv
+s
+v
+s
+adv
+v
+o
+s
+adv
+v
+o
+v
+io
+o
+v
+s
+v
+adv
+o
+adv
+adv
+v
+adv
+v
+adv
+v
+io
+s
+v
+v
+adv
+o
+v
+s
+v
+v
+io
+s
+o
+v
+s
+adv
+v
+io
+adv
+s
+vc
+s
+p
+adv
+adv
+vc
+s
+p
+adv
+s
+v
+adv
+adv
+v
+o
+v
+adv
+s
+p
+s
+v
+adv
+adv
+v
+o
+v
+adv
+v
+o
+s
+p
+s
+v
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+v
+v
+o
+v
+v
+v
+adv
+v
+v
+adv
+o
+v
+v
+adv
+vc
+s
+p
+adv
+p
+vc
+adv
+adv
+s
+v
+io
+s
+v
+adv
+v
+io
+v
+v
+s
+io
+s
+adv
+v
+v
+io
+v
+s
+v
+v
+v
+io
+s
+vc
+p
+s
+vc
+p
+v
+o
+adv
+v
+v
+p
+s
+v
+o
+s
+p
+vc
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+s
+s
+adv
+v
+v
+s
+adv
+v
+v
+io
+o
+adv
+v
+v
+v
+v
+adv
+v
+s
+s
+v
+adv
+v
+s
+v
+o
+s
+v
+adv
+adv
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+o
+s
+v
+v
+adv
+adv
+v
+o
+v
+s
+v
+adv
+v
+s
+v
+o
+s
+v
+adv
+v
+o
+s
+o
+s
+o
+s
+o
+v
+o
+v
+v
+s
+v
+io
+adv
+adv
+v
+io
+s
+v
+v
+io
+v
+v
+o
+io
+adv
+v
+s
+v
+v
+io
+v
+s
+adv
+v
+s
+o
+v
+v
+adv
+adv
+adv
+io
+v
+v
+adv
+v
+v
+adv
+v
+io
+s
+v
+adv
+v
+adv
+v
+v
+v
+adv
+v
+v
+s
+adv
+adv
+v
+o
+v
+201990	v
+adv
+adv
+v
+adv
+v
+v
+v
+o
+s
+p
+v
+s
+v
+v
+io
+s
+v
+v
+o
+v
+adv
+v
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+s
+v
+o
+adv
+v
+v
+s
+v
+v
+adv
+s
+vc
+adv
+v
+adv
+v
+s
+vc
+o
+v
+adv
+adv
+v
+o
+adv
+v
+o
+adv
+p
+vc
+v
+s
+adv
+adv
+v
+adv
+v
+s
+vc
+o
+v
+s
+v
+o
+p
+vc
+adv
+v
+s
+vc
+o
+v
+v
+s
+v
+v
+s
+o
+s
+o
+s
+o
+o
+v
+io
+v
+v
+s
+adv
+v
+o
+adv
+adv
+v
+s
+v
+s
+v
+o
+adv
+v
+v
+s
+o
+v
+adv
+v
+s
+v
+s
+v
+io
+o
+v
+adv
+adv
+v
+o
+s
+v
+io
+s
+o
+v
+s
+v
+io
+v
+v
+v
+o
+s
+v
+adv
+202137	v
+o
+v
+adv
+o
+v
+v
+s
+adv
+adv
+v
+io
+v
+adv
+o
+v
+o
+adv
+adv
+v
+o
+o
+v
+adv
+o
+v
+io
+v
+p
+vc
+s
+o
+v
+s
+v
+adv
+s
+p
+vc
+adv
+v
+p
+adv
+vc
+vc
+p
+v
+s
+v
+adv
+o
+v
+io
+p
+vc
+s
+o
+v
+s
+v
+adv
+adv
+adv
+v
+s
+o
+v
+s
+adv
+io
+adv
+o
+v
+io
+v
+v
+adv
+v
+v
+adv
+o
+v
+v
+adv
+adv
+v
+o
+v
+adv
+v
+adv
+s
+v
+v
+io
+o
+s
+v
+v
+v
+o
+vc
+p
+s
+vc
+p
+s
+vc
+p
+s
+vc
+p
+s
+v
+o
+vc
+p
+s
+p
+vc
+s
+p
+vc
+v
+s
+adv
+v
+p
+vc
+adv
+v
+s
+o
+v
+adv
+o
+v
+o
+v
+o
+adv
+p
+vc
+s
+adv
+s
+v
+s
+adv
+v
+o
+v
+p
+vc
+s
+v
+adv
+o
+v
+s
+v
+adv
+v
+v
+o
+v
+v
+o
+adv
+p
+vc
+s
+adv
+v
+o
+v
+o
+v
+v
+o
+o
+v
+v
+o
+adv
+p
+vc
+s
+v
+adv
+adv
+v
+o
+v
+v
+adv
+v
+v
+o
+adv
+o
+adv
+v
+p
+vc
+adv
+v
+s
+v
+o
+adv
+v
+o
+adv
+p
+vc
+s
+v
+o
+v
+io
+s
+v
+io
+adv
+s
+v
+adv
+p
+vc
+s
+v
+adv
+o
+v
+v
+s
+o
+v
+adv
+v
+adv
+v
+o
+adv
+v
+s
+v
+adv
+io
+s
+s
+vc
+p
+s
+vc
+p
+s
+p
+s
+p
+vc
+adv
+io
+s
+v
+adv
+s
+v
+io
+adv
+vc
+s
+p
+adv
+adv
+adv
+v
+adv
+o
+adv
+adv
+v
+s
+o
+v
+io
+s
+vc
+p
+s
+v
+adv
+adv
+s
+v
+adv
+s
+v
+o
+v
+adv
+v
+adv
+v
+s
+io
+adv
+v
+adv
+v
+o
+v
+o
+v
+v
+o
+adv
+o
+v
+s
+v
+v
+s
+adv
+v
+o
+adv
+v
+io
+v
+o
+v
+s
+v
+adv
+v
+io
+v
+adv
+adv
+o
+v
+s
+adv
+v
+v
+v
+v
+v
+o
+adv
+v
+s
+adv
+v
+io
+v
+io
+v
+s
+v
+o
+v
+o
+v
+v
+io
+v
+s
+v
+adv
+adv
+adv
+adv
+v
+s
+v
+o
+adv
+adv
+v
+v
+o
+v
+adv
+v
+o
+s
+v
+v
+adv
+s
+v
+p
+vc
+s
+s
+adv
+v
+v
+o
+v
+adv
+v
+io
+o
+s
+v
+io
+adv
+o
+v
+v
+v
+io
+s
+v
+s
+v
+io
+adv
+v
+adv
+adv
+o
+s
+v
+v
+io
+adv
+o
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+v
+v
+io
+o
+s
+io
+v
+s
+v
+v
+o
+v
+v
+vc
+p
+adv
+adv
+v
+s
+v
+adv
+v
+o
+adv
+adv
+adv
+v
+o
+v
+o
+v
+adv
+adv
+v
+s
+v
+p
+vc
+adv
+s
+adv
+adv
+adv
+v
+v
+adv
+vc
+p
+s
+adv
+v
+adv
+v
+adv
+s
+v
+s
+adv
+v
+v
+v
+p
+vc
+adv
+v
+adv
+v
+s
+io
+v
+v
+s
+vc
+adv
+v
+v
+io
+s
+v
+s
+vc
+v
+s
+v
+adv
+adv
+s
+v
+v
+v
+adv
+s
+v
+adv
+v
+adv
+v
+o
+v
+v
+v
+v
+v
+v
+o
+adv
+s
+v
+o
+v
+o
+v
+io
+adv
+v
+v
+s
+adv
+v
+s
+s
+v
+o
+v
+adv
+p
+vc
+v
+v
+adv
+adv
+v
+o
+s
+v
+adv
+v
+io
+o
+adv
+v
+v
+o
+adv
+v
+o
+s
+v
+v
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+v
+o
+adv
+v
+o
+o
+v
+s
+v
+v
+io
+adv
+s
+v
+o
+adv
+s
+v
+v
+o
+v
+o
+adv
+v
+s
+v
+s
+v
+io
+p
+o
+adv
+v
+adv
+v
+o
+v
+o
+adv
+adv
+v
+adv
+s
+v
+s
+adv
+o
+v
+s
+adv
+v
+adv
+adv
+v
+o
+v
+o2
+o
+v
+o
+v
+io
+v
+v
+v
+adv
+v
+o
+v
+adv
+s
+v
+o
+adv
+v
+s
+v
+io
+v
+s
+v
+o
+v
+s
+v
+v
+s
+o
+adv
+v
+s
+v
+v
+o
+p
+vc
+s
+o
+v
+s
+adv
+v
+v
+s
+v
+io
+v
+io
+o
+s
+v
+adv
+s
+p
+vc
+v
+s
+v
+adv
+adv
+v
+adv
+v
+v
+adv
+adv
+v
+s
+v
+o
+adv
+v
+s
+s
+vc
+v
+o
+adv
+v
+adv
+v
+o
+v
+adv
+s
+v
+adv
+s
+adv
+v
+v
+v
+v
+o
+s
+adv
+v
+s
+adv
+v
+io
+o
+v
+s
+v
+o
+v
+v
+o
+v
+adv
+s
+v
+v
+adv
+v
+adv
+adv
+v
+s
+v
+v
+o
+v
+v
+o
+s
+v
+v
+adv
+vc
+p
+v
+o
+v
+io
+s
+v
+s
+v
+adv
+v
+adv
+adv
+v
+s
+v
+io
+p
+s
+v
+io
+v
+v
+s
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+o
+v
+o
+adv
+v
+o
+s
+v
+v
+o
+s
+v
+s
+p
+s
+v
+s
+v
+v
+o
+s
+v
+o
+v
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+v
+o
+adv
+v
+203004	v
+adv
+v
+io
+s
+adv
+io
+adv
+s
+v
+o
+v
+io
+s
+o
+v
+s
+v
+o
+v
+io
+v
+adv
+v
+o
+v
+v
+v
+io
+s
+io
+v
+s
+v
+o
+v
+v
+v
+vc
+p
+adv
+v
+o
+v
+adv
+v
+adv
+v
+s
+v
+v
+s
+o
+v
+io
+s
+v
+v
+io
+s
+v
+v
+p
+v
+s
+adv
+adv
+p
+v
+v
+s
+o
+v
+v
+o
+adv
+v
+s
+o
+v
+s
+adv
+v
+io
+adv
+s
+v
+o
+v
+v
+s
+adv
+v
+o
+v
+s
+v
+io
+adv
+s
+v
+adv
+v
+o
+adv
+v
+v
+s
+v
+adv
+v
+adv
+o
+adv
+v
+adv
+v
+o
+v
+o
+o
+v
+o
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+io
+v
+adv
+adv
+v
+v
+v
+adv
+adv
+v
+s
+adv
+v
+o
+v
+p
+v
+s
+vc
+s
+s
+v
+o
+s
+o
+s
+o
+s
+o
+v
+io
+s
+p
+s
+v
+vc
+v
+s
+v
+s
+vc
+p
+v
+v
+s
+v
+io
+p
+vc
+s
+adv
+v
+io
+s
+s
+io
+v
+s
+vc
+p
+adv
+v
+o
+s
+adv
+v
+o
+v
+io
+o
+o
+v
+adv
+adv
+o
+v
+adv
+adv
+adv
+v
+io
+io
+v
+s
+vc
+p
+adv
+v
+s
+v
+io
+v
+s
+adv
+v
+o
+v
+adv
+v
+adv
+v
+v
+o
+s
+v
+v
+o
+v
+p
+adv
+adv
+vc
+p
+s
+s
+v
+v
+io
+v
+adv
+p
+vc
+v
+o
+o
+adv
+s
+v
+io
+s
+v
+adv
+v
+v
+o
+v
+o
+v
+o
+s
+v
+o
+v
+v
+o
+s
+v
+o
+adv
+v
+o
+o
+v
+s
+o
+v
+o
+v
+o
+v
+s
+o2
+v
+s
+v
+adv
+adv
+adv
+v
+io
+adv
+v
+io
+v
+adv
+v
+s
+adv
+v
+o
+v
+s
+v
+adv
+adv
+v
+s
+o
+v
+o
+adv
+adv
+v
+adv
+v
+s
+adv
+s
+vc
+p
+adv
+v
+io
+s
+v
+adv
+v
+s
+v
+io
+p
+vc
+s
+p
+vc
+v
+v
+adv
+o
+io
+o
+io
+o
+io
+o
+adv
+s
+v
+s
+v
+o
+s
+adv
+v
+s
+vc
+p
+adv
+v
+v
+o
+v
+s
+v
+adv
+v
+adv
+v
+s
+v
+o
+v
+v
+adv
+v
+v
+o
+o
+v
+adv
+o
+v
+s
+adv
+v
+io
+s
+v
+io
+v
+o
+adv
+adv
+s
+adv
+v
+v
+o
+s
+v
+adv
+s
+v
+s
+v
+v
+adv
+s
+v
+v
+o
+s
+v
+v
+o
+v
+io
+s
+adv
+v
+v
+o
+v
+adv
+o
+v
+adv
+adv
+s
+v
+v
+adv
+adv
+v
+s
+adv
+v
+io
+v
+adv
+v
+adv
+s
+v
+o
+v
+v
+o
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+o
+io
+adv
+v
+o
+v
+v
+s
+v
+v
+adv
+p
+vc
+adv
+v
+o
+v
+io
+o
+adv
+v
+io
+s
+v
+adv
+s
+v
+s
+adv
+adv
+v
+s
+adv
+adv
+v
+adv
+s
+adv
+v
+v
+o
+s
+v
+io
+adv
+v
+io
+v
+o
+v
+io
+v
+adv
+adv
+v
+s
+v
+adv
+v
+s
+adv
+v
+io
+s
+o
+v
+s
+v
+adv
+v
+o
+adv
+v
+v
+adv
+v
+s
+adv
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+v
+adv
+v
+o
+s
+v
+s
+adv
+v
+s
+adv
+v
+o
+adv
+v
+adv
+v
+io
+s
+p
+vc
+s
+adv
+v
+o
+v
+adv
+v
+o
+o
+v
+v
+v
+o
+v
+o
+o
+v
+v
+io
+adv
+adv
+v
+s
+adv
+v
+s
+p
+vc
+adv
+v
+o
+v
+o
+adv
+v
+v
+io
+adv
+v
+vc
+p
+adv
+v
+adv
+s
+v
+o
+adv
+s
+vc
+p
+adv
+s
+v
+o
+adv
+o
+v
+s
+v
+o
+v
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+s
+io
+adv
+p
+v
+s
+s
+io
+adv
+s
+v
+s
+v
+o
+v
+o
+v
+adv
+p
+adv
+vc
+v
+adv
+adv
+o
+v
+v
+adv
+s
+v
+o
+v
+o
+v
+adv
+p
+adv
+vc
+adv
+adv
+v
+o
+v
+v
+adv
+v
+v
+o
+v
+io
+s
+adv
+adv
+v
+o
+s
+adv
+v
+vc
+p
+s
+v
+s
+v
+o
+adv
+v
+v
+v
+v
+v
+o
+v
+io
+v
+adv
+adv
+adv
+adv
+v
+adv
+adv
+vc
+p
+adv
+v
+s
+v
+s
+v
+v
+o
+adv
+o
+v
+v
+o
+adv
+v
+v
+adv
+o
+adv
+v
+s
+v
+o
+v
+io
+o
+v
+vc
+adv
+p
+v
+io
+o
+v
+adv
+adv
+o
+v
+adv
+adv
+adv
+v
+io
+s
+v
+adv
+adv
+o
+v
+v
+adv
+adv
+adv
+s
+adv
+adv
+vc
+p
+adv
+v
+s
+v
+io
+adv
+v
+adv
+s
+v
+io
+adv
+v
+io
+s
+o
+v
+io
+adv
+adv
+adv
+v
+s
+adv
+s
+v
+v
+o
+adv
+v
+s
+v
+v
+io
+s
+adv
+v
+s
+v
+v
+s
+s
+v
+o
+v
+v
+v
+s
+v
+o
+v
+v
+adv
+o
+v
+io
+v
+s
+v
+o
+o
+v
+io
+v
+s
+v
+s
+v
+io
+o
+v
+o
+v
+v
+v
+o
+v
+v
+s
+v
+o
+v
+v
+adv
+v
+io
+s
+adv
+v
+v
+v
+o
+adv
+v
+v
+v
+s
+v
+v
+adv
+v
+v
+io
+o
+v
+adv
+v
+o
+s
+v
+io
+o
+v
+io
+v
+o
+v
+s
+v
+o
+s
+o
+v
+v
+s
+v
+o
+io
+adv
+adv
+v
+o
+v
+adv
+s
+v
+io
+adv
+v
+s
+io
+adv
+v
+v
+s
+o
+v
+adv
+v
+adv
+v
+o
+s
+v
+o
+adv
+v
+adv
+s
+v
+o
+v
+v
+v
+o
+adv
+s
+v
+v
+v
+v
+adv
+o2
+v
+o
+v
+adv
+v
+s
+o
+v
+io
+vc
+s
+p
+vc
+p
+p
+o
+s
+v
+s
+adv
+v
+v
+io
+adv
+s
+v
+v
+o
+v
+v
+io
+s
+adv
+v
+io
+v
+o
+adv
+adv
+v
+adv
+v
+io
+s
+v
+o
+adv
+v
+o
+v
+v
+io
+s
+p
+vc
+s
+adv
+v
+v
+s
+v
+io
+o
+s
+v
+o
+io
+v
+v
+s
+adv
+v
+adv
+v
+s
+v
+adv
+v
+s
+v
+o
+adv
+v
+v
+v
+adv
+v
+io
+s
+o
+v
+io
+v
+s
+v
+o
+s
+v
+v
+o
+adv
+v
+s
+v
+adv
+p
+vc
+s
+v
+o
+io
+v
+adv
+s
+v
+io
+v
+o
+v
+v
+o
+s
+v
+io
+adv
+o
+v
+adv
+p
+vc
+s
+v
+adv
+v
+v
+o
+v
+io
+o
+s
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+v
+o
+v
+o
+o
+v
+io
+s
+o
+v
+o
+adv
+v
+v
+io
+s
+v
+p
+vc
+v
+v
+o
+v
+v
+io
+v
+o
+adv
+v
+v
+o
+v
+s
+o
+v
+v
+o
+s
+v
+io
+v
+io
+s
+adv
+v
+adv
+adv
+v
+io
+p
+vc
+s
+adv
+204168	s
+v
+adv
+v
+s
+v
+adv
+v
+s
+v
+v
+v
+s
+v
+io
+adv
+s
+p
+vc
+adv
+s
+p
+adv
+v
+s
+v
+io
+s
+v
+o
+v
+o
+s
+vc
+p
+s
+v
+io
+v
+io
+v
+o
+adv
+v
+s
+adv
+v
+s
+adv
+v
+o
+s
+s
+v
+o
+adv
+o
+v
+o
+v
+s
+vc
+p
+s
+p
+p
+vc
+s
+s
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+adv
+adv
+io
+v
+v
+s
+adv
+s
+vc
+p
+v
+io
+s
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+s
+v
+v
+io
+adv
+adv
+v
+adv
+adv
+v
+io
+s
+o
+v
+v
+io
+v
+s
+adv
+s
+v
+v
+s
+io
+v
+o
+v
+o
+v
+adv
+adv
+v
+s
+v
+adv
+o
+v
+s
+v
+o
+v
+v
+o
+s
+v
+v
+adv
+v
+s
+adv
+v
+o2
+adv
+o
+v
+v
+o
+s
+v
+io
+v
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+v
+io
+v
+io
+v
+adv
+o
+v
+v
+adv
+s
+p
+vc
+s
+p
+vc
+adv
+vc
+s
+p
+s
+p
+v
+s
+adv
+v
+o
+adv
+adv
+v
+io
+v
+adv
+s
+v
+io
+v
+o
+adv
+v
+o
+io
+adv
+v
+v
+v
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+v
+o
+adv
+s
+v
+io
+o
+v
+v
+io
+v
+v
+s
+s
+adv
+s
+adv
+adv
+v
+s
+v
+adv
+v
+o
+v
+v
+v
+o
+o
+s
+v
+v
+v
+io
+v
+v
+io
+o
+o
+v
+v
+adv
+adv
+vc
+s
+o
+v
+io
+v
+adv
+v
+s
+v
+adv
+s
+v
+o
+v
+v
+s
+v
+o
+s
+v
+adv
+p
+vc
+adv
+s
+v
+adv
+p
+vc
+vc
+p
+s
+v
+adv
+vc
+p
+vc
+p
+s
+adv
+v
+v
+v
+v
+o
+o2
+v
+s
+adv
+v
+o
+s
+s
+v
+adv
+v
+s
+v
+v
+v
+v
+o
+s
+v
+o
+v
+s
+adv
+v
+v
+v
+o
+v
+s
+v
+o
+v
+o
+v
+v
+io
+v
+io
+v
+s
+v
+s
+v
+o
+adv
+v
+v
+o
+v
+adv
+v
+adv
+adv
+adv
+s
+v
+o
+v
+io
+v
+adv
+adv
+v
+s
+v
+s
+adv
+v
+v
+io
+s
+io
+v
+o
+v
+s
+o
+v
+adv
+v
+o
+s
+v
+v
+v
+adv
+v
+v
+io
+s
+v
+adv
+adv
+v
+adv
+v
+s
+v
+v
+io
+s
+v
+o
+v
+adv
+o
+v
+adv
+s
+v
+o
+adv
+s
+v
+o
+adv
+v
+adv
+s
+v
+adv
+v
+v
+v
+s
+p
+v
+v
+adv
+s
+p
+v
+s
+adv
+v
+s
+v
+p
+vc
+s
+s
+v
+s
+vc
+p
+v
+s
+adv
+v
+o
+adv
+o
+v
+v
+o
+v
+io
+v
+s
+p
+vc
+s
+o
+v
+o2
+v
+adv
+s
+adv
+v
+o
+v
+s
+o
+o
+v
+v
+adv
+v
+s
+p
+v
+v
+io
+v
+o
+s
+v
+s
+v
+io
+adv
+v
+adv
+v
+v
+o
+v
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+o
+v
+adv
+o
+v
+adv
+adv
+o
+adv
+v
+io
+adv
+adv
+s
+v
+adv
+v
+adv
+s
+v
+s
+v
+v
+adv
+adv
+v
+s
+v
+s
+v
+io
+v
+io
+v
+o
+adv
+v
+adv
+o
+v
+io
+v
+v
+v
+adv
+v
+o
+o
+v
+adv
+v
+v
+v
+s
+adv
+v
+adv
+v
+s
+v
+adv
+o
+v
+s
+io
+v
+o
+v
+s
+v
+io
+v
+o
+s
+o2
+o
+v
+io
+s
+io
+v
+adv
+o
+v
+s
+p
+vc
+p
+p
+s
+v
+adv
+v
+v
+p
+v
+io
+adv
+adv
+v
+o
+v
+p
+v
+o
+s
+adv
+v
+o
+v
+io
+v
+adv
+v
+v
+io
+s
+adv
+s
+v
+io
+adv
+o
+v
+s
+adv
+v
+s
+v
+o
+v
+adv
+v
+v
+adv
+v
+adv
+s
+v
+v
+204843	v
+adv
+v
+adv
+s
+v
+v
+s
+adv
+v
+s
+v
+o
+v
+s
+v
+io
+s
+v
+io
+s
+v
+adv
+adv
+v
+s
+adv
+adv
+adv
+v
+o
+s
+v
+o
+s
+v
+adv
+v
+adv
+v
+o
+o
+v
+s
+vc
+p
+s
+v
+o
+o
+io
+v
+v
+adv
+o
+v
+o
+v
+o
+io
+v
+v
+s
+v
+o
+adv
+v
+o
+v
+s
+o
+o
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+io
+adv
+adv
+v
+adv
+o
+v
+v
+o
+s
+v
+o
+v
+adv
+s
+vc
+p
+v
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+v
+s
+o
+v
+io
+v
+io
+adv
+v
+o
+o
+v
+io
+s
+v
+io
+o
+adv
+v
+io
+s
+adv
+v
+adv
+o
+v
+v
+s
+v
+adv
+adv
+v
+s
+vc
+p
+adv
+adv
+v
+io
+v
+adv
+s
+v
+io
+v
+o
+v
+adv
+v
+o
+v
+v
+o
+v
+s
+o
+v
+adv
+v
+v
+o
+v
+v
+o
+adv
+o
+v
+v
+s
+adv
+v
+adv
+io
+v
+v
+s
+adv
+s
+v
+o
+io
+v
+o
+v
+v
+adv
+adv
+v
+v
+adv
+v
+o
+v
+v
+v
+o
+v
+s
+v
+s
+p
+v
+adv
+s
+v
+v
+o
+s
+adv
+s
+adv
+s
+v
+o
+s
+v
+v
+o
+v
+o
+o
+v
+adv
+v
+io
+o
+s
+p
+vc
+v
+adv
+vc
+p
+v
+adv
+o
+v
+v
+adv
+v
+s
+adv
+v
+o
+o
+v
+v
+s
+v
+v
+s
+v
+v
+v
+adv
+o
+adv
+v
+o
+v
+io
+adv
+v
+adv
+adv
+v
+o
+s
+v
+adv
+s
+v
+io
+v
+o
+v
+o
+adv
+p
+vc
+s
+p
+vc
+s
+p
+s
+adv
+v
+s
+o
+v
+o
+v
+adv
+v
+io
+o
+adv
+v
+v
+p
+vc
+o
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+io
+s
+adv
+v
+v
+v
+o
+io
+adv
+v
+s
+o
+v
+adv
+o
+v
+v
+io
+o
+s
+v
+io
+o
+v
+io
+p
+s
+v
+p
+adv
+v
+io
+v
+o
+io
+o
+io
+v
+v
+v
+o
+v
+adv
+v
+adv
+s
+v
+adv
+v
+s
+v
+o
+v
+s
+v
+s
+v
+adv
+v
+o
+v
+s
+o
+v
+o
+io
+vc
+p
+s
+s
+v
+v
+adv
+v
+o
+v
+o
+io
+adv
+s
+adv
+adv
+v
+s
+adv
+p
+vc
+s
+v
+o
+v
+s
+v
+io
+v
+adv
+v
+o
+o
+adv
+p
+vc
+adv
+v
+v
+io
+adv
+v
+s
+vc
+p
+vc
+p
+p
+v
+s
+v
+adv
+s
+v
+v
+o
+v
+adv
+v
+s
+v
+o
+p
+s
+s
+v
+io
+v
+o
+adv
+s
+vc
+p
+s
+p
+adv
+v
+o
+o
+adv
+s
+v
+s
+v
+s
+v
+o
+s
+v
+s
+adv
+v
+adv
+p
+vc
+v
+io
+p
+v
+io
+adv
+s
+adv
+v
+o
+o2
+v
+v
+s
+io
+v
+adv
+v
+o
+adv
+s
+v
+o
+o2
+adv
+p
+vc
+s
+v
+v
+io
+o
+v
+s
+adv
+v
+o
+adv
+adv
+s
+v
+io
+v
+adv
+v
+s
+o
+o
+v
+io
+adv
+adv
+v
+v
+adv
+v
+v
+o
+v
+adv
+s
+adv
+adv
+v
+v
+o
+o
+v
+adv
+v
+adv
+v
+o
+v
+o
+v
+o
+vc
+adv
+p
+s
+adv
+vc
+p
+p
+vc
+s
+s
+p
+vc
+o2
+adv
+v
+adv
+p
+vc
+s
+adv
+vc
+p
+s
+vc
+p
+s
+vc
+p
+s
+v
+o
+v
+s
+v
+o
+v
+s
+io
+v
+o
+adv
+s
+adv
+v
+v
+v
+v
+s
+io
+v
+o
+v
+o
+o2
+v
+v
+o
+o2
+s
+io
+v
+s
+v
+adv
+p
+vc
+s
+v
+adv
+v
+s
+p
+vc
+s
+s
+v
+o
+s
+v
+adv
+p
+vc
+s
+v
+adv
+v
+s
+p
+s
+s
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+s
+io
+v
+o
+v
+o
+o
+v
+v
+o
+adv
+v
+v
+o
+o
+v
+s
+io
+v
+o
+adv
+v
+adv
+v
+adv
+o
+vc
+s
+p
+s
+io
+v
+v
+s
+adv
+vc
+p
+adv
+v
+o
+adv
+s
+p
+adv
+vc
+adv
+p
+adv
+vc
+p
+adv
+s
+io
+v
+o
+v
+o
+v
+vc
+p
+adv
+vc
+p
+adv
+v
+io
+p
+vc
+v
+o
+s
+v
+o
+adv
+v
+adv
+adv
+s
+v
+adv
+o
+adv
+adv
+v
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+o
+v
+adv
+v
+io
+v
+s
+adv
+v
+o
+v
+v
+adv
+adv
+v
+v
+o
+adv
+s
+v
+o
+adv
+adv
+v
+v
+io
+s
+v
+io
+adv
+o
+v
+adv
+v
+v
+v
+adv
+v
+s
+adv
+v
+v
+s
+v
+io
+o
+s
+v
+v
+io
+v
+o
+v
+io
+adv
+v
+adv
+adv
+s
+adv
+v
+v
+s
+adv
+v
+adv
+s
+adv
+v
+v
+io
+adv
+s
+v
+p
+s
+v
+s
+v
+io
+v
+s
+o
+v
+s
+v
+adv
+v
+s
+vc
+p
+o
+v
+v
+v
+o
+v
+v
+v
+v
+adv
+v
+s
+v
+s
+adv
+s
+adv
+v
+s
+adv
+s
+p
+adv
+v
+o
+adv
+v
+o
+adv
+adv
+adv
+v
+s
+o
+v
+v
+o
+s
+v
+v
+o
+adv
+v
+s
+v
+s
+v
+adv
+s
+v
+v
+s
+adv
+adv
+io
+adv
+v
+s
+v
+s
+v
+adv
+v
+adv
+v
+v
+adv
+s
+v
+adv
+s
+adv
+v
+v
+o
+s
+adv
+v
+adv
+v
+o
+s
+io
+adv
+v
+v
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+s
+adv
+s
+io
+v
+p
+s
+p
+adv
+v
+v
+s
+v
+o
+v
+p
+o
+v
+io
+v
+io
+p
+vc
+adv
+v
+v
+p
+adv
+v
+s
+v
+adv
+v
+adv
+p
+vc
+s
+p
+vc
+s
+adv
+v
+s
+adv
+adv
+s
+v
+s
+adv
+v
+o
+s
+v
+adv
+s
+v
+adv
+v
+s
+adv
+adv
+v
+s
+v
+s
+v
+adv
+adv
+v
+o
+adv
+v
+o
+adv
+adv
+adv
+v
+o
+adv
+s
+vc
+p
+o
+v
+v
+p
+s
+adv
+adv
+s
+v
+o
+v
+p
+vc
+adv
+v
+io
+adv
+v
+s
+s
+v
+s
+v
+s
+adv
+v
+adv
+s
+v
+adv
+s
+adv
+s
+adv
+s
+p
+vc
+s
+adv
+adv
+adv
+v
+s
+adv
+adv
+v
+v
+s
+v
+o
+p
+vc
+s
+adv
+s
+vc
+p
+s
+v
+s
+v
+s
+v
+adv
+s
+v
+s
+v
+v
+adv
+v
+adv
+s
+v
+o
+v
+v
+s
+adv
+s
+v
+v
+adv
+v
+v
+s
+adv
+s
+vc
+p
+adv
+adv
+v
+s
+v
+p
+vc
+o
+v
+s
+adv
+v
+io
+o
+adv
+p
+s
+v
+s
+v
+adv
+v
+v
+io
+adv
+v
+v
+o
+v
+s
+adv
+v
+s
+v
+v
+o
+adv
+v
+v
+s
+adv
+adv
+adv
+v
+adv
+adv
+v
+v
+o
+o
+adv
+v
+p
+vc
+s
+adv
+v
+s
+adv
+s
+v
+o
+v
+adv
+s
+vc
+p
+s
+p
+s
+v
+o
+adv
+v
+adv
+o
+s
+v
+o
+adv
+adv
+v
+s
+v
+s
+v
+adv
+s
+v
+v
+s
+v
+adv
+adv
+v
+s
+v
+o
+s
+io
+v
+v
+io
+adv
+s
+v
+v
+s
+v
+206085	adv
+v
+adv
+v
+adv
+adv
+v
+v
+io
+v
+s
+v
+v
+s
+s
+v
+adv
+adv
+v
+s
+adv
+v
+s
+v
+v
+io
+s
+v
+v
+v
+io
+adv
+v
+o
+v
+adv
+v
+o
+s
+v
+v
+o
+v
+io
+o
+v
+io
+v
+o
+io
+o
+io
+o
+io
+adv
+v
+adv
+v
+o
+v
+v
+adv
+v
+o
+adv
+o
+v
+o
+o
+v
+v
+v
+o
+v
+o
+adv
+v
+s
+v
+o
+adv
+v
+o
+v
+v
+o
+v
+o
+io
+v
+o
+v
+v
+io
+s
+adv
+adv
+vc
+p
+adv
+o
+v
+v
+adv
+v
+s
+o
+v
+o
+io
+v
+o
+v
+v
+io
+s
+adv
+adv
+vc
+p
+adv
+o
+v
+v
+adv
+v
+s
+o
+v
+v
+v
+o
+p
+vc
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+v
+v
+v
+o
+adv
+v
+o
+v
+s
+v
+io
+v
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+v
+s
+v
+o
+io
+v
+s
+v
+o
+adv
+v
+adv
+o
+v
+v
+o
+io
+v
+v
+v
+adv
+v
+s
+o
+v
+v
+adv
+o
+v
+adv
+p
+vc
+s
+v
+s
+adv
+s
+adv
+adv
+v
+adv
+v
+adv
+s
+v
+o
+adv
+s
+v
+o
+adv
+v
+o
+adv
+o
+adv
+adv
+v
+s
+io
+v
+v
+v
+o
+v
+io
+adv
+v
+v
+io
+v
+v
+v
+o
+p
+vc
+v
+o
+p
+v
+o
+v
+v
+o
+p
+vc
+v
+adv
+adv
+v
+io
+s
+v
+s
+v
+v
+v
+v
+v
+s
+v
+p
+v
+p
+v
+s
+v
+p
+v
+v
+adv
+v
+s
+v
+io
+v
+io
+adv
+adv
+v
+io
+io
+v
+adv
+v
+io
+v
+adv
+v
+adv
+v
+io
+v
+adv
+v
+io
+v
+v
+adv
+v
+o
+p
+vc
+adv
+v
+o
+p
+adv
+v
+o
+adv
+v
+o
+adv
+v
+s
+v
+s
+v
+p
+v
+v
+adv
+v
+o
+adv
+v
+io
+v
+v
+io
+adv
+adv
+adv
+v
+io
+adv
+io
+v
+v
+s
+adv
+s
+adv
+v
+v
+s
+o
+v
+io
+v
+p
+s
+vc
+s
+v
+adv
+v
+adv
+v
+s
+adv
+vc
+p
+v
+o
+adv
+v
+v
+v
+adv
+adv
+adv
+s
+v
+adv
+s
+vc
+p
+v
+adv
+s
+v
+o
+v
+adv
+s
+v
+v
+s
+v
+v
+p
+s
+v
+s
+v
+adv
+v
+io
+v
+s
+v
+io
+adv
+o
+v
+io
+o
+v
+adv
+adv
+o
+v
+adv
+o
+adv
+adv
+v
+v
+s
+o
+adv
+adv
+v
+o
+v
+v
+io
+adv
+v
+s
+adv
+v
+s
+o
+v
+s
+adv
+adv
+v
+s
+vc
+p
+adv
+v
+o
+v
+io
+v
+s
+io
+v
+o
+s
+v
+io
+o
+adv
+v
+o
+o
+v
+adv
+v
+s
+adv
+v
+adv
+v
+v
+io
+v
+o
+s
+v
+v
+adv
+adv
+v
+io
+s
+v
+s
+p
+vc
+adv
+v
+o
+adv
+v
+s
+v
+io
+s
+v
+o
+s
+v
+v
+adv
+v
+s
+v
+v
+io
+s
+v
+o
+v
+adv
+v
+v
+io
+s
+s
+vc
+s
+v
+v
+v
+adv
+o
+adv
+s
+o
+v
+s
+v
+v
+adv
+s
+adv
+s
+v
+p
+vc
+adv
+adv
+v
+s
+v
+s
+v
+o
+v
+s
+vc
+v
+io
+s
+v
+v
+s
+v
+s
+o
+v
+v
+v
+io
+v
+v
+v
+s
+vc
+p
+v
+o
+v
+v
+io
+v
+v
+adv
+s
+s
+vc
+p
+adv
+v
+adv
+v
+io
+adv
+v
+adv
+adv
+adv
+o
+v
+adv
+adv
+adv
+v
+v
+adv
+adv
+v
+io
+s
+s
+v
+adv
+adv
+v
+v
+o
+v
+s
+adv
+v
+s
+v
+adv
+adv
+v
+s
+v
+io
+s
+v
+adv
+s
+adv
+v
+v
+io
+s
+v
+io
+adv
+s
+v
+adv
+v
+o
+v
+io
+s
+v
+s
+adv
+v
+adv
+o
+v
+adv
+s
+v
+adv
+v
+adv
+s
+adv
+vc
+p
+v
+io
+v
+adv
+adv
+adv
+v
+adv
+v
+v
+o
+v
+v
+v
+adv
+v
+io
+p
+vc
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+p
+vc
+v
+adv
+s
+s
+v
+s
+v
+adv
+v
+s
+v
+v
+io
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+s
+p
+s
+p
+adv
+adv
+v
+v
+v
+adv
+v
+s
+v
+adv
+o
+v
+v
+s
+v
+adv
+v
+s
+v
+s
+v
+o
+adv
+v
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+v
+io
+v
+adv
+v
+v
+s
+s
+v
+adv
+v
+v
+v
+v
+o
+adv
+s
+v
+s
+v
+adv
+s
+v
+o
+v
+io
+o
+v
+o
+v
+s
+vc
+v
+o
+adv
+v
+adv
+v
+v
+v
+o
+s
+v
+io
+adv
+v
+adv
+v
+v
+o
+adv
+v
+o
+s
+v
+o
+v
+o
+v
+o
+v
+o
+adv
+v
+io
+s
+v
+o
+adv
+s
+v
+o
+adv
+v
+v
+adv
+v
+v
+o
+v
+io
+adv
+o
+adv
+v
+s
+adv
+v
+v
+adv
+v
+s
+io
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+v
+adv
+v
+o
+s
+v
+v
+s
+adv
+s
+v
+o
+v
+v
+o
+v
+adv
+adv
+s
+v
+s
+v
+o
+adv
+adv
+v
+adv
+v
+adv
+v
+o
+s
+v
+o
+adv
+o
+v
+adv
+v
+s
+v
+adv
+v
+s
+v
+s
+v
+v
+v
+o
+adv
+v
+v
+s
+v
+io
+o
+v
+o
+s
+adv
+v
+s
+v
+s
+v
+io
+v
+o
+adv
+v
+io
+v
+s
+vc
+p
+v
+io
+s
+s
+v
+v
+io
+adv
+v
+s
+v
+adv
+v
+adv
+adv
+s
+v
+o
+v
+v
+adv
+adv
+o
+v
+adv
+v
+o
+s
+adv
+v
+s
+v
+v
+p
+adv
+vc
+adv
+v
+adv
+v
+o
+s
+v
+v
+v
+io
+p
+vc
+v
+o
+s
+v
+adv
+adv
+v
+adv
+s
+v
+s
+vc
+p
+s
+v
+adv
+v
+adv
+v
+o
+v
+v
+adv
+v
+o
+s
+v
+io
+s
+vc
+p
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+v
+v
+io
+adv
+s
+p
+vc
+s
+o2
+o
+v
+adv
+v
+v
+v
+adv
+v
+o
+adv
+s
+v
+v
+s
+o
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+adv
+s
+v
+o
+v
+s
+adv
+v
+o
+v
+o
+v
+v
+io
+adv
+v
+s
+v
+o
+v
+v
+v
+o
+io
+v
+v
+v
+o
+s
+v
+p
+adv
+s
+v
+v
+o
+adv
+v
+v
+v
+s
+v
+o
+v
+adv
+v
+v
+o
+adv
+p
+vc
+o
+v
+v
+adv
+o
+adv
+vc
+s
+p
+adv
+adv
+v
+v
+adv
+v
+v
+o
+v
+o
+v
+adv
+v
+o
+adv
+v
+io
+s
+s
+v
+adv
+v
+o
+s
+v
+s
+vc
+p
+s
+v
+s
+v
+adv
+v
+s
+adv
+o
+v
+adv
+v
+io
+s
+adv
+v
+o2
+o
+v
+adv
+v
+io
+adv
+v
+s
+adv
+adv
+v
+s
+v
+o
+io
+o
+v
+v
+adv
+o
+vc
+p
+v
+s
+v
+io
+s
+o
+v
+v
+io
+o
+vc
+p
+v
+adv
+v
+o
+v
+s
+adv
+v
+adv
+s
+v
+p
+adv
+o
+v
+adv
+adv
+adv
+s
+v
+o
+v
+o
+o
+v
+v
+s
+v
+io
+o
+v
+v
+io
+s
+v
+o
+v
+io
+s
+o
+v
+adv
+vc
+p
+v
+s
+v
+s
+v
+o
+v
+s
+adv
+v
+v
+v
+v
+s
+o
+v
+adv
+s
+v
+v
+o
+v
+o
+adv
+v
+p
+vc
+adv
+s
+v
+v
+s
+v
+s
+p
+adv
+v
+io
+o
+o
+v
+v
+v
+adv
+s
+v
+o
+adv
+v
+adv
+o
+v
+o
+o
+v
+io
+v
+o
+adv
+v
+adv
+o
+adv
+v
+adv
+v
+o
+v
+v
+v
+adv
+v
+o
+v
+adv
+v
+o
+v
+o
+o2
+v
+o
+o2
+v
+o
+adv
+v
+v
+v
+o
+adv
+p
+o
+v
+v
+o
+v
+adv
+vc
+s
+vc
+p
+v
+io
+v
+o
+adv
+v
+v
+adv
+v
+v
+v
+o
+v
+o
+v
+o
+v
+v
+o
+adv
+v
+adv
+o
+v
+s
+vc
+p
+adv
+v
+adv
+s
+s
+adv
+s
+adv
+v
+v
+o
+v
+o
+v
+v
+o
+adv
+v
+v
+o
+p
+vc
+v
+adv
+adv
+s
+v
+adv
+v
+o
+v
+o
+adv
+v
+v
+p
+vc
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+o
+v
+p
+vc
+adv
+s
+v
+adv
+v
+o
+adv
+s
+v
+adv
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+s
+vc
+adv
+o
+v
+s
+adv
+v
+v
+v
+o
+v
+s
+adv
+adv
+v
+s
+v
+o
+v
+adv
+v
+io
+v
+o
+s
+v
+v
+v
+v
+s
+v
+o
+s
+adv
+v
+adv
+v
+o
+s
+v
+adv
+adv
+s
+v
+s
+v
+s
+v
+s
+v
+v
+v
+adv
+adv
+v
+adv
+v
+io
+s
+adv
+v
+o
+v
+o
+v
+v
+adv
+v
+adv
+p
+vc
+s
+vc
+p
+adv
+v
+s
+v
+o
+adv
+v
+o
+p
+vc
+s
+s
+v
+v
+s
+p
+s
+v
+io
+s
+v
+io
+v
+o
+adv
+s
+v
+v
+v
+o
+s
+v
+o
+adv
+v
+o
+adv
+o
+v
+adv
+v
+o
+adv
+v
+adv
+s
+adv
+s
+vc
+p
+v
+s
+adv
+v
+v
+s
+v
+adv
+v
+adv
+v
+v
+v
+s
+adv
+207654	v
+s
+v
+o
+v
+io
+v
+adv
+vc
+s
+p
+adv
+v
+io
+s
+v
+o
+v
+v
+v
+s
+v
+v
+o
+v
+o
+adv
+adv
+v
+adv
+v
+s
+v
+o
+s
+v
+s
+v
+adv
+v
+v
+o
+v
+adv
+vc
+s
+p
+s
+p
+adv
+adv
+v
+v
+vc
+p
+v
+s
+v
+io
+adv
+v
+s
+v
+o
+v
+v
+adv
+vc
+p
+v
+v
+v
+v
+o
+adv
+v
+adv
+v
+v
+io
+v
+adv
+v
+adv
+adv
+adv
+o
+v
+v
+io
+v
+adv
+adv
+adv
+v
+v
+io
+s
+v
+o
+v
+v
+s
+v
+v
+o
+v
+o
+adv
+v
+io
+s
+adv
+v
+v
+v
+io
+v
+adv
+adv
+o
+v
+v
+s
+s
+v
+adv
+v
+io
+o
+v
+v
+adv
+o
+v
+o
+v
+io
+v
+v
+s
+adv
+v
+v
+o
+s
+v
+v
+s
+adv
+s
+v
+o
+o2
+v
+s
+v
+o
+v
+v
+v
+s
+adv
+adv
+s
+v
+adv
+adv
+adv
+v
+io
+s
+v
+o
+v
+s
+v
+v
+s
+v
+io
+v
+v
+io
+s
+v
+v
+o
+v
+o
+adv
+v
+s
+v
+o
+v
+io
+s
+p
+vc
+adv
+adv
+p
+v
+adv
+v
+o
+adv
+s
+v
+o
+p
+v
+adv
+v
+o
+o2
+v
+o
+v
+s
+v
+adv
+v
+o
+v
+adv
+s
+v
+adv
+adv
+v
+o
+vc
+s
+v
+o
+o
+adv
+v
+o
+v
+v
+v
+s
+adv
+adv
+adv
+vc
+p
+v
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+v
+s
+s
+adv
+v
+adv
+s
+v
+adv
+s
+vc
+p
+adv
+v
+adv
+s
+o
+v
+adv
+vc
+p
+adv
+v
+adv
+vc
+p
+s
+v
+o
+adv
+v
+s
+v
+s
+adv
+v
+o
+v
+v
+s
+v
+s
+v
+v
+adv
+v
+adv
+v
+s
+v
+adv
+vc
+p
+v
+io
+s
+v
+adv
+v
+s
+vc
+p
+adv
+v
+o
+v
+o
+v
+adv
+v
+o
+s
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+v
+adv
+o
+o
+v
+s
+adv
+vc
+p
+s
+v
+v
+s
+p
+v
+v
+o
+v
+o
+p
+vc
+p
+v
+o
+s
+v
+v
+adv
+v
+o
+s
+v
+adv
+v
+adv
+v
+s
+v
+s
+v
+p
+vc
+s
+p
+io
+v
+v
+o
+v
+s
+adv
+adv
+adv
+adv
+adv
+v
+v
+adv
+adv
+s
+v
+v
+adv
+v
+io
+adv
+v
+v
+o
+v
+o
+v
+o
+s
+v
+o
+s
+v
+adv
+v
+s
+v
+adv
+o
+adv
+v
+v
+s
+adv
+v
+o
+adv
+v
+adv
+o
+v
+adv
+v
+v
+s
+v
+o
+adv
+adv
+v
+v
+v
+adv
+adv
+v
+v
+o
+s
+v
+o
+v
+io
+s
+v
+o
+v
+io
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+v
+adv
+adv
+o
+v
+v
+adv
+s
+v
+o
+v
+v
+io
+v
+v
+o
+v
+v
+v
+o
+v
+v
+io
+v
+v
+adv
+v
+adv
+s
+v
+v
+o
+adv
+v
+o
+v
+io
+v
+io
+o
+v
+v
+o
+v
+io
+v
+adv
+o
+v
+s
+adv
+s
+v
+v
+v
+o
+v
+o
+adv
+s
+v
+adv
+adv
+v
+adv
+p
+vc
+v
+adv
+adv
+v
+adv
+adv
+adv
+v
+p
+vc
+v
+s
+adv
+v
+s
+v
+io
+o
+v
+v
+adv
+o
+v
+adv
+adv
+v
+v
+io
+adv
+v
+o
+p
+vc
+v
+v
+o
+adv
+s
+v
+v
+s
+o
+v
+io
+v
+s
+vc
+s
+adv
+v
+v
+adv
+adv
+s
+adv
+v
+v
+s
+v
+v
+o
+adv
+s
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+io
+adv
+o
+v
+adv
+s
+vc
+p
+v
+io
+v
+s
+v
+v
+v
+o
+v
+v
+o
+v
+s
+v
+o
+adv
+v
+io
+io
+v
+v
+v
+o
+v
+adv
+v
+adv
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+adv
+adv
+v
+v
+adv
+adv
+s
+v
+adv
+v
+o
+v
+v
+s
+v
+adv
+v
+io
+v
+o
+v
+v
+o
+v
+v
+s
+adv
+s
+v
+adv
+vc
+p
+v
+o
+s
+v
+v
+adv
+v
+io
+adv
+v
+v
+s
+v
+io
+o
+o
+v
+v
+adv
+v
+v
+v
+o
+o
+s
+v
+v
+io
+adv
+s
+v
+s
+adv
+v
+v
+io
+s
+v
+s
+adv
+adv
+s
+p
+vc
+v
+adv
+v
+o
+adv
+adv
+v
+v
+v
+s
+v
+adv
+s
+adv
+v
+adv
+s
+o
+v
+adv
+adv
+v
+s
+adv
+s
+v
+s
+v
+o
+adv
+adv
+v
+s
+o
+s
+v
+s
+o
+adv
+v
+s
+adv
+v
+adv
+s
+v
+o
+v
+v
+o
+s
+v
+io
+adv
+v
+adv
+s
+adv
+v
+v
+io
+adv
+v
+o
+v
+s
+o
+v
+v
+s
+v
+adv
+adv
+o
+v
+o
+adv
+v
+v
+adv
+s
+v
+io
+p
+vc
+v
+io
+s
+adv
+v
+adv
+s
+adv
+p
+vc
+s
+v
+adv
+adv
+vc
+p
+s
+v
+v
+o
+v
+o
+adv
+v
+o
+v
+o
+v
+io
+o
+v
+v
+adv
+v
+io
+v
+adv
+o
+v
+v
+o
+v
+v
+s
+v
+v
+o
+adv
+v
+adv
+v
+io
+v
+o
+v
+v
+s
+v
+s
+adv
+adv
+o
+v
+adv
+o
+v
+s
+adv
+v
+adv
+s
+v
+adv
+s
+v
+o
+v
+v
+adv
+v
+io
+s
+v
+o
+adv
+adv
+v
+o
+o
+v
+v
+adv
+o
+v
+s
+v
+o
+s
+o
+v
+v
+adv
+v
+v
+s
+vc
+p
+adv
+v
+o
+adv
+o
+o2
+v
+v
+adv
+v
+o
+v
+s
+v
+adv
+v
+o
+vc
+p
+v
+o
+v
+v
+o
+v
+o
+v
+o
+v
+o
+io
+o2
+v
+io
+o
+s
+vc
+p
+o
+s
+adv
+v
+o
+v
+adv
+v
+adv
+s
+adv
+v
+s
+adv
+o
+v
+v
+s
+v
+v
+o
+v
+v
+s
+adv
+v
+v
+o
+v
+adv
+v
+o
+v
+o
+adv
+v
+io
+adv
+v
+s
+o
+v
+s
+adv
+v
+adv
+v
+v
+s
+s
+adv
+v
+adv
+v
+s
+v
+s
+v
+adv
+v
+v
+v
+o
+v
+adv
+v
+s
+adv
+v
+o
+v
+adv
+adv
+o
+v
+adv
+o
+v
+v
+io
+s
+v
+io
+o
+v
+s
+v
+adv
+adv
+v
+o
+adv
+p
+vc
+adv
+v
+o
+v
+v
+s
+adv
+v
+v
+adv
+v
+o
+v
+adv
+s
+v
+io
+s
+adv
+v
+o
+v
+io
+v
+p
+vc
+s
+v
+adv
+adv
+v
+v
+v
+p
+s
+v
+o
+s
+p
+vc
+adv
+v
+v
+adv
+v
+adv
+s
+s
+adv
+v
+v
+adv
+s
+p
+vc
+v
+o
+adv
+o2
+v
+io
+adv
+v
+v
+v
+v
+v
+adv
+v
+s
+v
+adv
+v
+s
+v
+o
+s
+v
+adv
+adv
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+o
+v
+s
+v
+adv
+adv
+v
+o
+v
+s
+v
+adv
+v
+s
+v
+o
+o
+adv
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+v
+v
+adv
+v
+o
+s
+adv
+o2
+v
+io
+io
+s
+v
+adv
+adv
+s
+v
+v
+v
+adv
+v
+v
+v
+adv
+v
+208876	v
+v
+io
+v
+io
+adv
+v
+o
+adv
+o
+v
+v
+o
+v
+p
+vc
+s
+adv
+v
+s
+v
+adv
+v
+s
+v
+o
+v
+adv
+vc
+adv
+v
+s
+v
+o
+adv
+adv
+v
+o
+adv
+v
+o
+adv
+p
+vc
+adv
+v
+s
+adv
+adv
+v
+p
+vc
+adv
+v
+s
+vc
+o
+v
+s
+v
+v
+o
+p
+vc
+vc
+adv
+v
+s
+v
+o
+v
+v
+adv
+v
+io
+v
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+v
+s
+v
+adv
+s
+v
+o
+v
+v
+v
+io
+v
+o
+v
+adv
+v
+v
+io
+v
+io
+s
+v
+v
+io
+s
+adv
+v
+s
+o
+v
+v
+adv
+v
+p
+vc
+s
+s
+v
+o
+adv
+adv
+s
+adv
+v
+s
+adv
+s
+v
+adv
+o
+adv
+o
+adv
+p
+s
+adv
+v
+s
+adv
+v
+o
+v
+s
+v
+adv
+v
+o
+adv
+o
+v
+p
+s
+v
+adv
+p
+vc
+adv
+v
+v
+vc
+p
+adv
+v
+o
+v
+adv
+s
+v
+adv
+v
+io
+o
+v
+v
+adv
+adv
+v
+io
+adv
+io
+v
+o
+v
+io
+adv
+s
+v
+v
+adv
+v
+o
+v
+o
+vc
+p
+s
+vc
+p
+v
+s
+s
+v
+adv
+adv
+v
+s
+s
+vc
+p
+adv
+v
+v
+o
+v
+io
+v
+adv
+v
+v
+v
+o
+v
+io
+v
+v
+v
+s
+v
+s
+v
+io
+adv
+p
+vc
+209118	v
+o
+v
+o
+v
+adv
+p
+s
+vc
+s
+v
+o
+v
+adv
+adv
+v
+s
+adv
+adv
+v
+o
+adv
+s
+o
+v
+adv
+adv
+adv
+s
+v
+o
+v
+adv
+s
+adv
+adv
+v
+v
+adv
+s
+s
+v
+s
+v
+o
+v
+adv
+adv
+adv
+v
+o
+adv
+v
+o
+adv
+v
+v
+o
+v
+adv
+v
+s
+p
+v
+o
+adv
+adv
+o
+v
+v
+io
+v
+adv
+v
+o
+p
+s
+v
+io
+p
+s
+p
+vc
+v
+o
+adv
+adv
+o
+v
+adv
+vc
+adv
+p
+s
+v
+v
+o
+v
+v
+o
+adv
+adv
+v
+v
+io
+v
+s
+v
+adv
+v
+s
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+v
+adv
+v
+v
+p
+vc
+v
+v
+adv
+v
+s
+v
+v
+v
+v
+v
+o
+v
+v
+io
+v
+adv
+v
+v
+adv
+v
+v
+s
+v
+adv
+v
+s
+adv
+v
+o
+v
+p
+vc
+v
+o
+v
+io
+v
+adv
+adv
+v
+io
+o
+s
+io
+v
+v
+o
+v
+v
+v
+adv
+o
+v
+io
+s
+s
+v
+v
+s
+adv
+adv
+adv
+v
+s
+adv
+vc
+p
+v
+s
+adv
+p
+v
+o
+v
+adv
+v
+o
+adv
+v
+s
+p
+vc
+v
+v
+o
+io
+v
+v
+v
+adv
+v
+o
+s
+v
+o
+s
+vc
+p
+adv
+o
+v
+adv
+v
+o
+o
+v
+adv
+adv
+v
+v
+o
+v
+adv
+adv
+v
+o
+v
+v
+o
+v
+adv
+v
+s
+v
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+v
+v
+adv
+v
+s
+o
+v
+v
+io
+s
+v
+s
+v
+o
+v
+s
+o
+v
+v
+v
+o
+v
+s
+v
+s
+v
+adv
+v
+v
+adv
+v
+io
+o
+s
+v
+io
+s
+v
+o
+v
+adv
+vc
+p
+adv
+adv
+s
+v
+v
+adv
+v
+s
+v
+adv
+adv
+v
+o
+s
+v
+s
+v
+v
+io
+adv
+v
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+o
+v
+adv
+v
+o
+adv
+v
+v
+io
+adv
+s
+adv
+v
+v
+v
+o
+s
+v
+o
+v
+o
+v
+p
+vc
+s
+v
+o
+v
+io
+v
+s
+vc
+io
+v
+v
+adv
+v
+s
+v
+vc
+p
+v
+adv
+adv
+v
+io
+adv
+s
+v
+o
+v
+v
+io
+v
+v
+adv
+v
+adv
+v
+o
+s
+v
+s
+v
+v
+adv
+s
+v
+v
+v
+o
+adv
+io
+s
+p
+s
+v
+io
+s
+adv
+v
+s
+vc
+p
+vc
+s
+adv
+p
+v
+adv
+v
+io
+s
+adv
+vc
+s
+p
+adv
+adv
+adv
+v
+adv
+v
+o
+adv
+io
+v
+o
+v
+v
+adv
+v
+o
+adv
+v
+v
+o
+v
+o
+v
+adv
+v
+io
+o
+v
+io
+o
+v
+adv
+adv
+o
+adv
+adv
+o
+adv
+o
+adv
+adv
+o
+v
+o
+adv
+v
+o
+v
+io
+adv
+v
+adv
+adv
+v
+v
+adv
+s
+adv
+v
+o
+v
+o
+v
+adv
+v
+o
+adv
+v
+v
+v
+o
+v
+v
+adv
+o
+v
+v
+s
+p
+vc
+s
+v
+s
+v
+v
+adv
+adv
+v
+s
+adv
+s
+v
+p
+vc
+s
+v
+p
+p
+v
+s
+v
+o
+s
+v
+s
+v
+s
+v
+v
+o
+v
+o
+adv
+adv
+o
+v
+v
+s
+io
+adv
+v
+adv
+v
+o
+s
+v
+o
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+o
+o2
+v
+o
+v
+o
+adv
+v
+adv
+o
+v
+v
+s
+s
+adv
+o
+v
+io
+v
+s
+v
+v
+o
+v
+v
+s
+io
+v
+o
+o
+v
+v
+io
+v
+io
+o
+v
+v
+io
+adv
+v
+v
+io
+o
+v
+s
+v
+o
+v
+v
+adv
+adv
+adv
+v
+v
+v
+adv
+v
+io
+adv
+o
+p
+vc
+s
+adv
+v
+adv
+v
+v
+o
+adv
+v
+s
+o
+v
+v
+o
+v
+v
+o
+adv
+v
+o
+adv
+v
+o
+io
+s
+v
+o
+io
+v
+s
+v
+v
+o
+v
+o
+adv
+v
+s
+adv
+v
+io
+o
+o
+v
+o
+v
+v
+io
+v
+s
+adv
+adv
+v
+adv
+vc
+s
+v
+v
+p
+adv
+v
+v
+v
+adv
+adv
+adv
+v
+s
+v
+v
+s
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+o
+v
+adv
+vc
+p
+adv
+v
+o
+v
+v
+o
+o2
+adv
+s
+p
+vc
+v
+io
+s
+v
+p
+vc
+s
+adv
+s
+p
+v
+o
+v
+adv
+v
+io
+o
+v
+s
+v
+v
+io
+v
+io
+s
+v
+v
+io
+v
+v
+o
+v
+io
+v
+s
+v
+io
+o
+v
+v
+v
+v
+v
+o
+v
+io
+v
+o
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+v
+v
+o
+v
+io
+v
+io
+o
+v
+io
+v
+s
+v
+v
+o
+adv
+vc
+v
+o
+p
+adv
+v
+s
+v
+adv
+v
+adv
+adv
+s
+v
+o
+v
+o
+v
+adv
+v
+s
+v
+vc
+s
+p
+s
+p
+adv
+v
+s
+v
+adv
+v
+vc
+s
+p
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+s
+v
+s
+adv
+v
+v
+p
+vc
+v
+s
+o
+v
+v
+s
+adv
+v
+adv
+v
+io
+v
+s
+vc
+adv
+v
+v
+adv
+adv
+v
+s
+adv
+adv
+adv
+v
+v
+adv
+s
+v
+adv
+v
+adv
+v
+v
+s
+adv
+adv
+v
+o
+v
+adv
+v
+adv
+adv
+v
+v
+v
+v
+v
+adv
+adv
+v
+v
+v
+o
+adv
+o
+v
+s
+v
+o
+v
+v
+adv
+s
+v
+adv
+v
+o
+s
+vc
+p
+v
+o
+s
+adv
+adv
+v
+o
+adv
+v
+v
+o
+adv
+adv
+v
+adv
+v
+s
+p
+vc
+o
+v
+v
+o
+v
+o
+s
+adv
+adv
+v
+s
+adv
+adv
+v
+o
+s
+v
+io
+adv
+v
+s
+adv
+v
+s
+adv
+o
+v
+s
+adv
+v
+adv
+adv
+v
+o
+v
+o2
+o
+v
+o
+v
+o
+v
+io
+adv
+v
+o
+o
+v
+s
+v
+v
+o
+v
+o
+adv
+v
+s
+v
+v
+s
+io
+s
+vc
+p
+o
+adv
+v
+adv
+v
+s
+o
+v
+io
+v
+o
+o
+v
+o
+v
+v
+adv
+o
+v
+io
+v
+o
+s
+v
+p
+vc
+v
+adv
+s
+v
+v
+o
+adv
+v
+vc
+v
+o
+v
+adv
+adv
+v
+o
+s
+o2
+v
+io
+adv
+s
+p
+vc
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+o
+v
+v
+adv
+adv
+adv
+v
+v
+o
+v
+adv
+v
+s
+v
+o
+adv
+s
+v
+s
+adv
+v
+v
+o
+adv
+v
+v
+adv
+v
+adv
+s
+v
+v
+adv
+v
+v
+adv
+v
+adv
+s
+v
+o
+v
+v
+adv
+s
+vc
+p
+p
+adv
+v
+o
+o
+v
+adv
+v
+io
+v
+adv
+v
+s
+adv
+vc
+p
+v
+o
+io
+v
+s
+v
+v
+io
+s
+adv
+v
+adv
+v
+io
+adv
+v
+v
+adv
+s
+v
+adv
+v
+s
+v
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+io
+o
+v
+o
+v
+io
+o
+v
+o
+adv
+adv
+v
+o
+adv
+v
+v
+o
+v
+adv
+v
+v
+io
+v
+s
+vc
+v
+210302	v
+s
+v
+s
+v
+adv
+v
+io
+io
+v
+o
+io
+v
+s
+adv
+v
+adv
+v
+v
+adv
+o
+v
+adv
+s
+v
+v
+s
+v
+adv
+adv
+s
+v
+adv
+v
+o
+v
+v
+o
+v
+io
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+v
+o
+adv
+v
+adv
+s
+p
+vc
+v
+io
+s
+adv
+o
+v
+s
+adv
+v
+adv
+adv
+v
+o
+o
+v
+s
+v
+o
+v
+io
+v
+adv
+v
+o
+v
+v
+v
+io
+v
+v
+io
+v
+o
+v
+o
+v
+o
+v
+v
+v
+v
+o
+vc
+p
+v
+o
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+v
+v
+adv
+v
+adv
+o
+adv
+v
+o
+v
+adv
+v
+adv
+s
+v
+o
+v
+io
+v
+io
+s
+v
+o
+adv
+v
+v
+adv
+v
+v
+o
+adv
+o
+adv
+v
+adv
+adv
+v
+io
+v
+v
+v
+adv
+v
+adv
+o
+adv
+v
+v
+v
+io
+adv
+v
+o
+adv
+v
+adv
+v
+v
+o
+o
+v
+adv
+v
+o
+v
+adv
+v
+adv
+v
+o
+v
+adv
+o
+v
+v
+io
+o
+o
+adv
+o
+v
+v
+o
+v
+io
+adv
+v
+v
+adv
+v
+io
+o
+v
+o
+o
+v
+v
+o
+v
+o
+adv
+v
+adv
+v
+o
+io
+v
+o
+o
+v
+v
+v
+v
+o
+s
+v
+v
+adv
+adv
+v
+o
+adv
+v
+v
+v
+adv
+o
+v
+o
+adv
+v
+adv
+adv
+v
+v
+s
+adv
+adv
+v
+o
+v
+io
+p
+s
+v
+s
+vc
+s
+v
+io
+v
+o
+s
+o
+s
+p
+s
+v
+o
+s
+p
+s
+v
+vc
+v
+s
+v
+io
+s
+vc
+p
+v
+io
+io
+v
+adv
+v
+v
+o
+v
+s
+o
+v
+v
+adv
+v
+adv
+v
+adv
+o
+v
+v
+s
+o
+v
+v
+o
+s
+v
+v
+o
+v
+o
+v
+v
+adv
+v
+o
+o
+v
+o
+adv
+v
+io
+s
+v
+adv
+v
+v
+o
+v
+o
+v
+o
+s
+v
+o
+v
+v
+o
+s
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+o
+v
+o
+o
+v
+s
+o2
+s
+v
+o
+adv
+s
+v
+o
+v
+adv
+adv
+v
+io
+v
+io
+v
+adv
+v
+s
+adv
+v
+o
+v
+s
+v
+adv
+adv
+v
+s
+o
+v
+o
+adv
+adv
+adv
+v
+adv
+s
+vc
+p
+v
+adv
+s
+adv
+v
+adv
+v
+v
+io
+s
+adv
+adv
+v
+s
+v
+io
+p
+vc
+s
+p
+vc
+v
+o
+io
+o
+io
+o
+io
+o
+adv
+v
+o
+v
+p
+vc
+v
+s
+v
+o
+v
+s
+adv
+s
+vc
+p
+v
+o
+adv
+v
+adv
+o
+v
+o
+adv
+adv
+v
+s
+adv
+v
+io
+io
+o
+v
+v
+s
+adv
+v
+o
+v
+adv
+v
+p
+vc
+adv
+v
+v
+o
+v
+adv
+v
+s
+s
+v
+v
+adv
+s
+v
+io
+s
+v
+adv
+v
+o
+adv
+v
+adv
+o
+v
+v
+v
+io
+s
+v
+v
+io
+o
+v
+v
+adv
+v
+adv
+v
+s
+p
+s
+v
+adv
+adv
+s
+v
+o
+v
+v
+v
+o
+v
+o
+o
+v
+adv
+v
+io
+s
+v
+o
+adv
+v
+o
+adv
+o
+v
+v
+o
+v
+v
+o
+v
+v
+io
+o
+v
+adv
+v
+s
+v
+io
+v
+adv
+p
+vc
+adv
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+o
+s
+adv
+v
+o
+v
+adv
+v
+v
+v
+o
+s
+v
+s
+v
+adv
+s
+v
+adv
+adv
+adv
+o
+v
+adv
+v
+o
+o
+v
+v
+o
+v
+adv
+s
+v
+io
+v
+s
+p
+v
+adv
+v
+s
+v
+v
+v
+o
+v
+s
+v
+s
+v
+o
+v
+io
+s
+v
+io
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+vc
+p
+s
+v
+v
+s
+v
+o
+v
+o
+v
+v
+s
+adv
+s
+adv
+v
+o
+adv
+s
+adv
+v
+v
+o
+v
+io
+s
+adv
+v
+v
+adv
+adv
+adv
+v
+v
+adv
+adv
+v
+s
+v
+v
+o
+v
+io
+s
+v
+adv
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+o
+v
+v
+adv
+p
+vc
+v
+o
+o
+adv
+v
+s
+v
+adv
+v
+adv
+s
+p
+v
+v
+o
+v
+io
+s
+v
+p
+vc
+vc
+p
+v
+o
+v
+o
+adv
+v
+o
+v
+io
+s
+o
+v
+adv
+o
+v
+s
+o
+v
+adv
+o
+v
+v
+o
+v
+io
+s
+v
+s
+adv
+v
+o
+v
+o
+adv
+v
+o
+s
+v
+adv
+v
+o
+p
+vc
+s
+v
+o
+adv
+v
+adv
+v
+o
+s
+adv
+vc
+p
+p
+vc
+s
+v
+o
+o2
+adv
+p
+vc
+v
+io
+adv
+v
+o
+s
+v
+o
+v
+p
+vc
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+o
+s
+v
+o
+p
+vc
+s
+adv
+v
+adv
+o
+v
+v
+adv
+s
+v
+o
+v
+o
+p
+vc
+s
+v
+adv
+adv
+o
+v
+v
+adv
+s
+v
+o
+v
+o
+p
+s
+vc
+adv
+v
+adv
+o
+v
+v
+adv
+adv
+s
+adv
+v
+s
+adv
+v
+s
+adv
+v
+p
+s
+s
+p
+vc
+adv
+o
+v
+v
+adv
+o
+v
+adv
+adv
+v
+v
+adv
+v
+adv
+s
+adv
+v
+adv
+v
+o
+v
+s
+v
+o
+v
+adv
+o
+v
+v
+o
+s
+v
+v
+io
+o
+io
+v
+s
+s
+v
+v
+s
+o
+v
+v
+s
+v
+io
+adv
+v
+io
+o
+adv
+o2
+v
+o
+adv
+v
+s
+o
+vc
+s
+p
+vc
+p
+p
+o
+s
+v
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+o
+v
+io
+s
+v
+o
+v
+o
+v
+adv
+s
+v
+o
+v
+o
+v
+v
+io
+o
+o
+v
+s
+v
+o
+v
+s
+v
+v
+io
+v
+s
+v
+adv
+adv
+v
+o
+p
+vc
+s
+v
+io
+s
+adv
+v
+o
+s
+adv
+v
+adv
+v
+o
+v
+v
+o
+adv
+v
+s
+adv
+v
+s
+v
+o
+v
+o
+o
+v
+o
+v
+s
+v
+io
+adv
+o
+v
+o2
+s
+p
+adv
+s
+o
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+v
+o
+s
+v
+io
+o
+v
+adv
+s
+v
+o
+v
+o
+v
+io
+s
+o
+v
+v
+o
+v
+v
+v
+io
+v
+o
+adv
+v
+v
+o
+s
+v
+adv
+v
+v
+o
+v
+s
+v
+io
+adv
+o
+v
+adv
+v
+s
+v
+adv
+s
+adv
+v
+v
+io
+p
+vc
+adv
+v
+p
+vc
+s
+adv
+v
+s
+adv
+v
+s
+adv
+v
+v
+adv
+s
+v
+v
+v
+o
+s
+v
+adv
+p
+adv
+adv
+s
+p
+adv
+v
+v
+s
+io
+s
+v
+o
+v
+o
+v
+s
+v
+io
+p
+vc
+s
+v
+o
+adv
+adv
+v
+o
+adv
+adv
+adv
+adv
+v
+o
+s
+vc
+p
+s
+p
+vc
+p
+v
+adv
+o
+s
+v
+v
+v
+v
+adv
+o
+v
+io
+v
+v
+adv
+v
+v
+adv
+s
+v
+io
+v
+o
+adv
+v
+o
+io
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+v
+adv
+s
+v
+io
+v
+o2
+v
+o
+v
+io
+s
+v
+io
+o
+v
+s
+v
+io
+s
+v
+io
+v
+io
+s
+adv
+s
+adv
+v
+adv
+s
+v
+io
+adv
+v
+o
+v
+v
+v
+o
+o
+s
+v
+adv
+adv
+s
+v
+v
+s
+v
+io
+v
+s
+v
+io
+o
+o
+s
+v
+v
+adv
+adv
+s
+v
+v
+v
+adv
+adv
+vc
+s
+v
+io
+v
+v
+s
+v
+v
+adv
+v
+o
+s
+v
+io
+v
+v
+v
+adv
+v
+adv
+s
+v
+adv
+p
+vc
+adv
+s
+v
+p
+vc
+adv
+vc
+p
+s
+v
+adv
+vc
+p
+vc
+p
+s
+adv
+v
+v
+v
+v
+o
+o2
+v
+adv
+v
+s
+adv
+s
+s
+v
+adv
+v
+p
+vc
+v
+v
+v
+v
+o
+v
+io
+s
+v
+s
+adv
+v
+v
+o
+v
+s
+v
+v
+o
+v
+o
+v
+io
+v
+v
+v
+o
+s
+v
+o
+v
+v
+adv
+v
+io
+s
+v
+o
+io
+v
+v
+s
+v
+io
+v
+s
+v
+io
+v
+s
+v
+o
+adv
+v
+v
+o
+adv
+v
+adv
+adv
+adv
+v
+o
+v
+io
+v
+adv
+adv
+v
+adv
+v
+v
+adv
+s
+adv
+v
+v
+o
+v
+s
+io
+v
+adv
+v
+o
+v
+s
+o
+v
+adv
+o
+v
+adv
+adv
+v
+v
+s
+v
+adv
+adv
+adv
+v
+o
+s
+adv
+v
+v
+io
+o
+v
+v
+o
+s
+v
+io
+v
+s
+v
+o
+v
+o
+adv
+v
+io
+o
+v
+adv
+s
+o
+v
+adv
+s
+o
+v
+adv
+s
+v
+v
+v
+v
+v
+adv
+v
+s
+v
+s
+p
+v
+adv
+adv
+v
+o
+p
+adv
+vc
+s
+v
+adv
+adv
+adv
+v
+s
+adv
+v
+v
+s
+adv
+v
+o
+v
+o
+v
+adv
+v
+adv
+o
+v
+adv
+o
+s
+adv
+vc
+p
+v
+v
+io
+adv
+adv
+adv
+s
+o
+v
+v
+s
+v
+adv
+v
+adv
+v
+v
+o
+v
+v
+o
+v
+o
+v
+adv
+v
+s
+v
+o
+adv
+v
+v
+io
+v
+s
+p
+vc
+adv
+s
+v
+o
+o2
+v
+s
+v
+adv
+o
+v
+v
+o
+s
+v
+adv
+adv
+v
+v
+adv
+v
+adv
+v
+s
+v
+adv
+v
+s
+v
+io
+s
+o
+v
+v
+v
+s
+v
+io
+v
+o
+v
+io
+s
+v
+io
+v
+v
+adv
+v
+adv
+v
+o
+v
+v
+v
+adv
+adv
+v
+io
+o
+v
+v
+v
+adv
+v
+v
+v
+o
+v
+adv
+s
+v
+io
+o
+v
+adv
+adv
+adv
+v
+s
+v
+adv
+s
+v
+io
+adv
+o
+v
+s
+io
+v
+o
+o
+v
+s
+v
+io
+v
+o
+o2
+v
+io
+v
+io
+adv
+o
+v
+s
+p
+vc
+p
+v
+io
+v
+adv
+v
+v
+p
+v
+adv
+adv
+v
+o
+v
+p
+v
+o
+s
+v
+o
+adv
+p
+vc
+v
+io
+v
+adv
+v
+s
+v
+io
+adv
+s
+v
+io
+adv
+o
+v
+v
+io
+adv
+v
+o
+o
+s
+v
+v
+o
+v
+o
+v
+o
+v
+o
+io
+v
+v
+adv
+adv
+o
+adv
+v
+adv
+v
+o
+v
+v
+adv
+adv
+v
+adv
+o
+o
+v
+v
+o
+v
+o
+v
+o
+v
+o
+v
+adv
+o
+v
+v
+o
+adv
+adv
+v
+v
+o
+s
+adv
+v
+s
+vc
+p
+v
+v
+o
+p
+vc
+s
+v
+v
+o
+v
+o
+adv
+o
+v
+s
+v
+v
+o
+v
+o
+io
+adv
+o
+v
+o
+v
+v
+s
+v
+adv
+adv
+v
+s
+vc
+p
+adv
+v
+o
+v
+v
+o
+v
+adv
+o
+v
+v
+o
+v
+v
+adv
+o
+o
+v
+adv
+v
+v
+io
+v
+p
+vc
+adv
+v
+adv
+adv
+v
+adv
+adv
+o
+v
+v
+v
+o
+io
+adv
+v
+adv
+v
+s
+v
+o
+v
+io
+adv
+o
+v
+v
+io
+o
+v
+s
+v
+v
+io
+p
+s
+s
+v
+io
+p
+s
+v
+io
+o
+v
+io
+o
+io
+v
+adv
+v
+adv
+s
+v
+s
+adv
+v
+v
+o
+v
+s
+v
+io
+s
+v
+v
+o
+adv
+v
+o
+v
+s
+o
+v
+o
+io
+s
+v
+s
+v
+o
+v
+adv
+v
+o
+s
+v
+o
+v
+adv
+v
+o
+s
+p
+s
+adv
+v
+o
+adv
+s
+v
+adv
+v
+p
+vc
+s
+v
+o
+o2
+v
+io
+s
+adv
+v
+adv
+v
+o
+o
+adv
+v
+v
+v
+vc
+p
+adv
+v
+adv
+v
+adv
+adv
+v
+io
+s
+v
+s
+p
+vc
+p
+p
+adv
+v
+v
+s
+v
+s
+v
+v
+adv
+v
+io
+v
+o
+p
+vc
+s
+v
+s
+s
+vc
+v
+s
+p
+vc
+v
+o
+adv
+s
+p
+v
+o
+o
+p
+adv
+s
+adv
+vc
+v
+io
+s
+adv
+adv
+v
+p
+vc
+p
+vc
+s
+adv
+s
+v
+o
+adv
+v
+o
+o
+p
+vc
+adv
+s
+v
+o
+adv
+v
+v
+io
+adv
+p
+vc
+adv
+s
+adv
+v
+o
+v
+v
+s
+v
+v
+adv
+adv
+v
+s
+s
+p
+vc
+s
+v
+adv
+v
+s
+io
+v
+adv
+v
+o
+adv
+s
+v
+o
+o2
+adv
+p
+vc
+s
+v
+o
+adv
+adv
+v
+v
+adv
+v
+adv
+v
+o
+v
+o
+adv
+o
+v
+s
+v
+o
+v
+adv
+v
+adv
+s
+v
+o
+adv
+s
+v
+o
+v
+s
+v
+s
+vc
+p
+v
+o
+v
+io
+v
+io
+s
+o
+adv
+v
+v
+adv
+s
+adv
+v
+adv
+v
+s
+adv
+o
+o
+v
+v
+v
+s
+adv
+v
+io
+s
+v
+p
+s
+v
+io
+v
+o
+adv
+v
+adv
+s
+adv
+v
+v
+s
+adv
+adv
+v
+o
+adv
+s
+v
+io
+adv
+s
+v
+p
+s
+v
+s
+v
+s
+v
+v
+io
+v
+s
+o
+v
+s
+v
+adv
+v
+s
+vc
+o
+v
+v
+o
+adv
+v
+v
+v
+adv
+s
+v
+s
+adv
+s
+adv
+v
+s
+adv
+v
+s
+p
+s
+v
+s
+o
+v
+o
+adv
+adv
+v
+adv
+v
+adv
+adv
+adv
+adv
+v
+v
+s
+v
+o
+v
+v
+o
+v
+s
+v
+io
+adv
+o
+v
+vc
+s
+v
+s
+v
+s
+o
+adv
+s
+o
+v
+s
+adv
+v
+o
+adv
+adv
+v
+adv
+s
+v
+v
+s
+v
+adv
+adv
+v
+v
+v
+adv
+s
+v
+adv
+s
+adv
+v
+v
+v
+o
+adv
+s
+adv
+v
+adv
+v
+o
+s
+io
+adv
+v
+v
+adv
+v
+adv
+v
+adv
+vc
+s
+s
+adv
+vc
+p
+adv
+o
+v
+s
+adv
+v
+adv
+v
+s
+o
+adv
+v
+s
+adv
+o
+v
+v
+o
+adv
+s
+io
+v
+p
+s
+v
+p
+adv
+v
+v
+s
+v
+o
+adv
+v
+p
+o
+s
+v
+v
+io
+o
+adv
+adv
+s
+v
+s
+adv
+v
+o
+s
+adv
+s
+v
+adv
+v
+s
+v
+adv
+adv
+adv
+v
+o
+v
+o
+adv
+adv
+adv
+v
+o
+adv
+s
+p
+vc
+v
+o
+v
+p
+s
+vc
+adv
+s
+v
+s
+v
+v
+p
+vc
+adv
+v
+io
+adv
+v
+s
+adv
+adv
+s
+v
+s
+v
+s
+adv
+v
+adv
+s
+v
+adv
+s
+adv
+s
+v
+v
+adv
+v
+p
+s
+vc
+s
+v
+o
+v
+io
+o
+io
+o
+io
+v
+v
+v
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+v
+s
+v
+o
+io
+v
+io
+v
+v
+vc
+s
+p
+v
+s
+adv
+o
+adv
+v
+v
+v
+adv
+adv
+212729	v
+s
+vc
+s
+p
+adv
+v
+s
+v
+s
+v
+o
+v
+o
+v
+adv
+s
+adv
+adv
+s
+v
+v
+s
+v
+adv
+v
+io
+v
+o
+s
+v
+v
+o
+adv
+io
+o
+v
+o
+v
+adv
+adv
+o
+v
+adv
+v
+v
+io
+adv
+v
+o
+adv
+adv
+v
+o
+v
+v
+v
+v
+o
+adv
+v
+io
+adv
+v
+s
+adv
+s
+o
+v
+s
+v
+adv
+s
+v
+adv
+o
+v
+io
+s
+v
+v
+v
+io
+o
+v
+v
+adv
+o
+adv
+v
+adv
+o
+v
+v
+io
+s
+adv
+v
+v
+v
+v
+o
+v
+o
+v
+io
+v
+adv
+v
+o
+s
+o
+v
+v
+o
+adv
+v
+v
+io
+s
+v
+p
+vc
+s
+adv
+o
+adv
+v
+s
+io
+v
+o
+v
+adv
+v
+io
+v
+s
+v
+adv
+v
+v
+io
+v
+o
+s
+v
+v
+adv
+s
+s
+v
+v
+io
+s
+v
+o
+v
+adv
+v
+v
+v
+io
+adv
+s
+s
+v
+io
+p
+v
+adv
+adv
+s
+v
+v
+adv
+s
+adv
+s
+v
+p
+adv
+adv
+v
+s
+v
+s
+v
+o
+v
+v
+v
+io
+v
+v
+s
+vc
+p
+v
+o
+v
+v
+io
+v
+adv
+s
+v
+io
+s
+vc
+p
+v
+adv
+v
+io
+adv
+adv
+v
+adv
+adv
+o
+v
+adv
+adv
+v
+v
+adv
+v
+io
+s
+s
+v
+v
+v
+o
+s
+v
+adv
+v
+s
+v
+adv
+adv
+s
+v
+io
+s
+v
+adv
+s
+v
+io
+s
+v
+io
+s
+adv
+adv
+adv
+s
+v
+adv
+o
+v
+s
+adv
+v
+v
+s
+v
+adv
+adv
+o
+v
+adv
+s
+v
+v
+adv
+s
+p
+v
+io
+v
+adv
+v
+v
+o
+adv
+v
+v
+v
+v
+io
+p
+vc
+s
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+v
+p
+vc
+v
+adv
+s
+v
+s
+p
+adv
+v
+o
+adv
+o
+s
+v
+o
+s
+v
+v
+s
+v
+v
+io
+v
+adv
+v
+adv
+v
+v
+v
+adv
+v
+adv
+s
+p
+s
+p
+adv
+v
+v
+o
+v
+adv
+v
+v
+s
+v
+s
+adv
+v
+o
+v
+io
+v
+adv
+v
+io
+v
+adv
+v
+v
+v
+s
+v
+s
+adv
+v
+v
+v
+o
+v
+adv
+adv
+s
+v
+v
+s
+adv
+s
+adv
+v
+v
+o
+o
+io
+v
+o
+v
+p
+vc
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+v
+o
+s
+v
+o
+io
+v
+o
+s
+v
+v
+o
+v
+o
+v
+o
+v
+s
+v
+io
+adv
+v
+adv
+v
+o
+adv
+vc
+p
+adv
+v
+adv
+v
+o
+v
+s
+v
+o
+v
+s
+s
+v
+o
+v
+o
+adv
+v
+o
+s
+v
+o
+adv
+v
+v
+o
+adv
+v
+s
+s
+adv
+v
+o
+adv
+adv
+v
+adv
+s
+v
+adv
+o
+adv
+v
+o
+adv
+v
+s
+v
+adv
+p
+s
+adv
+vc
+s
+v
+v
+adv
+v
+s
+v
+s
+v
+s
+v
+o
+adv
+o
+v
+adv
+adv
+p
+vc
+s
+v
+s
+adv
+v
+o
+v
+adv
+v
+o
+o
+s
+adv
+v
+s
+v
+adv
+v
+o
+adv
+s
+v
+o
+v
+io
+s
+vc
+p
+s
+v
+s
+vc
+v
+s
+adv
+v
+v
+adv
+s
+v
+o
+v
+adv
+adv
+o
+v
+v
+o
+s
+io
+v
+s
+v
+s
+p
+vc
+adv
+v
+s
+o
+v
+o
+v
+o
+v
+o
+v
+io
+v
+s
+adv
+o
+v
+vc
+s
+adv
+p
+v
+s
+v
+s
+v
+v
+o
+v
+s
+p
+vc
+s
+v
+v
+v
+v
+s
+o
+v
+v
+adv
+adv
+s
+v
+o
+v
+adv
+v
+v
+s
+p
+vc
+s
+adv
+v
+adv
+adv
+v
+v
+io
+adv
+p
+vc
+p
+vc
+s
+v
+v
+v
+adv
+v
+o
+v
+adv
+adv
+s
+v
+v
+s
+o
+v
+io
+s
+adv
+s
+v
+adv
+adv
+o
+v
+v
+v
+adv
+adv
+o
+v
+s
+adv
+v
+o
+v
+v
+io
+v
+o
+s
+s
+vc
+p
+s
+v
+io
+v
+s
+v
+v
+o
+s
+o2
+s
+adv
+v
+o
+v
+adv
+v
+o
+o2
+o
+v
+s
+adv
+o
+v
+v
+s
+adv
+v
+io
+o
+v
+vc
+p
+adv
+s
+adv
+o
+v
+v
+s
+v
+v
+v
+io
+s
+v
+io
+v
+v
+v
+io
+o
+v
+adv
+v
+o
+s
+s
+v
+o
+adv
+o
+v
+io
+s
+adv
+v
+v
+io
+o
+v
+o
+v
+o2
+s
+adv
+v
+v
+o
+s
+v
+io
+o
+v
+s
+adv
+v
+v
+o
+s
+v
+io
+o
+v
+v
+io
+o
+v
+o
+v
+v
+s
+v
+o
+adv
+s
+vc
+p
+v
+o
+v
+o
+o2
+v
+io
+v
+o
+v
+v
+o
+v
+v
+o
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+o2
+v
+o
+o2
+v
+o
+v
+o
+v
+o
+v
+v
+adv
+v
+o
+v
+o
+adv
+s
+vc
+p
+v
+io
+o
+v
+s
+adv
+v
+v
+o
+v
+o
+v
+o
+adv
+s
+o
+v
+vc
+p
+v
+o
+s
+adv
+v
+o
+o
+adv
+o
+adv
+v
+v
+o
+v
+o
+v
+v
+o
+v
+adv
+v
+o
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+o
+v
+o
+adv
+v
+v
+s
+v
+adv
+adv
+v
+v
+v
+adv
+v
+o
+v
+s
+s
+v
+adv
+adv
+adv
+v
+s
+adv
+adv
+v
+s
+vc
+adv
+v
+o
+s
+v
+v
+v
+o
+v
+v
+s
+v
+o
+adv
+v
+adv
+v
+o
+v
+v
+v
+v
+s
+v
+o
+s
+v
+o
+v
+s
+v
+adv
+adv
+v
+s
+v
+adv
+adv
+v
+v
+adv
+s
+p
+vc
+v
+s
+adv
+v
+p
+s
+s
+vc
+p
+v
+o
+v
+o
+v
+adv
+adv
+adv
+s
+v
+vc
+s
+vc
+p
+v
+s
+o
+v
+v
+adv
+v
+o
+s
+v
+adv
+v
+v
+o
+v
+o
+adv
+v
+v
+adv
+v
+o
+io
+v
+o
+v
+o
+v
+adv
+v
+o
+adv
+s
+adv
+v
+o
+adv
+s
+v
+adv
+v
+v
+s
+s
+v
+o
+v
+v
+o
+adv
+adv
+v
+adv
+v
+s
+v
+adv
+s
+v
+io
+o
+adv
+v
+v
+v
+s
+vc
+p
+v
+adv
+v
+s
+v
+adv
+v
+o
+v
+s
+v
+io
+adv
+v
+o
+v
+v
+v
+adv
+vc
+p
+v
+p
+adv
+v
+o
+v
+v
+io
+v
+adv
+adv
+adv
+o
+v
+v
+io
+v
+v
+adv
+v
+o
+s
+io
+o
+v
+v
+o
+v
+io
+adv
+v
+adv
+s
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+s
+v
+v
+p
+vc
+v
+v
+s
+v
+v
+v
+adv
+v
+adv
+s
+v
+v
+adv
+v
+adv
+s
+v
+v
+io
+adv
+o
+v
+adv
+v
+io
+v
+v
+o
+v
+s
+v
+adv
+v
+v
+io
+v
+adv
+v
+o
+io
+v
+v
+v
+v
+v
+s
+v
+v
+adv
+o
+v
+adv
+v
+o
+v
+o
+v
+adv
+o
+v
+adv
+o
+v
+p
+vc
+s
+adv
+v
+io
+v
+adv
+v
+adv
+s
+v
+v
+adv
+s
+v
+o
+v
+adv
+v
+s
+v
+v
+o
+adv
+v
+adv
+v
+io
+adv
+p
+vc
+adv
+v
+adv
+v
+adv
+o
+adv
+adv
+io
+v
+v
+o
+adv
+v
+v
+adv
+adv
+p
+p
+s
+adv
+p
+s
+p
+vc
+p
+s
+adv
+v
+adv
+adv
+adv
+vc
+p
+s
+vc
+s
+p
+s
+adv
+v
+adv
+v
+s
+adv
+adv
+adv
+v
+v
+v
+adv
+s
+adv
+adv
+v
+io
+s
+v
+adv
+v
+s
+v
+s
+v
+adv
+v
+adv
+s
+adv
+v
+v
+s
+s
+v
+o
+io
+v
+o
+o2
+vc
+s
+p
+s
+adv
+v
+vc
+p
+adv
+o
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+s
+v
+adv
+adv
+v
+o
+adv
+o
+adv
+v
+io
+o
+v
+v
+s
+adv
+adv
+v
+o
+s
+vc
+p
+s
+v
+adv
+v
+s
+v
+io
+s
+vc
+p
+v
+adv
+v
+v
+adv
+v
+io
+o
+vc
+v
+adv
+v
+v
+adv
+adv
+v
+s
+adv
+adv
+adv
+v
+s
+v
+adv
+s
+o
+v
+adv
+v
+adv
+s
+v
+adv
+v
+v
+io
+v
+o
+v
+adv
+s
+io
+vc
+p
+v
+v
+s
+v
+adv
+adv
+v
+s
+v
+o
+adv
+v
+adv
+io
+v
+s
+adv
+adv
+v
+v
+o
+adv
+adv
+v
+s
+adv
+adv
+adv
+s
+p
+adv
+v
+io
+adv
+s
+p
+s
+p
+v
+adv
+v
+v
+v
+s
+p
+s
+adv
+v
+v
+p
+vc
+s
+v
+s
+io
+adv
+v
+v
+o
+adv
+v
+adv
+v
+o
+v
+o
+o2
+s
+vc
+p
+p
+vc
+v
+io
+s
+o
+v
+adv
+adv
+adv
+p
+vc
+s
+v
+s
+adv
+adv
+v
+s
+o
+adv
+v
+v
+s
+v
+io
+s
+v
+adv
+s
+v
+o
+s
+v
+vc
+p
+s
+v
+o
+adv
+s
+p
+vc
+adv
+vc
+p
+adv
+v
+adv
+s
+v
+s
+v
+p
+v
+adv
+adv
+v
+adv
+s
+v
+s
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+v
+o
+s
+v
+s
+adv
+v
+adv
+s
+v
+adv
+v
+v
+s
+adv
+v
+s
+p
+adv
+s
+v
+s
+adv
+v
+s
+adv
+v
+adv
+s
+adv
+p
+v
+v
+s
+v
+io
+adv
+v
+s
+v
+s
+o
+v
+s
+adv
+v
+adv
+adv
+v
+o
+s
+v
+io
+o
+s
+p
+s
+s
+adv
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+v
+adv
+v
+v
+o2
+v
+o
+v
+o
+v
+adv
+io
+adv
+v
+s
+adv
+adv
+v
+adv
+io
+v
+s
+v
+s
+v
+o
+v
+s
+v
+s
+o
+adv
+v
+adv
+v
+adv
+v
+v
+o
+v
+o
+adv
+o2
+v
+s
+v
+adv
+vc
+p
+v
+adv
+vc
+p
+s
+v
+adv
+v
+io
+p
+v
+vc
+s
+v
+o
+v
+v
+p
+vc
+s
+v
+s
+v
+s
+adv
+s
+v
+v
+o
+v
+adv
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+adv
+v
+p
+s
+vc
+s
+vc
+p
+s
+v
+adv
+v
+v
+p
+s
+v
+v
+o
+io
+v
+o
+io
+adv
+v
+adv
+o
+adv
+v
+o
+v
+o
+adv
+v
+o
+o
+v
+adv
+v
+io
+adv
+adv
+v
+v
+o
+adv
+adv
+adv
+s
+p
+vc
+v
+adv
+v
+o
+v
+o
+io
+adv
+adv
+adv
+v
+o
+s
+adv
+v
+adv
+v
+v
+o
+adv
+s
+v
+v
+adv
+vc
+p
+adv
+v
+adv
+v
+s
+adv
+v
+s
+s
+p
+vc
+v
+adv
+s
+v
+s
+v
+s
+adv
+v
+s
+adv
+s
+vc
+p
+adv
+vc
+s
+p
+v
+adv
+v
+io
+vc
+p
+v
+adv
+vc
+s
+p
+v
+s
+v
+s
+v
+o
+v
+o
+v
+o
+adv
+adv
+vc
+p
+s
+adv
+s
+vc
+p
+v
+v
+o
+adv
+s
+v
+io
+s
+v
+o
+v
+o
+v
+io
+s
+adv
+v
+v
+io
+s
+vc
+p
+v
+io
+adv
+s
+vc
+p
+adv
+s
+adv
+p
+v
+s
+v
+v
+adv
+adv
+v
+adv
+s
+v
+o
+v
+s
+adv
+p
+adv
+s
+p
+v
+v
+adv
+adv
+s
+s
+v
+adv
+v
+adv
+v
+v
+o
+s
+v
+io
+v
+v
+v
+o
+s
+v
+adv
+v
+v
+adv
+v
+io
+adv
+s
+v
+v
+adv
+v
+adv
+adv
+s
+o
+v
+o
+v
+adv
+v
+s
+o
+adv
+o
+v
+adv
+v
+s
+v
+o
+vc
+s
+p
+v
+adv
+adv
+v
+s
+adv
+v
+s
+adv
+v
+o
+adv
+v
+io
+v
+adv
+s
+v
+o
+p
+adv
+vc
+v
+o
+adv
+v
+adv
+o
+s
+vc
+p
+adv
+s
+p
+s
+p
+v
+o
+s
+vc
+p
+io
+adv
+adv
+v
+o
+v
+o
+v
+adv
+adv
+adv
+v
+s
+o
+v
+s
+adv
+v
+adv
+s
+v
+o
+adv
+v
+o
+v
+adv
+v
+o
+adv
+adv
+v
+s
+o
+o
+v
+adv
+s
+adv
+v
+adv
+v
+o
+s
+v
+adv
+s
+v
+adv
+v
+adv
+v
+s
+v
+adv
+s
+v
+s
+s
+v
+adv
+v
+adv
+adv
+adv
+s
+p
+adv
+s
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+v
+o
+v
+adv
+io
+v
+o
+v
+o
+v
+adv
+s
+v
+v
+v
+adv
+s
+vc
+p
+v
+s
+adv
+adv
+adv
+vc
+p
+v
+s
+adv
+v
+o
+adv
+v
+s
+v
+s
+adv
+adv
+v
+s
+v
+s
+vc
+p
+v
+o
+v
+o
+adv
+adv
+v
+v
+adv
+v
+o
+v
+adv
+v
+o
+s
+adv
+v
+adv
+v
+o
+v
+o
+v
+s
+v
+o
+adv
+v
+o
+v
+v
+adv
+s
+adv
+v
+io
+adv
+s
+v
+v
+o
+v
+adv
+p
+v
+o
+adv
+v
+p
+v
+vc
+s
+s
+adv
+v
+o
+o
+v
+io
+v
+adv
+v
+adv
+io
+s
+v
+o
+adv
+s
+v
+adv
+adv
+adv
+v
+s
+adv
+v
+adv
+s
+s
+v
+adv
+s
+adv
+v
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+o
+v
+adv
+s
+v
+adv
+v
+o
+o2
+v
+o
+s
+v
+s
+v
+v
+s
+adv
+s
+adv
+v
+s
+o
+v
+io
+v
+v
+adv
+s
+v
+io
+v
+adv
+v
+v
+o
+adv
+v
+v
+adv
+o2
+v
+o
+v
+io
+v
+s
+adv
+v
+o
+io
+adv
+s
+adv
+v
+s
+adv
+v
+o
+v
+adv
+v
+v
+o
+s
+v
+o
+v
+v
+v
+io
+v
+o
+v
+adv
+v
+v
+o
+adv
+v
+v
+s
+v
+v
+adv
+o
+v
+s
+v
+adv
+o
+adv
+v
+io
+v
+v
+o
+s
+v
+v
+o
+v
+s
+v
+io
+o
+v
+v
+v
+adv
+v
+s
+v
+s
+adv
+adv
+215027	s
+vc
+p
+v
+v
+io
+s
+o
+s
+adv
+v
+o
+v
+adv
+adv
+vc
+p
+v
+o
+s
+o
+v
+adv
+s
+p
+v
+o
+v
+o
+adv
+o
+v
+adv
+o
+v
+v
+o
+s
+v
+adv
+adv
+o
+v
+s
+v
+o
+adv
+v
+o
+adv
+v
+adv
+v
+s
+s
+v
+v
+v
+s
+v
+s
+adv
+adv
+adv
+s
+adv
+v
+s
+vc
+p
+adv
+v
+s
+adv
+vc
+p
+v
+s
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+s
+v
+v
+io
+s
+p
+vc
+v
+io
+vc
+p
+v
+adv
+s
+v
+adv
+adv
+v
+s
+v
+o
+v
+io
+o
+adv
+v
+io
+s
+io
+v
+o
+io
+v
+o
+v
+v
+o
+s
+v
+adv
+vc
+p
+s
+v
+s
+v
+io
+v
+o
+215169	o
+v
+v
+o
+adv
+v
+adv
+v
+io
+p
+vc
+v
+o
+adv
+adv
+v
+io
+v
+adv
+v
+o
+adv
+v
+o
+215194	v
+adv
+o
+v
+v
+io
+s
+v
+adv
+v
+o
+v
+o
+s
+v
+adv
+adv
+v
+s
+adv
+adv
+s
+v
+adv
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+v
+v
+io
+s
+v
+o
+v
+o
+adv
+s
+p
+adv
+v
+o
+v
+io
+v
+o
+v
+io
+o
+io
+o
+v
+v
+adv
+v
+o
+v
+o
+v
+io
+v
+s
+o
+v
+v
+adv
+adv
+v
+s
+adv
+s
+v
+io
+v
+adv
+v
+adv
+v
+p
+vc
+s
+v
+adv
+adv
+v
+io
+o
+v
+o
+s
+v
+v
+adv
+v
+adv
+adv
+v
+v
+io
+s
+p
+vc
+adv
+adv
+v
+io
+s
+vc
+p
+adv
+adv
+v
+s
+adv
+adv
+vc
+s
+p
+adv
+v
+s
+adv
+adv
+adv
+s
+vc
+adv
+p
+s
+v
+adv
+s
+v
+s
+adv
+v
+o
+v
+v
+o
+adv
+v
+o
+adv
+adv
+s
+v
+v
+o
+s
+v
+adv
+v
+v
+adv
+o
+adv
+v
+adv
+p
+vc
+s
+p
+vc
+s
+v
+o
+v
+adv
+s
+p
+v
+v
+o
+v
+o
+p
+vc
+p
+v
+o
+s
+v
+v
+v
+adv
+v
+o
+s
+adv
+v
+adv
+adv
+v
+o
+v
+s
+adv
+v
+adv
+v
+p
+s
+adv
+v
+io
+v
+v
+s
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+o
+adv
+v
+v
+o
+v
+s
+s
+s
+v
+v
+adv
+v
+o
+adv
+s
+io
+o
+v
+v
+o
+v
+s
+adv
+v
+v
+s
+vc
+p
+v
+adv
+v
+s
+v
+v
+p
+s
+vc
+v
+s
+v
+v
+adv
+s
+v
+o
+v
+adv
+v
+o
+adv
+v
+adv
+s
+v
+adv
+io
+v
+s
+v
+o
+adv
+v
+adv
+v
+adv
+s
+v
+o
+v
+o
+s
+adv
+v
+s
+v
+adv
+s
+adv
+v
+v
+o
+v
+adv
+s
+vc
+p
+v
+s
+adv
+v
+adv
+v
+adv
+v
+o
+v
+v
+v
+adv
+v
+adv
+v
+o
+adv
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+o
+o
+v
+v
+o
+v
+s
+v
+io
+v
+v
+o
+v
+v
+o
+v
+s
+v
+s
+v
+adv
+v
+v
+adv
+p
+vc
+s
+v
+o
+adv
+o
+v
+adv
+o
+s
+vc
+p
+adv
+v
+adv
+s
+adv
+v
+adv
+o
+v
+o
+adv
+v
+o
+v
+o
+v
+adv
+vc
+s
+p
+v
+s
+v
+o
+v
+adv
+v
+o
+v
+v
+v
+o
+v
+v
+o
+v
+o
+v
+v
+v
+adv
+s
+v
+adv
+s
+v
+io
+io
+v
+v
+v
+o
+io
+v
+adv
+v
+s
+adv
+v
+adv
+s
+v
+s
+v
+v
+adv
+s
+adv
+v
+v
+adv
+s
+s
+adv
+s
+v
+adv
+v
+s
+s
+v
+adv
+s
+v
+o
+v
+v
+adv
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+o
+adv
+adv
+adv
+v
+o
+v
+v
+io
+s
+v
+v
+s
+v
+p
+vc
+s
+v
+o
+s
+v
+o
+v
+adv
+s
+v
+s
+o
+v
+v
+adv
+adv
+v
+adv
+s
+vc
+p
+v
+v
+io
+s
+v
+v
+v
+v
+s
+o
+v
+adv
+v
+o
+v
+v
+io
+v
+v
+v
+o
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+v
+o
+s
+v
+o
+v
+o
+v
+adv
+v
+v
+o
+adv
+adv
+v
+v
+s
+adv
+p
+v
+adv
+v
+io
+v
+o
+v
+o
+v
+v
+o
+v
+o
+s
+io
+adv
+v
+s
+s
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+s
+v
+adv
+o
+o
+v
+v
+adv
+v
+v
+v
+o
+o
+adv
+s
+v
+adv
+s
+v
+adv
+o
+v
+adv
+s
+s
+s
+v
+adv
+v
+s
+adv
+adv
+s
+p
+vc
+v
+v
+v
+s
+v
+adv
+s
+adv
+v
+adv
+v
+o
+adv
+s
+o
+adv
+v
+v
+adv
+adv
+o
+v
+adv
+adv
+v
+s
+s
+v
+o
+adv
+adv
+v
+s
+o
+s
+v
+s
+v
+s
+adv
+p
+s
+v
+o
+v
+o
+v
+s
+p
+vc
+v
+adv
+v
+s
+adv
+s
+o
+v
+adv
+s
+v
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+v
+s
+adv
+v
+o
+v
+s
+v
+s
+p
+vc
+v
+adv
+o
+v
+v
+v
+io
+o
+adv
+v
+v
+adv
+s
+v
+io
+p
+vc
+s
+v
+adv
+v
+s
+adv
+v
+vc
+s
+p
+s
+vc
+p
+v
+o
+s
+adv
+v
+v
+v
+o
+s
+v
+o
+v
+io
+o2
+v
+o
+v
+v
+adv
+v
+v
+v
+s
+adv
+v
+o
+v
+adv
+v
+v
+o
+v
+v
+v
+o
+v
+io
+v
+o
+s
+v
+v
+s
+s
+v
+adv
+v
+adv
+o
+v
+io
+v
+adv
+v
+s
+adv
+v
+adv
+v
+s
+v
+o
+v
+adv
+o
+o
+o2
+v
+o
+adv
+v
+o2
+vc
+p
+s
+vc
+p
+v
+adv
+v
+adv
+s
+s
+v
+v
+o
+v
+adv
+v
+adv
+v
+s
+v
+v
+o
+s
+adv
+v
+v
+o
+s
+v
+o
+adv
+v
+p
+s
+p
+vc
+s
+p
+v
+adv
+v
+p
+v
+adv
+v
+p
+vc
+v
+o
+s
+v
+o
+v
+v
+o
+o
+adv
+v
+adv
+v
+s
+p
+adv
+adv
+v
+io
+s
+s
+io
+v
+o
+s
+io
+v
+adv
+v
+v
+adv
+v
+v
+o
+adv
+v
+s
+adv
+v
+io
+s
+io
+v
+v
+v
+o
+adv
+v
+v
+o
+v
+v
+o
+v
+adv
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+o
+o
+adv
+v
+io
+v
+o
+v
+adv
+v
+o
+adv
+v
+v
+v
+io
+s
+v
+io
+adv
+v
+v
+o
+s
+p
+vc
+s
+v
+o
+v
+adv
+v
+v
+o
+s
+p
+vc
+s
+o
+v
+v
+adv
+adv
+v
+v
+s
+p
+vc
+s
+io
+v
+v
+o
+v
+o
+v
+v
+o
+v
+vc
+s
+p
+vc
+p
+s
+p
+vc
+adv
+vc
+p
+s
+p
+vc
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+v
+v
+v
+v
+io
+o
+v
+v
+v
+v
+adv
+adv
+v
+v
+io
+v
+o
+io
+v
+s
+o
+v
+s
+adv
+v
+adv
+vc
+s
+p
+s
+v
+vc
+p
+adv
+v
+o
+o
+adv
+v
+adv
+v
+v
+io
+v
+v
+o
+s
+o
+adv
+v
+v
+adv
+o
+adv
+adv
+v
+o
+v
+adv
+s
+o
+adv
+s
+v
+o
+s
+adv
+v
+adv
+adv
+v
+o
+adv
+o
+v
+s
+adv
+v
+o
+s
+adv
+v
+o
+adv
+v
+s
+adv
+o
+v
+adv
+v
+o
+v
+v
+adv
+v
+o
+v
+o
+v
+io
+adv
+vc
+p
+p
+vc
+v
+o
+s
+v
+v
+v
+o
+adv
+s
+v
+v
+s
+o
+adv
+v
+v
+o
+adv
+adv
+v
+s
+v
+adv
+v
+p
+vc
+adv
+v
+o
+adv
+adv
+o
+v
+s
+adv
+v
+vc
+s
+p
+v
+o
+adv
+v
+adv
+s
+adv
+v
+v
+v
+s
+vc
+adv
+p
+v
+adv
+v
+adv
+o
+v
+o
+v
+v
+o
+s
+v
+adv
+v
+o
+adv
+v
+p
+vc
+io
+v
+o
+v
+o
+o
+s
+v
+io
+s
+v
+adv
+adv
+s
+adv
+v
+adv
+v
+o
+s
+v
+io
+adv
+v
+adv
+p
+vc
+adv
+v
+adv
+o
+v
+adv
+v
+v
+adv
+v
+s
+s
+p
+vc
+adv
+v
+v
+adv
+o
+v
+io
+v
+v
+io
+v
+v
+io
+v
+o
+v
+v
+o
+s
+v
+o
+v
+io
+v
+o
+v
+v
+io
+adv
+adv
+o
+v
+v
+adv
+v
+v
+s
+v
+v
+adv
+v
+adv
+vc
+p
+v
+adv
+s
+v
+adv
+v
+s
+v
+s
+vc
+p
+s
+vc
+p
+v
+o
+s
+v
+adv
+v
+io
+adv
+v
+v
+v
+o
+v
+v
+v
+io
+v
+v
+v
+s
+v
+v
+v
+o
+io
+v
+s
+o
+v
+o
+v
+s
+v
+adv
+v
+s
+o
+v
+s
+adv
+v
+io
+s
+adv
+v
+o
+s
+v
+adv
+v
+s
+vc
+v
+o
+v
+v
+adv
+s
+v
+s
+v
+o
+adv
+v
+s
+vc
+v
+o
+v
+adv
+v
+o
+adv
+io
+v
+v
+v
+v
+io
+v
+v
+io
+o
+s
+v
+s
+v
+s
+v
+s
+v
+s
+v
+s
+v
+p
+vc
+s
+adv
+v
+adv
+v
+s
+v
+v
+adv
+adv
+o
+v
+adv
+v
+o
+adv
+v
+o
+v
+v
+o
+adv
+v
+s
+adv
+v
+p
+vc
+o
+v
+v
+o
+v
+io
+o
+s
+vc
+adv
+v
+v
+o
+adv
+s
+v
+o
+adv
+v
+io
+p
+adv
+adv
+s
+vc
+s
+p
+adv
+vc
+s
+v
+v
+o
+v
+adv
+s
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+adv
+vc
+p
+p
+vc
+adv
+v
+v
+io
+s
+v
+v
+io
+adv
+v
+v
+adv
+v
+v
+s
+adv
+v
+o
+v
+o
+v
+o
+v
+v
+s
+v
+v
+v
+v
+p
+v
+s
+adv
+v
+s
+o
+v
+adv
+v
+adv
+v
+v
+s
+vc
+adv
+p
+v
+v
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+v
+v
+o
+adv
+v
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+adv
+v
+s
+vc
+p
+v
+p
+s
+s
+v
+o
+p
+vc
+v
+s
+v
+adv
+v
+io
+o
+v
+s
+v
+v
+s
+vc
+p
+s
+v
+o
+s
+o
+adv
+v
+s
+v
+io
+v
+s
+adv
+v
+o
+v
+s
+v
+v
+io
+o
+v
+s
+v
+io
+adv
+v
+v
+adv
+io
+v
+v
+o
+v
+adv
+o
+io
+adv
+adv
+v
+s
+adv
+v
+o
+adv
+v
+o
+io
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+v
+o
+adv
+o
+adv
+v
+s
+adv
+v
+o
+adv
+v
+io
+v
+s
+v
+adv
+io
+s
+v
+adv
+v
+v
+io
+v
+s
+v
+v
+v
+adv
+p
+s
+vc
+s
+o
+v
+v
+adv
+s
+v
+o
+v
+adv
+v
+adv
+s
+v
+adv
+o
+s
+p
+s
+adv
+vc
+p
+adv
+s
+v
+s
+v
+o
+adv
+v
+adv
+v
+s
+s
+v
+adv
+v
+adv
+v
+v
+v
+o
+adv
+v
+s
+s
+adv
+v
+adv
+v
+s
+v
+o
+s
+v
+adv
+v
+v
+adv
+adv
+v
+o
+s
+v
+adv
+v
+s
+v
+o
+s
+v
+adv
+v
+v
+o
+o
+v
+v
+v
+o
+v
+v
+v
+o
+s
+p
+s
+vc
+s
+v
+io
+v
+v
+o
+io
+adv
+v
+adv
+v
+v
+adv
+v
+vc
+p
+s
+s
+vc
+p
+s
+vc
+v
+adv
+v
+s
+v
+o
+adv
+adv
+v
+v
+s
+s
+v
+adv
+v
+o
+s
+o
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+v
+s
+vc
+v
+adv
+v
+v
+adv
+v
+s
+vc
+s
+adv
+v
+o
+v
+v
+adv
+s
+o
+v
+v
+o
+adv
+adv
+v
+adv
+v
+v
+v
+o
+p
+vc
+s
+adv
+p
+vc
+s
+adv
+v
+adv
+v
+v
+adv
+v
+s
+v
+v
+io
+s
+adv
+v
+s
+o
+v
+v
+v
+adv
+v
+adv
+s
+adv
+v
+v
+o
+adv
+v
+io
+s
+v
+adv
+v
+v
+o
+s
+v
+v
+adv
+s
+vc
+o
+v
+adv
+s
+v
+adv
+s
+v
+adv
+v
+adv
+v
+v
+s
+v
+v
+s
+adv
+v
+v
+v
+v
+o
+v
+v
+s
+v
+v
+o
+v
+v
+s
+v
+io
+p
+s
+v
+v
+v
+adv
+p
+s
+vc
+io
+v
+v
+o
+v
+adv
+s
+vc
+p
+v
+o
+adv
+v
+s
+v
+o
+adv
+adv
+v
+o
+adv
+adv
+v
+adv
+v
+o
+v
+v
+adv
+adv
+v
+s
+p
+v
+o
+adv
+o
+v
+v
+io
+v
+adv
+adv
+v
+o
+v
+adv
+v
+v
+o
+v
+adv
+adv
+v
+o
+s
+p
+adv
+s
+vc
+s
+v
+p
+v
+s
+adv
+v
+o
+adv
+v
+io
+adv
+v
+vc
+p
+s
+v
+adv
+v
+o
+v
+io
+adv
+v
+v
+io
+v
+s
+adv
+v
+adv
+v
+s
+adv
+adv
+v
+v
+v
+v
+v
+v
+adv
+v
+v
+v
+v
+adv
+v
+v
+adv
+s
+v
+v
+v
+adv
+v
+v
+io
+v
+adv
+v
+v
+v
+s
+s
+v
+adv
+adv
+v
+s
+v
+adv
+v
+v
+o
+s
+adv
+v
+s
+vc
+p
+v
+o
+v
+v
+adv
+v
+o
+io
+v
+s
+v
+adv
+v
+o
+v
+io
+s
+adv
+v
+s
+v
+o
+s
+s
+o
+v
+adv
+s
+p
+s
+p
+vc
+v
+adv
+v
+s
+v
+adv
+s
+vc
+p
+s
+v
+adv
+v
+s
+s
+v
+o
+vc
+p
+adv
+s
+adv
+v
+adv
+v
+v
+adv
+v
+o
+adv
+v
+s
+v
+s
+p
+v
+o
+v
+s
+v
+s
+s
+v
+o
+v
+s
+v
+v
+o
+s
+s
+v
+s
+v
+adv
+v
+s
+adv
+v
+v
+v
+v
+adv
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+s
+v
+io
+s
+v
+o
+v
+adv
+adv
+s
+v
+v
+s
+adv
+v
+v
+s
+adv
+v
+o
+s
+v
+v
+io
+adv
+v
+adv
+v
+v
+v
+adv
+adv
+v
+v
+s
+adv
+adv
+o
+s
+o
+s
+v
+adv
+v
+v
+v
+v
+o
+v
+v
+s
+v
+o
+v
+v
+v
+v
+s
+v
+adv
+v
+io
+v
+v
+v
+s
+s
+v
+io
+io
+v
+v
+v
+o
+v
+io
+o
+adv
+o
+v
+v
+o
+v
+o
+v
+v
+adv
+o
+v
+adv
+o
+o
+o
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+s
+adv
+v
+o
+v
+adv
+o
+adv
+v
+adv
+v
+v
+adv
+adv
+v
+s
+o
+v
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+s
+v
+adv
+s
+v
+v
+s
+o
+s
+v
+p
+vc
+adv
+v
+o
+v
+v
+o
+v
+s
+v
+io
+o
+v
+v
+o
+v
+adv
+adv
+vc
+p
+s
+v
+v
+o
+v
+o
+v
+io
+adv
+o
+v
+v
+s
+v
+v
+v
+s
+v
+io
+v
+o
+v
+adv
+v
+v
+o
+adv
+p
+vc
+v
+adv
+v
+io
+s
+v
+s
+v
+adv
+vc
+p
+s
+s
+v
+s
+v
+adv
+o
+vc
+p
+s
+v
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+v
+io
+v
+io
+v
+v
+s
+v
+s
+v
+adv
+v
+adv
+s
+adv
+v
+adv
+s
+v
+o
+v
+p
+s
+v
+s
+vc
+s
+v
+v
+o
+o
+s
+o
+s
+s
+v
+v
+io
+s
+p
+s
+v
+vc
+s
+v
+v
+p
+s
+v
+o
+v
+io
+v
+o
+v
+v
+s
+o
+v
+v
+adv
+v
+adv
+v
+v
+adv
+s
+v
+adv
+v
+v
+o
+v
+o
+adv
+v
+o
+s
+v
+o
+v
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+o
+v
+s
+v
+o
+o
+s
+v
+o
+o
+s
+v
+v
+adv
+v
+io
+adv
+v
+adv
+v
+s
+adv
+v
+o
+v
+o
+v
+adv
+adv
+v
+o
+v
+adv
+v
+v
+adv
+v
+s
+s
+p
+s
+p
+v
+s
+v
+adv
+s
+vc
+p
+s
+v
+adv
+v
+o
+v
+v
+adv
+s
+adv
+v
+v
+o
+v
+adv
+v
+adv
+v
+s
+adv
+v
+s
+adv
+p
+vc
+s
+p
+vc
+v
+o
+o
+io
+o
+io
+o
+io
+adv
+v
+o
+v
+o
+s
+v
+v
+s
+v
+o
+v
+adv
+v
+s
+adv
+s
+v
+adv
+v
+s
+vc
+p
+v
+o
+v
+adv
+v
+s
+v
+s
+o
+s
+v
+io
+v
+adv
+o
+o
+v
+v
+adv
+v
+s
+adv
+v
+o
+s
+s
+v
+v
+v
+o
+v
+adv
+p
+adv
+vc
+s
+v
+o
+adv
+v
+v
+o
+adv
+adv
+v
+adv
+v
+o
+v
+o
+v
+o
+adv
+v
+v
+s
+v
+v
+adv
+vc
+p
+v
+o
+v
+adv
+o
+adv
+v
+s
+v
+o
+s
+v
+v
+s
+o
+v
+o
+v
+o
+io
+v
+s
+adv
+s
+v
+adv
+o
+v
+v
+adv
+v
+s
+adv
+o
+s
+v
+v
+adv
+s
+v
+o
+adv
+adv
+v
+o
+v
+v
+o
+adv
+v
+s
+adv
+s
+vc
+p
+s
+v
+o
+v
+o
+v
+o
+adv
+v
+io
+s
+v
+o
+adv
+o
+v
+s
+o
+v
+v
+v
+o
+p
+adv
+vc
+s
+vc
+p
+v
+s
+v
+v
+s
+adv
+v
+o
+v
+o
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+s
+adv
+vc
+p
+p
+vc
+v
+adv
+v
+s
+s
+o
+v
+v
+adv
+v
+o
+adv
+v
+v
+adv
+v
+io
+adv
+v
+o
+s
+adv
+v
+s
+v
+v
+v
+s
+v
+adv
+v
+o
+v
+v
+o
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+o
+adv
+v
+v
+io
+s
+s
+o
+v
+s
+o
+s
+adv
+v
+adv
+o
+v
+v
+adv
+v
+o
+s
+v
+v
+io
+v
+adv
+v
+o
+v
+io
+v
+s
+v
+o
+s
+v
+v
+o
+v
+s
+v
+o
+adv
+v
+io
+v
+o
+v
+adv
+s
+s
+v
+o
+adv
+v
+adv
+p
+vc
+adv
+adv
+v
+s
+o
+v
+o
+adv
+adv
+adv
+adv
+v
+s
+v
+v
+adv
+o
+s
+p
+s
+p
+v
+o
+o
+v
+adv
+v
+v
+o
+o
+adv
+adv
+v
+o
+adv
+o
+adv
+o
+o
+adv
+v
+adv
+v
+adv
+v
+s
+io
+p
+vc
+s
+v
+adv
+s
+adv
+adv
+v
+adv
+v
+o
+p
+s
+adv
+adv
+v
+adv
+adv
+v
+v
+o
+v
+v
+io
+v
+o
+v
+io
+v
+adv
+s
+adv
+v
+adv
+v
+o
+v
+adv
+v
+o
+v
+io
+adv
+adv
+v
+io
+o
+v
+v
+s
+v
+io
+adv
+adv
+p
+vc
+adv
+s
+io
+s
+io
+adv
+v
+s
+v
+adv
+adv
+adv
+v
+v
+adv
+p
+vc
+adv
+adv
+s
+adv
+v
+adv
+v
+v
+o
+o
+v
+v
+o
+o
+v
+o
+v
+v
+v
+o
+v
+s
+adv
+v
+s
+v
+io
+adv
+v
+io
+v
+s
+s
+adv
+v
+v
+io
+o
+v
+adv
+s
+o
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+v
+s
+v
+adv
+adv
+v
+adv
+v
+v
+o
+v
+o
+adv
+v
+o
+io
+adv
+s
+v
+adv
+s
+io
+v
+adv
+s
+v
+p
+vc
+s
+adv
+s
+p
+vc
+s
+adv
+s
+io
+v
+s
+v
+v
+adv
+adv
+v
+p
+s
+v
+o
+v
+v
+io
+s
+v
+v
+o
+s
+v
+adv
+v
+v
+o
+v
+adv
+v
+s
+v
+v
+o
+v
+o
+v
+o
+v
+s
+v
+adv
+adv
+s
+v
+adv
+v
+s
+v
+v
+v
+o
+adv
+o
+o
+v
+io
+adv
+v
+o
+v
+v
+s
+v
+v
+o
+v
+adv
+s
+vc
+p
+v
+s
+v
+s
+v
+adv
+adv
+v
+s
+adv
+v
+o
+o
+v
+v
+v
+o
+adv
+s
+v
+adv
+v
+o
+v
+adv
+s
+adv
+v
+v
+v
+s
+v
+v
+adv
+v
+v
+v
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+o
+adv
+v
+v
+o
+io
+v
+v
+o
+o
+v
+s
+adv
+v
+s
+v
+io
+s
+p
+v
+adv
+vc
+v
+adv
+s
+v
+v
+o
+adv
+v
+io
+s
+v
+s
+v
+adv
+adv
+v
+s
+s
+v
+adv
+s
+adv
+p
+v
+o
+p
+vc
+vc
+p
+s
+adv
+v
+adv
+v
+o
+s
+v
+adv
+v
+v
+adv
+v
+adv
+s
+s
+v
+v
+v
+io
+o
+v
+v
+v
+io
+s
+adv
+s
+v
+s
+o
+v
+s
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+v
+s
+adv
+v
+s
+v
+s
+v
+o
+v
+io
+v
+v
+v
+s
+v
+s
+o
+v
+io
+adv
+v
+io
+o
+s
+v
+io
+v
+io
+adv
+v
+o
+adv
+v
+adv
+o
+s
+v
+o
+v
+adv
+adv
+v
+io
+v
+io
+o
+s
+v
+adv
+adv
+adv
+v
+o
+v
+io
+s
+adv
+v
+v
+adv
+io
+o
+v
+adv
+s
+v
+s
+adv
+p
+vc
+adv
+v
+v
+v
+io
+v
+io
+adv
+adv
+v
+io
+v
+adv
+vc
+p
+adv
+v
+v
+io
+o
+v
+s
+io
+v
+v
+v
+io
+v
+v
+v
+v
+io
+s
+v
+v
+v
+v
+v
+v
+o
+v
+s
+o2
+adv
+o
+io
+v
+adv
+v
+o
+v
+io
+o
+s
+p
+vc
+v
+o
+v
+io
+adv
+s
+v
+o
+v
+o
+o
+s
+vc
+p
+v
+s
+v
+v
+s
+v
+s
+s
+v
+adv
+v
+o
+s
+v
+o
+v
+adv
+s
+v
+o
+v
+io
+s
+adv
+v
+v
+s
+adv
+v
+s
+adv
+v
+adv
+v
+s
+v
+adv
+v
+s
+o
+s
+adv
+v
+o
+s
+adv
+v
+adv
+s
+p
+vc
+adv
+s
+v
+o
+v
+adv
+s
+s
+v
+v
+o
+p
+vc
+s
+v
+s
+v
+v
+o
+o
+v
+adv
+v
+o
+v
+adv
+vc
+p
+p
+vc
+adv
+v
+adv
+v
+s
+v
+adv
+v
+adv
+v
+o
+adv
+v
+v
+v
+adv
+adv
+v
+v
+v
+v
+v
+adv
+v
+v
+o
+v
+v
+adv
+vc
+s
+p
+adv
+v
+adv
+v
+s
+o
+v
+s
+o
+v
+io
+p
+s
+v
+o
+o
+v
+s
+v
+p
+s
+v
+o
+v
+s
+v
+v
+v
+s
+p
+vc
+o
+v
+s
+adv
+v
+io
+adv
+s
+vc
+s
+adv
+p
+p
+vc
+s
+adv
+s
+v
+adv
+adv
+v
+o
+v
+adv
+v
+o
+s
+p
+s
+v
+adv
+adv
+v
+o
+v
+adv
+s
+p
+s
+o
+v
+adv
+v
+adv
+adv
+v
+o
+v
+s
+vc
+p
+s
+p
+vc
+s
+p
+vc
+p
+vc
+s
+p
+v
+s
+p
+vc
+s
+p
+adv
+v
+o
+vc
+p
+s
+adv
+v
+o
+adv
+v
+v
+o
+s
+v
+adv
+v
+v
+s
+v
+v
+adv
+adv
+v
+adv
+v
+s
+adv
+adv
+s
+o
+v
+s
+v
+o
+v
+o
+o
+v
+v
+v
+o2
+s
+p
+adv
+vc
+s
+io
+v
+o
+v
+adv
+o
+v
+v
+o
+adv
+v
+s
+io
+v
+o
+s
+io
+vc
+p
+s
+v
+adv
+adv
+v
+v
+s
+v
+io
+o
+v
+o
+v
+s
+v
+io
+s
+v
+o
+o2
+s
+adv
+adv
+v
+o
+s
+io
+v
+o
+s
+v
+o
+p
+vc
+v
+adv
+s
+v
+o
+s
+v
+adv
+s
+v
+v
+adv
+o
+adv
+v
+s
+v
+adv
+adv
+adv
+v
+adv
+v
+io
+v
+adv
+s
+io
+v
+o
+s
+adv
+v
+v
+v
+adv
+v
+s
+v
+s
+adv
+v
+v
+o
+adv
+v
+o
+v
+o
+adv
+adv
+v
+s
+v
+o
+v
+v
+adv
+adv
+v
+o
+adv
+s
+vc
+p
+p
+s
+v
+vc
+s
+adv
+v
+s
+adv
+v
+adv
+adv
+o
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+io
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+o
+v
+v
+io
+o
+v
+v
+adv
+v
+v
+o
+v
+adv
+v
+io
+o
+v
+s
+v
+adv
+s
+adv
+adv
+s
+v
+adv
+v
+adv
+v
+v
+io
+s
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+o
+adv
+v
+adv
+s
+v
+o
+adv
+v
+io
+adv
+v
+adv
+v
+v
+o
+adv
+adv
+v
+o
+adv
+o
+v
+o
+v
+s
+v
+o
+adv
+o
+v
+v
+v
+s
+io
+v
+io
+v
+adv
+o
+s
+v
+io
+s
+o
+v
+o2
+v
+adv
+v
+v
+adv
+adv
+adv
+v
+adv
+s
+vc
+p
+v
+adv
+v
+o
+adv
+v
+s
+v
+v
+adv
+v
+o
+v
+adv
+v
+adv
+v
+o
+v
+o
+v
+v
+o
+o
+v
+v
+adv
+o
+v
+io
+v
+o
+v
+adv
+v
+v
+v
+v
+v
+io
+s
+adv
+o
+v
+adv
+o
+v
+p
+vc
+p
+v
+io
+adv
+adv
+v
+v
+adv
+adv
+v
+io
+adv
+v
+adv
+o
+v
+adv
+o
+v
+s
+p
+vc
+adv
+s
+adv
+v
+o
+v
+v
+p
+adv
+vc
+s
+s
+v
+o
+adv
+s
+v
+adv
+s
+v
+v
+adv
+v
+o
+adv
+o
+v
+adv
+adv
+v
+v
+o
+adv
+219211	v
+io
+adv
+s
+adv
+v
+s
+o
+v
+adv
+adv
+adv
+v
+s
+adv
+v
+adv
+o
+s
+adv
+v
+o
+v
+o
+v
+adv
+v
+o
+s
+v
+s
+v
+v
+o
+v
+o
+s
+v
+io
+adv
+v
+v
+s
+v
+io
+o
+v
+o
+v
+v
+o
+v
+io
+o
+adv
+v
+adv
+s
+adv
+v
+s
+v
+p
+vc
+s
+p
+s
+vc
+vc
+s
+v
+s
+v
+s
+p
+adv
+v
+o
+adv
+v
+adv
+v
+v
+adv
+v
+io
+p
+s
+v
+s
+v
+v
+v
+io
+v
+v
+o
+v
+v
+o
+adv
+v
+v
+adv
+p
+vc
+s
+o
+v
+v
+s
+adv
+s
+v
+adv
+v
+v
+s
+s
+vc
+p
+adv
+adv
+v
+s
+v
+v
+s
+adv
+o
+v
+adv
+adv
+v
+s
+p
+vc
+s
+o
+v
+s
+adv
+v
+adv
+o
+p
+s
+v
+s
+v
+v
+adv
+adv
+v
+io
+adv
+v
+v
+o
+v
+s
+adv
+v
+s
+v
+v
+v
+o
+v
+s
+adv
+adv
+adv
+v
+adv
+adv
+v
+v
+o
+o
+adv
+v
+s
+v
+o
+adv
+adv
+v
+adv
+adv
+v
+v
+o
+v
+adv
+io
+v
+s
+s
+v
+adv
+io
+v
+o
+o2
+v
+o
+o
+v
+v
+adv
+o
+v
+adv
+v
+o
+v
+v
+adv
+v
+adv
+adv
+v
+v
+o
+v
+v
+adv
+adv
+v
+io
+o
+adv
+s
+s
+adv
+s
+adv
+v
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+v
+io
+v
+s
+v
+adv
+adv
+v
+s
+v
+v
+adv
+s
+v
+v
+p
+vc
+v
+o
+v
+v
+o
+adv
+adv
+v
+adv
+adv
+adv
+v
+o
+v
+adv
+adv
+adv
+v
+o
+v
+adv
+219501	v
+o
+adv
+s
+o
+v
+io
+s
+o
+v
+adv
+v
+io
+adv
+v
+adv
+o
+v
+v
+s
+adv
+v
+io
+adv
+o
+s
+v
+adv
+v
+v
+io
+v
+s
+p
+adv
+vc
+o
+v
+adv
+v
+io
+adv
+v
+s
+adv
+v
+adv
+v
+s
+v
+o
+v
+s
+p
+vc
+adv
+v
+adv
+v
+io
+adv
+v
+s
+adv
+v
+v
+o
+o
+v
+s
+v
+adv
+v
+v
+o
+adv
+adv
+v
+v
+adv
+v
+adv
+adv
+adv
+v
+v
+o
+adv
+adv
+v
+v
+o
+adv
+o
+v
+s
+v
+v
+io
+v
+o
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+o
+adv
+v
+adv
+v
+o
+adv
+adv
+o
+v
+219621	vc
+v
+adv
+v
+v
+adv
+v
+o
+s
+v
+v
+io
+v
+adv
+v
+io
+o
+adv
+v
+v
+o
+v
+s
+v
+adv
+v
+s
+v
+io
+s
+v
+adv
+v
+v
+adv
+v
+v
+adv
+adv
+v
+io
+s
+v
+s
+adv
+v
+o
+adv
+v
+v
+p
+vc
+o
+v
+s
+v
+adv
+adv
+v
+v
+adv
+adv
+o
+v
+s
+v
+s
+v
+o
+s
+v
+adv
+v
+adv
+v
+adv
+p
+vc
+s
+adv
+v
+o
+p
+vc
+o
+v
+s
+v
+adv
+v
+v
+adv
+s
+v
+adv
+adv
+v
+adv
+v
+o
+p
+vc
+o
+v
+s
+v
+adv
+adv
+adv
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+s
+io
+p
+v
+s
+v
+adv
+v
+v
+adv
+s
+v
+io
+v
+v
+adv
+v
+adv
+adv
+v
+s
+v
+o
+v
+adv
+v
+v
+o
+v
+v
+io
+v
+v
+io
+adv
+v
+o
+p
+vc
+adv
+v
+v
+v
+adv
+v
+adv
+v
+v
+v
+io
+adv
+v
+p
+vc
+v
+adv
+p
+vc
+s
+v
+s
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+v
+s
+vc
+p
+v
+s
+vc
+p
+adv
+v
+s
+v
+io
+adv
+s
+v
+o
+v
+v
+io
+v
+v
+io
+v
+o
+o
+v
+adv
+adv
+v
+v
+s
+adv
+v
+v
+adv
+v
+s
+v
+adv
+v
+o
+v
+v
+adv
+adv
+v
+v
+o
+adv
+s
+o
+adv
+adv
+v
+v
+io
+s
+v
+io
+adv
+v
+o
+v
+v
+v
+v
+adv
+v
+adv
+v
+s
+adv
+adv
+v
+o
+s
+o
+s
+vc
+p
+v
+s
+v
+adv
+v
+v
+adv
+v
+adv
+s
+v
+v
+v
+o
+v
+adv
+v
+s
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+v
+adv
+v
+adv
+v
+o
+v
+adv
+o
+v
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+219934	s
+adv
+v
+o
+v
+v
+io
+v
+io
+o
+adv
+v
+adv
+o
+v
+v
+v
+v
+adv
+v
+v
+o
+v
+io
+v
+adv
+adv
+vc
+p
+s
+adv
+v
+adv
+s
+v
+o
+v
+v
+o
+v
+v
+io
+v
+o
+v
+o
+adv
+v
+o
+219984	s
+v
+o
+vc
+s
+p
+o
+v
+v
+o
+p
+vc
+adv
+v
+v
+io
+v
+io
+adv
+v
+s
+v
+o
+v
+io
+p
+s
+v
+o
+adv
+s
+v
+io
+s
+v
+o
+v
+o
+v
+o
+adv
+v
+v
+v
+adv
+p
+vc
+v
+adv
+s
+v
+s
+v
+io
+o
+v
+v
+o
+v
+v
+o
+v
+o
+v
+s
+v
+s
+v
+o
+v
+v
+v
+o
+v
+o
+v
+s
+v
+s
+v
+o
+v
+adv
+adv
+v
+v
+v
+s
+v
+io
+o
+adv
+v
+s
+v
+io
+v
+adv
+adv
+o
+v
+adv
+v
+s
+v
+o
+v
+p
+s
+vc
+v
+s
+adv
+v
+adv
+v
+v
+v
+s
+v
+io
+s
+v
+v
+o
+v
+adv
+s
+v
+v
+adv
+s
+v
+adv
+adv
+v
+o
+adv
+v
+vc
+p
+s
+adv
+v
+o
+v
+adv
+adv
+v
+vc
+p
+s
+v
+o
+v
+adv
+v
+v
+o
+v
+adv
+220146	v
+s
+o
+adv
+v
+v
+s
+v
+v
+o
+v
+v
+s
+v
+v
+adv
+v
+v
+s
+v
+adv
+v
+adv
+v
+adv
+v
+p
+vc
+adv
+v
+adv
+v
+adv
+adv
+adv
+s
+p
+vc
+o
+v
+v
+o
+adv
+s
+adv
+v
+o
+adv
+v
+vc
+p
+p
+s
+s
+v
+adv
+v
+adv
+p
+vc
+adv
+v
+o
+v
+o
+v
+v
+adv
+s
+v
+o
+v
+s
+v
+s
+o
+v
+v
+adv
+v
+adv
+o
+v
+v
+o
+v
+o
+v
+o
+adv
+v
+adv
+v
+v
+o
+v
+v
+adv
+v
+v
+adv
+v
+o
+v
+io
+v
+adv
+v
+o
+v
+v
+io
+adv
+s
+p
+vc
+adv
+v
+adv
+s
+adv
+o
+v
+o
+v
+v
+o
+v
+o
+v
+o
+v
+adv
+adv
+adv
+v
+v
+v
+o
+v
+v
+adv
+v
+o
+o
+v
+adv
+v
+io
+v
+s
+adv
+adv
+v
+v
+s
+v
+o
+v
+s
+io
+v
+io
+o
+v
+s
+v
+io
+o
+adv
+v
+o
+s
+v
+adv
+adv
+v
+o
+v
+adv
+v
+s
+o
+v
+s
+adv
+s
+v
+v
+v
+v
+io
+v
+o
+adv
+v
+o
+v
+v
+adv
+o
+v
+s
+s
+v
+io
+adv
+v
+v
+s
+v
+adv
+s
+adv
+adv
+v
+v
+v
+adv
+v
+io
+v
+adv
+adv
+vc
+p
+vc
+p
+v
+o
+o
+v
+v
+adv
+adv
+s
+adv
+v
+v
+o
+s
+v
+v
+v
+adv
+v
+o
+v
+s
+io
+v
+adv
+adv
+vc
+p
+vc
+p
+v
+s
+adv
+adv
+v
+o
+v
+o
+v
+o
+adv
+o
+adv
+v
+o
+v
+v
+v
+s
+p
+vc
+v
+v
+v
+v
+vc
+s
+p
+v
+v
+adv
+v
+o
+v
+o
+v
+p
+vc
+s
+s
+v
+io
+s
+v
+v
+s
+o
+v
+o
+v
+v
+adv
+v
+v
+s
+v
+v
+o
+s
+v
+v
+io
+adv
+v
+o
+adv
+adv
+v
+io
+adv
+v
+o
+adv
+v
+s
+v
+o
+adv
+v
+v
+io
+o
+s
+v
+io
+s
+adv
+p
+vc
+s
+p
+vc
+v
+v
+v
+s
+p
+vc
+v
+v
+v
+v
+adv
+s
+vc
+p
+s
+v
+o
+s
+v
+io
+v
+o
+v
+v
+o
+v
+io
+adv
+o
+v
+adv
+v
+o
+adv
+v
+adv
+v
+v
+adv
+s
+o
+v
+s
+v
+o
+adv
+v
+adv
+v
+v
+v
+v
+o
+v
+v
+adv
+v
+o
+adv
+v
+o
+v
+io
+o
+v
+io
+s
+v
+o
+s
+v
+io
+v
+o
+v
+adv
+v
+o
+adv
+io
+v
+s
+o
+v
+s
+v
+o
+v
+io
+v
+o
+v
+o
+v
+s
+o
+adv
+v
+s
+p
+adv
+adv
+vc
+s
+io
+v
+io
+v
+o
+adv
+v
+v
+o
+adv
+s
+adv
+p
+vc
+s
+adv
+p
+vc
+adv
+p
+adv
+vc
+o
+s
+io
+v
+adv
+p
+adv
+vc
+o
+s
+io
+v
+s
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+o
+v
+o
+s
+p
+vc
+v
+o
+v
+io
+s
+vc
+v
+o
+adv
+s
+v
+o
+s
+p
+adv
+s
+p
+adv
+s
+v
+s
+adv
+v
+p
+vc
+s
+v
+s
+v
+s
+v
+o
+v
+o
+v
+v
+adv
+v
+v
+s
+vc
+p
+v
+o
+v
+adv
+adv
+s
+adv
+p
+v
+adv
+v
+v
+v
+adv
+v
+adv
+s
+v
+v
+o
+v
+v
+s
+v
+s
+adv
+adv
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+o
+adv
+o
+s
+v
+v
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+v
+adv
+v
+s
+v
+v
+o
+adv
+s
+adv
+o
+adv
+adv
+v
+s
+v
+adv
+adv
+s
+v
+v
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+v
+v
+o
+v
+o
+adv
+v
+o
+v
+io
+adv
+s
+v
+adv
+v
+s
+v
+o
+v
+o
+s
+v
+s
+adv
+v
+adv
+v
+v
+io
+o
+adv
+v
+adv
+s
+adv
+v
+v
+v
+adv
+p
+vc
+s
+adv
+v
+s
+adv
+v
+v
+adv
+s
+v
+adv
+v
+adv
+v
+o
+v
+o
+v
+s
+v
+o
+v
+v
+io
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+v
+io
+v
+s
+io
+v
+io
+o
+v
+s
+v
+o
+v
+io
+v
+v
+adv
+v
+o
+o
+v
+v
+v
+s
+v
+adv
+v
+io
+adv
+v
+v
+v
+io
+o
+v
+o
+v
+v
+v
+o
+v
+v
+adv
+s
+v
+o
+io
+v
+v
+adv
+s
+v
+o
+v
+io
+v
+p
+vc
+o
+v
+v
+v
+v
+adv
+v
+adv
+s
+v
+adv
+v
+s
+adv
+v
+s
+s
+v
+adv
+s
+v
+o
+v
+v
+o
+v
+v
+io
+v
+v
+o
+io
+v
+adv
+v
+s
+v
+s
+v
+v
+v
+adv
+v
+o
+v
+adv
+adv
+v
+o
+s
+vc
+p
+v
+s
+v
+s
+v
+s
+p
+adv
+v
+v
+v
+o
+io
+adv
+s
+v
+io
+v
+v
+s
+v
+o
+v
+adv
+adv
+v
+s
+v
+io
+v
+adv
+v
+s
+adv
+v
+adv
+adv
+s
+p
+vc
+v
+adv
+v
+s
+adv
+v
+o
+v
+adv
+v
+v
+io
+v
+adv
+v
+adv
+adv
+v
+v
+s
+v
+adv
+v
+p
+vc
+s
+adv
+adv
+v
+s
+o
+v
+v
+adv
+v
+adv
+p
+vc
+adv
+v
+v
+v
+v
+adv
+adv
+v
+s
+adv
+v
+s
+v
+o
+p
+vc
+adv
+v
+v
+v
+v
+v
+v
+adv
+v
+s
+adv
+v
+o
+adv
+v
+o
+p
+vc
+adv
+s
+v
+adv
+s
+vc
+p
+s
+p
+adv
+v
+v
+o
+s
+adv
+adv
+v
+adv
+v
+o
+s
+v
+o
+v
+v
+o
+s
+v
+v
+o
+v
+io
+adv
+vc
+s
+p
+s
+v
+s
+v
+s
+adv
+s
+v
+s
+v
+v
+v
+io
+adv
+s
+v
+io
+p
+s
+adv
+s
+v
+v
+o
+io
+adv
+v
+adv
+v
+s
+adv
+v
+v
+s
+vc
+p
+o
+adv
+v
+o
+adv
+v
+s
+vc
+p
+v
+adv
+v
+v
+o
+adv
+adv
+v
+adv
+adv
+v
+adv
+o
+adv
+v
+o
+v
+adv
+v
+io
+o
+s
+v
+o
+adv
+adv
+v
+v
+o
+v
+s
+v
+o
+s
+v
+s
+v
+o
+v
+io
+adv
+v
+adv
+v
+io
+v
+o
+adv
+s
+v
+v
+o
+adv
+v
+adv
+v
+adv
+vc
+p
+v
+o
+o
+s
+v
+adv
+v
+s
+p
+s
+p
+s
+v
+adv
+o
+v
+v
+io
+adv
+vc
+s
+p
+s
+v
+adv
+adv
+v
+o
+o
+v
+s
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+v
+o
+v
+v
+io
+v
+io
+v
+s
+v
+adv
+adv
+s
+v
+o
+v
+v
+o
+v
+v
+io
+o
+o
+v
+v
+s
+v
+o
+s
+v
+o
+v
+v
+s
+v
+adv
+adv
+v
+o
+p
+vc
+s
+v
+io
+s
+adv
+v
+o
+s
+adv
+v
+adv
+v
+s
+o
+v
+o
+v
+o
+v
+v
+io
+s
+adv
+o
+v
+o2
+s
+p
+adv
+s
+o
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+v
+o
+s
+v
+o
+v
+adv
+v
+s
+v
+io
+adv
+s
+adv
+v
+o
+o
+v
+v
+v
+io
+v
+o
+adv
+v
+v
+o
+s
+v
+o
+p
+vc
+vc
+p
+adv
+v
+o
+s
+v
+adv
+o
+v
+adv
+v
+p
+vc
+s
+adv
+v
+s
+adv
+v
+v
+v
+s
+v
+v
+s
+v
+s
+p
+adv
+vc
+v
+s
+s
+v
+o
+v
+o
+s
+v
+io
+v
+io
+p
+vc
+s
+v
+o
+adv
+s
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+s
+v
+adv
+adv
+v
+io
+v
+v
+v
+v
+v
+o
+adv
+v
+s
+o
+v
+vc
+s
+p
+adv
+adv
+v
+v
+v
+adv
+v
+s
+adv
+s
+v
+adv
+v
+v
+s
+v
+v
+p
+vc
+s
+v
+io
+s
+v
+v
+v
+v
+o
+v
+v
+io
+v
+s
+adv
+v
+v
+o
+v
+s
+v
+s
+v
+adv
+v
+s
+v
+o
+o
+io
+v
+v
+s
+v
+v
+s
+v
+io
+v
+s
+v
+o
+adv
+v
+v
+o
+v
+o
+s
+v
+v
+o
+io
+v
+v
+adv
+s
+adv
+vc
+p
+s
+vc
+p
+s
+p
+v
+v
+o
+p
+vc
+adv
+v
+adv
+adv
+p
+vc
+v
+adv
+v
+adv
+v
+o
+adv
+v
+v
+v
+adv
+v
+s
+v
+adv
+v
+v
+adv
+adv
+v
+s
+v
+v
+v
+v
+o
+v
+v
+s
+v
+v
+adv
+v
+v
+v
+s
+v
+adv
+o
+v
+io
+v
+adv
+o
+v
+v
+o
+v
+adv
+s
+adv
+s
+p
+vc
+s
+p
+vc
+v
+s
+v
+v
+s
+o
+v
+v
+o
+adv
+p
+vc
+s
+v
+s
+adv
+v
+s
+v
+v
+s
+v
+adv
+v
+io
+o
+v
+v
+o
+v
+io
+o
+v
+adv
+v
+adv
+adv
+v
+s
+v
+o
+v
+o
+adv
+v
+adv
+v
+s
+v
+adv
+v
+adv
+v
+s
+v
+o
+v
+v
+io
+io
+v
+o
+v
+o
+v
+v
+s
+v
+s
+o
+v
+v
+io
+adv
+adv
+p
+vc
+vc
+o
+v
+adv
+v
+s
+v
+s
+v
+o
+v
+io
+s
+p
+vc
+s
+v
+v
+v
+o
+v
+v
+adv
+v
+o
+p
+vc
+v
+o
+adv
+v
+v
+o
+adv
+v
+v
+io
+adv
+v
+o
+v
+s
+p
+vc
+v
+o
+adv
+v
+v
+o
+adv
+v
+adv
+adv
+v
+o
+adv
+s
+v
+adv
+o
+v
+v
+v
+v
+adv
+o
+v
+o
+v
+v
+io
+v
+o
+v
+io
+io
+v
+v
+adv
+adv
+v
+s
+o
+v
+v
+o
+adv
+v
+s
+v
+adv
+v
+adv
+v
+o
+adv
+v
+o
+v
+adv
+v
+adv
+v
+v
+adv
+adv
+vc
+p
+v
+o
+v
+v
+adv
+adv
+v
+v
+v
+adv
+s
+adv
+v
+v
+o
+v
+s
+o
+v
+adv
+v
+adv
+v
+s
+o
+v
+v
+v
+v
+v
+io
+v
+s
+o
+v
+s
+adv
+adv
+v
+o
+s
+v
+s
+o
+v
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+s
+v
+o
+adv
+v
+s
+adv
+adv
+v
+s
+v
+v
+o
+adv
+adv
+o
+v
+v
+v
+s
+v
+adv
+p
+s
+s
+p
+s
+v
+adv
+v
+o
+v
+v
+v
+io
+s
+v
+s
+v
+v
+v
+o
+v
+adv
+v
+v
+adv
+s
+o
+adv
+v
+adv
+v
+s
+adv
+v
+s
+o
+io
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+o
+adv
+adv
+adv
+adv
+adv
+v
+o
+v
+adv
+v
+v
+v
+v
+io
+v
+vc
+s
+p
+s
+o
+v
+o2
+adv
+adv
+s
+v
+o
+v
+s
+adv
+v
+o
+v
+s
+v
+o
+v
+v
+adv
+v
+s
+o
+adv
+v
+v
+s
+adv
+v
+v
+adv
+v
+io
+adv
+o
+v
+p
+vc
+v
+io
+o
+v
+v
+adv
+v
+o
+s
+o2
+v
+io
+s
+p
+vc
+p
+s
+v
+adv
+v
+v
+p
+v
+adv
+adv
+v
+o
+v
+p
+s
+v
+o
+s
+p
+vc
+v
+adv
+v
+p
+s
+v
+io
+adv
+s
+v
+io
+adv
+o
+v
+v
+adv
+v
+o
+s
+v
+o
+v
+o
+io
+v
+adv
+adv
+v
+adv
+o
+adv
+v
+io
+s
+v
+o
+v
+o2
+v
+o
+v
+s
+o
+v
+adv
+v
+o
+v
+s
+o
+v
+v
+v
+s
+o
+v
+v
+o
+adv
+o
+v
+v
+o
+s
+v
+adv
+v
+s
+vc
+p
+v
+o
+p
+vc
+s
+v
+o
+adv
+v
+o
+v
+io
+s
+v
+v
+o
+v
+o
+io
+v
+v
+adv
+v
+s
+v
+o
+v
+p
+vc
+s
+v
+o
+v
+v
+s
+vc
+p
+s
+v
+adv
+v
+adv
+v
+v
+o
+v
+s
+v
+adv
+o
+adv
+v
+o
+v
+adv
+v
+o
+v
+v
+o
+v
+s
+p
+vc
+v
+o
+v
+o
+io
+v
+o
+v
+v
+adv
+v
+o
+adv
+o
+v
+v
+s
+io
+o
+v
+adv
+v
+o
+v
+adv
+v
+io
+o
+o
+v
+s
+v
+o
+s
+v
+adv
+v
+o
+io
+o
+io
+adv
+v
+v
+o
+adv
+v
+adv
+v
+v
+s
+v
+s
+p
+vc
+v
+o
+v
+s
+v
+io
+s
+v
+v
+o
+s
+p
+vc
+v
+s
+o
+v
+o
+io
+s
+v
+s
+v
+o
+v
+adv
+s
+v
+o
+adv
+s
+adv
+v
+o
+v
+adv
+s
+v
+s
+adv
+p
+vc
+s
+v
+o
+o2
+v
+io
+s
+s
+v
+o
+v
+o
+adv
+v
+adv
+v
+p
+vc
+p
+vc
+p
+vc
+v
+s
+s
+v
+adv
+v
+o
+o2
+s
+adv
+vc
+p
+p
+s
+adv
+v
+v
+s
+v
+adv
+v
+adv
+v
+v
+o
+o2
+v
+adv
+adv
+v
+s
+vc
+p
+s
+v
+adv
+v
+s
+io
+v
+adv
+v
+o
+o2
+s
+o2
+o
+v
+adv
+p
+vc
+v
+s
+v
+io
+v
+adv
+v
+v
+adv
+v
+o
+s
+v
+o
+adv
+o
+v
+s
+v
+o
+v
+v
+o
+v
+adv
+o
+v
+s
+v
+adv
+o
+v
+adv
+v
+io
+s
+o
+v
+s
+adv
+v
+adv
+v
+adv
+s
+adv
+o
+o
+v
+v
+s
+v
+adv
+adv
+v
+v
+o
+v
+v
+s
+adv
+adv
+v
+adv
+s
+adv
+v
+v
+o
+v
+p
+s
+vc
+p
+s
+v
+s
+v
+s
+v
+v
+adv
+v
+s
+v
+adv
+v
+s
+vc
+s
+v
+adv
+v
+adv
+v
+o
+adv
+v
+v
+s
+v
+adv
+adv
+adv
+s
+adv
+v
+io
+v
+s
+adv
+s
+adv
+s
+v
+s
+v
+adv
+v
+adv
+o
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+v
+s
+v
+io
+adv
+adv
+v
+v
+v
+s
+v
+o
+v
+adv
+v
+adv
+adv
+adv
+s
+adv
+adv
+v
+adv
+v
+o
+v
+v
+adv
+s
+adv
+v
+v
+s
+adv
+s
+v
+adv
+s
+v
+s
+adv
+v
+adv
+p
+s
+vc
+v
+s
+v
+s
+io
+adv
+v
+v
+adv
+vc
+s
+p
+s
+p
+v
+adv
+v
+adv
+s
+adv
+adv
+adv
+v
+s
+vc
+s
+p
+p
+s
+adv
+v
+s
+adv
+v
+adv
+s
+v
+adv
+v
+s
+v
+adv
+adv
+v
+s
+v
+v
+v
+o
+v
+s
+v
+o
+io
+v
+o
+v
+adv
+v
+adv
+v
+adv
+p
+s
+vc
+adv
+s
+v
+s
+v
+v
+p
+vc
+s
+v
+io
+adv
+v
+s
+s
+v
+s
+v
+s
+adv
+v
+v
+o
+222576	v
+s
+adv
+v
+adv
+adv
+s
+s
+v
+adv
+v
+adv
+v
+adv
+v
+v
+v
+o
+v
+v
+v
+adv
+adv
+adv
+adv
+v
+v
+adv
+vc
+p
+s
+v
+adv
+adv
+v
+o
+v
+s
+vc
+p
+v
+s
+adv
+v
+o
+v
+o
+v
+s
+adv
+vc
+p
+vc
+p
+v
+v
+io
+adv
+io
+v
+o
+v
+v
+io
+o
+v
+v
+v
+o
+v
+o
+adv
+io
+v
+s
+adv
+v
+v
+s
+v
+o
+v
+v
+v
+io
+o
+v
+s
+v
+io
+adv
+v
+v
+s
+v
+io
+v
+s
+adv
+v
+o
+s
+o
+v
+v
+o
+adv
+adv
+v
+v
+io
+v
+io
+s
+p
+vc
+s
+adv
+o
+adv
+v
+s
+io
+v
+o
+v
+adv
+v
+v
+v
+v
+io
+v
+o
+v
+s
+v
+s
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+adv
+s
+v
+v
+io
+222728	adv
+v
+o
+adv
+adv
+v
+adv
+v
+o
+v
+v
+v
+o
+v
+adv
+v
+io
+adv
+v
+adv
+adv
+adv
+adv
+s
+v
+v
+o
+v
+v
+v
+io
+v
+s
+vc
+p
+adv
+v
+o
+v
+adv
+o
+adv
+adv
+v
+v
+s
+p
+adv
+v
+s
+v
+o
+adv
+p
+s
+adv
+v
+v
+s
+adv
+v
+s
+v
+v
+adv
+p
+vc
+adv
+o
+v
+v
+v
+s
+adv
+s
+v
+vc
+p
+s
+v
+io
+s
+v
+adv
+v
+o
+p
+vc
+s
+adv
+p
+s
+vc
+p
+v
+p
+v
+s
+p
+s
+v
+v
+v
+s
+adv
+vc
+p
+v
+s
+vc
+v
+adv
+adv
+s
+v
+io
+v
+io
+s
+o
+adv
+adv
+v
+adv
+o
+v
+s
+v
+o
+v
+o
+s
+v
+adv
+adv
+v
+s
+s
+adv
+v
+v
+o
+s
+v
+io
+adv
+p
+vc
+adv
+v
+s
+v
+v
+io
+adv
+v
+adv
+s
+adv
+o
+v
+v
+v
+io
+v
+o
+adv
+adv
+v
+s
+v
+adv
+v
+io
+adv
+v
+o
+v
+adv
+o
+adv
+v
+v
+o
+v
+o
+v
+io
+s
+v
+v
+v
+adv
+adv
+v
+s
+o
+v
+s
+v
+s
+adv
+p
+s
+v
+io
+p
+vc
+v
+v
+adv
+adv
+v
+o
+s
+v
+adv
+v
+io
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+o
+v
+v
+v
+v
+o
+adv
+s
+s
+v
+v
+io
+s
+adv
+v
+o
+vc
+p
+adv
+v
+vc
+s
+p
+v
+adv
+v
+adv
+v
+adv
+v
+v
+s
+adv
+v
+io
+adv
+v
+v
+v
+adv
+v
+adv
+adv
+s
+v
+v
+s
+s
+vc
+p
+v
+adv
+v
+adv
+v
+o
+s
+v
+io
+adv
+o
+v
+v
+s
+v
+v
+v
+adv
+v
+s
+o
+v
+o
+v
+s
+v
+v
+adv
+v
+o
+v
+o
+v
+s
+adv
+v
+adv
+adv
+v
+adv
+adv
+vc
+s
+p
+adv
+adv
+v
+o
+adv
+s
+vc
+p
+v
+o
+v
+v
+adv
+s
+v
+adv
+v
+o
+adv
+v
+v
+s
+adv
+v
+s
+s
+v
+adv
+v
+o
+v
+s
+p
+vc
+s
+v
+v
+adv
+v
+o
+adv
+s
+v
+o
+v
+s
+p
+vc
+s
+v
+adv
+vc
+v
+s
+s
+v
+v
+adv
+s
+p
+vc
+p
+vc
+v
+s
+adv
+v
+o
+v
+adv
+adv
+v
+s
+v
+s
+v
+s
+v
+o
+v
+s
+o
+v
+io
+s
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+s
+v
+o
+v
+o
+v
+v
+o
+v
+v
+v
+p
+vc
+v
+o
+o
+v
+v
+adv
+v
+s
+v
+s
+v
+o
+adv
+v
+s
+vc
+p
+v
+io
+v
+io
+io
+v
+adv
+v
+v
+adv
+v
+adv
+s
+adv
+v
+s
+s
+vc
+p
+s
+adv
+v
+s
+v
+s
+vc
+s
+v
+adv
+adv
+v
+o
+s
+v
+adv
+v
+s
+v
+o
+adv
+v
+v
+o
+v
+o
+s
+v
+v
+o
+v
+o
+io
+v
+v
+s
+p
+vc
+s
+v
+o
+v
+s
+vc
+p
+s
+v
+io
+v
+s
+v
+s
+v
+adv
+adv
+v
+o
+adv
+s
+v
+v
+v
+o
+v
+adv
+adv
+v
+adv
+s
+v
+v
+s
+p
+vc
+v
+p
+vc
+v
+o
+adv
+vc
+s
+p
+adv
+s
+v
+o
+v
+adv
+adv
+v
+o
+adv
+v
+adv
+v
+s
+v
+adv
+v
+v
+o
+adv
+s
+o
+v
+io
+v
+s
+adv
+v
+o
+v
+o
+s
+adv
+v
+v
+o
+v
+o
+io
+vc
+p
+s
+adv
+adv
+vc
+p
+vc
+adv
+s
+v
+o
+v
+adv
+v
+io
+o
+v
+o
+s
+adv
+v
+adv
+v
+adv
+o
+o
+v
+adv
+adv
+s
+v
+o
+adv
+s
+adv
+v
+o
+v
+v
+adv
+v
+v
+o
+v
+io
+o
+s
+adv
+v
+adv
+adv
+adv
+s
+v
+o
+v
+v
+o
+s
+v
+v
+v
+v
+o
+s
+adv
+v
+adv
+o
+v
+s
+o
+v
+adv
+v
+o
+v
+s
+v
+adv
+v
+s
+v
+v
+s
+s
+v
+v
+s
+v
+adv
+v
+adv
+o
+v
+o
+v
+adv
+v
+o
+v
+o
+v
+adv
+v
+io
+o
+v
+adv
+v
+o
+s
+s
+o
+v
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+p
+s
+s
+adv
+v
+s
+adv
+v
+adv
+v
+v
+io
+v
+adv
+io
+v
+o
+adv
+o
+v
+adv
+s
+v
+v
+s
+adv
+v
+v
+adv
+vc
+p
+adv
+v
+o
+o
+adv
+o
+adv
+s
+v
+v
+io
+adv
+v
+o
+v
+v
+o
+v
+o
+v
+s
+v
+v
+s
+v
+o
+v
+v
+o
+s
+vc
+p
+v
+o
+s
+v
+o
+v
+io
+v
+s
+vc
+p
+v
+o
+vc
+s
+p
+p
+s
+s
+v
+v
+o
+s
+vc
+p
+v
+o
+v
+s
+v
+o
+v
+adv
+v
+s
+o
+p
+vc
+s
+adv
+o
+o
+v
+v
+s
+o
+v
+v
+v
+o
+v
+adv
+v
+io
+io
+v
+adv
+adv
+vc
+p
+vc
+adv
+p
+s
+v
+adv
+adv
+s
+v
+v
+s
+adv
+v
+adv
+s
+v
+adv
+v
+o
+o
+v
+v
+v
+s
+v
+v
+o
+v
+adv
+s
+p
+vc
+s
+v
+adv
+v
+v
+v
+o
+v
+v
+s
+adv
+v
+o
+adv
+v
+o
+adv
+p
+p
+vc
+s
+adv
+adv
+s
+v
+o
+s
+v
+io
+v
+o
+v
+v
+o
+adv
+v
+o
+adv
+adv
+adv
+s
+adv
+p
+vc
+s
+v
+v
+s
+s
+adv
+adv
+v
+o
+v
+s
+v
+v
+o
+adv
+v
+adv
+adv
+adv
+adv
+v
+v
+o
+v
+v
+s
+v
+adv
+v
+adv
+v
+o
+v
+adv
+v
+s
+adv
+s
+v
+adv
+adv
+v
+p
+vc
+s
+v
+o
+adv
+v
+adv
+adv
+v
+v
+adv
+vc
+p
+v
+v
+v
+io
+adv
+vc
+p
+v
+s
+v
+v
+adv
+v
+adv
+v
+v
+o
+v
+adv
+v
+o
+io
+vc
+p
+v
+adv
+o
+v
+adv
+adv
+s
+v
+o
+s
+v
+v
+adv
+v
+v
+s
+p
+v
+adv
+v
+v
+s
+adv
+adv
+v
+adv
+adv
+adv
+s
+p
+s
+v
+adv
+adv
+v
+v
+adv
+v
+s
+v
+s
+v
+v
+adv
+s
+v
+adv
+v
+o
+v
+adv
+p
+o
+v
+adv
+v
+v
+adv
+v
+s
+adv
+p
+v
+adv
+s
+adv
+v
+o
+adv
+v
+v
+adv
+adv
+v
+io
+o
+s
+v
+io
+o
+s
+vc
+p
+adv
+adv
+v
+o
+s
+adv
+v
+o
+s
+v
+s
+vc
+v
+v
+o
+adv
+o
+v
+adv
+adv
+s
+v
+s
+v
+o
+v
+adv
+adv
+adv
+v
+o
+v
+v
+o
+v
+s
+v
+s
+v
+v
+s
+adv
+v
+adv
+s
+v
+o
+adv
+v
+s
+v
+adv
+v
+adv
+adv
+v
+s
+o
+v
+v
+s
+v
+adv
+v
+adv
+v
+io
+adv
+o
+v
+adv
+adv
+v
+s
+v
+adv
+v
+v
+o
+v
+v
+adv
+p
+vc
+v
+adv
+s
+v
+v
+adv
+v
+adv
+v
+s
+adv
+v
+o
+v
+v
+v
+io
+s
+v
+v
+o
+s
+p
+vc
+adv
+v
+adv
+s
+adv
+v
+io
+adv
+v
+io
+o
+v
+adv
+v
+adv
+v
+v
+s
+v
+adv
+v
+s
+v
+io
+s
+v
+o
+v
+adv
+adv
+o
+s
+v
+s
+v
+adv
+v
+io
+s
+io
+v
+p
+vc
+v
+o
+v
+v
+io
+adv
+adv
+s
+v
+adv
+v
+o
+s
+vc
+p
+v
+o
+v
+s
+o
+adv
+v
+s
+v
+v
+o
+v
+v
+io
+o
+adv
+v
+s
+adv
+v
+v
+io
+v
+o
+adv
+s
+v
+io
+o
+v
+adv
+v
+v
+adv
+p
+s
+o
+v
+adv
+adv
+vc
+p
+v
+v
+s
+v
+adv
+adv
+adv
+v
+o
+v
+o
+v
+io
+adv
+v
+v
+s
+v
+adv
+adv
+v
+adv
+s
+adv
+v
+adv
+s
+p
+s
+v
+o
+adv
+s
+v
+adv
+adv
+adv
+v
+adv
+o
+v
+o
+adv
+v
+o
+v
+o
+v
+adv
+v
+s
+o
+v
+adv
+v
+adv
+s
+v
+o
+v
+adv
+adv
+adv
+adv
+o
+p
+vc
+s
+s
+vc
+p
+p
+vc
+s
+s
+vc
+adv
+p
+s
+adv
+v
+adv
+v
+adv
+s
+v
+p
+s
+vc
+s
+vc
+p
+s
+adv
+v
+s
+o
+adv
+v
+v
+s
+v
+adv
+s
+adv
+p
+s
+v
+adv
+v
+adv
+s
+v
+adv
+vc
+s
+p
+v
+adv
+s
+v
+o
+adv
+p
+vc
+s
+adv
+v
+s
+o
+adv
+v
+adv
+v
+s
+o
+adv
+v
+s
+v
+o
+v
+o
+p
+vc
+v
+adv
+s
+adv
+v
+s
+p
+vc
+v
+adv
+v
+o
+s
+v
+adv
+v
+v
+s
+vc
+adv
+v
+adv
+v
+p
+vc
+p
+adv
+vc
+adv
+s
+v
+o
+adv
+s
+adv
+v
+s
+adv
+v
+o
+s
+v
+adv
+vc
+p
+s
+v
+p
+vc
+s
+v
+adv
+s
+adv
+o
+v
+o
+s
+p
+vc
+v
+adv
+v
+v
+s
+adv
+vc
+p
+v
+o
+p
+s
+p
+vc
+v
+adv
+vc
+p
+vc
+s
+v
+adv
+v
+io
+p
+vc
+o
+v
+v
+o
+o
+v
+adv
+v
+s
+p
+v
+adv
+v
+o
+v
+s
+v
+vc
+p
+v
+o
+v
+io
+adv
+v
+s
+adv
+vc
+p
+v
+io
+s
+v
+s
+v
+adv
+adv
+v
+s
+o
+s
+adv
+v
+adv
+v
+adv
+adv
+vc
+s
+p
+v
+o
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+s
+v
+adv
+v
+v
+p
+v
+o
+s
+vc
+adv
+s
+v
+adv
+v
+s
+p
+vc
+p
+adv
+vc
+s
+adv
+v
+o
+v
+io
+adv
+v
+s
+adv
+v
+v
+s
+v
+v
+s
+v
+adv
+adv
+v
+adv
+s
+adv
+v
+o
+v
+o
+v
+adv
+s
+io
+v
+adv
+v
+s
+adv
+s
+vc
+v
+adv
+s
+v
+v
+s
+vc
+p
+adv
+adv
+v
+s
+v
+s
+v
+v
+v
+p
+v
+s
+s
+v
+v
+o
+v
+s
+v
+s
+v
+v
+io
+o
+v
+s
+v
+io
+s
+vc
+v
+adv
+v
+v
+io
+v
+v
+v
+v
+adv
+v
+adv
+v
+adv
+s
+vc
+p
+vc
+s
+p
+v
+adv
+v
+o
+v
+s
+adv
+o
+v
+io
+v
+o
+s
+vc
+p
+v
+o
+adv
+v
+o
+s
+v
+s
+vc
+p
+s
+vc
+s
+vc
+p
+adv
+v
+v
+adv
+v
+o
+v
+io
+s
+v
+o
+vc
+s
+p
+v
+s
+o
+v
+io
+o
+v
+s
+adv
+s
+v
+o
+v
+io
+s
+p
+v
+s
+vc
+v
+io
+s
+v
+v
+v
+s
+s
+v
+adv
+v
+adv
+adv
+p
+s
+adv
+vc
+v
+io
+s
+adv
+o
+v
+v
+s
+v
+io
+adv
+o
+s
+v
+vc
+p
+v
+s
+v
+io
+s
+s
+vc
+p
+s
+p
+vc
+v
+s
+v
+io
+v
+io
+v
+o
+adv
+v
+o
+v
+v
+io
+v
+io
+v
+s
+v
+s
+adv
+adv
+s
+v
+adv
+vc
+s
+p
+v
+s
+adv
+v
+s
+v
+s
+adv
+o
+adv
+v
+v
+io
+s
+s
+p
+adv
+v
+s
+v
+s
+io
+o
+v
+io
+v
+adv
+s
+v
+adv
+v
+io
+s
+v
+o
+adv
+v
+o
+adv
+v
+io
+v
+adv
+v
+io
+s
+v
+v
+s
+o
+p
+vc
+adv
+v
+p
+vc
+s
+v
+v
+o
+v
+o
+s
+v
+io
+s
+adv
+o
+v
+v
+o
+s
+v
+o
+adv
+o
+v
+s
+adv
+v
+o
+v
+adv
+s
+adv
+v
+adv
+s
+adv
+v
+adv
+p
+vc
+s
+v
+adv
+s
+v
+adv
+s
+v
+o
+v
+v
+o
+adv
+o
+v
+adv
+o
+o
+v
+o
+v
+o
+v
+v
+v
+o
+adv
+adv
+v
+o
+o2
+v
+s
+s
+v
+o
+v
+s
+v
+io
+o
+v
+io
+o
+v
+v
+s
+v
+io
+v
+o
+adv
+v
+o
+v
+s
+adv
+v
+s
+s
+adv
+v
+o
+s
+v
+adv
+v
+adv
+v
+s
+o
+v
+v
+o
+o
+v
+s
+vc
+p
+adv
+adv
+s
+v
+adv
+v
+o
+o
+v
+s
+adv
+v
+o
+io
+adv
+s
+v
+o
+adv
+o
+v
+s
+v
+adv
+s
+v
+s
+vc
+p
+v
+s
+p
+s
+adv
+s
+v
+adv
+adv
+v
+io
+v
+adv
+v
+adv
+s
+v
+v
+o
+s
+v
+adv
+vc
+s
+p
+v
+s
+v
+io
+v
+io
+adv
+s
+v
+adv
+adv
+v
+v
+o
+v
+adv
+s
+adv
+v
+s
+v
+p
+vc
+v
+adv
+adv
+v
+v
+v
+s
+v
+io
+adv
+s
+v
+adv
+adv
+v
+v
+adv
+v
+adv
+p
+vc
+v
+adv
+p
+vc
+adv
+v
+v
+io
+v
+s
+v
+adv
+s
+adv
+v
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+p
+vc
+s
+v
+adv
+v
+s
+v
+io
+adv
+v
+s
+v
+v
+s
+v
+io
+s
+vc
+p
+o
+adv
+v
+v
+io
+o
+v
+v
+o
+v
+v
+o
+adv
+v
+o
+v
+io
+adv
+v
+adv
+v
+io
+o
+v
+s
+v
+adv
+adv
+s
+adv
+v
+s
+v
+o
+adv
+adv
+v
+v
+s
+s
+v
+adv
+v
+o
+adv
+v
+s
+o
+o
+v
+s
+v
+adv
+adv
+v
+v
+o
+v
+s
+o
+adv
+v
+o
+v
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+p
+vc
+s
+s
+v
+adv
+v
+s
+adv
+o
+o
+vc
+s
+p
+s
+o
+v
+v
+o
+adv
+v
+adv
+adv
+v
+s
+v
+o
+v
+adv
+v
+s
+adv
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+s
+adv
+adv
+s
+p
+vc
+adv
+v
+v
+adv
+adv
+s
+v
+s
+adv
+adv
+adv
+v
+adv
+v
+io
+s
+vc
+p
+adv
+io
+s
+v
+s
+v
+s
+v
+adv
+v
+s
+v
+adv
+v
+s
+v
+o
+adv
+io
+adv
+s
+io
+v
+v
+adv
+vc
+s
+p
+adv
+v
+o
+p
+vc
+s
+v
+v
+o
+adv
+v
+adv
+s
+v
+s
+v
+v
+s
+v
+adv
+v
+p
+vc
+vc
+p
+p
+vc
+adv
+v
+adv
+v
+p
+vc
+o
+o
+v
+o
+s
+v
+v
+o
+v
+s
+p
+vc
+o
+v
+s
+o
+v
+adv
+adv
+v
+o
+s
+v
+o
+o
+v
+adv
+v
+adv
+v
+o
+v
+o
+adv
+v
+o
+s
+v
+adv
+v
+s
+v
+s
+s
+o
+s
+s
+adv
+v
+s
+v
+o
+v
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+vc
+p
+o
+v
+s
+io
+vc
+p
+s
+s
+v
+adv
+v
+adv
+adv
+s
+vc
+p
+v
+s
+v
+o
+v
+io
+s
+v
+io
+v
+s
+v
+adv
+o
+v
+v
+io
+s
+adv
+s
+p
+vc
+adv
+v
+v
+p
+vc
+adv
+v
+s
+adv
+v
+s
+v
+io
+v
+o
+p
+vc
+v
+io
+v
+io
+v
+s
+v
+o
+v
+io
+o
+v
+v
+io
+adv
+o
+v
+s
+vc
+p
+adv
+v
+o
+v
+s
+p
+vc
+s
+v
+io
+o
+s
+adv
+v
+s
+v
+s
+v
+io
+s
+v
+adv
+v
+adv
+s
+v
+adv
+o
+s
+v
+io
+adv
+v
+adv
+s
+o
+v
+io
+vc
+adv
+p
+v
+adv
+v
+adv
+s
+v
+io
+o
+adv
+v
+v
+adv
+v
+v
+io
+v
+v
+o
+v
+adv
+v
+s
+v
+adv
+v
+o
+v
+io
+s
+adv
+v
+o
+adv
+v
+o
+v
+adv
+o
+v
+adv
+vc
+p
+o
+o2
+v
+v
+io
+s
+v
+p
+vc
+s
+s
+adv
+v
+s
+v
+p
+vc
+s
+adv
+v
+v
+v
+io
+s
+v
+o
+v
+s
+adv
+v
+o
+s
+v
+o
+adv
+v
+s
+v
+o
+v
+s
+p
+vc
+v
+s
+p
+vc
+s
+v
+o
+adv
+adv
+s
+o
+v
+v
+adv
+p
+s
+v
+adv
+v
+v
+v
+io
+s
+v
+s
+v
+vc
+p
+v
+s
+v
+io
+o
+v
+io
+s
+s
+vc
+v
+io
+adv
+v
+s
+v
+adv
+v
+s
+v
+o
+v
+adv
+v
+adv
+v
+o
+s
+v
+adv
+v
+io
+v
+v
+s
+v
+io
+o
+o
+v
+s
+vc
+p
+v
+adv
+v
+adv
+adv
+v
+o
+s
+v
+v
+s
+v
+io
+s
+o
+v
+v
+o
+s
+adv
+v
+v
+s
+adv
+s
+v
+io
+v
+v
+io
+s
+s
+vc
+v
+o
+v
+o
+v
+o
+s
+v
+p
+s
+vc
+s
+v
+v
+io
+v
+o
+v
+o
+p
+vc
+adv
+adv
+v
+o
+v
+v
+o
+adv
+s
+v
+adv
+v
+v
+adv
+s
+vc
+p
+s
+vc
+v
+s
+v
+s
+v
+o
+v
+o
+adv
+s
+v
+s
+v
+s
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+v
+io
+o
+o
+v
+v
+adv
+s
+v
+s
+v
+adv
+v
+adv
+adv
+s
+v
+adv
+io
+v
+adv
+adv
+v
+s
+v
+v
+s
+vc
+adv
+p
+adv
+v
+adv
+adv
+s
+v
+s
+adv
+o
+adv
+v
+v
+adv
+v
+o
+s
+o
+v
+o
+v
+adv
+adv
+s
+v
+adv
+v
+adv
+adv
+adv
+v
+o
+o2
+v
+s
+s
+v
+adv
+s
+v
+s
+v
+adv
+v
+adv
+v
+v
+v
+o
+v
+v
+v
+s
+adv
+adv
+o
+v
+adv
+v
+v
+adv
+s
+v
+v
+s
+v
+io
+s
+v
+s
+v
+v
+s
+o
+o
+v
+io
+s
+v
+adv
+s
+v
+s
+v
+o
+v
+s
+v
+v
+o
+adv
+adv
+p
+vc
+v
+io
+adv
+adv
+v
+o
+s
+v
+s
+adv
+adv
+v
+io
+s
+s
+v
+v
+s
+o
+adv
+v
+s
+v
+adv
+adv
+v
+s
+v
+s
+adv
+vc
+p
+adv
+s
+vc
+adv
+p
+o
+v
+adv
+v
+s
+v
+vc
+s
+p
+adv
+v
+adv
+s
+v
+s
+v
+v
+adv
+adv
+v
+v
+io
+v
+p
+vc
+v
+io
+v
+o
+adv
+v
+v
+s
+v
+o
+adv
+adv
+adv
+v
+s
+s
+adv
+v
+v
+io
+s
+v
+v
+o
+v
+adv
+vc
+p
+s
+v
+o
+v
+vc
+p
+adv
+v
+s
+v
+p
+vc
+adv
+v
+adv
+v
+o
+s
+v
+io
+v
+o
+o2
+s
+io
+v
+v
+o
+v
+v
+o
+p
+vc
+s
+v
+io
+v
+v
+v
+adv
+v
+p
+vc
+s
+v
+s
+vc
+p
+adv
+v
+o
+s
+adv
+v
+io
+p
+vc
+adv
+v
+adv
+s
+adv
+v
+v
+s
+v
+io
+p
+vc
+v
+o
+o2
+adv
+v
+s
+o
+o
+v
+adv
+s
+v
+io
+s
+adv
+v
+s
+v
+adv
+adv
+v
+o
+s
+v
+adv
+v
+o
+o2
+v
+o
+o2
+o
+v
+adv
+v
+s
+v
+io
+v
+io
+adv
+v
+s
+v
+adv
+o
+adv
+o
+v
+s
+v
+o
+s
+v
+o
+s
+adv
+v
+s
+v
+o
+o
+v
+io
+o
+s
+v
+o
+v
+io
+s
+v
+s
+v
+o
+v
+adv
+s
+o
+v
+v
+s
+v
+o
+o
+v
+io
+s
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+o
+v
+io
+o
+v
+v
+v
+o
+v
+o
+adv
+adv
+v
+v
+adv
+adv
+v
+io
+v
+s
+p
+vc
+s
+v
+o
+v
+v
+s
+v
+o
+adv
+adv
+io
+v
+o
+v
+adv
+o
+v
+io
+o
+v
+p
+vc
+adv
+v
+o
+v
+adv
+s
+v
+o
+v
+o
+v
+adv
+o
+v
+adv
+adv
+v
+s
+v
+adv
+o
+v
+v
+s
+p
+vc
+v
+o
+o
+v
+o
+s
+v
+adv
+s
+adv
+vc
+p
+p
+vc
+v
+adv
+v
+p
+vc
+s
+o
+v
+adv
+s
+v
+adv
+v
+io
+s
+adv
+adv
+o
+v
+o
+v
+s
+v
+s
+vc
+p
+v
+v
+s
+v
+v
+adv
+adv
+s
+v
+o
+s
+o
+v
+io
+s
+v
+o
+o
+v
+v
+adv
+s
+o
+v
+v
+o
+s
+v
+adv
+o
+adv
+v
+o
+v
+s
+adv
+v
+adv
+v
+o
+v
+s
+o
+s
+adv
+v
+v
+o
+s
+v
+adv
+o
+v
+s
+vc
+v
+adv
+adv
+v
+v
+adv
+o
+v
+o
+adv
+adv
+v
+v
+o
+o
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+o
+s
+v
+adv
+o
+v
+adv
+v
+s
+v
+o
+adv
+v
+o
+adv
+v
+adv
+v
+s
+v
+o
+adv
+vc
+v
+o
+adv
+s
+v
+v
+o
+v
+o
+adv
+s
+v
+o
+adv
+v
+adv
+o
+v
+adv
+v
+s
+adv
+v
+o
+s
+v
+o
+o
+v
+adv
+v
+v
+adv
+s
+adv
+v
+adv
+vc
+p
+s
+v
+o
+s
+v
+s
+v
+adv
+v
+adv
+adv
+v
+o
+v
+s
+o
+v
+v
+o
+s
+v
+o
+v
+v
+v
+io
+s
+s
+adv
+v
+adv
+s
+o
+v
+v
+io
+s
+vc
+s
+p
+s
+v
+o
+s
+p
+vc
+adv
+v
+s
+v
+s
+v
+vc
+s
+p
+v
+s
+adv
+p
+v
+o
+s
+v
+v
+v
+adv
+adv
+o
+v
+v
+v
+io
+v
+o
+v
+adv
+s
+v
+v
+v
+o
+adv
+adv
+s
+v
+v
+s
+v
+o
+v
+v
+s
+vc
+adv
+p
+v
+adv
+s
+v
+v
+v
+v
+o
+v
+o
+v
+adv
+adv
+s
+v
+v
+s
+adv
+v
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+v
+adv
+s
+s
+s
+v
+v
+v
+o
+v
+s
+v
+adv
+adv
+v
+v
+s
+v
+io
+s
+vc
+adv
+v
+v
+v
+o
+adv
+adv
+vc
+s
+p
+adv
+v
+adv
+s
+v
+adv
+v
+s
+adv
+vc
+p
+adv
+s
+v
+adv
+s
+adv
+adv
+s
+v
+v
+s
+adv
+adv
+adv
+v
+o
+v
+s
+v
+s
+s
+adv
+vc
+p
+s
+v
+s
+adv
+v
+adv
+v
+o
+v
+o
+adv
+v
+io
+adv
+adv
+v
+v
+io
+s
+v
+v
+io
+v
+o
+v
+o
+v
+adv
+v
+v
+o
+v
+v
+adv
+o
+s
+io
+v
+o
+s
+v
+v
+adv
+o
+v
+v
+o
+v
+s
+v
+io
+p
+vc
+s
+v
+adv
+o
+v
+s
+v
+io
+o
+v
+s
+v
+v
+o
+o
+v
+s
+o
+v
+adv
+o
+v
+io
+v
+v
+io
+s
+v
+io
+o
+s
+v
+io
+o
+s
+v
+io
+o
+s
+vc
+v
+adv
+o
+v
+io
+v
+adv
+adv
+v
+io
+o
+v
+io
+s
+s
+vc
+p
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+io
+v
+o
+adv
+v
+s
+o
+v
+io
+s
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+o
+o
+v
+o
+p
+vc
+s
+v
+o
+o
+v
+io
+adv
+v
+adv
+v
+o
+adv
+p
+vc
+s
+s
+v
+o
+v
+adv
+v
+o
+v
+o
+s
+adv
+v
+s
+adv
+v
+s
+vc
+p
+v
+adv
+v
+s
+vc
+adv
+s
+v
+o
+adv
+adv
+v
+adv
+v
+v
+s
+v
+io
+adv
+v
+adv
+s
+v
+v
+adv
+adv
+s
+v
+o
+v
+o
+s
+v
+o
+adv
+adv
+vc
+s
+p
+s
+v
+adv
+v
+v
+adv
+o
+v
+s
+vc
+p
+s
+v
+o
+v
+io
+v
+v
+o
+s
+vc
+p
+s
+v
+adv
+o
+v
+s
+vc
+p
+adv
+v
+s
+adv
+v
+adv
+v
+s
+vc
+p
+v
+adv
+v
+s
+v
+adv
+v
+adv
+s
+o
+s
+v
+p
+vc
+adv
+v
+adv
+s
+v
+adv
+v
+s
+io
+v
+o
+v
+v
+io
+s
+v
+io
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+o
+v
+o
+s
+v
+o
+adv
+s
+p
+vc
+s
+p
+vc
+v
+o
+v
+o
+adv
+v
+s
+adv
+v
+o
+s
+v
+s
+v
+adv
+v
+o
+s
+v
+adv
+s
+vc
+p
+adv
+v
+v
+s
+v
+v
+o
+v
+adv
+o
+v
+adv
+v
+adv
+s
+v
+v
+p
+vc
+s
+s
+v
+o
+v
+v
+s
+adv
+v
+adv
+s
+v
+io
+s
+o
+v
+v
+s
+v
+p
+vc
+adv
+s
+vc
+v
+s
+adv
+v
+o
+s
+o
+s
+v
+io
+p
+vc
+p
+vc
+v
+s
+adv
+v
+v
+adv
+s
+p
+vc
+adv
+v
+p
+vc
+v
+o
+v
+adv
+v
+io
+s
+v
+v
+adv
+adv
+io
+adv
+adv
+s
+v
+adv
+adv
+adv
+v
+v
+s
+io
+s
+v
+v
+v
+io
+s
+adv
+v
+o
+v
+s
+v
+v
+s
+vc
+p
+v
+io
+s
+s
+o
+v
+s
+p
+vc
+v
+o
+s
+v
+v
+o
+p
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+v
+o
+s
+v
+vc
+p
+s
+v
+adv
+s
+v
+adv
+v
+adv
+s
+v
+226807	o
+v
+s
+o
+adv
+v
+v
+s
+p
+vc
+o
+v
+v
+o
+io
+adv
+s
+v
+adv
+v
+io
+s
+s
+adv
+v
+s
+adv
+vc
+p
+adv
+v
+s
+v
+o
+o
+v
+s
+v
+adv
+s
+p
+vc
+s
+v
+adv
+s
+adv
+v
+adv
+s
+adv
+v
+o
+v
+io
+v
+adv
+v
+s
+adv
+adv
+s
+v
+adv
+s
+v
+o
+adv
+v
+p
+vc
+s
+s
+vc
+p
+adv
+s
+v
+p
+vc
+s
+v
+adv
+v
+o
+s
+adv
+v
+adv
+adv
+adv
+s
+v
+v
+s
+adv
+v
+v
+s
+v
+adv
+s
+o
+v
+adv
+v
+v
+io
+s
+v
+s
+adv
+vc
+p
+v
+o
+s
+v
+o
+v
+v
+adv
+adv
+p
+vc
+s
+adv
+v
+adv
+v
+o
+v
+v
+o
+v
+o
+s
+p
+vc
+s
+p
+adv
+vc
+s
+v
+io
+o
+s
+v
+o
+adv
+o
+v
+v
+v
+s
+o
+v
+s
+o
+v
+v
+v
+s
+v
+io
+o
+v
+s
+v
+adv
+s
+v
+io
+o
+p
+vc
+p
+adv
+v
+o
+o
+v
+s
+adv
+adv
+v
+s
+o
+v
+o
+o2
+v
+adv
+v
+adv
+o
+v
+v
+s
+s
+vc
+o
+v
+v
+adv
+v
+o
+io
+v
+227018	adv
+v
+s
+s
+vc
+p
+o
+v
+p
+vc
+v
+s
+v
+p
+vc
+v
+adv
+v
+s
+v
+o
+v
+v
+p
+vc
+adv
+adv
+v
+vc
+p
+v
+o
+o
+s
+adv
+v
+s
+v
+o
+p
+vc
+s
+o
+v
+v
+o
+v
+s
+v
+adv
+o
+adv
+v
+s
+adv
+s
+v
+adv
+v
+v
+o
+v
+o
+s
+v
+v
+s
+s
+v
+adv
+o
+v
+s
+o
+v
+o
+v
+s
+adv
+adv
+p
+vc
+v
+adv
+v
+o
+v
+o
+adv
+v
+p
+vc
+s
+s
+adv
+v
+v
+v
+s
+adv
+adv
+s
+v
+v
+s
+adv
+v
+o
+adv
+v
+v
+v
+o
+p
+vc
+o
+v
+v
+o
+adv
+v
+p
+vc
+s
+s
+adv
+v
+v
+adv
+v
+s
+v
+v
+s
+v
+v
+adv
+v
+v
+adv
+v
+s
+s
+adv
+v
+v
+o
+v
+adv
+o
+v
+v
+v
+adv
+adv
+v
+s
+s
+adv
+v
+s
+v
+o
+v
+s
+vc
+adv
+p
+s
+v
+s
+vc
+p
+s
+v
+adv
+s
+v
+s
+v
+adv
+p
+vc
+s
+v
+s
+s
+v
+adv
+adv
+s
+v
+v
+o
+s
+v
+adv
+o
+v
+s
+adv
+v
+io
+s
+adv
+adv
+v
+o
+v
+s
+adv
+v
+adv
+s
+v
+io
+s
+s
+v
+s
+v
+adv
+s
+s
+adv
+v
+o
+p
+vc
+v
+s
+adv
+v
+adv
+adv
+p
+vc
+s
+v
+o
+adv
+v
+adv
+adv
+v
+o
+v
+v
+v
+io
+s
+p
+vc
+v
+v
+adv
+s
+adv
+v
+v
+s
+adv
+s
+v
+adv
+adv
+adv
+v
+adv
+s
+v
+adv
+v
+v
+o
+v
+s
+o
+adv
+v
+v
+o
+adv
+v
+io
+s
+v
+adv
+v
+adv
+io
+s
+v
+o
+v
+s
+o
+v
+o
+v
+v
+o
+v
+v
+o
+s
+adv
+v
+adv
+v
+adv
+v
+v
+o
+v
+v
+adv
+s
+adv
+adv
+v
+o
+adv
+227342	v
+adv
+s
+v
+v
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+v
+s
+v
+io
+p
+vc
+s
+o
+v
+s
+v
+s
+v
+s
+adv
+s
+o
+v
+v
+adv
+v
+adv
+io
+v
+s
+v
+s
+vc
+p
+v
+o
+adv
+227388	adv
+v
+o
+v
+io
+s
+s
+adv
+v
+s
+adv
+vc
+p
+v
+s
+v
+io
+s
+v
+adv
+p
+vc
+s
+v
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+o
+adv
+v
+s
+s
+p
+vc
+p
+adv
+vc
+s
+v
+o
+adv
+v
+s
+p
+vc
+s
+vc
+v
+adv
+v
+adv
+s
+v
+o
+v
+io
+p
+vc
+s
+v
+s
+o
+o
+v
+o
+o
+v
+o
+v
+o
+v
+adv
+v
+adv
+s
+v
+o
+adv
+v
+s
+v
+adv
+io
+s
+v
+v
+o
+adv
+v
+adv
+s
+v
+s
+adv
+v
+v
+v
+s
+v
+o
+v
+adv
+s
+v
+s
+adv
+v
+v
+v
+io
+s
+p
+vc
+s
+p
+vc
+s
+p
+vc
+s
+adv
+vc
+p
+v
+io
+v
+adv
+adv
+v
+s
+vc
+v
+adv
+v
+io
+s
+p
+vc
+v
+io
+s
+adv
+o
+adv
+v
+io
+o
+v
+adv
+v
+o
+p
+vc
+s
+o
+v
+adv
+o
+v
+adv
+adv
+v
+o
+io
+v
+v
+s
+v
+o
+adv
+v
+s
+vc
+adv
+v
+o
+v
+o
+s
+o
+v
+v
+o
+p
+vc
+adv
+v
+o
+o2
+s
+o
+v
+adv
+o
+s
+v
+s
+v
+adv
+v
+s
+adv
+v
+o
+s
+v
+adv
+adv
+p
+vc
+v
+o
+s
+v
+o
+v
+adv
+p
+vc
+o
+v
+adv
+adv
+s
+v
+p
+vc
+v
+io
+s
+v
+io
+s
+v
+o
+p
+vc
+s
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+o
+v
+adv
+p
+vc
+v
+p
+vc
+v
+o
+v
+s
+adv
+v
+adv
+o
+s
+v
+adv
+v
+s
+o
+v
+adv
+v
+v
+v
+io
+s
+p
+vc
+v
+io
+s
+p
+vc
+o
+v
+adv
+v
+o
+v
+s
+o
+io
+v
+o
+v
+adv
+o
+s
+adv
+v
+s
+v
+o
+v
+io
+s
+adv
+adv
+v
+o
+v
+v
+io
+s
+s
+p
+vc
+v
+o
+s
+adv
+v
+v
+adv
+v
+s
+o
+v
+adv
+o
+adv
+v
+adv
+v
+v
+o
+s
+p
+vc
+o
+v
+v
+s
+p
+vc
+adv
+adv
+adv
+v
+adv
+vc
+s
+p
+v
+o
+adv
+v
+p
+vc
+p
+o
+v
+adv
+v
+o
+s
+v
+o
+adv
+o
+v
+adv
+s
+adv
+v
+o
+vc
+p
+o
+v
+adv
+s
+adv
+v
+p
+adv
+vc
+v
+s
+v
+io
+adv
+v
+s
+p
+vc
+s
+o
+v
+v
+s
+s
+o
+adv
+v
+v
+o
+s
+v
+o
+s
+adv
+v
+o
+v
+v
+v
+v
+io
+s
+o
+v
+o
+adv
+v
+adv
+v
+io
+s
+adv
+v
+o
+v
+s
+v
+s
+s
+v
+s
+o
+v
+adv
+v
+o
+adv
+s
+p
+vc
+s
+v
+s
+v
+o2
+o
+v
+v
+s
+s
+v
+o
+s
+p
+vc
+vc
+p
+v
+o
+adv
+s
+v
+p
+vc
+adv
+v
+o
+s
+v
+o
+v
+adv
+v
+o
+vc
+p
+v
+o
+o
+v
+s
+v
+v
+o
+v
+v
+v
+s
+adv
+o
+adv
+v
+o
+v
+v
+io
+s
+v
+io
+s
+v
+s
+v
+v
+o
+v
+adv
+s
+v
+v
+adv
+v
+v
+o
+v
+o
+s
+v
+s
+v
+s
+adv
+v
+v
+s
+s
+v
+s
+v
+s
+adv
+s
+v
+v
+o
+v
+o
+s
+v
+v
+s
+s
+v
+v
+p
+vc
+p
+vc
+o
+v
+v
+adv
+v
+o
+adv
+v
+o
+adv
+v
+io
+v
+v
+adv
+s
+vc
+v
+v
+v
+v
+v
+s
+v
+o
+adv
+p
+vc
+v
+s
+vc
+v
+v
+s
+v
+p
+vc
+s
+v
+adv
+p
+adv
+vc
+s
+v
+s
+vc
+v
+io
+adv
+v
+s
+v
+s
+s
+vc
+p
+o
+v
+v
+o
+v
+io
+v
+adv
+v
+v
+v
+v
+v
+io
+p
+vc
+s
+v
+adv
+v
+v
+o
+adv
+vc
+p
+adv
+adv
+o
+v
+s
+v
+o
+adv
+v
+o
+s
+adv
+v
+s
+v
+io
+o
+v
+adv
+v
+v
+v
+s
+adv
+vc
+s
+p
+o
+adv
+v
+s
+v
+adv
+v
+s
+o
+v
+s
+vc
+p
+v
+io
+adv
+o
+s
+v
+adv
+v
+o
+s
+v
+p
+vc
+adv
+v
+s
+adv
+vc
+p
+v
+adv
+adv
+v
+o
+v
+v
+o
+v
+s
+vc
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+v
+s
+v
+v
+s
+vc
+p
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+v
+o
+s
+adv
+v
+o
+v
+o
+v
+s
+adv
+v
+o
+v
+s
+v
+o
+adv
+v
+s
+s
+o
+v
+o2
+p
+vc
+adv
+s
+v
+p
+vc
+o
+v
+v
+o
+adv
+s
+vc
+p
+v
+io
+v
+o
+io
+s
+v
+s
+p
+vc
+v
+s
+p
+vc
+adv
+v
+o
+v
+p
+vc
+adv
+v
+v
+io
+o
+v
+io
+adv
+v
+o
+v
+io
+v
+io
+adv
+adv
+v
+adv
+adv
+v
+v
+s
+v
+p
+vc
+v
+o
+v
+s
+p
+vc
+s
+p
+vc
+s
+v
+io
+v
+s
+o
+adv
+v
+p
+vc
+v
+s
+v
+io
+p
+s
+vc
+s
+adv
+v
+p
+vc
+v
+o
+v
+o
+s
+adv
+v
+s
+p
+vc
+o
+v
+o
+v
+adv
+adv
+v
+v
+s
+o
+v
+adv
+vc
+s
+p
+adv
+v
+v
+o
+v
+v
+io
+adv
+s
+v
+adv
+s
+v
+o
+v
+o
+adv
+v
+s
+v
+o
+adv
+v
+o
+v
+s
+v
+adv
+v
+s
+v
+p
+vc
+v
+adv
+v
+io
+s
+v
+o
+v
+adv
+s
+vc
+s
+v
+v
+v
+o
+v
+s
+adv
+s
+adv
+v
+adv
+v
+v
+v
+p
+vc
+v
+s
+o
+p
+vc
+v
+io
+s
+p
+vc
+v
+io
+s
+p
+vc
+adv
+v
+o
+adv
+v
+v
+s
+v
+v
+io
+v
+adv
+adv
+v
+adv
+s
+p
+vc
+p
+v
+adv
+p
+vc
+io
+s
+v
+s
+o
+v
+o
+v
+adv
+v
+o
+o
+v
+adv
+v
+s
+o
+v
+v
+o
+o
+adv
+v
+v
+adv
+adv
+v
+o
+o
+v
+io
+s
+s
+adv
+v
+p
+vc
+o
+v
+io
+v
+adv
+s
+v
+io
+s
+vc
+p
+s
+s
+v
+adv
+p
+vc
+p
+adv
+v
+o
+s
+s
+vc
+p
+adv
+s
+v
+v
+v
+v
+o
+v
+s
+adv
+v
+v
+v
+v
+s
+v
+o
+v
+adv
+v
+s
+vc
+p
+s
+o
+v
+adv
+adv
+vc
+p
+adv
+adv
+vc
+s
+p
+v
+s
+v
+v
+o
+v
+s
+v
+o
+v
+p
+vc
+adv
+v
+adv
+adv
+s
+vc
+p
+v
+o
+v
+o
+s
+v
+o
+s
+s
+v
+o
+o
+v
+adv
+o
+v
+s
+adv
+vc
+p
+o
+v
+s
+v
+o
+v
+vc
+p
+adv
+o
+s
+v
+s
+v
+o
+adv
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+adv
+o
+v
+v
+o
+o
+v
+adv
+v
+o
+o
+v
+adv
+s
+adv
+v
+adv
+adv
+v
+s
+o
+v
+v
+adv
+o
+v
+s
+v
+s
+adv
+vc
+v
+s
+v
+o
+v
+v
+adv
+s
+adv
+p
+vc
+v
+s
+adv
+adv
+v
+o
+s
+v
+io
+adv
+o
+v
+s
+vc
+p
+v
+io
+adv
+v
+io
+s
+v
+io
+adv
+v
+o
+s
+v
+adv
+s
+v
+adv
+s
+adv
+v
+adv
+vc
+p
+s
+o
+v
+s
+v
+o
+v
+o
+s
+v
+io
+o
+adv
+v
+adv
+adv
+v
+s
+o
+adv
+o
+v
+io
+adv
+p
+vc
+s
+v
+v
+adv
+s
+p
+vc
+v
+adv
+o
+s
+v
+o
+v
+io
+s
+o
+v
+io
+adv
+adv
+o
+v
+v
+io
+s
+adv
+adv
+v
+o
+adv
+s
+p
+vc
+v
+o
+o2
+v
+io
+s
+adv
+s
+v
+p
+vc
+o
+v
+o2
+adv
+s
+v
+adv
+v
+v
+s
+o
+s
+v
+v
+adv
+s
+v
+v
+v
+p
+vc
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+v
+v
+p
+s
+s
+p
+v
+o
+adv
+v
+v
+adv
+v
+adv
+adv
+adv
+adv
+s
+adv
+v
+adv
+s
+v
+adv
+v
+s
+o
+v
+s
+o
+v
+s
+adv
+p
+vc
+s
+v
+adv
+adv
+v
+s
+v
+vc
+s
+v
+o
+adv
+v
+o
+adv
+s
+v
+v
+s
+adv
+v
+o
+v
+v
+v
+s
+v
+s
+adv
+vc
+p
+p
+v
+s
+adv
+v
+s
+o
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+adv
+v
+io
+v
+adv
+adv
+v
+io
+s
+adv
+v
+o
+v
+s
+adv
+v
+adv
+v
+s
+s
+vc
+p
+s
+v
+adv
+adv
+v
+o
+v
+s
+v
+adv
+v
+s
+adv
+vc
+p
+o
+v
+adv
+v
+io
+s
+v
+v
+v
+o
+v
+s
+io
+v
+v
+v
+s
+adv
+s
+v
+adv
+v
+adv
+v
+io
+s
+adv
+s
+v
+v
+adv
+v
+adv
+vc
+p
+v
+adv
+v
+s
+vc
+p
+io
+v
+s
+v
+adv
+v
+s
+v
+s
+o
+adv
+v
+adv
+vc
+s
+p
+adv
+s
+v
+adv
+v
+o
+adv
+s
+v
+s
+v
+v
+o
+s
+adv
+v
+v
+s
+adv
+vc
+p
+adv
+v
+s
+adv
+adv
+v
+o2
+v
+o
+v
+io
+s
+v
+io
+s
+v
+s
+v
+io
+s
+v
+v
+adv
+adv
+v
+io
+s
+s
+vc
+p
+v
+adv
+v
+v
+s
+v
+v
+adv
+adv
+v
+adv
+v
+o
+v
+io
+s
+v
+s
+vc
+p
+adv
+v
+o
+v
+v
+v
+o
+adv
+v
+s
+v
+v
+o
+s
+v
+v
+adv
+v
+adv
+v
+s
+adv
+vc
+adv
+p
+adv
+v
+o
+s
+s
+vc
+p
+adv
+v
+o
+v
+o
+adv
+v
+v
+v
+o
+v
+v
+adv
+v
+adv
+s
+v
+p
+vc
+s
+v
+o
+v
+adv
+v
+io
+vc
+p
+adv
+s
+v
+v
+s
+v
+s
+v
+o
+v
+v
+adv
+v
+o
+v
+adv
+v
+o
+v
+io
+v
+v
+v
+s
+v
+s
+adv
+v
+o
+s
+v
+v
+s
+v
+o
+v
+s
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+vc
+p
+s
+v
+adv
+v
+s
+v
+o
+v
+io
+s
+v
+adv
+v
+p
+vc
+v
+io
+s
+v
+io
+v
+v
+o
+v
+o
+s
+v
+o
+adv
+v
+v
+o
+v
+o
+s
+v
+adv
+o
+v
+adv
+v
+v
+v
+s
+o
+v
+o
+v
+adv
+v
+v
+adv
+v
+v
+v
+adv
+adv
+s
+adv
+v
+v
+io
+s
+v
+o
+v
+s
+v
+s
+v
+adv
+v
+o
+v
+v
+adv
+s
+v
+adv
+v
+io
+o
+v
+s
+v
+s
+o
+v
+o
+v
+s
+o
+v
+v
+o
+adv
+s
+v
+adv
+v
+s
+v
+o
+s
+p
+vc
+adv
+v
+io
+s
+adv
+v
+o
+v
+v
+adv
+s
+v
+adv
+adv
+s
+v
+o
+adv
+adv
+v
+p
+vc
+adv
+v
+v
+s
+v
+adv
+adv
+adv
+o
+v
+v
+adv
+adv
+v
+v
+o
+s
+adv
+adv
+v
+adv
+v
+adv
+adv
+adv
+p
+vc
+adv
+v
+adv
+vc
+p
+s
+v
+s
+adv
+adv
+adv
+v
+o
+v
+o
+v
+adv
+adv
+v
+s
+v
+adv
+adv
+v
+adv
+v
+s
+o
+s
+v
+p
+vc
+v
+v
+o
+s
+adv
+v
+adv
+p
+vc
+o
+v
+adv
+s
+v
+io
+o
+adv
+s
+v
+s
+p
+vc
+v
+adv
+s
+v
+o
+v
+o
+v
+adv
+o
+s
+v
+adv
+v
+s
+v
+o
+v
+adv
+s
+adv
+v
+adv
+v
+io
+v
+o
+o
+adv
+v
+adv
+p
+vc
+o
+v
+v
+v
+v
+s
+v
+o
+adv
+v
+o
+o
+adv
+v
+adv
+o
+adv
+adv
+v
+v
+s
+p
+vc
+v
+adv
+adv
+adv
+adv
+o
+v
+o
+v
+adv
+v
+s
+o
+v
+s
+adv
+v
+v
+adv
+adv
+s
+v
+adv
+v
+v
+s
+adv
+v
+o
+v
+adv
+v
+v
+s
+v
+adv
+v
+s
+o
+v
+adv
+adv
+v
+s
+v
+v
+adv
+o
+adv
+v
+s
+adv
+v
+s
+adv
+v
+s
+adv
+o
+v
+io
+v
+s
+vc
+p
+o
+v
+adv
+v
+o
+adv
+adv
+adv
+v
+o
+s
+v
+s
+v
+o
+s
+v
+adv
+v
+adv
+v
+o
+s
+adv
+v
+vc
+s
+p
+v
+v
+adv
+s
+v
+adv
+v
+o
+v
+v
+o
+v
+v
+s
+v
+io
+v
+s
+v
+io
+s
+v
+io
+v
+v
+s
+v
+s
+v
+io
+adv
+s
+v
+adv
+v
+s
+p
+vc
+v
+o
+v
+v
+o
+v
+o
+v
+o
+adv
+adv
+v
+o
+o
+s
+v
+o
+v
+p
+vc
+s
+p
+s
+vc
+s
+o
+v
+v
+o
+s
+adv
+s
+v
+o
+v
+v
+o
+adv
+adv
+v
+adv
+v
+o
+v
+s
+adv
+o
+v
+adv
+v
+s
+v
+v
+v
+s
+v
+s
+v
+s
+io
+v
+v
+s
+v
+o
+adv
+s
+v
+adv
+p
+s
+vc
+adv
+s
+v
+adv
+s
+v
+adv
+o
+v
+adv
+o
+v
+v
+adv
+v
+v
+v
+io
+s
+s
+v
+adv
+s
+v
+adv
+adv
+v
+s
+v
+v
+s
+p
+vc
+s
+v
+io
+s
+adv
+adv
+s
+p
+vc
+v
+o
+v
+adv
+s
+o
+v
+v
+adv
+adv
+v
+adv
+v
+o
+v
+v
+adv
+p
+vc
+o
+v
+s
+v
+v
+adv
+o
+s
+v
+adv
+adv
+v
+adv
+s
+v
+o
+v
+s
+v
+o
+s
+io
+v
+adv
+adv
+v
+v
+adv
+v
+s
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+v
+o
+o
+v
+s
+v
+o
+v
+adv
+adv
+s
+v
+adv
+adv
+adv
+v
+adv
+p
+vc
+v
+o
+adv
+o
+s
+v
+v
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+o
+v
+v
+o
+s
+adv
+adv
+v
+s
+v
+adv
+adv
+adv
+v
+s
+o
+v
+adv
+v
+s
+adv
+v
+o
+v
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+v
+v
+o
+o
+v
+s
+v
+o
+adv
+s
+adv
+adv
+v
+v
+o
+s
+io
+o
+v
+o
+v
+o
+v
+v
+s
+p
+vc
+o
+s
+v
+v
+io
+s
+adv
+v
+adv
+v
+s
+v
+s
+v
+adv
+adv
+v
+o
+adv
+v
+o
+s
+v
+s
+adv
+v
+adv
+v
+o
+s
+v
+o
+v
+io
+s
+adv
+adv
+v
+adv
+v
+v
+adv
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+v
+o
+v
+adv
+adv
+v
+adv
+v
+io
+s
+o
+v
+v
+s
+v
+io
+o
+s
+v
+s
+adv
+v
+adv
+v
+adv
+v
+io
+s
+adv
+v
+o
+adv
+v
+s
+io
+adv
+v
+o
+adv
+v
+o
+adv
+v
+io
+s
+o
+adv
+o
+v
+io
+s
+v
+adv
+v
+o
+adv
+o
+v
+vc
+p
+adv
+s
+p
+vc
+adv
+s
+v
+v
+o
+adv
+v
+adv
+s
+p
+vc
+v
+o
+v
+o
+v
+adv
+v
+io
+v
+o
+v
+io
+s
+v
+o
+adv
+v
+vc
+s
+v
+o
+s
+v
+o
+v
+o
+v
+io
+s
+v
+io
+s
+v
+v
+io
+adv
+vc
+s
+p
+adv
+s
+p
+v
+o
+o
+v
+p
+vc
+v
+o
+adv
+adv
+v
+s
+v
+o
+v
+s
+v
+v
+o
+v
+adv
+o
+adv
+v
+io
+adv
+v
+v
+v
+s
+vc
+v
+io
+v
+o
+v
+o
+v
+o
+v
+v
+v
+o
+o
+v
+s
+v
+adv
+v
+v
+v
+io
+s
+v
+o
+v
+adv
+s
+v
+adv
+v
+s
+adv
+o
+v
+s
+v
+io
+s
+229973	p
+229975	adv
+v
+v
+s
+adv
+adv
+v
+io
+p
+vc
+v
+s
+vc
+io
+s
+v
+o
+v
+io
+v
+o
+v
+v
+io
+adv
+adv
+v
+adv
+s
+v
+io
+s
+o
+v
+v
+adv
+o
+s
+v
+v
+adv
+v
+io
+s
+v
+o
+v
+s
+v
+io
+s
+v
+o
+v
+adv
+io
+o
+v
+v
+o
+s
+v
+adv
+vc
+p
+v
+v
+s
+adv
+v
+s
+s
+v
+adv
+s
+v
+adv
+s
+v
+o
+adv
+adv
+v
+o
+adv
+adv
+p
+vc
+v
+o
+v
+io
+adv
+s
+v
+s
+adv
+v
+v
+o
+v
+adv
+o
+v
+io
+v
+o
+v
+o
+s
+v
+o
+adv
+v
+s
+p
+vc
+o
+v
+adv
+v
+io
+s
+adv
+v
+v
+s
+adv
+v
+adv
+v
+o
+adv
+v
+v
+adv
+v
+io
+s
+adv
+adv
+v
+o
+v
+adv
+o
+adv
+v
+v
+s
+o
+adv
+v
+v
+io
+adv
+s
+v
+adv
+adv
+v
+o
+adv
+adv
+v
+s
+v
+adv
+adv
+v
+p
+s
+vc
+adv
+v
+io
+v
+v
+o
+io
+v
+v
+o
+io
+adv
+v
+v
+o
+adv
+p
+vc
+s
+s
+vc
+adv
+s
+v
+v
+o
+v
+io
+s
+adv
+v
+adv
+v
+adv
+v
+o
+v
+io
+s
+s
+vc
+p
+s
+v
+adv
+adv
+adv
+v
+o
+o
+adv
+v
+o
+v
+v
+io
+s
+v
+io
+o
+v
+adv
+v
+io
+s
+adv
+p
+vc
+adv
+v
+o
+v
+o
+v
+o
+adv
+s
+v
+v
+io
+o
+adv
+v
+s
+p
+s
+p
+vc
+o
+o
+s
+v
+io
+adv
+adv
+v
+s
+adv
+v
+v
+o
+v
+io
+s
+p
+s
+p
+adv
+adv
+v
+v
+io
+v
+adv
+o
+o
+s
+v
+s
+v
+o
+v
+s
+adv
+v
+o
+v
+adv
+o
+v
+v
+s
+adv
+o2
+v
+o
+adv
+s
+v
+v
+o
+o
+v
+s
+v
+o
+o
+v
+io
+p
+adv
+230300	o
+s
+adv
+v
+v
+adv
+v
+o
+v
+s
+v
+o
+adv
+v
+p
+vc
+adv
+v
+o
+o2
+v
+adv
+adv
+s
+o
+adv
+v
+s
+v
+o
+s
+v
+s
+v
+adv
+v
+s
+s
+p
+s
+p
+s
+p
+v
+o
+v
+o
+s
+vc
+v
+o
+v
+o
+v
+adv
+s
+v
+o
+v
+io
+o
+v
+io
+s
+adv
+p
+s
+v
+io
+v
+v
+o
+adv
+io
+v
+s
+v
+io
+s
+v
+o
+o
+v
+s
+v
+o
+adv
+v
+o
+adv
+v
+adv
+v
+o
+o
+adv
+v
+s
+o
+v
+adv
+vc
+p
+p
+v
+o
+o
+v
+io
+adv
+v
+o
+v
+s
+adv
+s
+o
+v
+o2
+v
+o
+o2
+o
+v
+io
+s
+o
+v
+io
+o
+v
+io
+s
+v
+s
+v
+io
+adv
+v
+s
+v
+v
+s
+v
+io
+v
+v
+adv
+v
+o
+v
+v
+adv
+s
+p
+adv
+vc
+adv
+v
+io
+v
+v
+v
+adv
+o
+v
+adv
+v
+s
+adv
+adv
+v
+o
+v
+s
+v
+o
+v
+io
+s
+adv
+v
+v
+v
+adv
+s
+vc
+p
+s
+p
+vc
+adv
+v
+o
+v
+o
+o
+v
+v
+o
+o
+v
+adv
+s
+p
+vc
+adv
+o
+v
+io
+v
+adv
+s
+adv
+s
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+adv
+adv
+s
+adv
+adv
+v
+s
+vc
+p
+s
+p
+v
+adv
+s
+adv
+s
+v
+o
+adv
+adv
+v
+v
+o
+adv
+s
+v
+adv
+v
+adv
+s
+v
+v
+o
+adv
+v
+v
+v
+adv
+s
+adv
+v
+o
+v
+v
+v
+adv
+adv
+v
+s
+o
+v
+vc
+p
+v
+o
+s
+s
+o
+v
+v
+adv
+o
+v
+v
+adv
+s
+o
+v
+v
+adv
+o
+v
+io
+s
+p
+vc
+s
+v
+p
+vc
+s
+v
+o
+v
+o
+o
+s
+v
+s
+o
+v
+adv
+s
+p
+vc
+v
+o
+s
+v
+io
+adv
+v
+o
+o2
+s
+adv
+v
+o
+v
+s
+o
+v
+o2
+o
+o
+v
+adv
+v
+io
+s
+o
+v
+s
+v
+o
+v
+o
+s
+v
+o
+v
+s
+v
+o2
+v
+o
+adv
+v
+io
+o
+v
+io
+v
+o
+s
+o
+v
+v
+o
+adv
+v
+p
+vc
+s
+o
+v
+p
+adv
+vc
+s
+v
+o
+adv
+adv
+v
+o
+s
+v
+o
+o
+s
+v
+io
+adv
+vc
+s
+p
+adv
+o
+v
+o
+v
+o
+v
+o
+v
+o
+v
+adv
+adv
+adv
+v
+v
+o
+adv
+v
+v
+io
+o
+adv
+v
+adv
+o
+adv
+v
+adv
+o
+v
+o
+v
+o
+adv
+v
+adv
+o
+s
+v
+o
+adv
+v
+adv
+o
+v
+s
+adv
+v
+v
+o
+adv
+v
+s
+o
+s
+v
+io
+adv
+s
+adv
+v
+s
+v
+adv
+s
+v
+adv
+p
+vc
+o
+v
+io
+adv
+v
+o2
+v
+o
+v
+s
+s
+v
+o
+v
+o
+v
+io
+o
+v
+adv
+v
+o
+o
+o
+v
+io
+v
+s
+v
+o
+s
+v
+io
+o
+io
+adv
+adv
+v
+p
+vc
+adv
+v
+adv
+v
+o
+s
+v
+o
+adv
+v
+o
+v
+io
+s
+v
+o
+s
+o
+v
+io
+v
+adv
+s
+v
+adv
+v
+s
+230838	v
+adv
+v
+v
+o
+adv
+v
+s
+v
+o
+adv
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+adv
+s
+v
+adv
+o
+v
+io
+v
+adv
+v
+v
+adv
+v
+s
+v
+o
+adv
+v
+adv
+o
+v
+v
+v
+v
+io
+s
+o
+v
+adv
+v
+v
+io
+s
+o
+v
+s
+p
+vc
+adv
+v
+adv
+v
+v
+io
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+v
+s
+adv
+p
+vc
+o
+v
+io
+o
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+v
+adv
+v
+p
+vc
+s
+o
+v
+adv
+v
+o
+v
+v
+s
+v
+o
+v
+v
+io
+adv
+v
+adv
+v
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+v
+io
+v
+v
+s
+s
+v
+s
+v
+s
+p
+vc
+s
+v
+o
+v
+v
+s
+v
+o
+adv
+v
+o
+adv
+v
+s
+adv
+s
+adv
+o
+v
+adv
+v
+o
+v
+s
+o
+s
+v
+adv
+adv
+o
+adv
+v
+o2
+v
+io
+o2
+v
+o
+adv
+v
+io
+adv
+adv
+v
+o
+adv
+v
+v
+s
+o
+adv
+v
+io
+v
+s
+adv
+v
+io
+adv
+adv
+v
+io
+adv
+adv
+v
+adv
+v
+io
+s
+v
+o
+adv
+s
+v
+o
+s
+o
+v
+v
+s
+adv
+v
+v
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+v
+s
+adv
+adv
+v
+o
+adv
+v
+adv
+v
+v
+o
+adv
+o
+v
+s
+o
+v
+adv
+v
+adv
+v
+v
+io
+s
+adv
+v
+v
+s
+v
+v
+s
+adv
+o
+o2
+v
+adv
+vc
+p
+s
+p
+vc
+o
+v
+io
+adv
+o
+v
+adv
+o
+v
+v
+s
+v
+o
+o
+v
+s
+v
+o
+adv
+v
+v
+s
+v
+o
+s
+v
+o
+v
+io
+o
+adv
+o
+v
+io
+v
+io
+o
+p
+vc
+s
+v
+o
+o
+v
+s
+o
+v
+adv
+o
+v
+o
+v
+io
+v
+adv
+v
+o
+s
+adv
+adv
+o
+v
+adv
+s
+v
+adv
+v
+o
+io
+o
+v
+io
+adv
+p
+vc
+io
+o
+v
+o
+v
+adv
+v
+s
+o
+v
+io
+p
+vc
+o
+o
+v
+io
+v
+io
+s
+v
+v
+adv
+adv
+v
+v
+s
+o
+v
+s
+adv
+v
+adv
+v
+adv
+o
+v
+io
+p
+vc
+s
+p
+vc
+s
+p
+v
+adv
+adv
+vc
+p
+s
+p
+vc
+s
+adv
+v
+v
+o
+adv
+o
+v
+io
+vc
+p
+s
+vc
+p
+s
+v
+o
+adv
+o
+v
+io
+v
+s
+v
+adv
+s
+s
+v
+adv
+adv
+v
+o
+v
+adv
+v
+s
+v
+adv
+s
+v
+io
+o
+s
+v
+o
+adv
+vc
+p
+s
+adv
+vc
+p
+v
+v
+o
+adv
+v
+o
+adv
+p
+adv
+vc
+s
+adv
+vc
+p
+v
+o
+adv
+s
+p
+vc
+o
+v
+adv
+s
+v
+o
+adv
+adv
+s
+v
+o
+s
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+s
+p
+vc
+s
+p
+s
+p
+s
+p
+vc
+s
+v
+s
+o
+v
+s
+o
+o
+v
+io
+v
+io
+vc
+p
+s
+p
+s
+p
+s
+p
+adv
+v
+s
+s
+o
+v
+v
+o
+o
+v
+o
+v
+io
+v
+p
+vc
+s
+s
+vc
+adv
+v
+o
+o
+v
+io
+v
+o
+adv
+s
+o
+adv
+v
+s
+o
+v
+s
+v
+s
+o
+v
+v
+io
+o
+v
+s
+adv
+v
+o
+p
+vc
+s
+p
+o
+v
+s
+v
+adv
+adv
+p
+vc
+adv
+v
+s
+v
+s
+v
+o
+o
+adv
+v
+s
+adv
+adv
+s
+v
+o
+v
+adv
+adv
+s
+v
+o
+v
+adv
+v
+v
+io
+o
+v
+v
+io
+o
+v
+io
+s
+vc
+v
+s
+v
+o
+adv
+v
+io
+s
+vc
+v
+adv
+v
+adv
+adv
+v
+o
+o
+v
+s
+v
+o
+v
+s
+v
+io
+s
+vc
+o
+v
+v
+s
+v
+v
+s
+o
+v
+o
+v
+io
+adv
+v
+o
+s
+v
+o
+v
+o
+v
+o
+v
+o
+vc
+p
+adv
+s
+v
+s
+io
+v
+o
+adv
+o
+v
+io
+s
+v
+o
+s
+v
+o
+v
+o
+v
+adv
+adv
+vc
+p
+s
+vc
+p
+vc
+s
+v
+io
+v
+s
+v
+adv
+v
+o
+s
+s
+vc
+p
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+s
+v
+io
+v
+o
+v
+io
+s
+s
+p
+vc
+v
+s
+adv
+vc
+v
+s
+o
+v
+p
+vc
+v
+s
+adv
+s
+v
+o
+adv
+v
+io
+s
+s
+adv
+v
+io
+s
+adv
+v
+adv
+adv
+s
+v
+adv
+v
+o
+adv
+o
+v
+v
+v
+o
+v
+io
+s
+v
+o
+v
+s
+o
+s
+v
+s
+v
+v
+o
+io
+v
+adv
+v
+io
+v
+io
+s
+adv
+v
+v
+adv
+adv
+adv
+o
+v
+v
+o
+s
+v
+adv
+s
+v
+io
+s
+p
+vc
+v
+s
+v
+adv
+vc
+v
+s
+p
+vc
+adv
+v
+s
+o
+s
+s
+v
+adv
+p
+adv
+v
+s
+adv
+s
+v
+v
+o
+adv
+adv
+vc
+p
+s
+adv
+v
+adv
+adv
+v
+v
+o
+v
+s
+adv
+adv
+v
+o
+v
+v
+v
+io
+adv
+s
+o
+adv
+io
+v
+o
+v
+io
+s
+v
+o
+s
+adv
+v
+o
+v
+io
+s
+adv
+adv
+v
+v
+o
+s
+v
+o
+v
+v
+adv
+v
+v
+v
+adv
+adv
+s
+v
+o
+v
+io
+s
+vc
+p
+v
+s
+adv
+s
+o
+v
+s
+v
+io
+adv
+v
+s
+s
+p
+vc
+s
+v
+o
+io
+o
+v
+v
+s
+s
+adv
+vc
+p
+p
+vc
+s
+s
+v
+adv
+v
+io
+adv
+s
+adv
+vc
+p
+v
+io
+s
+p
+vc
+s
+v
+s
+s
+v
+p
+vc
+s
+adv
+v
+adv
+v
+adv
+v
+io
+s
+vc
+p
+v
+o
+v
+io
+s
+p
+vc
+s
+o
+v
+adv
+v
+adv
+v
+io
+s
+adv
+v
+adv
+o
+vc
+p
+adv
+o
+v
+io
+adv
+v
+v
+io
+o
+v
+adv
+v
+o
+o
+o
+vc
+s
+p
+adv
+v
+s
+o
+v
+s
+v
+o
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+v
+v
+v
+io
+o
+v
+adv
+adv
+s
+v
+io
+v
+io
+o
+adv
+v
+o
+v
+adv
+v
+s
+adv
+v
+o
+v
+io
+v
+p
+v
+o
+s
+v
+v
+v
+v
+v
+io
+s
+v
+o
+s
+v
+s
+adv
+v
+adv
+o
+v
+io
+s
+s
+o
+v
+adv
+v
+v
+o2
+o
+v
+v
+s
+o
+adv
+v
+v
+adv
+adv
+v
+io
+p
+vc
+s
+s
+o
+adv
+v
+io
+v
+io
+s
+io
+v
+v
+o
+v
+v
+o
+o
+v
+v
+o
+v
+s
+adv
+v
+o
+adv
+adv
+io
+adv
+adv
+v
+o
+io
+o
+v
+adv
+s
+v
+v
+o
+s
+v
+v
+o
+v
+adv
+vc
+p
+s
+o2
+o
+v
+v
+io
+s
+v
+o
+v
+adv
+o
+v
+adv
+adv
+vc
+p
+adv
+p
+vc
+p
+s
+vc
+p
+v
+io
+v
+p
+v
+s
+v
+v
+v
+o
+v
+io
+s
+o
+v
+v
+s
+adv
+v
+o
+adv
+o
+adv
+v
+o
+io
+v
+v
+o
+v
+io
+o
+v
+adv
+vc
+s
+vc
+adv
+p
+adv
+o
+v
+adv
+o
+adv
+adv
+o
+v
+o
+s
+v
+adv
+o
+s
+v
+p
+vc
+s
+adv
+v
+s
+adv
+v
+io
+s
+o
+v
+s
+v
+p
+vc
+v
+s
+o
+v
+v
+s
+v
+o
+v
+o
+v
+o
+io
+o
+o
+vc
+s
+p
+adv
+p
+adv
+v
+adv
+o
+v
+o
+v
+adv
+p
+vc
+s
+v
+v
+o
+io
+adv
+v
+o
+s
+o
+v
+v
+adv
+s
+s
+v
+s
+v
+o
+v
+v
+io
+v
+p
+adv
+v
+io
+v
+p
+adv
+v
+s
+o
+adv
+adv
+v
+s
+adv
+s
+v
+v
+s
+v
+v
+s
+v
+o
+adv
+v
+v
+io
+v
+o
+s
+v
+v
+v
+o
+v
+o
+s
+p
+vc
+adv
+v
+adv
+s
+adv
+vc
+p
+s
+v
+o
+v
+s
+v
+v
+s
+o
+v
+v
+adv
+adv
+v
+v
+adv
+s
+v
+v
+o
+s
+adv
+o
+v
+v
+adv
+s
+v
+v
+p
+s
+vc
+s
+v
+adv
+v
+s
+v
+v
+s
+s
+v
+s
+adv
+v
+adv
+s
+v
+v
+adv
+o
+v
+adv
+v
+o
+s
+vc
+p
+v
+adv
+v
+o
+v
+s
+v
+v
+o
+v
+s
+v
+adv
+adv
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+adv
+p
+vc
+adv
+v
+vc
+p
+adv
+v
+s
+p
+adv
+adv
+s
+adv
+adv
+p
+vc
+s
+v
+o
+adv
+s
+v
+adv
+p
+adv
+vc
+adv
+v
+s
+v
+adv
+v
+v
+adv
+o
+v
+s
+v
+io
+v
+o
+adv
+adv
+v
+adv
+v
+o
+v
+s
+v
+adv
+v
+s
+adv
+s
+v
+adv
+adv
+v
+adv
+adv
+v
+v
+v
+s
+adv
+v
+v
+s
+v
+o
+v
+adv
+v
+s
+v
+s
+vc
+p
+adv
+v
+adv
+v
+adv
+adv
+v
+s
+v
+adv
+adv
+v
+v
+adv
+v
+o
+v
+s
+adv
+v
+v
+adv
+adv
+s
+s
+v
+adv
+adv
+v
+v
+v
+adv
+v
+s
+v
+s
+adv
+s
+adv
+adv
+v
+s
+v
+io
+s
+adv
+v
+v
+io
+v
+o
+adv
+v
+adv
+v
+o
+o
+v
+v
+adv
+v
+s
+v
+adv
+v
+p
+vc
+v
+io
+s
+adv
+v
+o
+v
+s
+v
+p
+vc
+v
+io
+s
+v
+o
+v
+io
+adv
+v
+o
+s
+o
+v
+v
+io
+s
+v
+s
+v
+io
+adv
+s
+vc
+v
+io
+s
+adv
+o
+v
+adv
+v
+adv
+v
+adv
+v
+io
+v
+adv
+v
+s
+v
+io
+v
+o
+o
+v
+io
+v
+s
+adv
+s
+v
+p
+vc
+s
+adv
+v
+s
+v
+adv
+v
+io
+s
+io
+o
+v
+v
+o
+io
+v
+s
+v
+o
+v
+io
+s
+adv
+s
+io
+v
+o
+s
+s
+v
+o
+o
+v
+v
+v
+io
+v
+o
+o
+v
+v
+io
+o
+v
+v
+s
+vc
+p
+adv
+vc
+p
+v
+s
+v
+io
+s
+v
+o
+s
+v
+io
+adv
+v
+adv
+o
+v
+o
+adv
+v
+o
+adv
+adv
+v
+adv
+adv
+vc
+p
+s
+s
+p
+v
+s
+s
+v
+v
+adv
+v
+s
+io
+adv
+v
+io
+v
+o
+adv
+v
+o
+v
+o
+v
+adv
+vc
+p
+p
+v
+s
+v
+io
+v
+io
+s
+v
+o
+v
+p
+adv
+v
+v
+o
+v
+s
+adv
+s
+adv
+adv
+s
+v
+v
+s
+vc
+p
+v
+o
+v
+adv
+adv
+v
+o
+adv
+s
+io
+adv
+v
+adv
+vc
+p
+s
+vc
+p
+v
+io
+s
+v
+v
+v
+io
+v
+s
+adv
+v
+v
+adv
+adv
+v
+o
+s
+adv
+v
+v
+s
+adv
+adv
+v
+s
+p
+vc
+v
+io
+s
+o
+v
+v
+io
+adv
+s
+v
+io
+v
+adv
+o
+v
+v
+adv
+o
+v
+v
+adv
+v
+o
+v
+s
+io
+p
+vc
+s
+v
+p
+vc
+o
+v
+vc
+p
+v
+o
+adv
+s
+adv
+v
+vc
+p
+adv
+p
+v
+o
+v
+adv
+v
+o
+s
+v
+s
+v
+s
+v
+io
+s
+v
+adv
+o
+v
+adv
+v
+s
+v
+o
+adv
+adv
+p
+vc
+adv
+v
+s
+v
+io
+s
+v
+v
+s
+v
+v
+o
+s
+p
+vc
+v
+p
+vc
+v
+s
+v
+o
+v
+io
+o
+adv
+s
+adv
+v
+s
+io
+v
+adv
+v
+v
+io
+s
+v
+o
+adv
+v
+io
+s
+v
+v
+o
+v
+io
+v
+o
+v
+io
+adv
+adv
+v
+o
+v
+io
+s
+v
+v
+o
+v
+io
+v
+o
+v
+io
+adv
+v
+o
+v
+s
+v
+io
+adv
+v
+o
+v
+io
+o
+s
+v
+s
+v
+v
+o
+v
+io
+s
+v
+o
+v
+io
+vc
+p
+v
+o
+v
+adv
+v
+v
+v
+o
+s
+o
+v
+v
+adv
+adv
+v
+o
+v
+v
+adv
+v
+o
+o
+v
+v
+io
+v
+o
+v
+s
+v
+s
+o
+v
+s
+v
+s
+adv
+v
+adv
+adv
+v
+p
+vc
+v
+o
+o
+v
+s
+v
+io
+s
+p
+v
+io
+s
+s
+v
+v
+v
+s
+p
+s
+o
+v
+v
+s
+adv
+s
+adv
+v
+v
+io
+s
+adv
+v
+s
+v
+v
+v
+s
+p
+s
+vc
+p
+v
+adv
+v
+o
+v
+p
+s
+vc
+v
+s
+o
+v
+s
+s
+v
+adv
+adv
+s
+v
+v
+o
+v
+o
+v
+adv
+o
+v
+s
+adv
+adv
+v
+io
+adv
+o
+v
+v
+io
+adv
+v
+o
+v
+adv
+v
+s
+adv
+adv
+v
+io
+v
+o
+v
+v
+io
+adv
+adv
+v
+v
+o
+o
+v
+adv
+s
+v
+adv
+s
+adv
+v
+adv
+s
+v
+v
+o
+v
+adv
+v
+o
+io
+v
+adv
+adv
+p
+vc
+v
+o
+s
+v
+adv
+v
+o
+v
+s
+adv
+vc
+p
+adv
+o
+v
+v
+s
+v
+s
+v
+o
+adv
+adv
+v
+s
+s
+v
+adv
+adv
+s
+adv
+v
+adv
+v
+v
+adv
+s
+v
+adv
+adv
+adv
+v
+adv
+v
+s
+v
+adv
+adv
+v
+adv
+adv
+vc
+p
+s
+vc
+p
+o
+v
+v
+adv
+v
+adv
+s
+s
+adv
+o
+adv
+adv
+v
+s
+adv
+v
+vc
+s
+p
+v
+v
+s
+o
+v
+s
+adv
+adv
+vc
+p
+v
+o
+adv
+v
+o
+s
+v
+o
+adv
+p
+vc
+v
+adv
+v
+s
+p
+vc
+adv
+v
+adv
+vc
+s
+adv
+s
+vc
+p
+v
+adv
+vc
+s
+p
+adv
+v
+v
+adv
+o
+v
+s
+v
+v
+adv
+adv
+adv
+adv
+s
+v
+adv
+adv
+adv
+v
+adv
+p
+adv
+vc
+s
+v
+o
+vc
+p
+s
+vc
+p
+v
+v
+s
+v
+o
+v
+adv
+v
+o
+adv
+v
+s
+v
+adv
+v
+o
+io
+v
+s
+adv
+v
+adv
+adv
+v
+s
+vc
+s
+adv
+p
+v
+adv
+adv
+s
+v
+s
+v
+adv
+v
+io
+v
+s
+s
+v
+adv
+v
+s
+adv
+v
+v
+adv
+s
+v
+v
+io
+adv
+s
+v
+s
+v
+s
+v
+v
+s
+adv
+v
+s
+v
+v
+v
+s
+vc
+v
+p
+adv
+s
+v
+adv
+adv
+v
+s
+v
+adv
+v
+v
+v
+s
+adv
+o
+v
+s
+v
+adv
+v
+p
+v
+s
+vc
+s
+v
+v
+adv
+v
+s
+adv
+v
+o
+v
+io
+v
+adv
+s
+adv
+p
+vc
+v
+o
+s
+v
+s
+v
+vc
+p
+s
+vc
+v
+adv
+vc
+p
+v
+s
+v
+adv
+adv
+v
+s
+s
+o
+v
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+o
+adv
+adv
+o
+adv
+adv
+o
+s
+v
+adv
+s
+adv
+v
+s
+v
+s
+s
+v
+o
+v
+v
+o
+v
+adv
+adv
+o
+v
+adv
+s
+adv
+s
+v
+o
+v
+adv
+v
+v
+o
+s
+v
+v
+o
+adv
+vc
+p
+v
+s
+adv
+s
+v
+adv
+v
+o
+adv
+adv
+p
+vc
+adv
+v
+adv
+v
+s
+v
+s
+adv
+s
+v
+adv
+adv
+v
+o
+adv
+v
+s
+v
+o
+v
+io
+o
+v
+o
+adv
+adv
+v
+v
+adv
+adv
+adv
+s
+vc
+p
+adv
+p
+vc
+v
+adv
+v
+io
+s
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+s
+v
+o
+o
+v
+s
+adv
+s
+vc
+p
+adv
+v
+o
+v
+adv
+v
+o
+s
+adv
+s
+v
+adv
+v
+s
+v
+s
+io
+v
+adv
+v
+o
+o2
+adv
+v
+s
+o2
+o
+v
+s
+o
+s
+v
+v
+v
+adv
+v
+adv
+o
+v
+s
+adv
+v
+v
+s
+adv
+adv
+v
+o
+p
+vc
+s
+p
+o
+v
+s
+adv
+v
+v
+o
+v
+v
+adv
+v
+o
+v
+v
+adv
+s
+o
+v
+adv
+s
+s
+adv
+v
+s
+v
+adv
+v
+o
+o2
+o
+v
+v
+o
+io
+s
+o
+v
+adv
+v
+adv
+adv
+v
+adv
+o
+v
+o
+adv
+v
+o
+v
+o
+adv
+s
+v
+v
+adv
+adv
+s
+v
+adv
+adv
+s
+p
+adv
+vc
+v
+o
+v
+adv
+adv
+vc
+p
+v
+o
+adv
+v
+adv
+s
+v
+s
+v
+v
+adv
+v
+o
+v
+v
+s
+adv
+adv
+v
+v
+adv
+s
+v
+o
+v
+o
+adv
+v
+v
+s
+s
+adv
+v
+adv
+o
+v
+o
+io
+v
+adv
+v
+v
+o
+adv
+v
+o
+adv
+v
+s
+v
+v
+v
+v
+adv
+adv
+adv
+v
+v
+v
+o
+v
+s
+s
+v
+v
+o
+v
+o
+s
+vc
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+o
+v
+s
+adv
+adv
+vc
+p
+adv
+v
+s
+v
+adv
+adv
+v
+adv
+o
+adv
+v
+adv
+v
+v
+s
+s
+v
+o
+s
+v
+v
+adv
+v
+s
+v
+s
+o
+v
+v
+s
+v
+io
+o
+v
+o
+s
+v
+adv
+adv
+s
+p
+vc
+adv
+o
+v
+s
+s
+v
+io
+o
+adv
+adv
+v
+adv
+v
+s
+s
+o
+v
+adv
+v
+s
+v
+adv
+adv
+v
+s
+v
+s
+adv
+v
+v
+io
+o
+v
+s
+v
+adv
+o
+v
+s
+adv
+s
+v
+o
+io
+v
+s
+adv
+o
+o
+v
+adv
+o
+v
+adv
+v
+s
+s
+adv
+v
+o
+v
+adv
+s
+s
+v
+adv
+v
+o
+s
+vc
+p
+o
+v
+s
+adv
+v
+adv
+adv
+v
+s
+io
+adv
+v
+s
+o
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+s
+adv
+v
+o
+s
+v
+adv
+v
+s
+o
+v
+adv
+o
+v
+io
+o
+v
+adv
+adv
+vc
+p
+adv
+s
+v
+o
+v
+vc
+s
+p
+v
+adv
+v
+s
+adv
+s
+s
+vc
+p
+v
+o
+adv
+v
+adv
+v
+o
+s
+adv
+s
+v
+adv
+v
+adv
+s
+adv
+v
+adv
+adv
+s
+v
+p
+vc
+adv
+adv
+o
+s
+v
+o
+s
+v
+adv
+adv
+s
+v
+adv
+adv
+s
+vc
+p
+v
+adv
+vc
+p
+adv
+vc
+p
+s
+adv
+vc
+p
+v
+adv
+adv
+v
+v
+s
+v
+o
+v
+p
+vc
+p
+v
+v
+o
+p
+vc
+s
+v
+adv
+v
+v
+o
+v
+v
+v
+s
+adv
+v
+v
+adv
+v
+o
+v
+io
+s
+v
+adv
+adv
+v
+adv
+p
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+io
+adv
+v
+adv
+io
+v
+o
+v
+adv
+adv
+adv
+s
+v
+v
+adv
+p
+vc
+adv
+o
+v
+adv
+o
+v
+adv
+v
+s
+o
+adv
+v
+s
+v
+v
+o
+adv
+v
+adv
+v
+o
+adv
+s
+v
+o
+adv
+v
+p
+vc
+adv
+v
+s
+v
+v
+adv
+v
+o
+adv
+s
+v
+s
+v
+adv
+v
+o
+adv
+v
+s
+p
+v
+o
+adv
+adv
+adv
+v
+adv
+v
+s
+s
+v
+o
+v
+s
+s
+v
+adv
+adv
+v
+adv
+adv
+adv
+o
+v
+s
+adv
+v
+s
+s
+v
+v
+adv
+v
+adv
+v
+io
+adv
+v
+o
+adv
+o
+v
+s
+adv
+s
+v
+adv
+v
+s
+v
+adv
+v
+s
+adv
+v
+o
+adv
+s
+v
+vc
+p
+s
+s
+v
+adv
+v
+p
+vc
+vc
+adv
+s
+p
+adv
+v
+o
+s
+s
+vc
+p
+adv
+s
+vc
+p
+s
+p
+vc
+v
+v
+o
+v
+v
+adv
+v
+io
+s
+o
+v
+vc
+p
+adv
+s
+vc
+p
+vc
+p
+s
+v
+v
+o
+v
+adv
+s
+p
+adv
+adv
+v
+o
+v
+adv
+v
+s
+v
+o
+adv
+v
+v
+s
+adv
+v
+s
+o
+v
+s
+o
+v
+adv
+v
+adv
+v
+v
+p
+vc
+p
+v
+adv
+o
+v
+io
+io
+v
+s
+o
+v
+v
+v
+s
+adv
+v
+v
+s
+v
+o
+v
+v
+v
+s
+s
+adv
+v
+v
+v
+v
+adv
+s
+v
+io
+adv
+o
+v
+s
+v
+adv
+s
+adv
+p
+v
+adv
+v
+o
+s
+v
+o
+p
+v
+o
+v
+adv
+adv
+v
+v
+s
+v
+s
+p
+v
+v
+adv
+v
+s
+adv
+v
+o
+adv
+v
+s
+adv
+vc
+adv
+s
+p
+s
+v
+v
+adv
+v
+o
+s
+adv
+v
+v
+o
+s
+adv
+v
+o
+v
+adv
+v
+s
+s
+v
+o
+v
+s
+v
+v
+adv
+s
+v
+v
+s
+vc
+p
+v
+adv
+v
+o
+adv
+v
+o
+adv
+s
+adv
+v
+o
+v
+o
+v
+v
+v
+v
+adv
+io
+o
+v
+v
+adv
+adv
+v
+v
+s
+v
+o
+v
+adv
+v
+s
+s
+v
+adv
+v
+o
+adv
+v
+v
+v
+s
+v
+v
+adv
+s
+v
+adv
+v
+adv
+o
+v
+v
+o
+s
+v
+adv
+p
+vc
+s
+v
+s
+v
+io
+s
+o
+v
+adv
+adv
+v
+o
+adv
+v
+s
+adv
+v
+o
+adv
+adv
+v
+o
+v
+v
+o
+v
+adv
+v
+o
+s
+v
+adv
+v
+io
+adv
+v
+adv
+v
+o
+adv
+v
+v
+adv
+o
+v
+s
+v
+v
+v
+o
+adv
+o
+s
+v
+o
+s
+v
+v
+adv
+o
+s
+o2
+v
+adv
+v
+o
+io
+o
+s
+vc
+p
+o
+v
+s
+v
+o
+s
+v
+v
+v
+v
+o
+v
+s
+adv
+p
+v
+adv
+adv
+o
+v
+v
+adv
+v
+o
+adv
+o
+v
+v
+adv
+v
+s
+v
+vc
+p
+s
+adv
+v
+s
+s
+v
+s
+s
+v
+o
+v
+v
+adv
+adv
+v
+s
+adv
+v
+o
+adv
+s
+v
+s
+s
+v
+o
+v
+adv
+v
+io
+v
+adv
+v
+o
+vc
+p
+s
+v
+p
+vc
+adv
+v
+v
+o
+234402	p
+vc
+v
+adv
+v
+o
+v
+v
+adv
+v
+adv
+v
+s
+v
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+v
+v
+s
+p
+adv
+v
+s
+v
+s
+adv
+v
+adv
+s
+v
+s
+o
+v
+adv
+p
+vc
+s
+v
+o
+v
+o
+v
+v
+o
+v
+adv
+s
+o
+v
+v
+s
+adv
+v
+o
+v
+adv
+v
+v
+io
+o
+s
+v
+v
+s
+adv
+adv
+s
+v
+o
+s
+adv
+v
+o
+adv
+v
+s
+vc
+p
+v
+adv
+adv
+v
+v
+o
+adv
+v
+adv
+v
+o
+v
+v
+s
+v
+o
+adv
+v
+o
+v
+v
+o
+v
+adv
+v
+o
+v
+s
+adv
+v
+v
+o
+adv
+v
+s
+v
+s
+v
+o
+v
+o
+o
+v
+io
+s
+v
+adv
+s
+v
+adv
+v
+o
+o
+v
+s
+s
+adv
+v
+s
+v
+v
+s
+v
+io
+vc
+p
+v
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+o
+io
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+s
+v
+o
+adv
+adv
+s
+adv
+v
+adv
+v
+io
+o
+adv
+o
+v
+v
+io
+adv
+o
+io
+adv
+vc
+p
+s
+v
+adv
+s
+vc
+s
+p
+adv
+o
+adv
+o
+o
+v
+v
+s
+s
+v
+adv
+v
+v
+o
+adv
+v
+io
+o
+adv
+v
+o
+v
+o
+adv
+s
+o
+s
+o
+s
+v
+o
+v
+adv
+vc
+s
+p
+v
+o
+adv
+v
+io
+o
+adv
+v
+o
+v
+adv
+v
+s
+adv
+s
+adv
+v
+o
+s
+v
+s
+vc
+s
+p
+v
+o
+adv
+adv
+v
+s
+io
+p
+vc
+adv
+s
+v
+s
+v
+o
+adv
+v
+s
+adv
+v
+s
+v
+adv
+v
+adv
+o
+v
+s
+adv
+adv
+adv
+v
+s
+o
+v
+s
+io
+s
+adv
+adv
+adv
+v
+adv
+s
+adv
+v
+o
+s
+v
+o
+v
+o
+v
+o
+o2
+adv
+adv
+v
+adv
+v
+s
+vc
+p
+adv
+s
+v
+adv
+adv
+v
+s
+v
+o
+s
+v
+o
+io
+adv
+v
+s
+adv
+vc
+p
+adv
+v
+adv
+s
+v
+adv
+v
+o
+v
+s
+v
+v
+v
+o
+v
+v
+o
+v
+v
+s
+s
+adv
+v
+o
+io
+s
+adv
+v
+adv
+v
+v
+io
+v
+v
+o
+adv
+v
+p
+vc
+adv
+v
+o
+v
+o
+v
+o
+v
+s
+o
+v
+o2
+v
+o
+s
+v
+adv
+v
+adv
+o
+v
+s
+adv
+vc
+p
+adv
+adv
+v
+o
+v
+s
+v
+io
+adv
+s
+adv
+s
+v
+v
+o
+v
+s
+v
+v
+s
+s
+p
+p
+vc
+s
+adv
+v
+v
+v
+io
+s
+v
+o
+s
+adv
+v
+p
+vc
+v
+v
+o
+o
+v
+v
+v
+o
+adv
+v
+v
+o
+adv
+o
+v
+v
+s
+o
+v
+o2
+o
+s
+o2
+v
+adv
+v
+io
+adv
+s
+v
+o
+v
+o
+adv
+adv
+s
+vc
+p
+v
+io
+o
+io
+v
+s
+adv
+o
+s
+vc
+vc
+adv
+adv
+p
+v
+io
+adv
+s
+v
+o
+v
+v
+io
+adv
+adv
+v
+p
+vc
+s
+v
+v
+adv
+adv
+v
+io
+v
+io
+s
+v
+adv
+s
+v
+o
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+v
+o
+io
+v
+adv
+v
+s
+v
+o
+v
+o
+v
+adv
+o
+v
+io
+adv
+v
+o
+o
+v
+v
+o
+v
+o
+adv
+s
+vc
+p
+adv
+v
+v
+io
+v
+o
+adv
+o
+v
+o
+adv
+v
+v
+s
+adv
+adv
+o
+v
+s
+adv
+adv
+s
+v
+o
+adv
+v
+v
+o
+io
+s
+v
+io
+o
+adv
+s
+adv
+v
+s
+v
+s
+adv
+p
+s
+p
+o
+v
+io
+v
+s
+p
+s
+s
+v
+o
+s
+adv
+o
+v
+s
+s
+o
+adv
+v
+s
+v
+v
+adv
+adv
+adv
+s
+p
+vc
+s
+v
+o
+adv
+adv
+v
+v
+o
+v
+adv
+v
+o
+adv
+vc
+p
+adv
+v
+adv
+v
+o
+s
+v
+adv
+v
+v
+s
+v
+s
+adv
+v
+v
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+v
+s
+v
+o
+adv
+vc
+p
+v
+o
+v
+v
+v
+o
+v
+o
+v
+adv
+adv
+v
+io
+o
+o
+v
+v
+s
+adv
+v
+adv
+s
+adv
+s
+v
+adv
+adv
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+adv
+v
+v
+o
+v
+adv
+v
+v
+v
+o
+s
+v
+adv
+v
+io
+o
+v
+s
+v
+adv
+adv
+adv
+v
+s
+v
+o
+o
+v
+v
+o
+v
+adv
+v
+s
+v
+v
+v
+s
+adv
+s
+adv
+p
+v
+adv
+v
+v
+o
+v
+vc
+p
+s
+o
+v
+s
+v
+s
+vc
+p
+vc
+p
+v
+o
+adv
+adv
+adv
+v
+o
+v
+o
+v
+adv
+v
+s
+s
+v
+v
+o
+v
+s
+v
+v
+v
+s
+v
+s
+o
+v
+adv
+s
+v
+v
+adv
+v
+o
+adv
+adv
+adv
+adv
+adv
+v
+o
+adv
+v
+o
+v
+s
+adv
+v
+s
+v
+io
+o
+v
+v
+io
+o
+io
+v
+o
+v
+o
+s
+v
+adv
+s
+adv
+vc
+p
+o
+v
+adv
+v
+adv
+vc
+p
+s
+adv
+s
+adv
+vc
+p
+adv
+v
+adv
+v
+o
+v
+adv
+s
+p
+v
+s
+vc
+v
+s
+v
+v
+s
+adv
+adv
+s
+v
+adv
+o
+v
+s
+o
+v
+adv
+o
+v
+s
+v
+adv
+v
+v
+v
+adv
+adv
+v
+adv
+s
+vc
+p
+v
+v
+s
+vc
+p
+s
+v
+v
+adv
+v
+adv
+v
+o
+v
+s
+io
+v
+v
+io
+v
+s
+v
+s
+v
+o
+v
+v
+o
+v
+s
+v
+adv
+v
+adv
+s
+v
+o
+v
+s
+v
+v
+adv
+s
+o
+v
+vc
+p
+s
+adv
+v
+s
+adv
+v
+o
+p
+adv
+adv
+v
+o
+adv
+s
+v
+o
+s
+v
+v
+adv
+s
+v
+s
+io
+v
+v
+o
+adv
+s
+v
+o
+adv
+v
+s
+o
+v
+adv
+v
+io
+o
+v
+adv
+v
+adv
+v
+s
+v
+s
+s
+v
+s
+v
+v
+v
+s
+v
+adv
+adv
+s
+v
+o
+v
+adv
+s
+v
+o
+adv
+v
+o
+adv
+s
+v
+adv
+v
+s
+v
+adv
+v
+v
+o
+adv
+v
+s
+adv
+s
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+o
+o
+v
+p
+vc
+v
+v
+adv
+adv
+v
+v
+s
+v
+adv
+adv
+o
+v
+s
+adv
+v
+adv
+v
+s
+v
+io
+adv
+o
+v
+v
+p
+vc
+s
+s
+vc
+o
+s
+v
+v
+v
+adv
+v
+io
+s
+o
+s
+v
+v
+s
+v
+adv
+v
+adv
+adv
+v
+o
+o
+v
+v
+s
+adv
+v
+s
+o
+v
+v
+o
+v
+adv
+adv
+adv
+adv
+vc
+s
+p
+adv
+p
+v
+adv
+adv
+s
+s
+v
+v
+s
+s
+adv
+v
+v
+adv
+vc
+p
+v
+adv
+o
+p
+adv
+v
+v
+s
+p
+adv
+v
+v
+io
+o
+v
+v
+s
+v
+adv
+adv
+o
+io
+v
+adv
+adv
+v
+o
+v
+o
+v
+o
+v
+adv
+s
+v
+p
+vc
+adv
+s
+v
+o
+adv
+s
+v
+io
+o
+v
+s
+adv
+v
+v
+s
+v
+adv
+v
+adv
+o
+v
+s
+v
+o
+v
+io
+adv
+adv
+v
+v
+v
+adv
+adv
+v
+adv
+s
+v
+v
+v
+v
+o
+v
+vc
+p
+adv
+adv
+adv
+v
+o
+s
+vc
+p
+v
+s
+v
+v
+s
+vc
+v
+adv
+v
+o
+adv
+adv
+v
+v
+o
+v
+adv
+s
+adv
+v
+v
+o
+v
+adv
+v
+s
+vc
+p
+v
+s
+v
+s
+v
+o
+v
+io
+s
+v
+o
+adv
+o
+v
+v
+s
+adv
+adv
+v
+o
+v
+adv
+v
+adv
+v
+v
+io
+s
+v
+o
+adv
+v
+vc
+p
+s
+v
+o
+v
+adv
+v
+io
+adv
+adv
+v
+o
+v
+io
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+s
+v
+v
+o
+v
+s
+v
+o
+adv
+v
+o
+adv
+s
+adv
+v
+o
+v
+v
+adv
+v
+v
+s
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+p
+adv
+v
+adv
+s
+vc
+v
+v
+io
+s
+v
+o
+s
+v
+v
+io
+adv
+v
+v
+o
+s
+v
+adv
+s
+v
+adv
+p
+s
+vc
+adv
+s
+v
+vc
+p
+s
+vc
+p
+o
+v
+v
+adv
+v
+s
+v
+v
+v
+adv
+p
+vc
+s
+s
+v
+s
+vc
+p
+v
+o
+adv
+v
+adv
+v
+v
+adv
+v
+s
+v
+adv
+o
+v
+v
+adv
+v
+adv
+s
+v
+v
+o
+v
+p
+vc
+s
+v
+adv
+o
+s
+v
+o
+v
+v
+adv
+v
+v
+s
+v
+o
+v
+o
+v
+v
+io
+o
+v
+o
+v
+o
+v
+o
+v
+p
+vc
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+adv
+s
+adv
+p
+vc
+p
+v
+o
+adv
+v
+o
+io
+v
+o
+adv
+v
+adv
+adv
+adv
+s
+v
+adv
+v
+io
+s
+v
+o
+p
+vc
+v
+p
+vc
+v
+io
+s
+v
+adv
+adv
+adv
+v
+o
+adv
+v
+s
+vc
+p
+s
+v
+adv
+p
+vc
+s
+adv
+v
+s
+v
+io
+v
+o
+v
+o
+v
+o
+io
+v
+o
+adv
+adv
+v
+s
+adv
+v
+v
+s
+adv
+v
+adv
+vc
+p
+v
+v
+v
+s
+v
+adv
+s
+v
+s
+v
+v
+s
+s
+adv
+v
+adv
+p
+vc
+s
+v
+s
+adv
+v
+s
+v
+adv
+adv
+v
+o
+s
+adv
+adv
+adv
+o
+s
+v
+s
+adv
+v
+s
+v
+adv
+adv
+v
+s
+adv
+adv
+v
+s
+p
+vc
+s
+o
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+v
+s
+vc
+p
+adv
+v
+s
+v
+adv
+v
+s
+s
+v
+o
+v
+v
+v
+adv
+o
+v
+s
+v
+o
+v
+s
+adv
+v
+s
+vc
+o
+v
+p
+s
+adv
+v
+s
+v
+s
+v
+o
+v
+adv
+v
+adv
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+adv
+v
+v
+adv
+s
+v
+adv
+adv
+v
+adv
+s
+o
+v
+o
+v
+v
+s
+v
+o
+s
+v
+adv
+v
+s
+v
+o
+v
+v
+s
+p
+vc
+v
+adv
+v
+v
+v
+s
+v
+adv
+s
+v
+adv
+p
+vc
+adv
+adv
+io
+s
+v
+o
+o2
+v
+adv
+adv
+v
+v
+v
+adv
+v
+o
+s
+v
+adv
+adv
+adv
+s
+v
+adv
+adv
+v
+v
+s
+s
+v
+adv
+v
+adv
+v
+s
+vc
+p
+s
+v
+adv
+adv
+adv
+v
+adv
+s
+adv
+v
+v
+adv
+s
+adv
+v
+v
+o
+v
+io
+adv
+v
+s
+o
+v
+adv
+v
+vc
+p
+s
+adv
+v
+o
+v
+o
+p
+adv
+vc
+o
+o
+v
+io
+v
+o
+adv
+s
+vc
+p
+s
+v
+o
+v
+adv
+v
+adv
+adv
+o
+v
+s
+v
+o
+s
+adv
+s
+v
+v
+v
+o
+v
+adv
+s
+vc
+p
+s
+p
+o
+v
+adv
+o
+adv
+v
+v
+adv
+o
+s
+v
+adv
+v
+s
+p
+vc
+adv
+v
+adv
+s
+adv
+adv
+v
+s
+adv
+v
+io
+v
+io
+v
+s
+vc
+p
+v
+adv
+v
+io
+s
+v
+o
+v
+adv
+s
+v
+adv
+adv
+v
+s
+o
+v
+s
+adv
+v
+o
+v
+s
+v
+adv
+adv
+s
+v
+v
+s
+v
+adv
+v
+o
+adv
+v
+s
+o
+v
+v
+s
+adv
+v
+s
+o
+v
+s
+v
+s
+adv
+v
+adv
+v
+s
+v
+adv
+v
+s
+vc
+p
+s
+v
+o
+v
+s
+adv
+v
+adv
+s
+v
+v
+adv
+o
+v
+v
+adv
+v
+s
+v
+io
+adv
+v
+s
+adv
+v
+adv
+o
+v
+s
+s
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+v
+o
+v
+adv
+s
+v
+io
+v
+v
+adv
+s
+adv
+v
+adv
+v
+s
+adv
+adv
+o
+s
+v
+s
+adv
+v
+s
+v
+adv
+v
+adv
+s
+adv
+adv
+s
+v
+adv
+p
+vc
+v
+adv
+adv
+v
+s
+io
+v
+adv
+o
+v
+v
+adv
+s
+v
+adv
+v
+io
+v
+s
+adv
+v
+v
+v
+adv
+v
+vc
+p
+s
+v
+o
+adv
+adv
+v
+s
+adv
+v
+s
+v
+v
+s
+adv
+adv
+adv
+v
+o
+v
+o
+s
+v
+adv
+s
+v
+adv
+o
+v
+io
+s
+io
+v
+adv
+s
+p
+vc
+v
+o
+v
+o
+v
+v
+o
+v
+io
+s
+o
+v
+v
+adv
+v
+adv
+v
+adv
+io
+v
+o
+adv
+adv
+io
+vc
+s
+p
+s
+v
+adv
+v
+adv
+v
+o
+vc
+s
+p
+s
+v
+v
+adv
+v
+s
+adv
+vc
+p
+v
+o
+adv
+s
+v
+v
+o
+v
+v
+s
+adv
+v
+adv
+vc
+p
+v
+s
+io
+v
+adv
+v
+o
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+o
+vc
+adv
+adv
+s
+p
+adv
+v
+adv
+s
+adv
+v
+s
+adv
+p
+v
+adv
+s
+v
+vc
+p
+s
+v
+adv
+v
+s
+v
+s
+adv
+v
+io
+v
+adv
+o
+adv
+v
+v
+adv
+adv
+adv
+v
+s
+o
+v
+o
+v
+o
+adv
+v
+p
+vc
+adv
+v
+v
+o
+vc
+p
+o
+adv
+v
+v
+adv
+v
+io
+v
+o
+v
+adv
+v
+o
+io
+s
+v
+adv
+s
+vc
+adv
+adv
+p
+adv
+v
+v
+o
+s
+adv
+s
+adv
+v
+adv
+s
+adv
+v
+o
+s
+v
+s
+v
+adv
+v
+o
+v
+o
+v
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+v
+o
+v
+adv
+v
+io
+v
+o
+v
+o
+v
+v
+v
+p
+vc
+v
+adv
+v
+o
+v
+v
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+io
+v
+v
+adv
+adv
+v
+s
+adv
+s
+adv
+v
+v
+adv
+v
+adv
+v
+s
+o
+v
+o
+adv
+v
+v
+adv
+vc
+p
+adv
+s
+v
+s
+o
+v
+s
+v
+adv
+p
+v
+o
+adv
+adv
+v
+o
+v
+v
+v
+s
+adv
+s
+adv
+v
+v
+s
+v
+p
+vc
+s
+v
+p
+vc
+adv
+s
+v
+v
+v
+v
+o
+v
+v
+io
+adv
+v
+v
+io
+adv
+s
+o
+v
+adv
+v
+v
+io
+o
+v
+v
+adv
+v
+s
+vc
+s
+p
+p
+s
+vc
+s
+v
+o
+adv
+v
+v
+o
+v
+v
+v
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+o
+adv
+v
+s
+adv
+adv
+s
+v
+o
+v
+adv
+v
+adv
+s
+v
+p
+adv
+p
+adv
+v
+o
+s
+adv
+adv
+adv
+v
+o
+io
+vc
+p
+v
+s
+s
+v
+adv
+v
+o
+v
+o
+vc
+p
+vc
+p
+adv
+v
+s
+vc
+p
+v
+s
+o
+v
+v
+s
+v
+io
+o
+adv
+adv
+v
+o
+adv
+adv
+v
+v
+v
+o
+io
+v
+s
+v
+adv
+v
+adv
+adv
+v
+adv
+vc
+p
+v
+o
+adv
+v
+o
+o2
+v
+adv
+adv
+v
+adv
+s
+p
+s
+vc
+p
+s
+v
+o
+v
+v
+o
+v
+o
+adv
+v
+s
+v
+v
+o
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+v
+v
+o
+adv
+s
+p
+vc
+p
+adv
+v
+o
+adv
+adv
+v
+adv
+s
+v
+v
+o
+adv
+v
+s
+v
+v
+v
+adv
+v
+adv
+s
+v
+adv
+s
+v
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+s
+vc
+p
+v
+v
+s
+v
+adv
+v
+v
+o
+v
+s
+v
+o
+o
+v
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+v
+io
+s
+o
+adv
+v
+o
+v
+o
+io
+adv
+io
+adv
+v
+v
+v
+s
+v
+o
+adv
+s
+adv
+v
+io
+o
+v
+s
+adv
+o
+io
+v
+s
+o
+v
+p
+s
+v
+vc
+o
+vc
+s
+v
+adv
+adv
+adv
+vc
+p
+o
+v
+v
+o
+io
+s
+v
+s
+v
+adv
+o
+v
+o
+adv
+v
+v
+v
+o
+v
+v
+o
+v
+s
+v
+o
+adv
+v
+v
+adv
+v
+adv
+s
+v
+o
+adv
+s
+v
+adv
+v
+adv
+adv
+s
+adv
+vc
+p
+adv
+s
+o
+v
+o2
+adv
+v
+o
+s
+v
+io
+v
+o
+adv
+v
+p
+vc
+s
+s
+adv
+v
+o
+v
+o
+adv
+adv
+v
+v
+adv
+adv
+v
+v
+io
+o
+adv
+v
+adv
+v
+s
+v
+o
+s
+adv
+v
+o
+v
+v
+adv
+v
+o
+o
+s
+v
+adv
+v
+o
+p
+vc
+adv
+adv
+io
+s
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+s
+v
+v
+v
+v
+v
+adv
+v
+v
+v
+o
+v
+s
+adv
+o
+adv
+v
+s
+v
+io
+v
+s
+v
+adv
+v
+io
+s
+v
+s
+v
+s
+v
+s
+v
+io
+v
+s
+v
+adv
+adv
+v
+s
+v
+v
+o
+v
+s
+o
+v
+adv
+v
+adv
+v
+v
+v
+s
+v
+io
+vc
+p
+adv
+v
+s
+v
+o
+adv
+o2
+v
+o
+v
+adv
+adv
+v
+io
+s
+v
+o
+adv
+vc
+s
+p
+adv
+v
+s
+v
+v
+o
+v
+s
+adv
+v
+s
+adv
+s
+v
+o
+v
+v
+o
+adv
+v
+o
+adv
+s
+v
+o
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+s
+s
+v
+o
+adv
+adv
+v
+v
+adv
+v
+adv
+v
+s
+v
+adv
+v
+s
+s
+vc
+p
+s
+p
+v
+s
+o
+v
+v
+adv
+adv
+s
+p
+adv
+adv
+v
+p
+adv
+s
+adv
+v
+s
+v
+s
+v
+s
+v
+o
+v
+v
+o
+v
+v
+adv
+v
+adv
+adv
+v
+v
+s
+v
+o
+v
+s
+v
+o
+adv
+v
+s
+v
+adv
+v
+adv
+v
+o
+o2
+o
+o2
+s
+vc
+p
+v
+s
+vc
+p
+o
+adv
+v
+adv
+v
+v
+v
+s
+v
+o
+v
+adv
+v
+v
+adv
+o
+v
+s
+p
+vc
+v
+o
+adv
+v
+adv
+v
+s
+v
+o
+s
+adv
+v
+v
+s
+v
+adv
+adv
+o2
+o
+v
+v
+adv
+io
+o
+v
+o
+v
+adv
+o
+o
+v
+adv
+v
+o
+adv
+v
+io
+v
+adv
+s
+v
+o
+v
+o
+v
+adv
+v
+s
+v
+v
+s
+o
+v
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+v
+adv
+adv
+v
+s
+v
+adv
+v
+io
+adv
+o
+v
+adv
+v
+o
+io
+adv
+v
+v
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+adv
+io
+adv
+o
+v
+v
+v
+o
+v
+o
+v
+s
+adv
+v
+io
+o
+v
+adv
+adv
+s
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+v
+v
+s
+adv
+adv
+v
+v
+s
+adv
+adv
+adv
+s
+v
+adv
+v
+adv
+v
+o
+v
+o
+io
+v
+adv
+v
+adv
+v
+o
+s
+v
+adv
+v
+s
+v
+v
+v
+v
+o
+v
+v
+o
+v
+s
+v
+adv
+s
+v
+v
+s
+v
+adv
+s
+v
+adv
+adv
+v
+s
+adv
+v
+s
+o
+v
+s
+v
+io
+v
+o
+io
+o
+v
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+v
+o
+adv
+o
+s
+v
+v
+adv
+v
+v
+adv
+adv
+s
+v
+s
+v
+s
+v
+o
+v
+s
+adv
+adv
+adv
+v
+s
+v
+s
+v
+v
+o
+s
+v
+adv
+s
+v
+v
+adv
+o
+adv
+adv
+v
+s
+v
+adv
+v
+v
+o
+v
+o
+v
+v
+v
+o
+v
+s
+o
+s
+adv
+v
+s
+adv
+v
+s
+v
+o
+p
+adv
+s
+v
+o
+v
+o
+v
+adv
+v
+io
+v
+o
+s
+adv
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+adv
+adv
+o
+vc
+p
+v
+adv
+v
+adv
+s
+io
+v
+v
+s
+v
+o
+adv
+v
+o
+io
+adv
+v
+v
+adv
+v
+adv
+v
+o
+v
+adv
+adv
+v
+o
+adv
+v
+o
+o
+adv
+v
+o
+v
+adv
+o
+v
+io
+adv
+v
+o
+adv
+v
+o
+adv
+v
+v
+s
+v
+v
+adv
+v
+o
+v
+o
+v
+v
+adv
+s
+s
+p
+vc
+adv
+v
+o
+v
+v
+adv
+v
+adv
+adv
+adv
+v
+o
+s
+v
+adv
+adv
+o
+adv
+v
+adv
+s
+v
+v
+o
+adv
+adv
+v
+o
+p
+vc
+s
+v
+v
+o
+vc
+p
+s
+v
+v
+adv
+adv
+adv
+v
+adv
+adv
+adv
+v
+o
+v
+s
+v
+s
+adv
+s
+v
+o
+v
+adv
+s
+v
+o
+v
+v
+io
+adv
+v
+adv
+v
+o
+v
+adv
+vc
+p
+adv
+p
+s
+v
+adv
+s
+v
+s
+adv
+v
+v
+v
+o
+adv
+vc
+p
+v
+s
+p
+s
+vc
+v
+adv
+v
+io
+v
+o
+v
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+o
+s
+v
+adv
+v
+adv
+s
+adv
+io
+v
+s
+v
+o
+v
+v
+adv
+v
+o
+o
+v
+adv
+v
+v
+adv
+v
+v
+s
+s
+v
+o
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+s
+vc
+p
+adv
+adv
+adv
+v
+adv
+adv
+p
+v
+s
+vc
+v
+v
+io
+v
+s
+adv
+p
+v
+o
+v
+o
+s
+v
+v
+v
+adv
+v
+s
+v
+v
+v
+s
+p
+adv
+vc
+v
+adv
+v
+v
+o
+v
+v
+s
+adv
+s
+v
+o
+v
+o
+s
+o
+v
+io
+v
+s
+v
+o
+v
+v
+s
+p
+vc
+s
+v
+io
+o
+o
+v
+adv
+v
+s
+v
+io
+v
+v
+io
+adv
+v
+adv
+v
+adv
+v
+s
+v
+s
+v
+o
+v
+adv
+adv
+v
+o
+io
+v
+s
+v
+o
+p
+vc
+v
+o
+adv
+v
+adv
+p
+vc
+v
+s
+adv
+s
+v
+o
+v
+v
+o
+v
+io
+v
+adv
+v
+io
+adv
+v
+o
+s
+o
+v
+v
+o
+adv
+o
+v
+adv
+adv
+s
+v
+v
+o
+v
+o
+s
+adv
+s
+v
+v
+s
+v
+adv
+s
+s
+v
+p
+vc
+s
+v
+v
+s
+v
+o
+v
+o
+v
+v
+v
+s
+v
+adv
+s
+v
+o
+v
+io
+s
+vc
+p
+v
+o
+v
+p
+vc
+v
+adv
+v
+o
+adv
+v
+o
+s
+v
+v
+v
+s
+v
+v
+adv
+v
+s
+v
+io
+o
+adv
+v
+o
+adv
+v
+adv
+v
+s
+adv
+v
+o
+adv
+v
+o
+v
+adv
+v
+o
+s
+v
+v
+s
+o
+v
+v
+o
+v
+s
+o
+adv
+v
+s
+v
+adv
+v
+v
+adv
+s
+v
+adv
+v
+o
+adv
+adv
+p
+vc
+v
+adv
+adv
+adv
+o
+v
+adv
+v
+s
+o
+v
+v
+io
+s
+o
+v
+v
+p
+vc
+v
+v
+o
+v
+v
+v
+adv
+v
+adv
+v
+adv
+v
+v
+o
+v
+v
+adv
+v
+adv
+p
+vc
+s
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+s
+v
+v
+v
+adv
+s
+vc
+o
+s
+v
+io
+s
+v
+v
+io
+s
+v
+v
+s
+v
+o
+v
+v
+o
+v
+adv
+v
+o
+v
+adv
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+s
+adv
+adv
+v
+o
+v
+s
+s
+adv
+v
+p
+v
+vc
+s
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+s
+adv
+adv
+v
+o
+adv
+s
+v
+adv
+v
+s
+vc
+p
+adv
+s
+v
+o
+adv
+adv
+v
+o
+vc
+s
+p
+s
+v
+s
+v
+s
+adv
+v
+adv
+s
+v
+adv
+o
+adv
+adv
+o
+v
+s
+v
+adv
+v
+s
+adv
+v
+o
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+o
+s
+v
+s
+adv
+v
+p
+vc
+s
+v
+adv
+adv
+v
+adv
+adv
+adv
+v
+s
+v
+adv
+s
+v
+o
+v
+s
+v
+s
+p
+v
+vc
+o
+v
+v
+o
+adv
+v
+v
+v
+v
+p
+s
+adv
+v
+o
+v
+v
+adv
+v
+v
+p
+v
+s
+vc
+s
+v
+adv
+v
+v
+o
+v
+o
+v
+s
+adv
+v
+adv
+p
+s
+v
+v
+v
+o
+v
+o
+adv
+v
+io
+o
+v
+v
+o
+s
+v
+io
+v
+o
+s
+p
+vc
+adv
+adv
+v
+adv
+v
+v
+o
+s
+v
+io
+o
+v
+adv
+o
+v
+adv
+v
+o
+v
+v
+o
+v
+o
+v
+adv
+p
+adv
+vc
+adv
+s
+v
+p
+vc
+p
+vc
+adv
+v
+v
+adv
+s
+vc
+p
+o
+v
+s
+adv
+v
+io
+s
+v
+v
+adv
+v
+v
+o
+adv
+adv
+o
+v
+o
+v
+io
+v
+o
+adv
+v
+o
+s
+v
+s
+v
+v
+o
+adv
+adv
+adv
+s
+v
+adv
+s
+v
+io
+v
+p
+s
+adv
+p
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+p
+p
+adv
+adv
+v
+adv
+adv
+adv
+v
+s
+v
+s
+adv
+v
+adv
+adv
+p
+vc
+v
+adv
+v
+vc
+p
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+s
+v
+adv
+s
+v
+io
+vc
+s
+p
+v
+s
+v
+v
+o
+v
+adv
+s
+p
+p
+s
+adv
+adv
+v
+v
+adv
+v
+adv
+adv
+p
+v
+o
+s
+adv
+s
+v
+o
+adv
+s
+v
+v
+v
+v
+s
+adv
+adv
+io
+v
+v
+adv
+v
+s
+vc
+p
+s
+v
+o
+v
+o
+s
+vc
+p
+adv
+v
+adv
+v
+adv
+o
+s
+p
+vc
+v
+adv
+s
+o
+v
+o
+adv
+v
+adv
+v
+s
+o
+v
+o
+v
+s
+v
+o
+v
+s
+adv
+o
+vc
+p
+adv
+v
+o
+p
+vc
+v
+s
+p
+s
+adv
+v
+vc
+v
+o
+adv
+v
+s
+o
+v
+adv
+s
+adv
+v
+s
+adv
+v
+adv
+o
+v
+v
+adv
+p
+s
+v
+adv
+o
+v
+o
+v
+adv
+o
+v
+adv
+s
+v
+adv
+v
+adv
+v
+s
+adv
+v
+v
+v
+v
+adv
+v
+adv
+s
+v
+v
+adv
+v
+adv
+v
+v
+o
+v
+adv
+v
+o
+v
+v
+adv
+adv
+v
+o
+s
+p
+adv
+p
+adv
+v
+adv
+p
+vc
+adv
+s
+o
+v
+adv
+adv
+o
+v
+adv
+o
+s
+v
+v
+adv
+v
+o
+s
+v
+o
+adv
+io
+v
+o
+v
+s
+v
+adv
+v
+s
+v
+io
+v
+s
+v
+v
+adv
+v
+adv
+adv
+o
+v
+adv
+v
+adv
+vc
+s
+p
+v
+adv
+s
+vc
+p
+s
+v
+adv
+v
+adv
+v
+o
+v
+adv
+o
+v
+v
+s
+adv
+adv
+s
+v
+v
+v
+adv
+v
+s
+v
+adv
+v
+s
+s
+v
+o
+io
+v
+adv
+v
+adv
+v
+s
+vc
+adv
+v
+v
+adv
+v
+io
+s
+o
+v
+s
+adv
+v
+adv
+v
+vc
+s
+p
+v
+adv
+v
+adv
+adv
+s
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+s
+v
+adv
+s
+v
+adv
+v
+o
+s
+o
+v
+s
+v
+adv
+adv
+v
+v
+adv
+s
+v
+adv
+s
+s
+v
+v
+s
+v
+v
+adv
+v
+o
+o
+v
+v
+o
+adv
+o
+s
+v
+s
+o
+v
+s
+v
+io
+o
+v
+o
+v
+s
+p
+vc
+v
+adv
+p
+vc
+s
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+s
+vc
+p
+adv
+v
+adv
+v
+s
+adv
+v
+s
+s
+v
+v
+o
+s
+o
+v
+v
+o
+v
+adv
+v
+o
+v
+o
+adv
+adv
+s
+v
+s
+v
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+vc
+s
+p
+v
+s
+o
+v
+v
+adv
+o
+v
+o
+s
+v
+adv
+adv
+v
+adv
+s
+s
+p
+adv
+v
+o
+v
+io
+o
+o
+v
+v
+v
+p
+s
+vc
+adv
+s
+v
+v
+o
+v
+adv
+vc
+p
+adv
+v
+adv
+s
+v
+adv
+s
+adv
+v
+s
+adv
+v
+v
+adv
+v
+adv
+o
+s
+v
+v
+vc
+p
+adv
+v
+v
+p
+s
+v
+s
+adv
+v
+adv
+adv
+v
+o
+s
+v
+v
+adv
+adv
+v
+o
+s
+s
+vc
+adv
+p
+v
+adv
+v
+adv
+v
+o
+adv
+s
+o
+v
+s
+s
+adv
+v
+adv
+v
+s
+v
+o
+v
+o
+s
+s
+v
+o
+v
+v
+io
+v
+p
+vc
+s
+v
+adv
+adv
+v
+p
+s
+v
+s
+o
+v
+p
+vc
+s
+adv
+v
+s
+p
+vc
+p
+vc
+s
+s
+v
+vc
+o
+v
+v
+o
+v
+o
+s
+v
+adv
+o
+s
+v
+s
+v
+v
+o
+o
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+v
+o
+adv
+o
+v
+v
+o
+adv
+v
+s
+v
+s
+o
+v
+v
+v
+v
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+s
+adv
+adv
+v
+v
+adv
+vc
+p
+v
+adv
+v
+adv
+s
+s
+v
+v
+o
+adv
+s
+v
+adv
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+adv
+v
+s
+v
+o
+s
+v
+adv
+v
+v
+adv
+v
+o
+adv
+vc
+s
+p
+adv
+v
+s
+adv
+p
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+v
+adv
+v
+v
+adv
+v
+s
+p
+vc
+adv
+v
+v
+o
+v
+adv
+v
+adv
+adv
+v
+v
+o
+v
+v
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+v
+o
+adv
+v
+s
+v
+v
+adv
+adv
+v
+o
+v
+adv
+adv
+v
+v
+v
+adv
+adv
+v
+adv
+v
+v
+adv
+v
+s
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+p
+vc
+adv
+adv
+vc
+p
+adv
+v
+adv
+v
+o
+v
+adv
+v
+io
+s
+v
+adv
+adv
+v
+adv
+adv
+p
+adv
+vc
+v
+o
+adv
+v
+adv
+adv
+o
+v
+v
+v
+io
+v
+o
+adv
+v
+io
+o
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+s
+adv
+v
+io
+v
+s
+o
+v
+adv
+v
+o
+o2
+v
+o
+o
+v
+adv
+v
+o
+adv
+s
+v
+adv
+v
+o
+adv
+v
+v
+o
+v
+io
+adv
+p
+vc
+adv
+adv
+v
+adv
+v
+o
+io
+v
+o
+adv
+o
+s
+v
+o2
+v
+o
+o
+v
+adv
+s
+v
+v
+adv
+s
+adv
+adv
+v
+o
+adv
+v
+s
+v
+v
+v
+o
+adv
+v
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+adv
+v
+o
+io
+v
+v
+v
+o
+adv
+v
+o
+v
+s
+v
+o
+vc
+p
+v
+s
+o
+v
+io
+adv
+v
+v
+v
+v
+v
+o
+s
+v
+p
+vc
+adv
+v
+v
+o
+v
+v
+o
+adv
+v
+p
+s
+vc
+v
+adv
+v
+o
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+v
+o
+adv
+v
+v
+s
+v
+adv
+v
+v
+adv
+adv
+adv
+adv
+adv
+v
+o
+v
+adv
+v
+v
+v
+o
+v
+o
+adv
+v
+adv
+v
+adv
+adv
+s
+o
+v
+o
+v
+adv
+adv
+s
+io
+v
+adv
+adv
+v
+adv
+v
+s
+v
+o
+v
+v
+v
+o
+s
+adv
+adv
+v
+o
+adv
+v
+v
+o
+v
+adv
+s
+v
+adv
+s
+o
+v
+adv
+v
+adv
+v
+o
+v
+adv
+adv
+adv
+v
+v
+adv
+v
+adv
+vc
+p
+v
+adv
+p
+vc
+s
+v
+v
+adv
+v
+s
+adv
+p
+v
+adv
+v
+o
+v
+o
+v
+o
+v
+s
+o
+p
+vc
+s
+adv
+v
+adv
+s
+v
+adv
+v
+o
+v
+s
+adv
+v
+s
+adv
+adv
+v
+s
+o
+v
+v
+v
+o
+s
+o
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+s
+v
+v
+s
+v
+adv
+v
+v
+adv
+v
+s
+adv
+v
+adv
+v
+v
+s
+adv
+adv
+v
+o
+s
+v
+v
+s
+adv
+adv
+s
+v
+v
+o
+v
+adv
+o
+o
+v
+s
+adv
+adv
+s
+v
+v
+o
+v
+io
+v
+s
+vc
+p
+v
+s
+p
+vc
+v
+adv
+o2
+v
+o
+v
+adv
+v
+s
+o
+adv
+v
+p
+vc
+adv
+v
+v
+o
+v
+o
+io
+v
+vc
+p
+s
+o
+v
+adv
+o
+v
+v
+adv
+v
+adv
+v
+o
+v
+s
+o
+v
+adv
+p
+vc
+v
+s
+v
+o
+adv
+v
+s
+v
+v
+v
+s
+o
+adv
+s
+v
+o
+adv
+v
+adv
+v
+v
+adv
+v
+o
+adv
+v
+adv
+s
+v
+s
+v
+s
+v
+o
+adv
+v
+o
+v
+adv
+o
+v
+v
+s
+vc
+p
+adv
+o
+adv
+v
+adv
+o
+v
+adv
+v
+o
+s
+adv
+p
+o
+v
+adv
+v
+s
+v
+s
+v
+s
+v
+o
+v
+o
+adv
+adv
+v
+s
+v
+o
+v
+v
+s
+adv
+s
+v
+s
+adv
+v
+o
+v
+adv
+s
+v
+o
+v
+v
+o
+adv
+v
+s
+v
+o
+v
+v
+adv
+v
+p
+vc
+o
+s
+o
+v
+adv
+adv
+v
+s
+v
+o
+adv
+v
+v
+s
+adv
+v
+adv
+v
+v
+s
+adv
+adv
+v
+s
+v
+v
+o
+v
+v
+adv
+s
+v
+io
+v
+adv
+v
+o
+adv
+s
+v
+adv
+v
+adv
+s
+vc
+p
+adv
+v
+v
+adv
+o
+v
+s
+o
+s
+p
+vc
+p
+v
+o
+v
+io
+v
+adv
+v
+s
+s
+v
+adv
+v
+adv
+io
+s
+v
+v
+adv
+v
+v
+o
+v
+adv
+v
+o
+adv
+v
+o
+v
+s
+vc
+p
+v
+adv
+v
+adv
+adv
+v
+adv
+p
+vc
+s
+vc
+adv
+s
+o
+v
+adv
+adv
+o
+s
+v
+io
+s
+adv
+o
+v
+adv
+adv
+v
+v
+o
+p
+vc
+v
+adv
+v
+v
+adv
+v
+v
+adv
+adv
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+s
+v
+io
+adv
+o
+v
+s
+v
+p
+vc
+v
+adv
+s
+vc
+o
+s
+v
+p
+vc
+o
+v
+o
+adv
+v
+v
+io
+v
+o
+v
+s
+v
+adv
+v
+v
+adv
+adv
+io
+v
+adv
+o
+v
+io
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+v
+v
+adv
+v
+v
+io
+v
+s
+adv
+v
+adv
+s
+v
+s
+v
+o
+adv
+v
+o
+v
+o
+v
+o
+vc
+p
+adv
+adv
+o
+adv
+o
+v
+v
+v
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+s
+adv
+vc
+s
+p
+v
+s
+v
+io
+v
+v
+adv
+adv
+adv
+v
+o
+s
+v
+s
+v
+s
+adv
+v
+adv
+v
+s
+s
+v
+v
+v
+o
+v
+o
+v
+adv
+v
+s
+adv
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+v
+adv
+o
+adv
+v
+s
+v
+v
+s
+v
+o
+o
+v
+adv
+v
+s
+v
+s
+adv
+v
+adv
+v
+s
+v
+adv
+adv
+v
+io
+v
+o
+adv
+v
+adv
+v
+s
+o
+v
+adv
+v
+v
+s
+v
+adv
+v
+v
+o
+v
+v
+s
+p
+vc
+v
+s
+v
+io
+v
+io
+s
+p
+vc
+s
+v
+v
+s
+s
+adv
+o
+v
+s
+v
+s
+adv
+v
+adv
+v
+adv
+v
+o
+v
+s
+v
+v
+p
+vc
+o
+adv
+v
+v
+o
+adv
+v
+adv
+v
+o
+v
+v
+s
+v
+o
+v
+adv
+v
+s
+o
+v
+s
+adv
+v
+adv
+adv
+s
+v
+v
+adv
+v
+o
+adv
+s
+adv
+v
+v
+o
+v
+s
+v
+s
+v
+v
+o
+adv
+v
+v
+s
+v
+v
+v
+o
+v
+v
+s
+adv
+v
+vc
+p
+v
+o
+adv
+v
+adv
+v
+s
+s
+vc
+p
+s
+p
+v
+adv
+s
+p
+vc
+p
+adv
+v
+o
+s
+v
+v
+s
+v
+s
+s
+v
+adv
+v
+s
+s
+v
+o
+v
+s
+v
+s
+v
+v
+o
+v
+adv
+s
+v
+io
+s
+s
+v
+v
+s
+v
+s
+adv
+v
+s
+v
+v
+o
+adv
+v
+adv
+adv
+v
+v
+adv
+s
+v
+v
+v
+o
+adv
+adv
+s
+v
+adv
+v
+v
+s
+v
+o
+s
+v
+o
+v
+adv
+adv
+v
+o
+vc
+p
+o
+v
+s
+v
+adv
+v
+adv
+v
+s
+o
+v
+adv
+adv
+v
+o
+adv
+s
+v
+io
+adv
+v
+o
+adv
+v
+v
+adv
+o
+s
+adv
+v
+s
+p
+vc
+v
+o
+v
+s
+o
+v
+v
+adv
+v
+io
+v
+s
+o
+v
+o
+v
+adv
+v
+v
+o
+io
+s
+v
+o
+v
+adv
+v
+s
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+io
+v
+o
+s
+v
+adv
+v
+p
+vc
+o
+v
+v
+io
+v
+s
+v
+v
+o
+adv
+o
+v
+adv
+v
+o
+adv
+v
+adv
+s
+adv
+v
+adv
+v
+o
+s
+v
+s
+adv
+adv
+v
+o
+adv
+vc
+p
+v
+o
+s
+v
+o
+v
+io
+v
+o
+v
+adv
+v
+o
+v
+v
+o
+v
+adv
+adv
+o
+v
+v
+o
+v
+adv
+v
+o
+v
+o
+s
+io
+v
+o
+v
+adv
+v
+v
+adv
+v
+adv
+v
+v
+p
+vc
+v
+v
+o
+adv
+v
+o
+v
+adv
+s
+v
+v
+adv
+o
+v
+v
+io
+s
+adv
+v
+adv
+v
+adv
+v
+io
+v
+adv
+adv
+s
+adv
+v
+io
+v
+o
+v
+adv
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+s
+v
+adv
+v
+o
+io
+v
+o
+io
+adv
+v
+v
+p
+vc
+v
+p
+v
+o
+v
+s
+v
+v
+adv
+v
+s
+adv
+v
+s
+adv
+s
+v
+io
+adv
+v
+s
+v
+v
+s
+v
+o
+v
+adv
+s
+v
+adv
+adv
+adv
+v
+adv
+adv
+adv
+o
+v
+v
+v
+s
+o
+adv
+adv
+v
+s
+p
+v
+o
+io
+s
+adv
+o
+v
+v
+o
+adv
+v
+adv
+v
+s
+v
+adv
+v
+o2
+s
+v
+o
+v
+s
+v
+s
+p
+vc
+v
+s
+v
+io
+s
+v
+adv
+vc
+s
+p
+adv
+v
+adv
+o
+v
+v
+s
+v
+adv
+p
+vc
+adv
+s
+adv
+adv
+v
+v
+adv
+adv
+v
+s
+adv
+v
+o
+v
+v
+v
+io
+adv
+o2
+adv
+v
+o
+v
+o
+io
+adv
+o
+v
+o2
+adv
+v
+o
+v
+o
+adv
+v
+v
+o
+s
+v
+s
+v
+v
+adv
+s
+v
+o
+v
+adv
+adv
+adv
+o
+v
+adv
+v
+o
+adv
+v
+s
+v
+adv
+adv
+s
+v
+adv
+o
+v
+adv
+s
+v
+o
+v
+v
+s
+adv
+adv
+o
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+o
+s
+adv
+v
+o
+v
+s
+v
+v
+o
+v
+io
+v
+s
+v
+o
+s
+v
+v
+o
+adv
+v
+s
+adv
+vc
+p
+v
+o
+v
+o
+adv
+v
+s
+adv
+v
+p
+vc
+s
+v
+adv
+v
+v
+o
+v
+v
+o
+adv
+adv
+v
+s
+v
+io
+adv
+adv
+adv
+o
+v
+v
+adv
+s
+v
+v
+o
+s
+v
+o
+v
+io
+s
+v
+o
+v
+s
+v
+adv
+adv
+v
+adv
+adv
+v
+io
+s
+adv
+v
+o
+v
+o
+adv
+v
+o
+adv
+o
+v
+v
+o
+adv
+s
+v
+v
+s
+adv
+s
+v
+adv
+v
+s
+v
+v
+s
+vc
+p
+v
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+v
+v
+s
+v
+adv
+s
+adv
+v
+o
+v
+o
+adv
+v
+v
+s
+v
+adv
+o
+v
+s
+v
+io
+o
+v
+v
+io
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+adv
+adv
+s
+v
+v
+o
+adv
+v
+s
+adv
+v
+v
+o
+v
+adv
+v
+v
+p
+vc
+o2
+s
+v
+o
+s
+o
+v
+io
+v
+o
+v
+adv
+s
+v
+adv
+v
+o
+v
+adv
+v
+s
+v
+s
+v
+adv
+v
+o
+adv
+v
+adv
+s
+io
+v
+o
+v
+s
+vc
+p
+v
+adv
+adv
+vc
+s
+p
+v
+s
+v
+adv
+o
+adv
+v
+adv
+vc
+p
+adv
+v
+o
+v
+adv
+v
+o
+o
+v
+adv
+v
+adv
+o
+v
+adv
+v
+adv
+v
+v
+s
+adv
+v
+s
+o
+v
+o
+s
+v
+o
+adv
+v
+adv
+adv
+v
+s
+v
+s
+v
+v
+s
+o
+v
+v
+v
+adv
+v
+adv
+s
+v
+v
+s
+adv
+v
+v
+s
+adv
+adv
+v
+o
+adv
+s
+adv
+v
+s
+o
+v
+adv
+v
+v
+o
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+s
+v
+s
+v
+s
+v
+adv
+v
+adv
+s
+v
+o
+adv
+v
+adv
+v
+s
+v
+adv
+s
+v
+o
+s
+v
+s
+v
+o
+v
+v
+adv
+o
+v
+io
+adv
+v
+v
+o
+adv
+s
+v
+v
+o
+v
+p
+adv
+vc
+v
+o
+adv
+o
+v
+s
+adv
+v
+v
+io
+adv
+v
+adv
+s
+v
+o
+v
+adv
+o
+v
+adv
+v
+o
+o2
+adv
+v
+adv
+v
+adv
+p
+vc
+s
+v
+adv
+v
+o
+o
+adv
+vc
+p
+v
+s
+v
+o
+adv
+v
+v
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+v
+v
+adv
+s
+adv
+adv
+v
+v
+v
+adv
+v
+adv
+adv
+p
+vc
+adv
+s
+o
+v
+s
+v
+adv
+adv
+v
+o
+v
+o
+adv
+v
+adv
+o
+s
+adv
+v
+o
+v
+v
+s
+v
+o
+adv
+adv
+v
+o
+v
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+s
+adv
+v
+s
+v
+adv
+v
+s
+v
+adv
+adv
+adv
+o
+v
+p
+adv
+adv
+v
+s
+v
+p
+vc
+s
+v
+s
+vc
+o
+s
+v
+v
+v
+adv
+adv
+v
+io
+v
+o
+o2
+adv
+v
+o
+adv
+v
+io
+v
+o
+adv
+adv
+s
+v
+o
+v
+o
+v
+adv
+v
+s
+o
+v
+adv
+vc
+p
+adv
+io
+v
+v
+v
+adv
+o
+v
+adv
+o
+s
+v
+adv
+v
+v
+o
+v
+adv
+v
+v
+io
+o
+adv
+v
+s
+s
+v
+v
+v
+p
+s
+p
+adv
+o
+v
+v
+io
+o
+s
+v
+s
+adv
+v
+v
+s
+o
+adv
+v
+s
+v
+v
+o
+v
+v
+adv
+s
+adv
+adv
+v
+v
+v
+o
+adv
+adv
+v
+adv
+adv
+adv
+s
+v
+o
+v
+v
+s
+adv
+adv
+o
+v
+o
+v
+s
+v
+io
+adv
+s
+v
+o
+adv
+vc
+p
+s
+vc
+adv
+v
+s
+v
+adv
+v
+v
+adv
+v
+o
+v
+s
+s
+io
+v
+v
+v
+s
+adv
+v
+o
+v
+v
+s
+adv
+v
+o
+io
+adv
+p
+v
+adv
+v
+v
+adv
+v
+vc
+p
+s
+adv
+v
+adv
+adv
+s
+o
+v
+v
+adv
+v
+o
+v
+adv
+v
+v
+adv
+adv
+s
+vc
+p
+adv
+v
+v
+adv
+adv
+v
+s
+o
+v
+adv
+v
+o
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+o
+s
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+vc
+p
+p
+s
+vc
+s
+v
+vc
+adv
+p
+s
+adv
+s
+adv
+v
+v
+s
+v
+io
+v
+p
+v
+vc
+s
+s
+io
+adv
+v
+adv
+v
+p
+s
+vc
+adv
+s
+v
+o
+v
+adv
+v
+v
+adv
+v
+v
+adv
+v
+s
+v
+o
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+s
+vc
+p
+v
+s
+adv
+v
+v
+o
+v
+v
+adv
+v
+vc
+p
+v
+adv
+p
+vc
+adv
+o
+v
+o
+v
+v
+o
+v
+adv
+v
+v
+o
+adv
+v
+adv
+v
+s
+adv
+o
+v
+adv
+adv
+o
+v
+s
+v
+adv
+s
+v
+adv
+v
+s
+v
+s
+s
+v
+adv
+v
+s
+adv
+v
+v
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+s
+v
+s
+p
+vc
+adv
+adv
+v
+adv
+adv
+s
+p
+vc
+o
+adv
+v
+v
+adv
+v
+adv
+s
+v
+v
+v
+io
+s
+o
+v
+adv
+v
+v
+o
+p
+vc
+adv
+adv
+v
+io
+adv
+v
+s
+v
+s
+v
+v
+s
+adv
+adv
+v
+s
+v
+s
+adv
+v
+v
+o
+adv
+v
+adv
+v
+v
+o
+v
+adv
+adv
+v
+adv
+v
+o
+v
+s
+v
+s
+v
+v
+adv
+v
+o
+adv
+adv
+adv
+o
+v
+v
+v
+s
+io
+adv
+s
+v
+adv
+s
+v
+adv
+v
+adv
+v
+s
+o
+v
+s
+v
+adv
+adv
+s
+v
+v
+v
+s
+s
+v
+o
+v
+o
+adv
+v
+adv
+v
+o
+v
+v
+s
+v
+o
+s
+p
+vc
+s
+adv
+v
+v
+o
+v
+o
+v
+o
+adv
+v
+v
+v
+p
+vc
+s
+s
+v
+o
+vc
+s
+p
+v
+o
+v
+o
+v
+o
+adv
+s
+v
+o
+adv
+v
+o
+v
+v
+o
+adv
+v
+v
+v
+o
+o
+v
+v
+adv
+adv
+v
+o
+v
+o
+v
+v
+adv
+v
+adv
+v
+o
+s
+v
+v
+adv
+s
+v
+adv
+s
+vc
+o
+v
+s
+v
+v
+s
+v
+v
+o
+v
+o
+adv
+v
+v
+v
+v
+adv
+adv
+v
+s
+s
+adv
+s
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+v
+p
+s
+vc
+s
+v
+o
+adv
+v
+io
+v
+o
+v
+o
+adv
+v
+v
+s
+o
+v
+adv
+s
+adv
+v
+v
+o
+v
+s
+v
+s
+adv
+adv
+v
+adv
+p
+vc
+s
+v
+adv
+s
+v
+adv
+v
+s
+v
+o
+adv
+v
+o
+s
+v
+s
+v
+v
+v
+adv
+adv
+adv
+s
+v
+v
+s
+adv
+v
+v
+v
+s
+vc
+p
+adv
+v
+s
+adv
+p
+s
+v
+o
+adv
+adv
+v
+v
+s
+adv
+v
+v
+adv
+s
+v
+v
+v
+o
+io
+v
+o
+s
+v
+s
+adv
+v
+o
+v
+v
+s
+adv
+adv
+v
+o
+v
+v
+o
+adv
+v
+adv
+v
+adv
+p
+s
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+s
+v
+o
+v
+adv
+adv
+o
+v
+s
+v
+o
+v
+o
+v
+adv
+v
+io
+v
+adv
+adv
+v
+o
+v
+adv
+v
+s
+vc
+p
+v
+s
+v
+adv
+s
+o
+v
+io
+adv
+adv
+v
+adv
+s
+v
+o
+v
+v
+adv
+s
+vc
+p
+v
+s
+v
+v
+o
+o
+v
+o2
+v
+adv
+v
+o
+v
+v
+adv
+o
+v
+s
+adv
+v
+o
+s
+o
+v
+adv
+v
+s
+o
+v
+adv
+v
+o
+v
+adv
+p
+adv
+vc
+adv
+v
+v
+io
+o
+v
+adv
+adv
+s
+io
+v
+v
+o
+v
+o
+adv
+adv
+adv
+s
+v
+v
+s
+v
+p
+vc
+adv
+v
+v
+s
+o
+adv
+s
+v
+adv
+adv
+v
+v
+adv
+v
+adv
+v
+adv
+v
+v
+v
+adv
+v
+v
+s
+adv
+adv
+v
+o
+v
+242068	v
+adv
+adv
+v
+adv
+v
+v
+v
+o
+p
+vc
+adv
+io
+v
+s
+s
+adv
+v
+v
+adv
+adv
+v
+o
+v
+adv
+v
+o
+v
+o
+adv
+adv
+s
+v
+adv
+o
+v
+adv
+adv
+adv
+vc
+p
+adv
+v
+o
+adv
+adv
+adv
+adv
+v
+o
+adv
+adv
+adv
+adv
+vc
+s
+p
+io
+vc
+p
+s
+io
+adv
+adv
+v
+o
+adv
+adv
+s
+v
+adv
+p
+vc
+s
+o
+v
+adv
+adv
+adv
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+o
+o
+v
+io
+adv
+v
+s
+s
+vc
+v
+adv
+adv
+adv
+v
+s
+v
+adv
+v
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+adv
+p
+vc
+adv
+s
+io
+v
+adv
+v
+o
+p
+vc
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+s
+adv
+v
+v
+s
+adv
+adv
+o
+adv
+v
+s
+p
+vc
+adv
+s
+io
+v
+s
+adv
+adv
+v
+v
+adv
+vc
+s
+p
+v
+o
+adv
+adv
+v
+adv
+v
+s
+v
+vc
+p
+v
+v
+o
+adv
+v
+o
+s
+adv
+adv
+v
+s
+adv
+s
+v
+o
+adv
+o
+adv
+v
+s
+vc
+p
+adv
+adv
+v
+o
+s
+adv
+s
+v
+o
+adv
+adv
+s
+v
+o
+v
+adv
+adv
+s
+adv
+o
+v
+o
+s
+v
+adv
+v
+adv
+v
+o
+v
+adv
+v
+o
+s
+adv
+v
+adv
+v
+v
+adv
+p
+adv
+p
+s
+o
+v
+o
+v
+p
+adv
+vc
+adv
+adv
+o
+v
+adv
+v
+v
+p
+vc
+v
+adv
+adv
+v
+o
+o
+v
+o
+v
+v
+v
+s
+vc
+p
+adv
+o
+v
+v
+o
+v
+o
+v
+v
+o
+s
+v
+o
+o
+v
+v
+s
+adv
+o
+v
+adv
+v
+io
+o
+adv
+s
+v
+io
+adv
+adv
+o
+v
+o
+adv
+v
+o
+v
+o
+s
+s
+adv
+v
+o
+s
+io
+v
+o
+adv
+vc
+s
+p
+s
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+s
+p
+adv
+s
+v
+s
+adv
+o
+v
+adv
+o
+v
+s
+o
+adv
+v
+adv
+vc
+p
+s
+v
+o
+o2
+v
+s
+adv
+s
+v
+adv
+v
+adv
+v
+s
+o
+adv
+adv
+s
+p
+vc
+v
+adv
+v
+adv
+v
+o
+v
+v
+v
+adv
+v
+s
+p
+vc
+v
+o
+adv
+v
+o
+o
+adv
+v
+v
+adv
+v
+v
+v
+adv
+v
+v
+v
+o
+v
+s
+adv
+v
+adv
+o
+v
+s
+adv
+v
+adv
+v
+s
+v
+o
+v
+p
+vc
+s
+p
+vc
+s
+o
+v
+s
+adv
+v
+v
+s
+o
+v
+o
+s
+p
+vc
+s
+p
+s
+p
+s
+p
+adv
+s
+p
+p
+s
+p
+s
+p
+adv
+p
+v
+o
+adv
+v
+s
+s
+o
+v
+adv
+v
+vc
+s
+p
+s
+p
+v
+v
+adv
+v
+adv
+v
+s
+s
+o
+v
+o
+v
+p
+s
+v
+o
+adv
+v
+adv
+v
+adv
+v
+s
+o
+s
+adv
+v
+adv
+adv
+adv
+s
+adv
+v
+v
+v
+s
+s
+v
+v
+o
+v
+s
+s
+p
+vc
+o
+v
+adv
+adv
+v
+s
+p
+vc
+v
+adv
+v
+s
+adv
+s
+adv
+v
+v
+adv
+v
+v
+o
+s
+v
+adv
+v
+adv
+v
+v
+o
+adv
+v
+adv
+p
+v
+s
+adv
+v
+s
+p
+s
+o
+v
+p
+s
+v
+o
+s
+p
+o
+adv
+v
+adv
+vc
+s
+p
+v
+o
+s
+v
+io
+v
+s
+v
+p
+vc
+s
+adv
+adv
+adv
+v
+s
+adv
+adv
+p
+adv
+adv
+s
+v
+v
+adv
+s
+adv
+v
+adv
+v
+s
+s
+v
+v
+o
+v
+adv
+adv
+adv
+o
+v
+s
+o2
+adv
+v
+vc
+s
+p
+v
+o
+p
+s
+v
+adv
+adv
+adv
+adv
+v
+v
+adv
+s
+adv
+p
+s
+adv
+p
+p
+p
+s
+v
+o
+adv
+o
+adv
+o
+v
+adv
+adv
+v
+o
+v
+o
+v
+v
+s
+adv
+s
+adv
+v
+v
+o
+adv
+adv
+o
+s
+v
+v
+s
+o
+v
+io
+adv
+v
+s
+adv
+v
+v
+v
+adv
+v
+o
+v
+s
+adv
+s
+v
+o
+io
+s
+v
+o
+adv
+p
+s
+s
+v
+s
+v
+p
+adv
+adv
+v
+s
+o
+s
+p
+v
+v
+io
+s
+adv
+adv
+v
+p
+vc
+p
+p
+o
+v
+adv
+vc
+s
+p
+v
+adv
+adv
+v
+io
+s
+p
+adv
+adv
+p
+adv
+v
+adv
+adv
+s
+io
+p
+s
+vc
+adv
+s
+p
+v
+s
+v
+s
+s
+o
+v
+adv
+adv
+v
+s
+adv
+s
+adv
+adv
+adv
+adv
+vc
+p
+s
+adv
+s
+vc
+p
+v
+o2
+v
+o
+adv
+o
+v
+v
+o
+v
+adv
+v
+adv
+v
+s
+adv
+adv
+v
+adv
+vc
+s
+p
+adv
+v
+p
+vc
+s
+adv
+v
+adv
+v
+o
+v
+p
+adv
+vc
+o
+adv
+adv
+v
+adv
+v
+adv
+v
+o
+io
+v
+o
+v
+vc
+adv
+v
+adv
+v
+io
+adv
+v
+adv
+adv
+v
+io
+adv
+io
+v
+v
+v
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+adv
+o
+v
+adv
+adv
+adv
+v
+v
+adv
+adv
+adv
+v
+adv
+v
+s
+o
+v
+s
+o
+s
+o
+s
+adv
+v
+s
+v
+adv
+adv
+v
+io
+s
+vc
+s
+p
+adv
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+s
+adv
+v
+v
+v
+o
+adv
+s
+adv
+p
+vc
+s
+s
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+p
+vc
+v
+io
+adv
+adv
+v
+v
+adv
+adv
+adv
+v
+adv
+adv
+adv
+adv
+o
+v
+adv
+adv
+s
+adv
+v
+adv
+s
+adv
+adv
+s
+v
+adv
+adv
+s
+v
+adv
+s
+vc
+p
+s
+adv
+v
+adv
+v
+s
+v
+s
+adv
+adv
+adv
+v
+adv
+s
+vc
+p
+v
+s
+adv
+s
+adv
+s
+v
+adv
+s
+adv
+v
+adv
+p
+v
+s
+s
+p
+adv
+s
+p
+adv
+adv
+s
+v
+adv
+adv
+o
+v
+adv
+v
+adv
+adv
+adv
+adv
+adv
+adv
+adv
+adv
+adv
+p
+vc
+s
+adv
+adv
+p
+vc
+s
+s
+v
+v
+s
+adv
+v
+s
+v
+s
+v
+s
+adv
+adv
+s
+v
+adv
+adv
+adv
+o
+v
+v
+adv
+s
+v
+adv
+v
+s
+v
+adv
+adv
+adv
+v
+adv
+v
+s
+v
+adv
+adv
+v
+v
+adv
+adv
+adv
+v
+s
+adv
+adv
+adv
+s
+adv
+v
+p
+vc
+adv
+adv
+vc
+o
+v
+s
+v
+v
+s
+adv
+v
+s
+o
+v
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+s
+v
+adv
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+adv
+s
+v
+s
+vc
+p
+p
+adv
+v
+adv
+adv
+adv
+v
+s
+adv
+adv
+v
+o
+v
+o
+o2
+io
+v
+o
+io
+adv
+adv
+v
+o
+o2
+io
+s
+adv
+adv
+v
+vc
+p
+p
+o
+v
+vc
+p
+p
+adv
+v
+adv
+v
+io
+v
+o
+o2
+adv
+p
+vc
+o
+v
+p
+adv
+p
+adv
+s
+io
+vc
+p
+v
+adv
+adv
+v
+v
+adv
+v
+io
+o
+v
+adv
+v
+o
+o2
+io
+adv
+adv
+adv
+v
+o
+o2
+io
+adv
+p
+vc
+p
+vc
+adv
+o
+v
+adv
+adv
+o
+adv
+v
+s
+p
+adv
+v
+adv
+v
+io
+v
+o
+adv
+o
+s
+p
+s
+p
+adv
+v
+v
+o
+v
+s
+v
+adv
+adv
+adv
+v
+s
+io
+v
+v
+adv
+v
+s
+v
+adv
+v
+s
+p
+vc
+vc
+p
+v
+s
+p
+vc
+adv
+adv
+vc
+s
+p
+vc
+p
+s
+v
+adv
+adv
+adv
+vc
+s
+p
+adv
+v
+v
+io
+vc
+p
+s
+v
+adv
+adv
+v
+io
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+s
+adv
+o
+v
+s
+p
+adv
+v
+o
+adv
+v
+adv
+adv
+o
+adv
+v
+adv
+s
+v
+adv
+v
+o
+v
+s
+adv
+v
+adv
+o
+adv
+s
+p
+s
+v
+adv
+adv
+v
+s
+s
+v
+s
+v
+v
+adv
+s
+adv
+s
+o
+v
+adv
+v
+o
+adv
+v
+s
+p
+s
+p
+s
+adv
+vc
+p
+adv
+v
+s
+vc
+p
+adv
+io
+v
+o
+vc
+adv
+p
+s
+adv
+v
+s
+p
+vc
+s
+p
+vc
+v
+adv
+o
+v
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+v
+v
+adv
+p
+s
+v
+o
+s
+v
+adv
+v
+adv
+v
+adv
+s
+vc
+p
+s
+v
+v
+adv
+v
+o
+adv
+o
+o
+v
+v
+o
+adv
+v
+o
+v
+o
+adv
+v
+s
+o
+v
+s
+v
+o
+s
+v
+adv
+v
+o
+adv
+v
+v
+o
+adv
+s
+v
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+o
+adv
+vc
+p
+p
+s
+s
+o
+v
+adv
+s
+io
+adv
+s
+adv
+v
+o
+adv
+o
+s
+adv
+p
+s
+adv
+v
+o
+adv
+adv
+v
+adv
+s
+o
+v
+adv
+v
+o
+adv
+s
+v
+adv
+adv
+v
+p
+vc
+o
+v
+p
+o
+s
+p
+s
+p
+s
+p
+adv
+io
+adv
+v
+adv
+v
+p
+vc
+o
+v
+adv
+v
+s
+p
+vc
+s
+v
+adv
+s
+o
+adv
+v
+s
+adv
+vc
+p
+s
+p
+s
+p
+adv
+s
+p
+adv
+s
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+o
+adv
+v
+adv
+p
+vc
+adv
+adv
+adv
+v
+adv
+v
+v
+v
+adv
+o
+v
+v
+s
+adv
+v
+s
+p
+vc
+v
+o
+adv
+adv
+v
+adv
+v
+s
+v
+adv
+vc
+p
+p
+p
+p
+p
+v
+adv
+v
+v
+adv
+p
+s
+adv
+v
+v
+adv
+s
+o
+v
+io
+s
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+s
+adv
+adv
+s
+o
+v
+adv
+v
+o
+v
+adv
+v
+s
+v
+adv
+vc
+p
+o
+v
+s
+v
+o
+adv
+v
+v
+adv
+v
+adv
+s
+v
+adv
+o
+v
+v
+adv
+v
+s
+v
+adv
+v
+o
+v
+p
+s
+adv
+v
+adv
+v
+v
+o
+s
+v
+adv
+adv
+p
+vc
+o
+v
+adv
+v
+o2
+adv
+vc
+s
+p
+adv
+o
+v
+o
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+adv
+s
+p
+s
+p
+s
+o
+adv
+v
+adv
+v
+o
+adv
+adv
+adv
+o
+io
+v
+s
+v
+adv
+s
+v
+s
+v
+v
+adv
+v
+s
+vc
+p
+s
+adv
+v
+adv
+s
+o
+v
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+o
+v
+s
+v
+v
+v
+o
+v
+adv
+o
+v
+adv
+adv
+v
+v
+adv
+s
+adv
+s
+adv
+vc
+p
+s
+p
+v
+p
+vc
+s
+adv
+adv
+s
+vc
+p
+s
+p
+s
+p
+s
+s
+vc
+p
+p
+adv
+adv
+s
+v
+s
+s
+p
+vc
+p
+s
+p
+adv
+v
+io
+s
+s
+vc
+s
+p
+s
+v
+adv
+s
+p
+adv
+v
+vc
+p
+s
+adv
+s
+adv
+o
+v
+adv
+v
+v
+o
+s
+v
+adv
+v
+v
+io
+s
+v
+o
+v
+o
+v
+o
+v
+o
+v
+s
+p
+adv
+v
+io
+v
+v
+o
+v
+v
+o
+v
+p
+v
+v
+v
+v
+s
+io
+adv
+v
+o
+v
+adv
+o
+v
+s
+adv
+o
+v
+v
+o
+v
+v
+v
+io
+adv
+adv
+v
+o
+s
+v
+s
+p
+vc
+v
+io
+v
+s
+v
+adv
+o
+v
+adv
+v
+o
+s
+adv
+v
+o
+adv
+o
+adv
+v
+s
+v
+o
+v
+o
+v
+adv
+o
+v
+adv
+v
+o
+adv
+o
+v
+adv
+o
+adv
+v
+adv
+adv
+v
+v
+o
+o2
+adv
+v
+v
+vc
+p
+adv
+v
+io
+adv
+p
+s
+adv
+vc
+p
+v
+s
+v
+adv
+vc
+s
+p
+s
+v
+o
+v
+s
+adv
+v
+s
+adv
+s
+v
+io
+o
+p
+vc
+adv
+v
+o
+v
+s
+adv
+v
+o
+v
+o
+s
+v
+o
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+v
+adv
+o
+v
+adv
+adv
+v
+s
+p
+v
+io
+o
+v
+adv
+adv
+v
+o
+o
+v
+v
+io
+adv
+v
+p
+s
+adv
+adv
+v
+s
+v
+s
+v
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+s
+vc
+o
+v
+s
+v
+adv
+s
+vc
+o
+adv
+v
+o
+v
+p
+s
+vc
+p
+s
+vc
+p
+o
+v
+v
+adv
+o
+v
+adv
+s
+o
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+s
+v
+adv
+adv
+v
+adv
+v
+s
+s
+p
+v
+adv
+v
+o
+s
+s
+v
+o
+v
+adv
+v
+adv
+o
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+p
+s
+v
+o
+adv
+s
+v
+o
+s
+v
+s
+v
+o
+s
+adv
+s
+adv
+v
+adv
+v
+adv
+v
+s
+adv
+s
+v
+s
+adv
+v
+adv
+s
+v
+s
+v
+o
+adv
+adv
+v
+o
+s
+v
+v
+v
+o
+adv
+v
+p
+vc
+o
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+v
+v
+v
+v
+s
+o
+adv
+v
+s
+p
+vc
+adv
+adv
+v
+s
+o
+v
+adv
+v
+adv
+o
+v
+s
+v
+o
+adv
+o
+v
+o
+v
+s
+v
+adv
+v
+o
+o
+v
+io
+s
+v
+io
+s
+adv
+v
+o
+io
+adv
+adv
+s
+adv
+v
+adv
+adv
+adv
+s
+adv
+vc
+p
+o
+o
+v
+s
+o
+adv
+v
+s
+v
+s
+v
+v
+v
+io
+s
+o
+adv
+v
+adv
+v
+adv
+s
+v
+o
+vc
+s
+p
+v
+s
+adv
+v
+o
+adv
+v
+v
+v
+v
+adv
+v
+adv
+s
+p
+adv
+v
+o
+s
+p
+s
+p
+adv
+s
+io
+v
+adv
+adv
+vc
+s
+p
+o
+v
+v
+o
+v
+o
+s
+p
+p
+s
+adv
+s
+p
+s
+p
+s
+s
+p
+s
+s
+v
+s
+p
+vc
+v
+adv
+p
+vc
+adv
+v
+adv
+v
+s
+o
+v
+s
+o
+v
+v
+s
+s
+v
+adv
+adv
+v
+s
+adv
+v
+o
+v
+v
+s
+o
+adv
+v
+adv
+o
+v
+v
+o
+p
+v
+s
+p
+s
+v
+adv
+s
+v
+s
+adv
+v
+adv
+v
+p
+vc
+s
+adv
+v
+o
+s
+adv
+v
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+s
+v
+o
+adv
+vc
+adv
+p
+s
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+v
+v
+v
+adv
+v
+v
+o
+adv
+s
+adv
+p
+v
+o
+adv
+p
+adv
+adv
+p
+adv
+p
+s
+s
+adv
+v
+o
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+s
+adv
+v
+v
+s
+o
+adv
+o
+v
+p
+s
+p
+s
+s
+v
+o
+s
+p
+vc
+s
+v
+io
+v
+io
+p
+s
+io
+s
+adv
+v
+s
+adv
+v
+o
+o2
+v
+o
+v
+adv
+v
+adv
+adv
+v
+s
+p
+s
+v
+adv
+v
+io
+io
+vc
+p
+o
+v
+adv
+o
+v
+v
+v
+adv
+v
+io
+s
+v
+o
+adv
+o
+v
+s
+adv
+o
+v
+adv
+s
+p
+vc
+adv
+s
+p
+v
+o
+adv
+v
+io
+o
+adv
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+s
+p
+v
+o
+v
+io
+adv
+adv
+p
+adv
+o
+v
+adv
+adv
+p
+adv
+v
+o
+v
+adv
+v
+adv
+v
+o
+v
+adv
+v
+o
+v
+v
+v
+v
+adv
+v
+v
+adv
+v
+v
+adv
+v
+o
+adv
+v
+o
+v
+adv
+v
+adv
+vc
+p
+adv
+io
+o
+adv
+v
+v
+o
+adv
+p
+adv
+adv
+v
+o
+v
+v
+o
+io
+v
+p
+s
+s
+v
+v
+s
+v
+s
+v
+o
+v
+v
+o
+o
+v
+o
+v
+adv
+adv
+v
+adv
+v
+adv
+o
+s
+io
+v
+v
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+o
+o
+v
+v
+io
+o
+v
+s
+adv
+vc
+p
+v
+adv
+v
+o
+o
+v
+v
+o
+adv
+p
+vc
+adv
+adv
+o
+v
+v
+adv
+o
+v
+p
+vc
+p
+adv
+o
+v
+p
+v
+adv
+adv
+o
+v
+p
+vc
+adv
+v
+v
+io
+o
+io
+o
+io
+o
+io
+o
+io
+o
+io
+o
+v
+adv
+o
+v
+v
+o
+o
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+v
+o
+o
+s
+io
+o
+adv
+v
+p
+s
+o
+v
+p
+adv
+s
+adv
+v
+adv
+p
+s
+v
+s
+v
+s
+v
+v
+o
+v
+o
+adv
+adv
+v
+adv
+adv
+adv
+adv
+adv
+adv
+v
+o
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+s
+v
+v
+o
+v
+o
+v
+v
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+v
+s
+o
+v
+s
+p
+vc
+v
+o
+adv
+v
+v
+s
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+s
+adv
+v
+v
+o
+adv
+v
+v
+adv
+v
+v
+o
+adv
+v
+adv
+adv
+v
+v
+o
+s
+adv
+v
+s
+adv
+v
+v
+adv
+v
+v
+adv
+v
+v
+v
+p
+vc
+adv
+s
+adv
+v
+v
+s
+adv
+v
+o
+s
+adv
+v
+o
+s
+v
+adv
+v
+v
+s
+v
+s
+adv
+v
+s
+s
+v
+o
+s
+adv
+o
+v
+io
+adv
+o
+v
+o
+v
+adv
+adv
+v
+o
+io
+adv
+s
+p
+adv
+v
+s
+p
+vc
+adv
+p
+adv
+s
+v
+adv
+adv
+v
+adv
+adv
+o
+v
+adv
+s
+v
+adv
+v
+s
+vc
+s
+p
+p
+adv
+v
+o
+p
+adv
+p
+adv
+o
+v
+adv
+adv
+v
+o
+s
+p
+p
+adv
+adv
+v
+p
+adv
+v
+o
+v
+o
+adv
+s
+v
+s
+o
+v
+adv
+v
+adv
+p
+adv
+v
+o
+adv
+o
+v
+v
+v
+v
+adv
+p
+s
+s
+adv
+p
+p
+vc
+v
+s
+o
+v
+adv
+o
+v
+s
+o
+v
+adv
+adv
+s
+adv
+o
+v
+v
+s
+v
+o
+v
+adv
+s
+v
+adv
+v
+adv
+o
+v
+s
+v
+io
+o
+v
+adv
+adv
+adv
+adv
+v
+o
+v
+o
+s
+v
+o
+adv
+v
+s
+p
+vc
+adv
+adv
+v
+o
+s
+adv
+v
+o
+v
+adv
+v
+o
+adv
+io
+v
+adv
+v
+v
+adv
+adv
+v
+o
+v
+o
+s
+adv
+s
+v
+v
+s
+v
+v
+adv
+adv
+s
+v
+s
+v
+o
+adv
+adv
+v
+adv
+v
+s
+adv
+adv
+v
+s
+adv
+s
+p
+vc
+adv
+v
+adv
+v
+o
+v
+adv
+v
+io
+adv
+v
+o
+adv
+v
+io
+adv
+adv
+vc
+s
+p
+adv
+v
+o
+vc
+s
+p
+v
+adv
+v
+o
+v
+o
+v
+o
+adv
+v
+s
+adv
+adv
+adv
+adv
+s
+adv
+v
+o
+adv
+v
+v
+adv
+adv
+v
+s
+adv
+v
+v
+io
+adv
+v
+adv
+v
+s
+adv
+v
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+o
+v
+adv
+o
+v
+v
+adv
+adv
+v
+adv
+v
+v
+v
+o
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+v
+adv
+v
+o
+v
+s
+o
+v
+adv
+v
+p
+vc
+adv
+adv
+v
+s
+v
+adv
+adv
+v
+o
+o
+v
+v
+io
+o
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+v
+s
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+v
+s
+p
+adv
+vc
+adv
+v
+adv
+adv
+v
+adv
+s
+p
+v
+io
+o
+vc
+p
+o
+v
+adv
+adv
+v
+adv
+adv
+adv
+o
+v
+s
+p
+vc
+v
+o
+s
+adv
+o
+v
+o
+s
+v
+v
+s
+vc
+p
+v
+s
+o
+v
+adv
+v
+s
+vc
+p
+adv
+s
+p
+vc
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+vc
+p
+v
+o
+v
+adv
+v
+s
+o
+v
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+adv
+v
+o
+s
+v
+s
+v
+o
+adv
+o
+s
+v
+v
+v
+adv
+s
+o
+adv
+v
+o
+adv
+v
+o
+s
+adv
+v
+adv
+v
+v
+s
+p
+vc
+adv
+p
+adv
+s
+v
+o
+adv
+adv
+s
+p
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+v
+o
+s
+v
+o
+s
+v
+o
+v
+adv
+adv
+adv
+v
+v
+adv
+adv
+adv
+adv
+adv
+v
+adv
+io
+s
+adv
+s
+io
+vc
+p
+v
+adv
+v
+o
+adv
+p
+s
+io
+adv
+v
+o
+adv
+adv
+adv
+v
+io
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+adv
+v
+adv
+v
+o
+s
+adv
+v
+o
+adv
+o2
+adv
+p
+s
+adv
+v
+adv
+v
+o
+adv
+o
+v
+s
+adv
+vc
+p
+s
+adv
+v
+io
+adv
+adv
+s
+p
+vc
+v
+o
+s
+v
+o
+s
+vc
+p
+s
+p
+s
+p
+s
+p
+v
+s
+s
+v
+adv
+adv
+v
+v
+o
+v
+adv
+o
+adv
+s
+v
+adv
+v
+v
+o
+adv
+adv
+v
+o
+v
+adv
+v
+o
+s
+v
+v
+adv
+adv
+adv
+v
+s
+s
+v
+p
+vc
+adv
+v
+p
+vc
+v
+v
+o
+o
+v
+p
+s
+p
+s
+p
+s
+v
+s
+o
+adv
+adv
+v
+s
+adv
+o
+v
+s
+adv
+v
+v
+s
+o
+v
+s
+o
+v
+s
+v
+o
+v
+o
+io
+o
+io
+o
+io
+o
+s
+p
+adv
+vc
+s
+p
+adv
+v
+o
+adv
+p
+s
+adv
+adv
+p
+s
+adv
+p
+s
+o
+v
+s
+v
+o
+o
+v
+s
+v
+o
+o
+v
+v
+s
+adv
+v
+v
+v
+adv
+v
+s
+adv
+adv
+s
+vc
+p
+s
+vc
+p
+adv
+adv
+v
+v
+adv
+v
+s
+v
+adv
+v
+adv
+adv
+v
+io
+o
+adv
+v
+o
+v
+adv
+adv
+o
+v
+s
+p
+vc
+adv
+s
+p
+s
+p
+vc
+o
+v
+adv
+o
+adv
+v
+v
+v
+o
+v
+s
+adv
+adv
+o
+s
+v
+v
+adv
+o
+v
+v
+o
+s
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+o
+v
+s
+v
+o
+io
+v
+s
+adv
+s
+o
+v
+o
+s
+v
+o
+adv
+s
+adv
+o
+s
+v
+adv
+s
+s
+o
+v
+o
+v
+adv
+v
+io
+o
+adv
+v
+adv
+adv
+o
+v
+s
+adv
+v
+o
+p
+adv
+vc
+adv
+v
+v
+adv
+v
+s
+v
+o
+s
+adv
+v
+s
+v
+o
+s
+v
+o
+s
+o
+v
+s
+o
+v
+v
+io
+adv
+adv
+o2
+o
+v
+adv
+o
+adv
+v
+adv
+adv
+adv
+v
+adv
+p
+vc
+p
+s
+p
+vc
+adv
+v
+v
+s
+s
+vc
+p
+s
+s
+p
+p
+vc
+p
+vc
+s
+p
+vc
+s
+adv
+v
+io
+s
+v
+s
+v
+s
+v
+s
+v
+v
+vc
+p
+v
+s
+v
+s
+v
+v
+p
+vc
+s
+o
+v
+adv
+p
+vc
+p
+vc
+adv
+v
+io
+adv
+o
+v
+s
+v
+s
+v
+adv
+v
+o
+s
+v
+v
+adv
+v
+s
+vc
+p
+s
+v
+adv
+o
+s
+p
+vc
+s
+v
+adv
+v
+s
+p
+vc
+s
+o
+v
+s
+v
+o
+v
+o
+v
+s
+v
+v
+s
+v
+adv
+adv
+adv
+v
+p
+vc
+s
+v
+adv
+s
+o
+v
+v
+o
+s
+s
+p
+vc
+p
+vc
+s
+s
+o
+v
+s
+v
+p
+vc
+adv
+adv
+p
+vc
+vc
+p
+s
+p
+adv
+vc
+v
+v
+o
+adv
+adv
+s
+v
+o
+vc
+p
+s
+v
+adv
+s
+p
+vc
+s
+v
+v
+p
+s
+p
+s
+p
+adv
+o
+v
+s
+o
+adv
+adv
+v
+adv
+o
+s
+v
+adv
+p
+vc
+adv
+v
+adv
+o
+v
+o
+adv
+v
+adv
+adv
+v
+v
+o
+p
+vc
+adv
+adv
+o
+v
+v
+s
+s
+v
+o
+v
+o
+adv
+s
+v
+adv
+adv
+o
+v
+adv
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+adv
+v
+adv
+s
+o
+v
+v
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+v
+s
+adv
+v
+v
+s
+o
+adv
+v
+adv
+p
+vc
+adv
+s
+p
+adv
+s
+p
+adv
+s
+p
+s
+p
+s
+p
+s
+p
+adv
+v
+v
+adv
+v
+v
+v
+v
+v
+v
+p
+vc
+adv
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+adv
+adv
+o
+adv
+adv
+s
+o
+v
+v
+o
+p
+vc
+adv
+v
+io
+s
+vc
+p
+s
+o
+v
+o2
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+s
+v
+adv
+adv
+s
+v
+v
+o
+v
+p
+s
+p
+o
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+s
+s
+adv
+p
+o
+s
+v
+s
+adv
+adv
+v
+v
+adv
+o
+v
+s
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+o
+v
+adv
+v
+s
+adv
+v
+o
+io
+adv
+s
+v
+adv
+adv
+p
+s
+adv
+v
+s
+o
+v
+v
+o
+vc
+p
+vc
+p
+s
+v
+v
+adv
+v
+io
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+v
+io
+adv
+v
+s
+p
+vc
+vc
+p
+adv
+adv
+v
+p
+adv
+o
+v
+o
+s
+v
+o
+s
+v
+v
+o
+adv
+v
+s
+o
+v
+adv
+v
+adv
+adv
+adv
+adv
+v
+s
+o
+v
+adv
+v
+s
+p
+vc
+adv
+adv
+v
+o
+v
+o
+o
+v
+v
+adv
+o
+v
+adv
+io
+v
+adv
+vc
+p
+s
+s
+v
+v
+adv
+s
+adv
+v
+adv
+adv
+adv
+adv
+p
+adv
+vc
+o
+v
+adv
+adv
+adv
+adv
+v
+adv
+adv
+adv
+v
+s
+adv
+o
+adv
+v
+s
+o
+adv
+v
+adv
+v
+s
+o
+v
+p
+s
+vc
+v
+v
+v
+adv
+s
+adv
+v
+adv
+s
+v
+s
+adv
+v
+adv
+s
+v
+adv
+s
+p
+s
+p
+s
+o
+v
+s
+p
+s
+p
+s
+o
+v
+o
+v
+adv
+adv
+v
+s
+p
+vc
+v
+o
+v
+o
+adv
+v
+adv
+v
+v
+io
+p
+vc
+vc
+v
+s
+p
+v
+io
+p
+vc
+v
+o
+s
+o
+v
+s
+p
+vc
+v
+adv
+v
+adv
+v
+s
+p
+vc
+adv
+v
+adv
+adv
+vc
+p
+v
+adv
+v
+o
+adv
+adv
+o
+v
+p
+adv
+o
+adv
+v
+adv
+s
+o
+v
+s
+o
+v
+io
+s
+o
+v
+adv
+s
+io
+s
+adv
+adv
+v
+s
+s
+adv
+adv
+v
+s
+adv
+v
+o
+adv
+adv
+v
+adv
+adv
+p
+vc
+adv
+v
+o
+s
+adv
+o
+v
+adv
+adv
+adv
+v
+s
+vc
+p
+s
+o
+v
+adv
+s
+adv
+s
+adv
+v
+io
+p
+adv
+v
+adv
+adv
+v
+v
+p
+vc
+v
+v
+v
+v
+s
+s
+adv
+adv
+v
+adv
+v
+vc
+p
+adv
+v
+s
+o
+adv
+v
+io
+v
+s
+s
+o
+v
+s
+v
+v
+adv
+adv
+v
+o
+s
+v
+o
+s
+v
+v
+adv
+adv
+v
+o
+v
+s
+adv
+v
+s
+adv
+s
+p
+vc
+adv
+p
+vc
+s
+v
+v
+adv
+v
+s
+adv
+adv
+v
+o
+s
+o
+v
+o
+v
+o
+v
+o
+v
+io
+v
+s
+o
+v
+s
+adv
+v
+adv
+adv
+v
+v
+s
+v
+adv
+v
+adv
+v
+s
+adv
+v
+s
+p
+vc
+s
+p
+vc
+s
+s
+adv
+adv
+v
+adv
+v
+p
+v
+adv
+adv
+v
+adv
+v
+p
+vc
+adv
+v
+s
+adv
+v
+p
+vc
+s
+v
+p
+vc
+adv
+v
+adv
+vc
+p
+s
+adv
+v
+adv
+v
+adv
+adv
+o
+adv
+v
+o
+v
+adv
+v
+adv
+p
+vc
+v
+s
+p
+vc
+adv
+v
+p
+adv
+p
+vc
+v
+adv
+adv
+v
+o
+v
+adv
+adv
+v
+o
+adv
+v
+adv
+v
+v
+s
+adv
+v
+o
+adv
+v
+s
+s
+o
+v
+o
+v
+s
+adv
+s
+v
+o
+adv
+v
+vc
+v
+adv
+v
+v
+adv
+v
+v
+adv
+v
+v
+o
+adv
+v
+v
+s
+v
+s
+p
+vc
+s
+v
+o
+adv
+v
+o
+v
+v
+o
+adv
+v
+o
+v
+s
+v
+o
+vc
+p
+adv
+v
+v
+o
+adv
+v
+o
+o
+adv
+v
+o
+o
+io
+v
+adv
+adv
+adv
+s
+v
+adv
+v
+vc
+p
+adv
+v
+v
+o
+v
+v
+adv
+v
+v
+s
+v
+adv
+adv
+adv
+v
+o
+o
+v
+adv
+o
+v
+adv
+v
+o
+adv
+v
+v
+o
+adv
+v
+adv
+v
+o
+v
+s
+v
+adv
+adv
+v
+s
+v
+s
+p
+vc
+o
+v
+v
+adv
+adv
+p
+vc
+adv
+v
+adv
+v
+s
+o
+v
+adv
+v
+s
+o
+v
+s
+v
+s
+v
+s
+v
+v
+o
+adv
+v
+v
+v
+s
+v
+o
+s
+v
+adv
+adv
+v
+p
+s
+adv
+p
+s
+adv
+p
+adv
+vc
+s
+v
+p
+vc
+s
+p
+s
+p
+adv
+p
+p
+s
+s
+p
+p
+p
+s
+s
+p
+adv
+p
+s
+s
+p
+adv
+adv
+o
+v
+s
+p
+vc
+v
+s
+o
+adv
+v
+io
+adv
+v
+v
+v
+v
+v
+s
+p
+vc
+adv
+s
+v
+s
+v
+o
+adv
+v
+s
+p
+vc
+v
+adv
+o
+v
+v
+s
+v
+adv
+adv
+s
+v
+adv
+v
+adv
+v
+o
+v
+adv
+v
+s
+v
+o
+adv
+v
+o
+adv
+adv
+o
+v
+vc
+p
+vc
+p
+o
+v
+p
+s
+vc
+adv
+adv
+adv
+vc
+p
+adv
+vc
+p
+s
+vc
+adv
+s
+o
+v
+vc
+p
+adv
+v
+o
+adv
+v
+o
+o
+v
+s
+adv
+s
+adv
+v
+o
+adv
+v
+s
+v
+adv
+adv
+s
+v
+o
+o
+adv
+v
+s
+v
+o
+adv
+adv
+v
+adv
+o
+v
+s
+o
+adv
+v
+adv
+v
+adv
+v
+o
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+v
+adv
+v
+v
+v
+adv
+v
+s
+io
+o
+v
+p
+s
+o
+v
+s
+o
+v
+adv
+s
+adv
+v
+o
+o
+v
+adv
+o
+v
+io
+adv
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+adv
+s
+v
+o
+v
+adv
+v
+s
+adv
+v
+o
+adv
+v
+o
+adv
+v
+adv
+p
+adv
+adv
+v
+o
+s
+v
+v
+adv
+vc
+p
+s
+s
+adv
+v
+s
+p
+vc
+adv
+v
+adv
+o
+v
+o
+v
+adv
+o
+v
+p
+s
+vc
+v
+adv
+v
+o
+adv
+adv
+v
+o
+adv
+p
+vc
+adv
+io
+o
+v
+o
+v
+vc
+adv
+p
+o
+v
+adv
+p
+adv
+vc
+s
+p
+o
+v
+adv
+p
+adv
+vc
+p
+p
+v
+o
+vc
+adv
+p
+o
+v
+adv
+vc
+p
+adv
+o
+v
+o
+v
+adv
+p
+vc
+adv
+v
+adv
+v
+s
+v
+s
+v
+o
+adv
+v
+v
+s
+v
+adv
+v
+s
+o
+v
+s
+o
+s
+adv
+v
+adv
+adv
+adv
+v
+adv
+o
+v
+v
+o
+v
+io
+v
+s
+p
+vc
+adv
+v
+s
+v
+s
+p
+vc
+s
+adv
+v
+s
+adv
+v
+adv
+s
+o
+v
+s
+o
+v
+v
+adv
+v
+s
+vc
+p
+adv
+adv
+v
+s
+v
+adv
+s
+p
+vc
+adv
+adv
+vc
+s
+p
+s
+v
+p
+vc
+s
+v
+v
+s
+v
+v
+v
+s
+v
+v
+adv
+s
+v
+o
+s
+v
+adv
+v
+v
+s
+v
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+adv
+s
+v
+v
+v
+v
+v
+s
+o
+adv
+v
+adv
+s
+p
+s
+s
+v
+s
+v
+adv
+o
+v
+v
+adv
+o
+v
+v
+v
+adv
+io
+v
+v
+s
+o
+v
+s
+o
+v
+adv
+p
+vc
+s
+o
+v
+adv
+p
+vc
+p
+s
+p
+s
+vc
+s
+adv
+v
+v
+o
+v
+o
+p
+vc
+o
+v
+s
+p
+vc
+s
+p
+vc
+o
+v
+io
+v
+adv
+v
+s
+p
+vc
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+o
+v
+o
+p
+adv
+vc
+s
+v
+adv
+s
+v
+s
+v
+adv
+s
+v
+s
+o
+v
+o
+o
+adv
+v
+v
+o
+v
+adv
+p
+s
+s
+v
+o
+v
+v
+o
+v
+io
+v
+o
+v
+adv
+s
+io
+v
+s
+p
+vc
+adv
+v
+adv
+v
+o
+v
+adv
+s
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+adv
+s
+v
+v
+v
+o
+v
+o
+adv
+v
+p
+adv
+vc
+s
+adv
+o
+v
+o
+v
+v
+p
+vc
+s
+p
+v
+o
+adv
+o
+v
+v
+io
+o
+v
+v
+s
+v
+p
+s
+vc
+p
+s
+p
+s
+s
+adv
+v
+v
+o
+s
+adv
+v
+o
+p
+vc
+v
+adv
+v
+s
+adv
+v
+p
+adv
+v
+s
+adv
+v
+v
+o
+p
+vc
+s
+p
+vc
+vc
+s
+p
+s
+p
+v
+s
+adv
+s
+adv
+adv
+v
+s
+o
+v
+adv
+adv
+s
+p
+s
+p
+adv
+s
+p
+adv
+s
+p
+s
+p
+adv
+v
+v
+vc
+s
+io
+v
+adv
+s
+v
+o
+s
+v
+p
+adv
+vc
+s
+v
+p
+adv
+vc
+s
+adv
+v
+io
+s
+v
+p
+vc
+s
+o
+adv
+v
+s
+o
+v
+adv
+v
+adv
+v
+v
+s
+adv
+v
+s
+adv
+v
+o
+v
+v
+s
+p
+vc
+s
+p
+vc
+adv
+v
+s
+adv
+adv
+v
+o
+v
+s
+o
+v
+adv
+v
+s
+v
+s
+v
+o
+adv
+v
+adv
+o
+v
+v
+adv
+v
+o
+v
+io
+v
+o
+adv
+adv
+v
+s
+v
+adv
+o
+adv
+v
+io
+s
+adv
+adv
+v
+v
+o
+v
+v
+v
+s
+p
+vc
+o
+v
+adv
+o
+adv
+v
+v
+s
+p
+vc
+adv
+o
+v
+v
+adv
+v
+o
+o
+v
+o
+v
+adv
+adv
+v
+s
+v
+o
+v
+o
+adv
+p
+vc
+adv
+v
+s
+o
+adv
+adv
+v
+adv
+v
+o
+io
+adv
+v
+o
+adv
+adv
+s
+p
+v
+s
+o
+v
+adv
+v
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+v
+o
+v
+s
+v
+adv
+v
+adv
+adv
+v
+o
+v
+v
+adv
+adv
+v
+s
+v
+v
+p
+vc
+adv
+v
+v
+v
+io
+s
+adv
+v
+v
+p
+s
+s
+v
+v
+p
+s
+adv
+adv
+s
+v
+s
+s
+v
+s
+s
+v
+s
+v
+o
+adv
+io
+v
+s
+adv
+v
+io
+adv
+v
+s
+io
+s
+adv
+io
+s
+adv
+io
+s
+adv
+io
+s
+io
+s
+io
+s
+io
+s
+io
+s
+o
+v
+s
+v
+io
+v
+s
+p
+vc
+o
+v
+s
+p
+vc
+p
+vc
+adv
+s
+adv
+s
+adv
+v
+s
+s
+o
+v
+s
+p
+vc
+v
+s
+adv
+vc
+p
+adv
+vc
+p
+adv
+adv
+vc
+p
+v
+s
+adv
+vc
+p
+adv
+vc
+p
+adv
+adv
+vc
+p
+s
+p
+p
+s
+s
+p
+p
+s
+adv
+s
+v
+o
+adv
+v
+vc
+s
+p
+p
+s
+adv
+p
+s
+p
+s
+adv
+v
+s
+v
+io
+o
+adv
+v
+adv
+s
+io
+o
+adv
+v
+adv
+s
+v
+p
+vc
+p
+vc
+s
+v
+p
+vc
+io
+o
+v
+s
+o
+v
+s
+adv
+o
+v
+s
+v
+o
+v
+o
+v
+adv
+vc
+s
+p
+o
+adv
+v
+s
+v
+s
+v
+s
+v
+s
+v
+s
+s
+vc
+p
+o
+v
+s
+adv
+adv
+o
+adv
+o
+adv
+o
+adv
+o
+adv
+o
+s
+p
+s
+p
+s
+p
+s
+p
+s
+o
+v
+s
+adv
+v
+s
+v
+v
+o
+adv
+o
+io
+v
+adv
+v
+o
+adv
+v
+vc
+p
+v
+v
+v
+o
+v
+o
+v
+o
+o
+v
+o
+adv
+v
+p
+vc
+v
+o
+v
+v
+o
+v
+o
+adv
+v
+o
+v
+s
+v
+v
+s
+adv
+v
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+adv
+v
+adv
+o
+v
+o
+v
+o
+v
+o
+v
+s
+adv
+v
+s
+v
+s
+v
+s
+v
+adv
+v
+adv
+v
+v
+s
+s
+v
+vc
+p
+v
+adv
+v
+adv
+v
+adv
+vc
+p
+v
+o
+v
+adv
+adv
+adv
+adv
+o
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+s
+p
+adv
+s
+v
+o
+v
+o
+adv
+v
+v
+adv
+adv
+io
+v
+io
+s
+v
+io
+v
+o
+v
+io
+v
+o
+v
+adv
+o
+v
+v
+o
+v
+v
+s
+v
+adv
+adv
+v
+p
+v
+v
+adv
+adv
+adv
+v
+s
+o
+v
+adv
+v
+adv
+adv
+v
+o2
+o
+v
+adv
+io
+v
+adv
+o
+v
+s
+o
+adv
+adv
+v
+adv
+v
+s
+v
+v
+s
+o
+v
+s
+v
+adv
+s
+adv
+adv
+o
+v
+adv
+v
+v
+adv
+s
+v
+vc
+p
+s
+p
+adv
+v
+o
+vc
+v
+p
+v
+adv
+p
+p
+vc
+adv
+v
+v
+v
+adv
+v
+v
+v
+adv
+s
+v
+s
+p
+vc
+p
+vc
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+v
+o
+adv
+o
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+v
+o
+adv
+adv
+adv
+v
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+p
+vc
+adv
+adv
+v
+adv
+p
+vc
+adv
+v
+adv
+v
+io
+adv
+adv
+v
+o
+v
+s
+s
+p
+vc
+adv
+v
+s
+adv
+v
+v
+s
+adv
+s
+v
+adv
+v
+s
+v
+v
+s
+v
+v
+s
+v
+adv
+v
+adv
+s
+p
+vc
+adv
+v
+adv
+v
+o
+v
+adv
+s
+p
+vc
+p
+vc
+v
+s
+o
+v
+o
+v
+o
+v
+o
+v
+o
+v
+s
+p
+vc
+adv
+s
+v
+adv
+s
+v
+adv
+v
+s
+v
+adv
+io
+v
+s
+v
+s
+v
+io
+v
+v
+s
+v
+v
+adv
+s
+v
+s
+v
+s
+v
+s
+io
+v
+vc
+p
+s
+p
+adv
+s
+adv
+v
+adv
+v
+io
+v
+v
+s
+v
+o
+v
+v
+adv
+o
+v
+p
+vc
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+s
+v
+p
+vc
+v
+o
+v
+io
+p
+vc
+s
+v
+v
+v
+v
+v
+adv
+v
+adv
+s
+adv
+v
+v
+io
+o
+o
+v
+io
+o
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+io
+v
+adv
+adv
+v
+v
+io
+adv
+o
+adv
+v
+o
+s
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+io
+adv
+io
+adv
+v
+adv
+adv
+adv
+s
+v
+adv
+s
+v
+adv
+v
+io
+adv
+io
+adv
+io
+v
+io
+s
+vc
+p
+s
+adv
+vc
+p
+vc
+p
+v
+o
+adv
+vc
+p
+vc
+s
+adv
+p
+vc
+adv
+adv
+v
+s
+s
+adv
+v
+adv
+v
+s
+v
+adv
+v
+adv
+v
+s
+s
+adv
+v
+s
+adv
+v
+adv
+s
+v
+s
+adv
+v
+p
+s
+p
+s
+vc
+p
+v
+adv
+v
+o
+adv
+v
+s
+adv
+v
+s
+adv
+v
+adv
+s
+v
+s
+adv
+v
+p
+s
+adv
+vc
+p
+s
+v
+adv
+v
+adv
+adv
+adv
+p
+adv
+vc
+adv
+s
+v
+adv
+v
+p
+s
+p
+s
+adv
+s
+v
+adv
+adv
+s
+v
+s
+adv
+p
+s
+adv
+s
+adv
+adv
+s
+v
+o
+io
+v
+o
+v
+s
+v
+adv
+adv
+v
+o
+adv
+s
+v
+o
+v
+adv
+v
+s
+v
+p
+adv
+v
+io
+o
+v
+io
+s
+adv
+s
+v
+v
+io
+o
+vc
+s
+p
+adv
+o
+v
+v
+adv
+adv
+s
+adv
+v
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+p
+adv
+s
+s
+adv
+v
+v
+v
+adv
+v
+adv
+v
+v
+o
+s
+v
+adv
+adv
+v
+o
+s
+v
+adv
+io
+v
+v
+s
+adv
+v
+s
+adv
+v
+s
+o
+v
+adv
+v
+adv
+v
+o
+v
+o
+v
+v
+o
+v
+o
+s
+v
+io
+o
+v
+io
+o
+s
+p
+p
+s
+p
+s
+p
+s
+p
+s
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+s
+adv
+v
+adv
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+s
+v
+s
+v
+s
+v
+s
+adv
+adv
+v
+v
+s
+adv
+v
+s
+adv
+v
+adv
+s
+s
+adv
+s
+s
+adv
+p
+s
+p
+p
+s
+p
+s
+p
+s
+p
+s
+v
+o
+v
+o
+o
+v
+s
+o
+v
+adv
+v
+s
+o
+v
+v
+o
+io
+v
+s
+adv
+v
+s
+v
+adv
+v
+s
+v
+adv
+s
+v
+v
+s
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+v
+s
+v
+v
+s
+adv
+p
+s
+p
+s
+s
+p
+s
+p
+io
+s
+v
+io
+o
+adv
+p
+vc
+v
+adv
+adv
+v
+s
+adv
+vc
+p
+adv
+adv
+v
+io
+adv
+s
+v
+adv
+s
+adv
+v
+v
+o
+v
+adv
+v
+adv
+s
+v
+v
+o
+v
+adv
+o
+v
+v
+o
+adv
+p
+vc
+s
+v
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+v
+s
+o
+v
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+v
+o
+v
+adv
+s
+v
+v
+adv
+adv
+s
+adv
+v
+v
+p
+v
+s
+v
+p
+vc
+adv
+o
+v
+adv
+adv
+s
+o
+v
+v
+o
+adv
+v
+adv
+v
+o
+adv
+adv
+adv
+v
+o
+v
+adv
+adv
+adv
+adv
+v
+s
+adv
+v
+v
+v
+v
+v
+adv
+v
+v
+s
+p
+vc
+v
+o
+v
+vc
+p
+adv
+io
+v
+o
+s
+v
+io
+v
+v
+v
+adv
+o
+s
+v
+v
+o
+v
+o
+v
+o
+s
+v
+o
+adv
+adv
+s
+adv
+v
+o
+s
+v
+o
+adv
+s
+adv
+s
+adv
+v
+o
+vc
+p
+v
+s
+p
+s
+p
+adv
+s
+io
+vc
+p
+adv
+vc
+p
+s
+io
+adv
+p
+s
+v
+o
+adv
+adv
+v
+s
+v
+o
+adv
+adv
+v
+s
+adv
+v
+s
+adv
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+v
+adv
+o
+s
+v
+s
+p
+adv
+v
+p
+vc
+adv
+adv
+adv
+v
+s
+v
+adv
+vc
+p
+adv
+adv
+v
+v
+s
+adv
+v
+s
+adv
+o
+v
+adv
+adv
+v
+o
+s
+adv
+v
+o
+v
+adv
+v
+adv
+v
+v
+s
+adv
+adv
+adv
+s
+adv
+v
+adv
+s
+vc
+p
+adv
+adv
+v
+adv
+adv
+adv
+o
+v
+io
+o
+v
+adv
+v
+v
+adv
+v
+adv
+v
+o
+adv
+p
+vc
+s
+p
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+adv
+o
+v
+adv
+v
+o
+v
+adv
+v
+vc
+p
+s
+p
+s
+s
+adv
+vc
+p
+s
+adv
+adv
+v
+adv
+adv
+vc
+p
+p
+adv
+vc
+s
+adv
+p
+adv
+s
+io
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+p
+v
+o
+v
+o
+adv
+s
+o2
+o
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+p
+vc
+adv
+adv
+v
+v
+adv
+o
+adv
+adv
+adv
+v
+s
+v
+o
+s
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+o
+v
+adv
+adv
+v
+s
+v
+v
+adv
+s
+p
+vc
+adv
+v
+io
+adv
+o
+v
+o
+v
+o
+v
+adv
+adv
+s
+v
+o
+v
+adv
+adv
+v
+o
+p
+adv
+s
+adv
+s
+adv
+v
+s
+v
+s
+v
+adv
+o
+adv
+adv
+v
+v
+o
+adv
+p
+vc
+io
+o
+v
+s
+s
+o
+v
+o
+v
+adv
+adv
+adv
+v
+adv
+adv
+o
+v
+v
+adv
+adv
+s
+io
+v
+adv
+adv
+v
+o
+adv
+adv
+v
+s
+o
+v
+o
+v
+adv
+io
+s
+adv
+v
+o
+adv
+o
+v
+adv
+adv
+p
+vc
+adv
+adv
+v
+v
+adv
+p
+adv
+p
+adv
+s
+p
+s
+o
+adv
+adv
+adv
+adv
+v
+v
+adv
+o
+v
+v
+adv
+o
+adv
+p
+s
+vc
+v
+adv
+adv
+v
+vc
+p
+v
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+adv
+p
+vc
+v
+o
+adv
+s
+p
+s
+adv
+v
+o
+o2
+s
+v
+s
+v
+s
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+s
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+p
+adv
+v
+s
+adv
+adv
+adv
+v
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+o
+adv
+v
+s
+v
+o
+adv
+adv
+adv
+v
+s
+adv
+v
+v
+s
+adv
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+s
+s
+adv
+v
+v
+adv
+v
+s
+s
+p
+vc
+adv
+s
+s
+s
+adv
+v
+o
+v
+adv
+v
+adv
+adv
+adv
+adv
+v
+o
+v
+v
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+o
+adv
+adv
+adv
+s
+adv
+v
+adv
+s
+v
+o
+adv
+adv
+v
+s
+s
+vc
+p
+o
+v
+o
+o2
+o
+o2
+adv
+p
+v
+adv
+s
+v
+s
+v
+adv
+adv
+adv
+v
+o
+adv
+s
+vc
+p
+adv
+p
+adv
+v
+adv
+v
+v
+adv
+v
+v
+adv
+v
+v
+adv
+v
+adv
+o
+adv
+v
+s
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+s
+v
+adv
+s
+adv
+v
+s
+adv
+v
+o
+adv
+v
+v
+v
+s
+v
+adv
+v
+v
+v
+o
+o
+adv
+v
+v
+adv
+s
+p
+s
+v
+adv
+o
+v
+adv
+adv
+v
+s
+v
+s
+v
+adv
+s
+adv
+o
+v
+io
+v
+s
+v
+adv
+v
+v
+p
+adv
+v
+p
+v
+s
+v
+o
+adv
+v
+adv
+adv
+v
+o
+v
+v
+adv
+v
+adv
+p
+vc
+s
+vc
+p
+v
+v
+adv
+adv
+v
+v
+s
+adv
+v
+o
+adv
+p
+v
+io
+o
+v
+adv
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+p
+adv
+vc
+s
+v
+v
+adv
+v
+s
+o
+adv
+o
+v
+o
+o
+v
+o
+o
+v
+adv
+v
+v
+adv
+v
+adv
+o
+v
+io
+o
+v
+io
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+io
+v
+io
+s
+v
+o
+v
+o
+s
+adv
+v
+s
+v
+adv
+v
+v
+adv
+v
+adv
+s
+adv
+o
+v
+adv
+adv
+v
+adv
+o
+adv
+adv
+v
+s
+p
+p
+s
+v
+v
+s
+s
+p
+v
+o
+io
+adv
+v
+io
+o
+s
+adv
+o
+io
+adv
+v
+io
+o
+v
+adv
+o
+adv
+v
+s
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+o
+adv
+o2
+v
+s
+vc
+p
+adv
+v
+adv
+v
+adv
+adv
+o
+v
+s
+v
+adv
+v
+o
+adv
+v
+o
+p
+s
+p
+s
+o
+adv
+v
+adv
+v
+s
+adv
+v
+o
+adv
+adv
+p
+p
+v
+v
+v
+v
+v
+v
+adv
+v
+v
+adv
+v
+p
+o
+v
+o
+v
+o
+v
+s
+v
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+o
+io
+v
+v
+s
+adv
+adv
+s
+p
+adv
+s
+p
+adv
+adv
+s
+p
+adv
+s
+p
+adv
+adv
+s
+p
+adv
+adv
+s
+p
+vc
+v
+v
+s
+v
+adv
+v
+vc
+p
+s
+vc
+p
+v
+adv
+v
+v
+s
+o
+adv
+v
+s
+v
+o
+vc
+adv
+p
+s
+vc
+adv
+p
+v
+s
+o
+v
+v
+o
+adv
+v
+o
+adv
+v
+o
+o
+v
+o
+v
+o
+v
+adv
+adv
+v
+v
+p
+vc
+adv
+p
+adv
+s
+adv
+p
+adv
+s
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+s
+adv
+v
+o
+s
+adv
+v
+p
+s
+p
+s
+s
+v
+o
+v
+o
+adv
+adv
+adv
+v
+adv
+v
+io
+o
+s
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+adv
+v
+v
+s
+adv
+adv
+v
+o
+adv
+v
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+s
+o
+v
+s
+o
+v
+s
+adv
+v
+o
+v
+io
+adv
+v
+o
+p
+vc
+adv
+adv
+v
+io
+adv
+v
+v
+v
+s
+adv
+adv
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+adv
+o
+io
+adv
+v
+v
+o
+adv
+v
+io
+adv
+s
+p
+vc
+s
+p
+adv
+vc
+v
+o
+adv
+v
+o
+v
+adv
+v
+adv
+v
+io
+o
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+o2
+adv
+v
+o
+v
+io
+adv
+adv
+v
+s
+o
+v
+adv
+adv
+v
+adv
+o
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+o
+v
+v
+o
+adv
+v
+p
+vc
+s
+adv
+v
+o
+adv
+v
+s
+adv
+v
+s
+o
+v
+v
+v
+adv
+adv
+o
+v
+v
+s
+v
+adv
+s
+v
+adv
+v
+s
+v
+v
+p
+adv
+adv
+v
+adv
+s
+adv
+s
+p
+adv
+s
+adv
+s
+v
+adv
+v
+s
+v
+o
+adv
+v
+o
+adv
+v
+s
+io
+v
+o
+adv
+adv
+o
+v
+p
+vc
+adv
+v
+adv
+v
+adv
+o
+s
+p
+adv
+adv
+adv
+v
+adv
+p
+adv
+v
+adv
+adv
+v
+o
+s
+o
+v
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+o
+o
+v
+adv
+adv
+p
+vc
+adv
+adv
+p
+adv
+adv
+p
+p
+o
+adv
+v
+adv
+adv
+p
+adv
+vc
+v
+io
+v
+o
+o
+adv
+v
+io
+s
+v
+adv
+s
+v
+o
+v
+o
+adv
+s
+v
+adv
+v
+v
+adv
+s
+v
+s
+p
+v
+s
+adv
+v
+s
+adv
+o2
+v
+v
+o
+v
+adv
+v
+o
+v
+s
+p
+vc
+adv
+adv
+o
+v
+adv
+adv
+adv
+v
+v
+adv
+adv
+adv
+v
+s
+v
+adv
+adv
+adv
+o
+v
+s
+v
+s
+o
+v
+adv
+adv
+adv
+o
+v
+v
+adv
+v
+v
+v
+io
+s
+v
+adv
+v
+o
+v
+o
+adv
+o
+v
+o
+adv
+v
+adv
+s
+v
+adv
+o
+io
+s
+adv
+adv
+o
+adv
+v
+adv
+adv
+adv
+v
+o
+adv
+s
+adv
+v
+o
+adv
+v
+s
+io
+adv
+s
+v
+o
+adv
+s
+p
+adv
+p
+adv
+v
+v
+adv
+v
+adv
+v
+v
+adv
+adv
+v
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+adv
+v
+s
+adv
+p
+p
+adv
+adv
+o
+v
+v
+adv
+v
+o
+adv
+adv
+v
+v
+o
+v
+s
+o
+v
+s
+v
+adv
+p
+vc
+o
+v
+adv
+adv
+s
+p
+adv
+s
+adv
+v
+adv
+o
+v
+s
+adv
+adv
+v
+adv
+v
+v
+o
+adv
+o
+s
+v
+p
+s
+p
+s
+v
+o
+v
+s
+p
+vc
+adv
+v
+p
+adv
+v
+adv
+adv
+v
+o
+adv
+o
+v
+s
+adv
+o
+v
+v
+o
+adv
+adv
+v
+s
+adv
+adv
+v
+adv
+o
+v
+io
+s
+o2
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+adv
+v
+adv
+o
+v
+v
+s
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+adv
+v
+v
+adv
+v
+o
+v
+s
+vc
+p
+o
+s
+v
+v
+v
+o
+o2
+adv
+v
+o
+v
+o
+adv
+v
+o
+io
+o
+v
+io
+v
+s
+v
+o
+adv
+v
+s
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+o
+adv
+v
+o
+adv
+v
+adv
+v
+v
+o
+v
+adv
+p
+adv
+adv
+adv
+adv
+v
+adv
+adv
+o
+v
+o
+v
+s
+v
+adv
+o
+v
+io
+o
+v
+v
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+o
+v
+s
+v
+adv
+adv
+o2
+o
+io
+vc
+s
+p
+s
+adv
+v
+adv
+adv
+adv
+adv
+v
+o
+s
+v
+o
+v
+adv
+v
+v
+o
+v
+o
+adv
+o
+v
+v
+s
+s
+p
+v
+adv
+adv
+p
+s
+v
+adv
+adv
+p
+s
+v
+adv
+s
+vc
+p
+adv
+v
+adv
+s
+s
+v
+p
+vc
+adv
+o
+v
+o
+s
+o
+v
+o
+v
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+v
+adv
+v
+o
+p
+vc
+v
+s
+o
+v
+s
+v
+s
+v
+s
+v
+s
+adv
+o
+v
+adv
+v
+s
+v
+adv
+s
+v
+adv
+v
+v
+s
+p
+vc
+s
+p
+vc
+s
+p
+vc
+s
+p
+vc
+v
+v
+adv
+s
+adv
+adv
+adv
+adv
+adv
+adv
+adv
+adv
+adv
+adv
+o
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+p
+adv
+p
+p
+p
+adv
+p
+adv
+p
+adv
+p
+adv
+p
+adv
+p
+adv
+p
+p
+adv
+p
+p
+adv
+p
+adv
+s
+adv
+p
+s
+v
+adv
+v
+s
+v
+adv
+s
+v
+v
+v
+o
+v
+s
+v
+vc
+p
+adv
+adv
+v
+adv
+s
+v
+o
+v
+o
+adv
+adv
+v
+adv
+v
+o
+v
+v
+adv
+v
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+s
+v
+v
+s
+adv
+v
+adv
+adv
+adv
+v
+s
+v
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+v
+adv
+vc
+p
+o
+v
+v
+s
+adv
+v
+adv
+o
+v
+adv
+v
+adv
+adv
+adv
+v
+v
+io
+s
+adv
+s
+o
+v
+adv
+v
+adv
+adv
+o
+v
+v
+adv
+v
+io
+v
+adv
+s
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+adv
+p
+vc
+vc
+p
+s
+o
+v
+s
+v
+adv
+v
+o
+v
+adv
+p
+vc
+s
+v
+adv
+adv
+adv
+p
+vc
+adv
+v
+adv
+s
+adv
+v
+adv
+v
+io
+o
+o
+adv
+v
+v
+adv
+adv
+v
+v
+o
+o
+v
+s
+io
+v
+s
+io
+s
+adv
+adv
+adv
+o
+v
+adv
+v
+v
+s
+adv
+v
+o
+vc
+p
+adv
+o
+v
+o
+v
+adv
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+s
+adv
+v
+adv
+adv
+v
+io
+v
+adv
+adv
+v
+s
+p
+v
+v
+adv
+o
+v
+v
+o
+s
+v
+adv
+o
+adv
+v
+s
+adv
+v
+s
+v
+o
+s
+adv
+v
+o
+v
+adv
+v
+adv
+o
+v
+adv
+v
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+io
+v
+v
+adv
+adv
+v
+o
+v
+adv
+v
+s
+adv
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+adv
+adv
+o
+v
+vc
+p
+o
+v
+adv
+v
+o
+s
+p
+p
+vc
+v
+v
+s
+adv
+vc
+p
+v
+adv
+adv
+v
+s
+o
+o
+s
+p
+vc
+s
+o
+v
+s
+p
+vc
+v
+o
+adv
+adv
+v
+s
+v
+s
+p
+vc
+o
+adv
+v
+adv
+o
+v
+v
+v
+adv
+adv
+v
+adv
+o
+s
+v
+io
+adv
+adv
+v
+v
+v
+o
+v
+v
+s
+vc
+p
+v
+o
+adv
+v
+o
+s
+s
+p
+s
+v
+o
+adv
+io
+s
+io
+adv
+v
+o
+adv
+v
+o
+adv
+v
+adv
+io
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+o
+adv
+adv
+s
+adv
+vc
+p
+adv
+s
+vc
+v
+o
+v
+v
+o
+s
+v
+io
+adv
+o
+v
+io
+p
+vc
+v
+adv
+adv
+v
+s
+o
+v
+adv
+o
+v
+p
+vc
+adv
+o
+v
+v
+o
+v
+adv
+o
+v
+p
+adv
+vc
+v
+io
+adv
+v
+adv
+adv
+vc
+p
+s
+adv
+v
+o
+v
+adv
+v
+o
+adv
+v
+o
+v
+o
+v
+adv
+adv
+adv
+p
+vc
+v
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+o
+adv
+adv
+v
+io
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+adv
+adv
+o
+adv
+v
+adv
+o
+o
+v
+io
+v
+adv
+adv
+v
+adv
+v
+adv
+adv
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+adv
+v
+v
+adv
+o
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+v
+io
+o
+o
+v
+adv
+adv
+v
+adv
+adv
+s
+p
+vc
+v
+v
+adv
+s
+v
+v
+o
+o
+v
+adv
+o
+v
+adv
+adv
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+vc
+p
+p
+adv
+vc
+adv
+adv
+v
+o
+s
+adv
+v
+io
+v
+o
+v
+adv
+v
+v
+o
+s
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+io
+s
+v
+p
+vc
+o
+v
+io
+s
+adv
+s
+adv
+adv
+o
+v
+adv
+adv
+v
+o
+v
+v
+s
+adv
+adv
+o
+v
+adv
+v
+s
+adv
+adv
+v
+v
+v
+o
+v
+o
+v
+adv
+s
+s
+v
+adv
+v
+adv
+v
+adv
+v
+io
+adv
+s
+p
+vc
+adv
+v
+adv
+s
+v
+v
+s
+adv
+p
+adv
+adv
+p
+v
+adv
+v
+s
+adv
+adv
+adv
+s
+adv
+v
+v
+adv
+adv
+adv
+adv
+adv
+v
+s
+v
+v
+adv
+v
+s
+o
+s
+p
+adv
+v
+o
+v
+o
+adv
+v
+o2
+o
+v
+s
+adv
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+s
+v
+adv
+s
+o
+adv
+v
+adv
+adv
+v
+v
+o
+v
+o
+adv
+adv
+v
+o
+p
+s
+adv
+s
+adv
+v
+s
+o
+v
+io
+adv
+s
+v
+v
+o
+v
+v
+adv
+adv
+o
+v
+adv
+p
+vc
+v
+adv
+adv
+adv
+v
+o
+v
+adv
+adv
+adv
+p
+v
+io
+o
+v
+o
+adv
+adv
+s
+v
+o
+v
+io
+adv
+v
+s
+p
+vc
+v
+s
+adv
+v
+o
+s
+v
+io
+v
+adv
+s
+s
+v
+adv
+s
+p
+vc
+p
+vc
+v
+p
+s
+s
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+s
+v
+adv
+p
+s
+adv
+v
+s
+adv
+vc
+p
+v
+o
+v
+adv
+s
+o
+v
+adv
+vc
+adv
+p
+v
+p
+s
+v
+adv
+adv
+s
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+o
+v
+s
+io
+v
+s
+v
+adv
+adv
+s
+vc
+p
+o
+v
+o
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+v
+o
+p
+s
+adv
+p
+io
+adv
+v
+s
+adv
+s
+adv
+v
+adv
+v
+io
+v
+v
+adv
+adv
+s
+p
+adv
+vc
+s
+p
+vc
+s
+p
+adv
+v
+v
+s
+v
+v
+adv
+p
+vc
+s
+v
+s
+o
+adv
+s
+adv
+v
+v
+adv
+v
+s
+adv
+v
+v
+adv
+v
+v
+s
+p
+vc
+adv
+adv
+v
+v
+s
+adv
+p
+vc
+s
+p
+vc
+adv
+s
+adv
+v
+o
+v
+p
+vc
+s
+p
+vc
+s
+p
+vc
+s
+s
+p
+vc
+adv
+s
+p
+p
+vc
+adv
+p
+v
+adv
+s
+p
+vc
+o
+v
+adv
+p
+vc
+p
+vc
+adv
+adv
+s
+vc
+p
+adv
+v
+s
+v
+s
+o
+v
+adv
+v
+adv
+o
+v
+o
+v
+vc
+p
+v
+s
+o
+adv
+v
+p
+vc
+p
+p
+adv
+adv
+adv
+v
+o
+v
+adv
+adv
+vc
+p
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+adv
+adv
+o
+adv
+v
+v
+o
+v
+v
+adv
+adv
+v
+adv
+v
+s
+s
+s
+v
+o
+adv
+o
+v
+v
+adv
+v
+io
+adv
+o
+o
+v
+o
+o
+p
+s
+v
+io
+p
+o
+v
+v
+io
+p
+vc
+v
+io
+v
+o
+adv
+adv
+v
+o
+v
+o
+v
+p
+v
+adv
+adv
+adv
+adv
+adv
+v
+s
+adv
+o
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+v
+adv
+adv
+v
+o
+v
+adv
+v
+io
+p
+v
+vc
+o
+adv
+v
+v
+s
+o
+v
+s
+adv
+v
+s
+adv
+s
+vc
+v
+s
+vc
+p
+s
+p
+adv
+v
+s
+vc
+p
+s
+p
+vc
+adv
+v
+adv
+v
+adv
+s
+p
+vc
+s
+vc
+p
+v
+v
+adv
+v
+v
+v
+adv
+v
+p
+s
+adv
+v
+o
+s
+adv
+p
+vc
+adv
+adv
+v
+v
+o
+adv
+adv
+adv
+o
+v
+s
+v
+o
+adv
+v
+s
+adv
+p
+vc
+adv
+o
+s
+v
+v
+adv
+adv
+adv
+v
+s
+v
+io
+v
+s
+o
+adv
+v
+v
+adv
+io
+v
+p
+vc
+o
+v
+v
+adv
+s
+adv
+v
+adv
+v
+s
+adv
+adv
+o
+v
+adv
+s
+o
+v
+s
+adv
+v
+v
+adv
+s
+s
+v
+adv
+adv
+v
+s
+adv
+p
+v
+o
+s
+o
+v
+s
+v
+adv
+adv
+o
+v
+v
+o
+v
+o
+p
+vc
+s
+o
+adv
+v
+adv
+adv
+v
+v
+s
+v
+adv
+v
+v
+o
+s
+adv
+v
+o
+adv
+adv
+v
+o
+s
+adv
+v
+v
+o
+o
+o
+v
+adv
+v
+v
+adv
+v
+o
+adv
+v
+s
+v
+adv
+s
+adv
+s
+o
+v
+o
+v
+o
+v
+adv
+v
+adv
+vc
+p
+p
+vc
+s
+vc
+o
+v
+io
+v
+o
+v
+o
+adv
+v
+s
+vc
+p
+p
+adv
+vc
+s
+s
+o
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+vc
+p
+o
+v
+o
+v
+adv
+v
+s
+adv
+s
+v
+o
+adv
+v
+o
+s
+v
+o
+v
+adv
+v
+o
+v
+s
+vc
+p
+p
+vc
+v
+o
+o
+v
+s
+adv
+adv
+adv
+o
+v
+adv
+adv
+s
+o
+v
+v
+v
+o
+v
+adv
+adv
+v
+s
+adv
+v
+o
+v
+s
+o
+adv
+v
+v
+adv
+adv
+v
+o
+v
+adv
+adv
+v
+o
+o
+v
+adv
+v
+adv
+v
+adv
+v
+o
+v
+v
+o
+adv
+adv
+adv
+v
+adv
+io
+v
+adv
+s
+v
+v
+adv
+s
+v
+s
+v
+adv
+adv
+adv
+v
+s
+v
+o
+v
+v
+s
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+adv
+adv
+io
+s
+v
+s
+io
+s
+p
+vc
+s
+adv
+v
+s
+p
+adv
+o
+io
+s
+v
+s
+o
+adv
+v
+s
+p
+s
+io
+vc
+p
+s
+io
+adv
+p
+s
+v
+o
+adv
+adv
+adv
+v
+o
+adv
+adv
+vc
+s
+p
+adv
+adv
+v
+o
+adv
+adv
+adv
+adv
+adv
+o2
+v
+o
+adv
+v
+adv
+v
+o
+adv
+o
+v
+adv
+adv
+v
+io
+o
+adv
+o
+v
+adv
+adv
+v
+o
+adv
+o
+adv
+adv
+adv
+v
+v
+adv
+o
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+adv
+s
+v
+o
+adv
+adv
+v
+v
+s
+vc
+p
+adv
+adv
+adv
+s
+v
+o
+adv
+v
+v
+adv
+o
+v
+adv
+s
+v
+io
+o
+adv
+v
+s
+adv
+v
+s
+o
+p
+vc
+s
+p
+s
+p
+s
+v
+v
+adv
+o
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+adv
+o
+v
+o2
+s
+vc
+p
+o
+adv
+v
+s
+vc
+p
+adv
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+v
+o
+vc
+p
+adv
+s
+s
+p
+vc
+adv
+adv
+adv
+v
+o
+adv
+vc
+s
+p
+adv
+v
+adv
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+o
+v
+adv
+adv
+s
+adv
+p
+p
+adv
+p
+adv
+s
+v
+p
+vc
+v
+adv
+adv
+o
+v
+s
+adv
+v
+v
+adv
+s
+vc
+p
+adv
+vc
+p
+vc
+adv
+adv
+p
+v
+adv
+o
+adv
+v
+adv
+adv
+s
+adv
+vc
+p
+vc
+p
+adv
+s
+vc
+p
+v
+o
+o2
+o
+v
+adv
+o
+v
+o
+v
+adv
+adv
+v
+o
+v
+o
+adv
+io
+adv
+v
+o
+adv
+v
+v
+o
+io
+o
+io
+adv
+v
+o
+s
+adv
+adv
+vc
+p
+vc
+p
+v
+adv
+vc
+p
+adv
+s
+v
+v
+adv
+adv
+adv
+s
+v
+adv
+adv
+adv
+s
+p
+v
+o
+v
+io
+adv
+adv
+v
+io
+s
+v
+adv
+adv
+v
+v
+v
+o
+s
+adv
+adv
+v
+io
+adv
+v
+io
+adv
+vc
+s
+p
+adv
+adv
+p
+vc
+adv
+v
+io
+adv
+io
+v
+s
+io
+v
+o
+v
+p
+s
+v
+adv
+adv
+o
+v
+v
+adv
+io
+adv
+s
+adv
+o
+v
+adv
+adv
+v
+o
+adv
+adv
+v
+adv
+v
+adv
+s
+vc
+p
+adv
+v
+o
+adv
+adv
+s
+v
+v
+io
+adv
+adv
+v
+adv
+adv
+v
+s
+adv
+adv
+adv
+v
+v
+adv
+p
+s
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+o
+adv
+v
+adv
+io
+s
+adv
+adv
+v
+o
+s
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+v
+o
+adv
+p
+adv
+v
+adv
+p
+io
+v
+s
+adv
+v
+v
+adv
+v
+o
+v
+o
+io
+v
+p
+vc
+adv
+v
+adv
+s
+v
+vc
+p
+v
+adv
+v
+o
+s
+v
+o
+adv
+v
+s
+adv
+adv
+vc
+p
+adv
+adv
+v
+adv
+v
+adv
+adv
+s
+vc
+p
+adv
+s
+adv
+adv
+o
+v
+adv
+o
+v
+v
+adv
+adv
+s
+v
+adv
+s
+v
+adv
+adv
+v
+adv
+adv
+vc
+p
+adv
+s
+v
+o
+v
+adv
+adv
+s
+adv
+adv
+v
+o
+o
+v
+adv
+v
+vc
+s
+p
+o
+v
+s
+adv
+o
+v
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+o
+adv
+adv
+vc
+p
+v
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+o
+io
+v
+adv
+v
+adv
+v
+v
+adv
+o
+v
+v
+o
+v
+s
+adv
+adv
+v
+s
+p
+adv
+v
+o
+v
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+vc
+adv
+p
+v
+o
+s
+adv
+v
+o
+vc
+p
+s
+v
+adv
+s
+v
+o
+v
+o
+adv
+o2
+s
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+adv
+s
+o
+v
+v
+s
+vc
+p
+adv
+v
+o
+adv
+s
+o
+v
+adv
+adv
+v
+s
+adv
+adv
+vc
+p
+vc
+adv
+p
+adv
+p
+adv
+s
+v
+s
+p
+v
+s
+vc
+p
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+p
+vc
+adv
+v
+s
+v
+adv
+v
+s
+v
+p
+vc
+v
+o
+v
+v
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+s
+s
+v
+o
+s
+p
+vc
+adv
+adv
+vc
+p
+v
+p
+s
+v
+p
+vc
+s
+v
+adv
+v
+io
+adv
+adv
+io
+v
+adv
+adv
+adv
+o
+v
+io
+adv
+io
+io
+s
+vc
+p
+s
+p
+s
+p
+s
+v
+io
+adv
+s
+io
+adv
+v
+o
+s
+v
+o
+o
+v
+adv
+o
+v
+v
+adv
+adv
+v
+s
+io
+o2
+o
+v
+o
+vc
+p
+adv
+v
+s
+v
+o
+o
+v
+o
+o
+v
+s
+adv
+o
+v
+o
+s
+o
+p
+vc
+adv
+v
+s
+o
+v
+adv
+vc
+s
+p
+s
+p
+vc
+s
+v
+adv
+s
+adv
+o
+adv
+v
+o
+s
+v
+o
+v
+o
+adv
+s
+vc
+p
+v
+o
+s
+vc
+p
+p
+adv
+vc
+vc
+p
+adv
+v
+o
+v
+o
+adv
+v
+o
+adv
+adv
+o
+adv
+s
+s
+v
+o
+adv
+adv
+v
+o
+adv
+o
+v
+s
+o
+v
+o
+v
+adv
+p
+p
+o
+v
+adv
+v
+o
+v
+s
+vc
+p
+s
+adv
+vc
+p
+adv
+v
+adv
+v
+o
+adv
+v
+s
+v
+adv
+p
+vc
+s
+adv
+v
+o
+v
+v
+adv
+o
+v
+v
+v
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+adv
+v
+adv
+v
+o
+v
+v
+v
+s
+vc
+p
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+io
+v
+s
+adv
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+v
+s
+v
+v
+s
+o
+v
+o
+v
+io
+o
+v
+adv
+adv
+v
+o
+v
+o
+s
+io
+adv
+adv
+s
+p
+v
+o
+adv
+s
+io
+vc
+p
+adv
+s
+io
+adv
+v
+o
+adv
+adv
+adv
+adv
+o
+v
+adv
+v
+o
+s
+v
+adv
+o
+v
+adv
+vc
+p
+adv
+o
+v
+adv
+adv
+v
+s
+adv
+o
+adv
+p
+s
+vc
+p
+s
+v
+o
+adv
+o
+v
+s
+adv
+adv
+v
+adv
+adv
+v
+s
+v
+vc
+p
+adv
+v
+adv
+adv
+v
+s
+v
+s
+adv
+adv
+v
+s
+p
+adv
+vc
+adv
+s
+adv
+v
+adv
+adv
+v
+adv
+o
+v
+s
+adv
+s
+adv
+o
+v
+s
+adv
+v
+adv
+v
+s
+adv
+o
+v
+adv
+adv
+v
+o
+v
+adv
+s
+adv
+adv
+s
+v
+adv
+v
+adv
+v
+v
+s
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+adv
+adv
+adv
+v
+s
+adv
+adv
+adv
+v
+p
+v
+p
+v
+adv
+s
+adv
+p
+o
+v
+adv
+v
+v
+adv
+o
+v
+adv
+v
+p
+vc
+adv
+adv
+p
+v
+adv
+p
+adv
+o
+v
+v
+adv
+adv
+s
+v
+adv
+adv
+adv
+adv
+adv
+adv
+v
+adv
+v
+v
+o
+v
+v
+o
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+s
+vc
+adv
+p
+p
+s
+p
+io
+v
+s
+adv
+v
+adv
+v
+v
+o
+v
+adv
+adv
+v
+adv
+s
+p
+s
+s
+s
+v
+o
+o
+v
+o
+v
+adv
+o
+v
+o
+adv
+adv
+o
+v
+v
+adv
+o
+o
+adv
+v
+o
+adv
+o
+v
+adv
+s
+adv
+p
+s
+adv
+v
+adv
+o2
+v
+vc
+p
+adv
+o
+v
+o
+v
+p
+vc
+adv
+v
+s
+v
+o
+vc
+p
+adv
+s
+o
+v
+v
+io
+o
+adv
+s
+v
+s
+v
+p
+s
+adv
+adv
+v
+p
+adv
+adv
+adv
+p
+adv
+o
+v
+s
+vc
+v
+adv
+o
+v
+v
+adv
+o
+v
+adv
+vc
+p
+adv
+v
+adv
+v
+s
+adv
+o
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+adv
+s
+v
+v
+adv
+v
+adv
+o
+adv
+v
+io
+s
+v
+v
+o
+o
+v
+s
+adv
+o
+v
+s
+o
+v
+adv
+o
+o
+v
+adv
+s
+adv
+v
+adv
+o
+v
+v
+v
+o
+adv
+v
+adv
+s
+adv
+v
+o2
+v
+o
+v
+adv
+o
+v
+v
+v
+adv
+v
+adv
+s
+v
+o
+adv
+o
+adv
+v
+adv
+v
+o
+v
+o
+adv
+v
+s
+p
+vc
+v
+o
+adv
+adv
+o
+o2
+v
+adv
+adv
+v
+v
+adv
+v
+o
+adv
+v
+adv
+o
+v
+io
+p
+adv
+adv
+p
+adv
+p
+v
+o
+v
+o
+v
+o
+s
+vc
+p
+adv
+v
+v
+adv
+adv
+adv
+v
+s
+v
+o
+adv
+s
+v
+v
+adv
+s
+adv
+adv
+p
+p
+p
+p
+adv
+p
+adv
+v
+o
+adv
+vc
+p
+s
+vc
+adv
+p
+o
+v
+adv
+o2
+adv
+v
+s
+p
+vc
+adv
+v
+adv
+o
+v
+v
+o2
+o
+v
+v
+adv
+o
+v
+v
+o
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+s
+s
+adv
+v
+v
+o
+adv
+o
+v
+adv
+v
+adv
+v
+adv
+s
+p
+o
+v
+o
+adv
+v
+o
+s
+io
+v
+adv
+o
+v
+adv
+v
+p
+vc
+v
+adv
+v
+v
+o2
+o
+s
+v
+o
+adv
+v
+io
+adv
+adv
+v
+v
+p
+s
+p
+s
+p
+s
+p
+o
+v
+s
+adv
+v
+adv
+adv
+v
+s
+v
+o
+o2
+adv
+v
+s
+adv
+v
+io
+o
+adv
+v
+adv
+o
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+s
+adv
+v
+adv
+adv
+s
+p
+v
+adv
+adv
+adv
+v
+v
+s
+v
+io
+s
+p
+o
+v
+adv
+adv
+adv
+s
+v
+adv
+s
+v
+adv
+v
+o
+adv
+s
+vc
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+o
+v
+o
+adv
+o
+v
+s
+vc
+p
+v
+adv
+adv
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+p
+adv
+v
+s
+v
+p
+vc
+p
+vc
+v
+adv
+v
+v
+adv
+v
+adv
+v
+v
+v
+v
+v
+o
+v
+adv
+v
+o
+adv
+v
+v
+adv
+v
+s
+adv
+v
+adv
+s
+adv
+v
+adv
+adv
+s
+adv
+adv
+adv
+v
+v
+o
+v
+o
+v
+adv
+v
+o
+v
+v
+v
+adv
+o
+s
+v
+o
+adv
+io
+s
+adv
+v
+o
+adv
+v
+o
+s
+v
+o
+s
+adv
+s
+s
+p
+s
+io
+s
+io
+adv
+v
+o
+adv
+adv
+v
+v
+o
+o
+v
+adv
+adv
+v
+adv
+adv
+o
+v
+adv
+v
+adv
+adv
+adv
+adv
+v
+o
+adv
+v
+adv
+s
+vc
+p
+adv
+v
+io
+o
+adv
+s
+adv
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+adv
+adv
+v
+v
+adv
+adv
+v
+adv
+adv
+adv
+v
+v
+o
+adv
+adv
+s
+v
+o
+adv
+v
+adv
+adv
+v
+o
+s
+vc
+p
+adv
+v
+s
+s
+adv
+v
+s
+vc
+p
+s
+adv
+v
+s
+vc
+p
+s
+vc
+p
+vc
+adv
+s
+v
+adv
+v
+s
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+o
+s
+adv
+vc
+p
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+o2
+adv
+v
+adv
+adv
+v
+p
+adv
+v
+adv
+o
+v
+v
+adv
+p
+vc
+s
+adv
+v
+adv
+adv
+v
+o
+adv
+adv
+s
+vc
+p
+vc
+s
+adv
+v
+io
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+v
+s
+v
+p
+s
+adv
+s
+vc
+s
+p
+o
+s
+v
+v
+o
+v
+o
+adv
+v
+o
+o2
+adv
+adv
+adv
+v
+v
+adv
+v
+adv
+adv
+v
+s
+v
+o
+v
+adv
+s
+adv
+v
+o
+adv
+v
+s
+v
+adv
+adv
+adv
+vc
+s
+p
+o
+v
+s
+o
+v
+adv
+adv
+v
+adv
+p
+vc
+v
+v
+o
+v
+o
+o2
+adv
+v
+adv
+v
+adv
+v
+v
+adv
+v
+s
+o
+vc
+v
+adv
+adv
+adv
+v
+s
+adv
+adv
+s
+vc
+p
+adv
+adv
+v
+adv
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+v
+o
+adv
+s
+p
+vc
+adv
+v
+o
+adv
+v
+io
+o
+v
+s
+vc
+p
+o
+v
+adv
+v
+o
+io
+v
+o
+v
+adv
+v
+o
+adv
+adv
+s
+o
+v
+adv
+s
+vc
+p
+v
+s
+p
+s
+o
+v
+v
+adv
+o
+v
+v
+adv
+v
+adv
+adv
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+s
+vc
+p
+adv
+s
+vc
+o
+v
+adv
+adv
+p
+adv
+v
+adv
+o
+v
+adv
+s
+adv
+o
+v
+adv
+o
+v
+s
+v
+adv
+adv
+s
+v
+adv
+s
+adv
+v
+adv
+v
+o
+s
+vc
+p
+adv
+v
+s
+adv
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+s
+o
+adv
+adv
+v
+adv
+v
+o
+adv
+v
+o
+v
+adv
+adv
+v
+o
+p
+vc
+s
+p
+p
+s
+v
+adv
+v
+o
+v
+o
+v
+o
+s
+adv
+v
+o
+s
+v
+o
+adv
+s
+adv
+o
+s
+vc
+p
+s
+v
+adv
+adv
+adv
+v
+adv
+p
+vc
+s
+v
+adv
+adv
+adv
+o
+adv
+adv
+v
+adv
+io
+o
+v
+adv
+o
+adv
+v
+o
+adv
+v
+io
+v
+adv
+v
+o
+adv
+v
+adv
+v
+o
+adv
+s
+p
+vc
+adv
+adv
+v
+o
+adv
+v
+v
+adv
+o
+adv
+s
+adv
+v
+o
+o
+v
+adv
+v
+adv
+v
+adv
+v
+o
+o
+v
+v
+v
+o
+v
+p
+vc
+s
+o
+io
+v
+v
+s
+v
+o
+adv
+o
+v
+v
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+o
+v
+adv
+adv
+v
+v
+o
+v
+s
+v
+adv
+v
+adv
+o
+v
+s
+adv
+p
+adv
+v
+v
+adv
+v
+s
+io
+v
+o
+v
+io
+o
+v
+adv
+adv
+v
+o
+v
+o
+adv
+s
+vc
+p
+o
+io
+v
+v
+o
+s
+adv
+v
+o
+v
+adv
+v
+o
+vc
+p
+vc
+p
+s
+p
+adv
+s
+vc
+adv
+p
+v
+o
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+io
+v
+o
+adv
+v
+o
+s
+v
+o
+v
+adv
+s
+v
+adv
+v
+o
+s
+v
+v
+io
+v
+o
+o
+v
+adv
+o
+v
+s
+adv
+v
+o
+s
+p
+s
+io
+s
+io
+v
+o
+adv
+adv
+o
+v
+adv
+adv
+v
+o
+adv
+v
+v
+adv
+o
+s
+adv
+v
+adv
+v
+p
+vc
+adv
+adv
+s
+p
+vc
+v
+o
+adv
+adv
+vc
+s
+p
+adv
+v
+adv
+v
+s
+adv
+adv
+adv
+adv
+s
+v
+adv
+o
+v
+s
+v
+o
+s
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+v
+o
+adv
+o
+v
+adv
+v
+o
+adv
+v
+s
+v
+o
+p
+vc
+v
+adv
+v
+adv
+v
+adv
+o
+adv
+s
+adv
+p
+v
+adv
+v
+o
+adv
+v
+o
+v
+v
+o
+adv
+p
+vc
+v
+p
+s
+p
+v
+adv
+o
+adv
+v
+p
+vc
+s
+vc
+p
+adv
+s
+v
+o
+adv
+v
+o
+v
+v
+io
+o
+p
+adv
+vc
+v
+o
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+o
+s
+p
+p
+adv
+v
+vc
+v
+o
+s
+o
+o
+adv
+v
+s
+adv
+adv
+v
+o
+adv
+adv
+s
+v
+o
+adv
+v
+o
+v
+o
+vc
+p
+s
+adv
+v
+adv
+v
+s
+p
+vc
+vc
+p
+adv
+o
+v
+s
+adv
+s
+adv
+o
+v
+o
+v
+o
+adv
+v
+adv
+p
+v
+s
+io
+v
+v
+adv
+v
+o
+adv
+v
+adv
+s
+adv
+s
+v
+adv
+adv
+adv
+adv
+v
+o
+v
+adv
+v
+v
+adv
+s
+adv
+v
+o
+s
+s
+p
+s
+p
+adv
+s
+vc
+p
+adv
+v
+v
+v
+adv
+adv
+v
+o
+adv
+o
+adv
+s
+v
+adv
+s
+v
+adv
+v
+p
+vc
+v
+io
+v
+v
+v
+v
+adv
+s
+adv
+v
+v
+adv
+v
+o
+v
+o
+v
+adv
+v
+s
+adv
+v
+s
+adv
+adv
+v
+io
+o
+v
+o
+adv
+v
+o
+v
+s
+o
+adv
+v
+adv
+adv
+adv
+adv
+v
+s
+v
+adv
+o
+v
+io
+v
+adv
+adv
+adv
+v
+adv
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+o
+s
+v
+o
+adv
+o
+s
+adv
+s
+adv
+adv
+v
+o
+o2
+adv
+adv
+adv
+adv
+o
+adv
+v
+adv
+adv
+v
+s
+v
+v
+o
+adv
+v
+v
+adv
+v
+o
+v
+io
+adv
+p
+vc
+s
+v
+s
+adv
+v
+s
+o
+v
+adv
+adv
+p
+s
+adv
+v
+o
+adv
+adv
+o
+p
+s
+adv
+adv
+v
+io
+v
+v
+o
+s
+adv
+adv
+v
+o
+v
+adv
+v
+o
+adv
+adv
+adv
+o
+v
+v
+io
+s
+p
+vc
+adv
+v
+o
+adv
+v
+o
+adv
+v
+o
+s
+v
+adv
+v
+v
+v
+o
+v
+adv
+io
+v
+v
+adv
+adv
+o
+v
+adv
+v
+s
+v
+adv
+v
+adv
+v
+s
+adv
+v
+o
+v
+s
+adv
+adv
+s
+v
+adv
+v
+adv
+o
+io
+v
+adv
+s
+v
+v
+adv
+adv
+v
+v
+s
+adv
+v
+adv
+s
+v
+adv
+adv
+s
+v
+v
+adv
+adv
+v
+adv
+adv
+adv
+adv
+p
+vc
+v
+o
+adv
+adv
+adv
+o
+v
+io
+v
+s
+adv
+v
+s
+s
+adv
+adv
+v
+v
+o
+adv
+s
+adv
+v
+s
+adv
+v
+adv
+v
+s
+adv
+vc
+p
+s
+o
+s
+v
+s
+p
+vc
+adv
+vc
+p
+v
+s
+v
+v
+v
+adv
+v
+v
+adv
+v
+s
+p
+vc
+v
+v
+o
+v
+o
+s
+adv
+adv
+adv
+v
+adv
+v
+v
+adv
+adv
+v
+v
+o
+v
+adv
+o
+adv
+v
+v
+s
+v
+v
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+s
+o
+adv
+io
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+s
+p
+adv
+adv
+o
+adv
+v
+o
+adv
+v
+o
+v
+o
+v
+adv
+v
+s
+v
+o
+adv
+s
+adv
+adv
+v
+p
+v
+o
+s
+adv
+v
+v
+adv
+v
+o
+adv
+v
+o
+adv
+v
+s
+io
+s
+p
+s
+io
+s
+io
+adv
+v
+v
+o
+adv
+adv
+p
+vc
+v
+s
+v
+s
+s
+adv
+v
+adv
+adv
+adv
+v
+p
+adv
+v
+s
+adv
+adv
+adv
+v
+p
+adv
+v
+v
+o
+o
+io
+v
+o
+adv
+adv
+v
+o
+adv
+v
+o
+adv
+v
+o
+s
+o
+v
+adv
+v
+v
+adv
+v
+adv
+v
+v
+s
+adv
+adv
+adv
+adv
+v
+adv
+adv
+o
+v
+adv
+s
+v
+o
+adv
+v
+s
+adv
+s
+adv
+adv
+v
+o
+adv
+adv
+adv
+adv
+v
+s
+adv
+adv
+v
+s
+adv
+s
+o
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+o
+s
+adv
+v
+v
+o
+vc
+p
+adv
+v
+adv
+vc
+p
+o
+v
+io
+adv
+v
+v
+adv
+v
+s
+adv
+s
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+o
+s
+v
+adv
+v
+adv
+s
+vc
+p
+adv
+v
+adv
+adv
+o
+adv
+v
+adv
+v
+s
+adv
+v
+io
+s
+o
+adv
+v
+s
+o
+v
+s
+v
+o
+v
+adv
+s
+v
+v
+o
+adv
+adv
+v
+adv
+v
+o
+s
+adv
+adv
+adv
+adv
+adv
+v
+o
+adv
+adv
+v
+v
+o
+o
+v
+adv
+s
+v
+o
+v
+o
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+s
+v
+v
+adv
+v
+adv
+adv
+p
+s
+p
+vc
+s
+v
+o
+v
+adv
+v
+adv
+adv
+o
+v
+s
+v
+o
+adv
+v
+io
+adv
+v
+s
+adv
+adv
+v
+adv
+adv
+o
+v
+adv
+s
+v
+adv
+v
+v
+o
+v
+adv
+adv
+o
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+o
+o
+o2
+v
+io
+adv
+v
+o
+vc
+p
+o
+v
+io
+s
+adv
+v
+v
+adv
+v
+v
+s
+v
+adv
+adv
+adv
+v
+v
+io
+adv
+adv
+v
+o
+v
+s
+adv
+v
+v
+s
+adv
+v
+o
+o
+v
+adv
+v
+adv
+v
+o
+v
+v
+o
+s
+v
+io
+o
+adv
+adv
+s
+p
+s
+adv
+s
+vc
+p
+adv
+adv
+v
+s
+p
+s
+io
+s
+adv
+v
+s
+v
+adv
+v
+adv
+v
+io
+adv
+v
+v
+s
+o
+v
+adv
+o
+s
+vc
+p
+adv
+s
+v
+v
+adv
+v
+vc
+p
+adv
+v
+o
+o
+v
+adv
+v
+v
+p
+s
+s
+o
+adv
+v
+v
+o
+adv
+s
+v
+adv
+s
+o
+v
+v
+o
+v
+s
+o
+v
+io
+v
+o
+o2
+o
+v
+v
+adv
+adv
+vc
+p
+v
+v
+v
+adv
+v
+s
+adv
+p
+s
+s
+v
+adv
+o
+v
+p
+vc
+s
+adv
+v
+adv
+v
+s
+o
+adv
+v
+v
+adv
+adv
+io
+s
+adv
+o
+v
+io
+adv
+v
+adv
+v
+adv
+o
+v
+o
+o
+s
+v
+adv
+v
+p
+vc
+o
+v
+io
+v
+adv
+v
+v
+adv
+v
+s
+adv
+p
+vc
+o
+v
+adv
+s
+p
+adv
+s
+s
+v
+v
+adv
+v
+p
+s
+p
+s
+v
+o
+o2
+adv
+s
+adv
+adv
+vc
+s
+p
+o
+v
+adv
+v
+v
+v
+s
+adv
+v
+o
+adv
+s
+adv
+adv
+v
+o
+adv
+s
+v
+adv
+v
+o
+s
+adv
+v
+adv
+o
+v
+s
+v
+v
+o
+vc
+p
+s
+adv
+v
+adv
+s
+s
+adv
+v
+s
+v
+adv
+v
+v
+adv
+v
+adv
+adv
+p
+s
+s
+o
+v
+o
+v
+v
+s
+p
+vc
+o
+adv
+v
+o
+v
+adv
+adv
+s
+o
+v
+adv
+v
+adv
+o
+v
+adv
+p
+adv
+v
+adv
+v
+v
+adv
+o
+v
+adv
+adv
+adv
+v
+s
+adv
+p
+adv
+adv
+v
+v
+o
+adv
+s
+v
+adv
+adv
+v
+p
+vc
+s
+adv
+p
+s
+vc
+p
+o
+adv
+v
+adv
+v
+o
+io
+v
+o
+adv
+o
+io
+v
+v
+v
+adv
+adv
+v
+v
+adv
+v
+adv
+v
+s
+vc
+p
+v
+adv
+p
+vc
+s
+s
+v
+adv
+v
+adv
+v
+io
+v
+adv
+v
+adv
+v
+adv
+s
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+v
+o
+s
+v
+adv
+v
+o
+s
+p
+s
+p
+adv
+v
+v
+adv
+o
+v
+io
+p
+vc
+v
+adv
+adv
+v
+o
+v
+v
+o
+adv
+s
+adv
+vc
+p
+s
+adv
+p
+vc
+o
+v
+v
+p
+s
+adv
+v
+adv
+v
+s
+vc
+p
+o
+s
+o
+v
+p
+vc
+adv
+v
+v
+adv
+adv
+v
+s
+v
+io
+adv
+adv
+o
+v
+p
+vc
+s
+p
+vc
+adv
+v
+adv
+v
+adv
+o
+v
+o
+v
+v
+o
+o
+adv
+v
+v
+adv
+o
+adv
+o
+adv
+o
+adv
+adv
+o
+v
+s
+o
+v
+v
+adv
+o
+v
+o
+v
+io
+s
+vc
+p
+adv
+s
+v
+v
+adv
+v
+adv
+adv
+v
+v
+v
+o
+v
+p
+vc
+s
+o
+adv
+v
+o
+v
+vc
+adv
+p
+s
+v
+adv
+vc
+p
+adv
+v
+v
+v
+o
+v
+v
+v
+adv
+v
+o
+v
+v
+adv
+v
+v
+v
+o
+o
+v
+adv
+adv
+v
+v
+adv
+adv
+p
+p
+v
+adv
+v
+v
+s
+v
+v
+v
+o
+v
+v
+adv
+adv
+s
+v
+adv
+s
+v
+o
+v
+o
+adv
+v
+s
+o
+v
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+s
+o
+v
+adv
+v
+p
+s
+adv
+adv
+o
+adv
+v
+adv
+adv
+v
+adv
+v
+s
+o
+v
+v
+adv
+o
+v
+adv
+o
+v
+adv
+o
+adv
+io
+v
+v
+adv
+o
+o2
+v
+v
+o
+v
+adv
+s
+p
+vc
+v
+adv
+adv
+adv
+v
+s
+p
+adv
+v
+v
+adv
+v
+s
+vc
+adv
+p
+o
+o2
+v
+adv
+s
+v
+o
+v
+adv
+v
+p
+vc
+adv
+v
+p
+vc
+o
+v
+o
+s
+v
+adv
+v
+adv
+v
+v
+o
+v
+v
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+v
+p
+vc
+s
+vc
+p
+s
+o
+v
+adv
+adv
+v
+o
+v
+v
+o
+adv
+v
+v
+v
+v
+adv
+s
+v
+o
+adv
+p
+vc
+o
+s
+v
+v
+adv
+o
+v
+adv
+s
+o
+v
+v
+o
+v
+o
+v
+adv
+v
+v
+o
+adv
+v
+adv
+v
+o
+v
+adv
+o
+v
+s
+o
+adv
+adv
+o
+adv
+v
+v
+v
+v
+o
+adv
+v
+o
+v
+s
+v
+v
+io
+s
+io
+v
+v
+v
+adv
+adv
+v
+io
+o
+adv
+adv
+v
+v
+adv
+p
+vc
+p
+v
+io
+o
+adv
+v
+v
+o
+o
+v
+v
+o
+o
+s
+v
+adv
+v
+s
+p
+s
+io
+s
+adv
+o
+v
+o
+v
+adv
+adv
+adv
+v
+o
+adv
+adv
+v
+o
+v
+v
+o
+adv
+v
+o
+v
+s
+v
+adv
+adv
+v
+adv
+adv
+v
+s
+v
+s
+vc
+p
+adv
+v
+io
+s
+o
+o
+v
+o
+v
+adv
+adv
+v
+o
+v
+adv
+adv
+v
+io
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+o
+adv
+adv
+vc
+s
+p
+adv
+o
+v
+adv
+v
+v
+o
+v
+v
+vc
+o
+v
+adv
+o
+v
+v
+o
+adv
+v
+adv
+o
+v
+adv
+v
+adv
+v
+o
+v
+o
+p
+vc
+s
+v
+o
+s
+io
+adv
+o
+v
+o
+v
+vc
+p
+adv
+v
+o
+v
+v
+io
+s
+v
+o
+adv
+adv
+o
+adv
+v
+adv
+s
+v
+s
+v
+adv
+o
+v
+adv
+adv
+o
+v
+s
+p
+vc
+o
+v
+v
+adv
+s
+v
+v
+adv
+v
+v
+adv
+v
+s
+adv
+v
+adv
+adv
+v
+s
+v
+v
+adv
+o
+v
+v
+o
+v
+v
+io
+s
+o
+adv
+v
+o
+v
+adv
+adv
+v
+adv
+s
+s
+adv
+v
+adv
+o
+v
+adv
+s
+o
+v
+adv
+p
+s
+v
+adv
+v
+v
+adv
+v
+v
+s
+v
+o
+v
+s
+p
+vc
+v
+o
+adv
+v
+o
+v
+v
+adv
+v
+adv
+adv
+v
+v
+o
+o2
+v
+v
+o
+o
+v
+adv
+v
+s
+adv
+o
+v
+p
+vc
+s
+adv
+v
+v
+s
+adv
+v
+v
+o
+s
+v
+v
+o
+v
+s
+vc
+p
+v
+adv
+s
+v
+o
+p
+s
+vc
+s
+p
+s
+p
+s
+v
+o
+adv
+vc
+p
+v
+adv
+v
+o
+v
+v
+o
+adv
+v
+o
+adv
+o
+v
+v
+v
+o
+s
+adv
+v
+v
+p
+vc
+adv
+v
+v
+256533	v
+io
+s
+o
+adv
+v
+adv
+v
+adv
+adv
+o
+v
+adv
+v
+s
+vc
+s
+p
+v
+p
+adv
+p
+v
+o
+o
+v
+o
+v
+p
+vc
+v
+adv
+v
+o
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+v
+adv
+s
+v
+o
+adv
+adv
+s
+v
+o
+p
+v
+adv
+adv
+v
+adv
+s
+p
+vc
+adv
+s
+v
+s
+v
+adv
+s
+adv
+vc
+p
+o
+v
+adv
+o
+v
+s
+s
+v
+adv
+v
+adv
+v
+s
+v
+adv
+s
+v
+adv
+o
+v
+adv
+v
+adv
+o
+v
+v
+o
+v
+adv
+adv
+s
+p
+p
+vc
+s
+adv
+v
+v
+adv
+v
+v
+o
+v
+v
+o
+v
+adv
+v
+v
+v
+adv
+v
+s
+o
+v
+v
+adv
+io
+v
+o
+v
+o
+adv
+o
+v
+adv
+v
+s
+v
+adv
+v
+o
+v
+o
+v
+s
+adv
+v
+s
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+adv
+o
+v
+io
+s
+adv
+io
+v
+o
+v
+v
+adv
+adv
+s
+o
+v
+v
+o
+v
+adv
+s
+adv
+s
+adv
+s
+vc
+adv
+p
+o
+v
+v
+adv
+vc
+adv
+p
+adv
+o
+v
+adv
+o
+o
+v
+adv
+adv
+v
+v
+o
+s
+o
+io
+v
+v
+io
+s
+adv
+o
+s
+v
+adv
+v
+o
+adv
+s
+adv
+v
+s
+o
+v
+adv
+io
+v
+s
+adv
+v
+v
+o
+adv
+s
+v
+v
+s
+v
+adv
+v
+o
+s
+adv
+v
+adv
+io
+s
+adv
+v
+o
+s
+v
+adv
+o
+v
+adv
+v
+v
+adv
+v
+v
+o
+s
+s
+p
+s
+p
+s
+adv
+adv
+o
+v
+s
+adv
+v
+adv
+o
+adv
+o
+v
+s
+adv
+io
+s
+adv
+adv
+v
+o
+adv
+v
+v
+v
+adv
+o
+s
+io
+v
+s
+vc
+p
+o
+v
+v
+s
+p
+vc
+adv
+adv
+p
+v
+o
+vc
+v
+adv
+v
+v
+v
+vc
+p
+o
+v
+v
+s
+o
+v
+v
+s
+adv
+v
+adv
+v
+s
+s
+adv
+p
+s
+vc
+p
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+adv
+v
+o
+s
+p
+adv
+adv
+v
+s
+p
+v
+s
+o
+v
+v
+adv
+v
+p
+vc
+s
+v
+s
+v
+adv
+v
+s
+p
+vc
+v
+adv
+s
+adv
+adv
+p
+adv
+io
+v
+v
+s
+p
+vc
+v
+io
+adv
+s
+v
+o
+adv
+v
+v
+adv
+o
+v
+o2
+adv
+o
+s
+v
+o
+v
+v
+adv
+s
+io
+v
+adv
+p
+vc
+adv
+v
+adv
+v
+o
+v
+o
+v
+adv
+v
+s
+adv
+v
+o
+v
+o
+adv
+v
+adv
+v
+o
+s
+v
+o
+adv
+v
+o
+adv
+v
+io
+o
+o
+v
+adv
+s
+o
+v
+v
+o
+io
+v
+v
+adv
+p
+vc
+o
+v
+p
+vc
+p
+o
+v
+adv
+vc
+adv
+s
+p
+v
+v
+o
+adv
+v
+v
+o
+s
+v
+adv
+o
+v
+s
+v
+o
+adv
+o
+v
+adv
+adv
+adv
+v
+adv
+p
+vc
+adv
+p
+s
+adv
+v
+s
+v
+v
+o
+v
+v
+o
+s
+vc
+p
+adv
+o
+v
+vc
+p
+o
+adv
+v
+v
+s
+vc
+p
+v
+o
+adv
+v
+v
+adv
+adv
+adv
+v
+v
+o
+adv
+v
+s
+adv
+v
+v
+s
+o
+v
+adv
+adv
+vc
+p
+v
+o
+s
+v
+v
+o
+adv
+s
+p
+s
+io
+s
+io
+adv
+v
+o
+adv
+o
+v
+adv
+v
+o
+v
+adv
+s
+p
+vc
+adv
+o
+v
+adv
+s
+v
+adv
+o
+v
+v
+io
+v
+adv
+adv
+v
+p
+vc
+adv
+adv
+p
+v
+o
+adv
+o
+v
+adv
+o
+v
+io
+s
+vc
+p
+o
+s
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+o
+v
+v
+p
+s
+vc
+p
+adv
+adv
+v
+adv
+adv
+o
+v
+adv
+o2
+adv
+io
+adv
+io
+adv
+o
+v
+o2
+v
+o
+o
+adv
+v
+o
+v
+o
+io
+v
+s
+v
+adv
+s
+v
+adv
+v
+io
+o
+io
+v
+s
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+io
+v
+adv
+o
+v
+v
+adv
+v
+io
+o
+v
+adv
+v
+io
+v
+o
+s
+s
+p
+adv
+adv
+s
+v
+io
+adv
+adv
+v
+io
+adv
+o
+v
+o2
+adv
+adv
+v
+o
+s
+vc
+p
+v
+o
+adv
+o
+v
+v
+adv
+adv
+adv
+p
+vc
+adv
+adv
+o
+adv
+v
+io
+v
+adv
+p
+vc
+s
+s
+adv
+v
+o
+adv
+s
+vc
+adv
+p
+s
+vc
+adv
+p
+adv
+v
+o
+adv
+v
+v
+o
+s
+adv
+v
+v
+o
+o2
+o
+o2
+adv
+s
+p
+p
+s
+v
+o
+v
+o
+adv
+v
+o
+s
+adv
+adv
+s
+adv
+o
+v
+p
+vc
+s
+s
+v
+s
+v
+s
+s
+v
+o
+v
+o
+s
+adv
+v
+s
+p
+vc
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+o
+o2
+s
+vc
+p
+adv
+v
+adv
+v
+v
+o
+adv
+v
+adv
+v
+s
+v
+257362	v
+s
+adv
+v
+vc
+p
+s
+v
+o
+adv
+s
+v
+v
+s
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+v
+s
+adv
+adv
+adv
+io
+v
+v
+adv
+v
+v
+adv
+s
+v
+p
+vc
+s
+v
+o
+s
+v
+o
+v
+o
+adv
+adv
+adv
+v
+o
+o
+v
+adv
+adv
+v
+io
+o
+o
+v
+o2
+adv
+adv
+v
+io
+s
+v
+s
+adv
+adv
+v
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+s
+adv
+s
+o
+adv
+v
+o
+adv
+v
+s
+v
+v
+p
+adv
+adv
+v
+o2
+o
+v
+v
+v
+o
+io
+adv
+v
+o
+adv
+s
+adv
+adv
+v
+s
+o
+io
+v
+s
+s
+v
+o
+s
+adv
+v
+o
+adv
+v
+o
+v
+s
+vc
+p
+v
+s
+adv
+adv
+v
+p
+vc
+o
+v
+o
+v
+v
+adv
+adv
+v
+p
+vc
+adv
+adv
+v
+o
+adv
+o
+v
+s
+v
+v
+v
+v
+v
+o
+p
+vc
+v
+o
+s
+adv
+o
+s
+adv
+v
+adv
+o
+v
+adv
+v
+o
+s
+v
+adv
+o
+v
+p
+s
+p
+adv
+adv
+adv
+v
+s
+adv
+adv
+p
+vc
+s
+o
+v
+v
+s
+adv
+o
+v
+adv
+v
+o
+adv
+adv
+adv
+adv
+v
+s
+adv
+v
+o
+adv
+v
+o
+v
+adv
+v
+adv
+s
+adv
+v
+o
+v
+adv
+v
+adv
+v
+257594	vc
+p
+s
+adv
+v
+adv
+v
+v
+o
+adv
+adv
+adv
+p
+vc
+adv
+v
+s
+adv
+p
+vc
+o
+adv
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+v
+o
+adv
+s
+v
+v
+s
+v
+adv
+adv
+o
+v
+adv
+v
+s
+v
+adv
+io
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+v
+v
+adv
+v
+257655	v
+s
+v
+adv
+v
+s
+v
+adv
+s
+adv
+v
+s
+o
+adv
+v
+adv
+v
+v
+adv
+v
+v
+v
+adv
+v
+adv
+s
+adv
+v
+v
+adv
+adv
+adv
+v
+s
+adv
+adv
+adv
+adv
+v
+adv
+v
+s
+v
+adv
+adv
+v
+adv
+v
+adv
+adv
+o
+v
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+v
+o
+o
+s
+v
+adv
+adv
+v
+adv
+v
+s
+io
+s
+v
+adv
+v
+adv
+adv
+s
+v
+v
+adv
+adv
+adv
+s
+v
+p
+v
+s
+v
+adv
+adv
+vc
+s
+p
+adv
+s
+p
+v
+adv
+p
+adv
+s
+v
+o
+v
+adv
+v
+o
+o
+v
+adv
+v
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+o
+o
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+v
+v
+s
+v
+o
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+s
+v
+o
+v
+adv
+s
+adv
+s
+adv
+o
+v
+vc
+p
+v
+adv
+p
+vc
+s
+s
+adv
+v
+o
+adv
+v
+s
+p
+adv
+adv
+s
+adv
+o
+adv
+v
+v
+o
+adv
+adv
+v
+v
+adv
+vc
+p
+v
+adv
+o
+v
+o
+v
+vc
+adv
+v
+o
+p
+v
+adv
+o
+adv
+p
+adv
+s
+p
+v
+p
+vc
+adv
+adv
+v
+vc
+p
+adv
+adv
+o
+v
+v
+o
+s
+o2
+vc
+o
+v
+s
+v
+o
+p
+p
+vc
+p
+vc
+s
+adv
+o
+v
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+o
+v
+o
+v
+v
+s
+p
+adv
+v
+v
+o
+o
+v
+o
+v
+v
+v
+adv
+v
+adv
+v
+adv
+o
+v
+s
+v
+o
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+v
+o
+adv
+v
+o
+p
+p
+s
+p
+v
+adv
+o
+v
+adv
+adv
+adv
+v
+adv
+p
+s
+v
+o
+o
+v
+adv
+o
+v
+s
+o
+v
+adv
+adv
+adv
+p
+vc
+p
+adv
+v
+o
+io
+v
+s
+adv
+v
+v
+v
+adv
+v
+v
+v
+o
+v
+v
+o
+adv
+v
+v
+o
+s
+adv
+v
+p
+adv
+adv
+s
+adv
+adv
+v
+s
+v
+io
+o
+v
+adv
+adv
+adv
+p
+v
+s
+o
+v
+v
+v
+v
+o
+adv
+v
+v
+adv
+adv
+s
+adv
+v
+adv
+p
+vc
+adv
+v
+o
+v
+adv
+v
+o
+io
+o
+adv
+v
+s
+adv
+adv
+vc
+p
+adv
+p
+s
+vc
+p
+adv
+o
+v
+v
+adv
+vc
+p
+adv
+v
+p
+io
+o
+s
+v
+adv
+adv
+o
+v
+o
+v
+v
+adv
+s
+vc
+p
+v
+adv
+adv
+v
+adv
+v
+o
+v
+o
+v
+adv
+s
+adv
+v
+adv
+o
+s
+v
+v
+adv
+v
+v
+o
+v
+adv
+s
+o
+v
+v
+adv
+p
+vc
+v
+o
+s
+s
+adv
+v
+s
+adv
+v
+p
+adv
+s
+adv
+s
+v
+adv
+adv
+v
+v
+s
+adv
+s
+v
+adv
+v
+s
+o
+v
+adv
+s
+v
+adv
+p
+adv
+v
+s
+adv
+adv
+o
+s
+v
+adv
+p
+vc
+adv
+v
+s
+adv
+v
+v
+s
+p
+adv
+adv
+s
+v
+v
+adv
+o
+v
+s
+s
+adv
+v
+adv
+adv
+adv
+adv
+s
+adv
+vc
+p
+s
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+s
+p
+adv
+adv
+p
+vc
+s
+s
+vc
+p
+adv
+adv
+v
+v
+s
+adv
+v
+s
+adv
+adv
+v
+o
+adv
+v
+adv
+v
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+v
+adv
+p
+adv
+vc
+s
+adv
+v
+adv
+o
+adv
+adv
+adv
+o
+v
+adv
+adv
+o
+v
+adv
+o
+v
+s
+o
+v
+o2
+v
+o
+s
+o
+adv
+v
+s
+v
+o
+v
+s
+v
+adv
+adv
+o
+v
+s
+s
+adv
+v
+o
+v
+p
+v
+s
+o
+v
+vc
+p
+adv
+vc
+p
+v
+v
+adv
+o
+s
+o
+v
+v
+s
+v
+v
+o
+v
+v
+v
+o
+adv
+v
+io
+adv
+adv
+o
+v
+adv
+adv
+p
+vc
+s
+adv
+v
+s
+vc
+p
+adv
+s
+v
+v
+o
+v
+v
+s
+v
+v
+s
+v
+adv
+o
+adv
+adv
+o
+v
+adv
+adv
+v
+s
+o
+v
+o
+adv
+s
+adv
+v
+adv
+s
+v
+o
+v
+s
+p
+s
+o
+v
+adv
+adv
+v
+s
+v
+o
+adv
+adv
+v
+o
+vc
+adv
+p
+s
+vc
+adv
+p
+adv
+v
+adv
+o
+adv
+o
+v
+v
+o
+s
+v
+o
+adv
+p
+vc
+adv
+o
+adv
+v
+adv
+adv
+v
+o
+v
+o
+s
+v
+v
+p
+v
+s
+o
+v
+p
+s
+s
+vc
+p
+p
+s
+vc
+p
+o
+v
+v
+adv
+adv
+p
+s
+v
+o
+v
+p
+s
+v
+o
+adv
+adv
+vc
+p
+v
+adv
+s
+adv
+v
+adv
+adv
+v
+s
+o
+v
+adv
+adv
+adv
+s
+adv
+o
+v
+adv
+o
+v
+s
+adv
+v
+s
+adv
+s
+v
+o
+s
+p
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+v
+v
+adv
+adv
+p
+adv
+v
+s
+v
+v
+adv
+s
+vc
+adv
+p
+v
+adv
+adv
+o
+v
+s
+v
+v
+v
+adv
+adv
+s
+s
+adv
+o
+v
+o2
+io
+v
+o
+adv
+adv
+v
+o
+v
+adv
+p
+vc
+s
+v
+adv
+o
+v
+v
+p
+s
+s
+p
+v
+v
+s
+adv
+p
+258536	v
+v
+v
+adv
+s
+adv
+v
+v
+s
+adv
+adv
+io
+v
+o
+adv
+o
+v
+v
+s
+p
+o
+v
+adv
+s
+o
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+adv
+v
+s
+p
+s
+adv
+v
+s
+adv
+adv
+v
+s
+adv
+v
+adv
+adv
+adv
+adv
+v
+o
+s
+v
+adv
+adv
+adv
+v
+s
+adv
+v
+adv
+adv
+adv
+adv
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+s
+adv
+s
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+o
+v
+adv
+o
+v
+s
+v
+adv
+adv
+o
+v
+adv
+adv
+v
+v
+v
+v
+v
+adv
+adv
+v
+adv
+o
+v
+adv
+v
+p
+s
+adv
+p
+s
+v
+o
+v
+adv
+v
+o
+adv
+v
+o
+v
+io
+o
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+v
+o
+adv
+v
+o
+s
+adv
+v
+adv
+v
+v
+v
+o
+v
+o
+o
+v
+adv
+adv
+adv
+s
+v
+adv
+v
+o
+adv
+v
+s
+adv
+v
+v
+o
+s
+o
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+s
+adv
+adv
+v
+adv
+v
+v
+io
+s
+adv
+v
+p
+s
+o
+v
+adv
+adv
+v
+s
+v
+o
+adv
+adv
+v
+o
+o
+adv
+v
+adv
+p
+s
+adv
+s
+v
+o
+adv
+o
+v
+adv
+adv
+v
+adv
+s
+vc
+p
+o
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+adv
+p
+v
+v
+o
+adv
+adv
+v
+o
+p
+adv
+v
+adv
+adv
+adv
+v
+v
+s
+adv
+v
+s
+adv
+v
+o
+adv
+adv
+v
+s
+s
+v
+v
+o
+v
+s
+o
+adv
+adv
+v
+adv
+v
+adv
+v
+o
+v
+o2
+v
+adv
+v
+o
+v
+v
+v
+adv
+s
+s
+v
+adv
+v
+s
+o
+p
+v
+adv
+v
+v
+adv
+v
+o
+v
+adv
+adv
+adv
+v
+adv
+p
+adv
+v
+vc
+adv
+v
+o
+v
+adv
+v
+v
+v
+s
+o
+v
+adv
+v
+s
+v
+o
+o
+v
+o
+v
+v
+o
+adv
+adv
+v
+v
+adv
+v
+s
+adv
+v
+v
+adv
+v
+s
+adv
+s
+p
+vc
+vc
+s
+p
+v
+adv
+v
+adv
+v
+s
+adv
+v
+v
+s
+adv
+adv
+adv
+adv
+v
+v
+v
+adv
+o
+s
+v
+io
+adv
+v
+vc
+p
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+v
+o
+adv
+v
+v
+o
+s
+adv
+v
+v
+o
+adv
+p
+v
+v
+v
+v
+adv
+v
+v
+o
+p
+vc
+adv
+v
+s
+adv
+adv
+v
+v
+v
+o
+adv
+adv
+v
+o
+p
+vc
+adv
+v
+s
+v
+v
+adv
+o
+v
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+o
+v
+p
+s
+adv
+adv
+o
+adv
+v
+adv
+o2
+v
+v
+adv
+v
+s
+v
+s
+adv
+s
+p
+adv
+v
+s
+adv
+v
+o
+adv
+o
+v
+p
+vc
+adv
+o
+v
+v
+o
+v
+v
+adv
+v
+v
+o
+v
+adv
+v
+s
+vc
+p
+adv
+v
+o
+s
+p
+vc
+v
+io
+o
+adv
+v
+s
+o
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+io
+s
+v
+adv
+v
+p
+s
+o
+adv
+v
+adv
+adv
+v
+v
+s
+o
+adv
+s
+v
+o
+v
+v
+adv
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+s
+v
+v
+adv
+adv
+v
+p
+s
+adv
+v
+o
+adv
+s
+p
+vc
+v
+vc
+p
+adv
+v
+v
+adv
+adv
+v
+o
+o2
+v
+adv
+o
+v
+adv
+adv
+v
+o
+adv
+v
+o
+o
+v
+v
+adv
+v
+o
+adv
+v
+o
+v
+o
+adv
+v
+o
+adv
+o
+v
+s
+v
+adv
+s
+v
+v
+adv
+adv
+s
+adv
+v
+v
+v
+o
+adv
+o
+adv
+v
+v
+s
+v
+s
+adv
+s
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+v
+adv
+vc
+p
+adv
+o
+v
+v
+s
+adv
+o
+s
+v
+adv
+v
+o
+o
+v
+s
+o
+v
+o
+v
+v
+adv
+v
+v
+adv
+v
+v
+v
+adv
+adv
+vc
+p
+s
+adv
+v
+s
+v
+adv
+adv
+v
+o
+s
+adv
+o
+v
+adv
+adv
+v
+s
+o
+v
+v
+adv
+o
+v
+adv
+v
+o
+v
+adv
+v
+adv
+s
+adv
+v
+adv
+v
+o
+o
+v
+adv
+v
+v
+o
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+v
+s
+io
+io
+v
+adv
+v
+o
+v
+adv
+v
+o
+v
+s
+v
+v
+o
+o
+v
+adv
+v
+io
+io
+v
+s
+p
+o
+adv
+v
+s
+p
+vc
+p
+vc
+s
+p
+vc
+adv
+o
+v
+o2
+v
+adv
+adv
+v
+io
+v
+s
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+v
+o
+s
+p
+adv
+v
+o
+v
+p
+vc
+p
+adv
+o
+adv
+v
+v
+o
+v
+v
+v
+o
+v
+io
+adv
+s
+v
+v
+adv
+o
+v
+adv
+adv
+s
+v
+o
+v
+s
+v
+adv
+s
+adv
+v
+v
+adv
+v
+s
+s
+p
+s
+adv
+v
+o
+v
+adv
+adv
+v
+v
+o
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+adv
+v
+v
+adv
+v
+v
+adv
+v
+io
+s
+adv
+v
+v
+s
+v
+o
+v
+adv
+p
+vc
+v
+s
+v
+p
+vc
+v
+adv
+v
+v
+adv
+v
+o
+v
+adv
+v
+v
+v
+s
+adv
+v
+adv
+v
+v
+adv
+s
+o
+v
+s
+o
+v
+adv
+adv
+v
+v
+adv
+s
+v
+o
+s
+v
+o
+v
+adv
+v
+v
+adv
+v
+o
+v
+v
+adv
+v
+adv
+o
+adv
+s
+p
+v
+s
+v
+o
+adv
+v
+adv
+v
+s
+v
+o
+v
+o
+v
+v
+s
+vc
+p
+p
+s
+adv
+s
+p
+o
+v
+s
+p
+s
+v
+v
+s
+v
+adv
+o
+v
+adv
+o
+v
+v
+s
+v
+s
+adv
+p
+adv
+v
+o
+v
+io
+s
+v
+v
+s
+v
+io
+o
+o
+v
+v
+o
+s
+adv
+p
+adv
+adv
+adv
+v
+p
+adv
+v
+s
+adv
+adv
+adv
+v
+v
+v
+adv
+v
+adv
+v
+o
+o
+v
+s
+v
+adv
+adv
+adv
+s
+v
+adv
+s
+v
+adv
+o
+adv
+v
+v
+adv
+adv
+o
+v
+v
+adv
+o
+v
+v
+v
+adv
+v
+adv
+io
+s
+vc
+p
+v
+io
+o
+adv
+v
+adv
+v
+s
+v
+o
+v
+v
+s
+v
+adv
+o
+v
+adv
+o
+v
+adv
+v
+p
+adv
+s
+v
+adv
+v
+o
+v
+adv
+adv
+v
+v
+adv
+v
+o
+v
+adv
+v
+io
+s
+v
+adv
+o
+adv
+v
+o
+adv
+adv
+v
+o
+v
+adv
+o
+adv
+adv
+io
+s
+adv
+v
+o
+v
+o
+adv
+v
+io
+v
+s
+v
+adv
+adv
+v
+v
+o
+v
+o
+v
+v
+o
+s
+s
+adv
+s
+io
+v
+o
+v
+adv
+v
+v
+s
+v
+o
+s
+o
+v
+vc
+p
+adv
+v
+s
+v
+o
+v
+adv
+v
+io
+adv
+adv
+v
+v
+io
+v
+adv
+o
+v
+v
+v
+adv
+v
+v
+adv
+v
+s
+v
+o
+adv
+s
+p
+adv
+v
+s
+adv
+s
+adv
+s
+v
+v
+s
+adv
+v
+o
+s
+v
+s
+v
+adv
+s
+adv
+v
+p
+s
+v
+o
+p
+vc
+v
+o
+v
+v
+o
+s
+v
+v
+adv
+v
+s
+p
+vc
+adv
+v
+s
+o
+s
+v
+adv
+adv
+s
+v
+v
+o
+s
+v
+v
+o
+adv
+v
+s
+p
+vc
+v
+adv
+p
+adv
+vc
+s
+v
+v
+o
+adv
+adv
+vc
+s
+p
+v
+vc
+s
+p
+adv
+v
+p
+adv
+v
+p
+adv
+s
+o
+adv
+v
+v
+o
+adv
+v
+o
+v
+v
+o
+vc
+p
+adv
+adv
+p
+v
+o
+s
+p
+vc
+adv
+p
+s
+v
+adv
+v
+o
+adv
+v
+o
+v
+adv
+v
+p
+vc
+v
+adv
+v
+p
+vc
+s
+p
+adv
+vc
+s
+v
+p
+vc
+adv
+v
+o
+v
+o
+s
+p
+s
+vc
+v
+o
+adv
+o2
+o
+v
+adv
+adv
+adv
+v
+o
+v
+adv
+s
+v
+s
+v
+adv
+v
+o
+v
+s
+v
+adv
+adv
+io
+v
+s
+v
+v
+adv
+adv
+v
+adv
+vc
+p
+v
+s
+v
+o
+o2
+o
+v
+v
+o
+s
+v
+o
+s
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+v
+adv
+o
+v
+adv
+v
+o
+o
+adv
+v
+v
+o
+v
+v
+adv
+s
+s
+o
+v
+v
+adv
+vc
+p
+v
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+v
+vc
+p
+adv
+v
+adv
+v
+adv
+v
+v
+s
+p
+adv
+v
+o
+v
+s
+o
+p
+s
+o
+v
+s
+v
+o
+adv
+v
+v
+s
+v
+o
+s
+p
+vc
+v
+o
+v
+s
+io
+v
+adv
+v
+v
+adv
+v
+io
+o
+p
+s
+adv
+s
+adv
+v
+o
+p
+vc
+adv
+v
+s
+s
+o
+v
+s
+o
+v
+v
+io
+o
+adv
+s
+io
+v
+adv
+o
+s
+v
+p
+vc
+s
+adv
+v
+s
+v
+v
+v
+v
+s
+adv
+p
+vc
+adv
+v
+v
+o
+adv
+v
+s
+v
+adv
+adv
+s
+v
+v
+s
+v
+v
+s
+o
+v
+io
+adv
+p
+vc
+v
+adv
+v
+s
+adv
+adv
+adv
+adv
+s
+adv
+v
+v
+o
+adv
+v
+s
+adv
+p
+vc
+adv
+adv
+s
+adv
+p
+vc
+adv
+s
+p
+vc
+v
+o
+v
+adv
+v
+s
+s
+adv
+adv
+v
+s
+p
+v
+o
+o
+adv
+v
+adv
+v
+s
+o
+o
+v
+s
+p
+vc
+adv
+v
+v
+adv
+adv
+s
+v
+v
+adv
+s
+p
+vc
+o
+v
+s
+o
+v
+s
+p
+p
+s
+v
+adv
+v
+o
+v
+o
+v
+adv
+s
+adv
+o
+s
+v
+v
+p
+adv
+v
+o
+adv
+v
+o
+adv
+v
+adv
+v
+s
+adv
+v
+s
+p
+vc
+s
+adv
+v
+o
+v
+s
+o
+v
+s
+o
+s
+o
+v
+s
+p
+adv
+v
+adv
+o
+adv
+o
+v
+adv
+v
+v
+adv
+vc
+s
+adv
+v
+p
+p
+s
+p
+s
+s
+adv
+adv
+p
+vc
+adv
+p
+s
+adv
+v
+v
+o
+p
+s
+p
+s
+adv
+p
+v
+adv
+v
+adv
+v
+v
+v
+adv
+v
+v
+v
+v
+adv
+v
+adv
+adv
+v
+s
+v
+adv
+v
+adv
+v
+adv
+v
+v
+s
+p
+vc
+s
+v
+p
+vc
+o
+v
+v
+adv
+s
+v
+adv
+v
+o
+o
+v
+adv
+o
+v
+v
+s
+o
+v
+io
+v
+o
+v
+o
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+o
+v
+o
+v
+v
+v
+s
+adv
+v
+s
+adv
+v
+adv
+v
+o
+adv
+v
+o
+v
+o
+v
+o
+v
+o
+v
+o
+o
+v
+p
+vc
+p
+vc
+s
+v
+s
+p
+vc
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+v
+v
+s
+adv
+v
+o
+p
+s
+p
+vc
+adv
+v
+adv
+v
+adv
+v
+s
+s
+v
+v
+v
+o
+adv
+v
+adv
+s
+p
+vc
+v
+o
+v
+adv
+v
+s
+adv
+v
+v
+adv
+v
+v
+adv
+v
+s
+v
+s
+p
+vc
+s
+v
+s
+p
+adv
+vc
+v
+o
+adv
+v
+adv
+s
+v
+o
+v
+adv
+v
+s
+v
+adv
+v
+v
+adv
+v
+v
+o
+adv
+o
+adv
+v
+o
+v
+adv
+s
+v
+o
+v
+adv
+v
+o
+v
+s
+v
+o
+s
+v
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+o2
+v
+s
+v
+adv
+v
+v
+o
+v
+o
+v
+p
+vc
+s
+adv
+adv
+v
+adv
+o
+vc
+s
+p
+s
+p
+adv
+adv
+v
+v
+s
+v
+v
+s
+v
+v
+s
+v
+o
+v
+adv
+v
+adv
+adv
+s
+v
+v
+v
+o
+s
+o
+v
+io
+v
+io
+o
+v
+adv
+v
+adv
+v
+s
+v
+s
+p
+vc
+adv
+v
+adv
+v
+adv
+v
+adv
+adv
+adv
+v
+s
+o
+v
+s
+v
+o
+s
+v
+adv
+v
+s
+o
+v
+v
+o
+adv
+v
+o
+adv
+v
+o
+s
+io
+s
+io
+v
+p
+s
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+adv
+adv
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+v
+adv
+s
+v
+adv
+v
+v
+adv
+adv
+o
+adv
+v
+v
+adv
+adv
+adv
+v
+v
+v
+adv
+v
+v
+o
+adv
+s
+adv
+v
+v
+adv
+v
+s
+v
+o
+io
+v
+io
+v
+s
+adv
+v
+io
+adv
+v
+o
+adv
+v
+adv
+adv
+v
+s
+v
+v
+o
+v
+adv
+v
+adv
+v
+io
+adv
+p
+v
+adv
+adv
+v
+o
+s
+p
+adv
+vc
+v
+p
+vc
+s
+p
+o2
+v
+adv
+v
+adv
+adv
+adv
+v
+v
+adv
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+o
+adv
+o
+io
+v
+s
+vc
+p
+o
+v
+adv
+adv
+adv
+o
+v
+adv
+v
+adv
+adv
+v
+v
+s
+p
+s
+p
+v
+s
+s
+v
+s
+v
+adv
+s
+vc
+p
+v
+adv
+v
+o
+adv
+o
+v
+adv
+v
+adv
+v
+p
+s
+adv
+v
+v
+adv
+v
+adv
+p
+s
+adv
+v
+v
+adv
+adv
+v
+o
+io
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+s
+v
+v
+o
+v
+v
+s
+v
+adv
+p
+s
+v
+o
+v
+adv
+adv
+v
+s
+p
+o
+v
+adv
+o
+v
+adv
+s
+adv
+adv
+p
+adv
+p
+s
+adv
+v
+adv
+v
+v
+adv
+v
+o
+s
+v
+adv
+o
+adv
+v
+o2
+adv
+adv
+v
+o
+o
+adv
+v
+v
+o
+adv
+v
+io
+adv
+v
+adv
+v
+adv
+adv
+vc
+s
+v
+v
+o
+p
+o2
+v
+o
+p
+o
+v
+o
+v
+o
+v
+o
+v
+v
+adv
+io
+s
+p
+adv
+v
+s
+o
+v
+adv
+p
+s
+v
+v
+s
+p
+adv
+adv
+v
+s
+v
+adv
+io
+v
+o
+v
+adv
+s
+o
+adv
+v
+v
+s
+adv
+s
+v
+adv
+v
+v
+adv
+v
+v
+v
+adv
+s
+o
+v
+adv
+adv
+adv
+v
+adv
+v
+adv
+v
+vc
+p
+v
+v
+adv
+adv
+adv
+v
+io
+s
+v
+o
+adv
+adv
+v
+v
+o
+adv
+vc
+p
+s
+vc
+adv
+p
+adv
+adv
+s
+v
+adv
+v
+o
+v
+io
+s
+v
+o
+o2
+o
+v
+p
+vc
+v
+adv
+v
+o
+adv
+v
+adv
+io
+io
+v
+o
+io
+adv
+adv
+v
+s
+adv
+s
+p
+v
+o
+adv
+o
+adv
+adv
+v
+adv
+v
+o
+v
+v
+o
+v
+v
+o
+v
+o
+adv
+o
+adv
+v
+o
+v
+adv
+v
+o
+v
+o
+v
+o
+s
+p
+s
+p
+s
+p
+v
+o
+p
+v
+o
+p
+vc
+adv
+v
+adv
+p
+adv
+adv
+v
+v
+o
+v
+adv
+p
+adv
+adv
+adv
+v
+o
+o2
+adv
+o
+v
+adv
+adv
+v
+v
+v
+o
+p
+v
+v
+s
+v
+v
+s
+adv
+adv
+v
+s
+adv
+o
+v
+io
+adv
+v
+adv
+v
+adv
+adv
+io
+v
+v
+v
+adv
+v
+s
+adv
+v
+adv
+s
+vc
+p
+v
+adv
+adv
+o
+s
+adv
+v
+adv
+s
+vc
+p
+v
+adv
+v
+io
+s
+s
+v
+adv
+s
+o
+v
+v
+adv
+v
+adv
+adv
+adv
+o
+v
+p
+s
+v
+o
+v
+v
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+s
+v
+o
+adv
+v
+v
+o
+v
+adv
+io
+v
+v
+adv
+adv
+v
+adv
+adv
+s
+v
+adv
+adv
+o
+v
+s
+v
+o
+p
+adv
+adv
+s
+v
+o
+adv
+o
+v
+s
+s
+v
+o
+s
+v
+adv
+o
+v
+s
+adv
+v
+s
+adv
+adv
+vc
+s
+p
+v
+adv
+adv
+adv
+v
+s
+adv
+v
+v
+adv
+v
+adv
+v
+v
+v
+adv
+p
+s
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+v
+o
+adv
+s
+v
+s
+adv
+adv
+p
+p
+s
+v
+o
+s
+adv
+v
+s
+adv
+v
+s
+v
+adv
+io
+v
+o
+adv
+o
+v
+s
+v
+v
+v
+o
+adv
+adv
+adv
+adv
+v
+adv
+p
+vc
+v
+s
+v
+o
+adv
+v
+io
+s
+io
+o
+v
+s
+o
+v
+io
+v
+o
+v
+adv
+o
+v
+adv
+o
+v
+adv
+adv
+v
+adv
+v
+v
+s
+s
+v
+v
+v
+o
+v
+o
+v
+adv
+v
+s
+adv
+v
+v
+o
+adv
+adv
+adv
+v
+s
+v
+v
+v
+v
+io
+s
+adv
+adv
+io
+v
+adv
+v
+v
+v
+s
+vc
+p
+adv
+v
+v
+o
+s
+v
+o
+adv
+s
+io
+s
+o
+adv
+v
+adv
+s
+io
+v
+adv
+o
+io
+s
+v
+adv
+v
+o
+adv
+o
+io
+v
+adv
+vc
+p
+v
+o
+adv
+o
+v
+v
+adv
+o
+adv
+o
+adv
+o
+adv
+o
+adv
+o
+adv
+o
+adv
+o
+s
+adv
+o2
+v
+adv
+adv
+adv
+v
+s
+p
+vc
+v
+o
+v
+adv
+v
+o2
+o
+v
+o
+v
+adv
+v
+adv
+adv
+adv
+v
+io
+s
+v
+adv
+o
+v
+adv
+adv
+v
+o2
+v
+adv
+adv
+vc
+p
+v
+o
+adv
+v
+p
+vc
+s
+s
+v
+io
+v
+adv
+v
+s
+adv
+o
+v
+o
+v
+v
+v
+io
+o
+p
+vc
+v
+adv
+o
+s
+v
+io
+adv
+p
+s
+vc
+adv
+s
+v
+o
+s
+v
+adv
+v
+adv
+vc
+p
+v
+o2
+o
+o
+adv
+v
+v
+o
+v
+adv
+adv
+adv
+s
+v
+s
+v
+adv
+o
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+s
+adv
+adv
+v
+v
+adv
+s
+vc
+s
+p
+p
+vc
+s
+v
+o
+o
+v
+o
+v
+v
+io
+o
+s
+v
+o
+adv
+s
+v
+adv
+adv
+o
+v
+adv
+s
+adv
+adv
+v
+s
+adv
+v
+s
+o
+v
+adv
+v
+adv
+v
+v
+adv
+v
+o
+adv
+v
+o
+v
+o
+io
+v
+o
+v
+adv
+v
+o2
+v
+v
+v
+o
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+o
+adv
+v
+v
+s
+o
+adv
+v
+o
+adv
+v
+v
+adv
+adv
+adv
+v
+o
+v
+s
+o
+adv
+v
+v
+adv
+s
+adv
+p
+vc
+adv
+v
+adv
+adv
+o
+s
+p
+v
+adv
+adv
+adv
+o
+v
+v
+adv
+adv
+v
+v
+adv
+o2
+v
+o
+p
+v
+adv
+v
+adv
+o
+v
+v
+o
+o
+v
+adv
+v
+p
+v
+o
+v
+v
+o
+s
+o
+v
+o
+v
+s
+adv
+v
+v
+o
+s
+vc
+p
+adv
+v
+io
+s
+v
+o
+v
+v
+adv
+adv
+v
+adv
+v
+o
+io
+v
+s
+p
+vc
+adv
+s
+v
+io
+v
+v
+o
+adv
+adv
+adv
+v
+v
+vc
+adv
+s
+p
+adv
+p
+vc
+adv
+adv
+v
+o
+v
+v
+adv
+v
+io
+v
+adv
+s
+s
+v
+adv
+s
+v
+adv
+o
+adv
+io
+v
+adv
+v
+o
+adv
+v
+o
+v
+adv
+o
+adv
+v
+v
+adv
+adv
+s
+adv
+v
+v
+p
+vc
+s
+adv
+adv
+s
+v
+s
+adv
+v
+adv
+v
+o
+o
+v
+s
+vc
+p
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+v
+s
+adv
+adv
+v
+adv
+s
+adv
+v
+o
+s
+adv
+p
+s
+p
+v
+s
+adv
+s
+o
+v
+v
+adv
+o
+v
+s
+v
+s
+adv
+v
+v
+s
+adv
+adv
+s
+adv
+v
+s
+v
+v
+s
+v
+s
+adv
+v
+p
+v
+vc
+s
+adv
+o
+adv
+s
+v
+v
+s
+v
+v
+o
+adv
+v
+adv
+s
+v
+o
+v
+v
+p
+adv
+vc
+adv
+o
+o2
+v
+s
+adv
+v
+io
+v
+io
+adv
+v
+adv
+adv
+adv
+vc
+p
+o
+s
+v
+o
+adv
+s
+v
+v
+adv
+adv
+v
+v
+adv
+v
+adv
+io
+s
+adv
+s
+s
+vc
+p
+o
+v
+o
+v
+adv
+o
+v
+s
+v
+p
+s
+v
+v
+v
+v
+io
+s
+vc
+p
+v
+io
+o
+v
+io
+s
+o
+v
+adv
+s
+p
+o
+v
+s
+s
+vc
+p
+s
+o
+v
+adv
+v
+io
+s
+p
+vc
+s
+p
+adv
+vc
+v
+o
+v
+adv
+adv
+v
+v
+adv
+v
+o
+adv
+v
+s
+vc
+p
+o
+v
+adv
+s
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+s
+adv
+vc
+p
+v
+o
+p
+vc
+v
+io
+o
+v
+o
+adv
+v
+adv
+v
+o2
+v
+o
+s
+adv
+vc
+p
+o
+v
+io
+adv
+v
+s
+v
+o
+v
+adv
+s
+p
+vc
+adv
+adv
+adv
+v
+v
+o
+o
+v
+v
+v
+o
+o
+adv
+v
+p
+vc
+p
+s
+adv
+vc
+s
+v
+o
+adv
+adv
+s
+v
+adv
+v
+p
+vc
+v
+adv
+v
+v
+s
+v
+s
+adv
+v
+o
+v
+io
+o
+v
+adv
+s
+vc
+p
+o
+v
+adv
+o
+v
+io
+s
+vc
+p
+adv
+s
+v
+s
+adv
+v
+v
+p
+vc
+o
+v
+p
+vc
+adv
+v
+o
+adv
+v
+s
+p
+adv
+vc
+v
+o
+p
+vc
+adv
+v
+adv
+v
+adv
+v
+s
+v
+o
+v
+io
+v
+io
+s
+adv
+v
+io
+v
+o
+v
+io
+v
+o
+v
+io
+v
+o
+v
+io
+v
+o
+v
+io
+p
+vc
+s
+adv
+v
+v
+o
+adv
+v
+o
+s
+v
+o
+adv
+vc
+s
+p
+s
+vc
+p
+p
+vc
+s
+v
+v
+o
+v
+adv
+p
+vc
+v
+s
+v
+adv
+s
+v
+v
+p
+vc
+adv
+v
+adv
+vc
+p
+p
+vc
+v
+adv
+v
+adv
+vc
+s
+p
+s
+o
+v
+adv
+v
+s
+adv
+v
+io
+adv
+v
+o
+v
+o
+s
+p
+adv
+vc
+p
+vc
+s
+adv
+v
+s
+adv
+vc
+p
+s
+vc
+p
+v
+o
+s
+v
+o
+adv
+o
+v
+v
+o
+o
+v
+o
+v
+adv
+adv
+v
+adv
+v
+o
+adv
+v
+s
+adv
+v
+p
+vc
+s
+o
+s
+v
+io
+p
+o
+v
+io
+adv
+v
+o
+s
+o
+v
+adv
+v
+adv
+adv
+o
+v
+s
+v
+o
+s
+v
+o
+adv
+p
+vc
+adv
+vc
+p
+v
+o
+v
+adv
+adv
+v
+adv
+v
+v
+o
+adv
+v
+adv
+adv
+v
+p
+vc
+v
+s
+v
+o
+adv
+v
+v
+o
+v
+io
+s
+p
+vc
+vc
+adv
+s
+adv
+v
+o
+adv
+v
+o
+adv
+p
+vc
+adv
+v
+p
+vc
+v
+v
+p
+adv
+vc
+v
+o
+v
+s
+v
+o
+adv
+v
+o
+s
+p
+vc
+s
+v
+o
+o
+v
+s
+vc
+p
+v
+s
+v
+o
+v
+s
+p
+adv
+vc
+s
+adv
+v
+adv
+v
+s
+v
+adv
+v
+o
+v
+o
+s
+v
+o
+v
+o
+p
+vc
+s
+p
+vc
+v
+o
+p
+vc
+adv
+s
+v
+adv
+v
+s
+v
+o
+s
+v
+adv
+o
+adv
+v
+s
+adv
+v
+adv
+v
+v
+adv
+v
+adv
+p
+vc
+s
+s
+adv
+v
+o
+adv
+vc
+p
+adv
+v
+o
+p
+vc
+s
+o
+v
+adv
+v
+o
+s
+p
+vc
+v
+o
+adv
+v
+o
+s
+p
+vc
+s
+p
+adv
+v
+v
+o
+s
+s
+v
+v
+adv
+adv
+v
+o
+adv
+v
+v
+adv
+s
+v
+o
+p
+vc
+v
+s
+adv
+v
+o
+adv
+v
+adv
+v
+o
+s
+adv
+o
+v
+s
+v
+adv
+o
+v
+s
+v
+o
+v
+s
+o
+v
+v
+o
+adv
+adv
+s
+v
+adv
+adv
+v
+adv
+v
+p
+vc
+adv
+v
+o
+v
+s
+p
+vc
+s
+adv
+v
+o
+s
+adv
+v
+o
+v
+adv
+o
+v
+v
+adv
+o
+v
+o
+adv
+v
+p
+vc
+s
+v
+o
+v
+o
+v
+o
+io
+v
+o
+adv
+v
+s
+adv
+adv
+v
+v
+adv
+adv
+o
+io
+v
+o
+v
+v
+o
+p
+vc
+s
+v
+adv
+adv
+v
+o
+s
+s
+v
+s
+adv
+v
+p
+vc
+s
+s
+adv
+v
+o
+p
+adv
+vc
+s
+vc
+adv
+v
+v
+adv
+p
+vc
+adv
+s
+p
+vc
+v
+o
+p
+vc
+s
+s
+s
+p
+vc
+adv
+adv
+v
+s
+o
+v
+s
+p
+vc
+v
+o
+v
+o
+s
+adv
+vc
+p
+adv
+v
+o
+adv
+v
+o
+v
+o
+s
+p
+vc
+s
+v
+adv
+v
+v
+o
+adv
+v
+adv
+v
+o
+s
+p
+vc
+adv
+v
+s
+adv
+o
+v
+s
+adv
+v
+adv
+p
+vc
+s
+s
+v
+o
+s
+v
+o
+v
+o
+o2
+adv
+s
+v
+o
+s
+v
+o
+v
+o
+s
+adv
+v
+v
+o
+s
+adv
+v
+s
+adv
+adv
+v
+adv
+v
+s
+adv
+o
+v
+io
+s
+s
+v
+o
+o2
+s
+v
+s
+vc
+p
+s
+adv
+v
+s
+adv
+s
+o
+o
+v
+s
+adv
+s
+p
+vc
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+v
+s
+adv
+o
+v
+adv
+s
+vc
+s
+vc
+p
+s
+adv
+vc
+p
+s
+adv
+v
+o
+s
+o
+v
+v
+adv
+v
+adv
+s
+v
+s
+adv
+v
+o
+s
+v
+v
+o
+o
+v
+p
+vc
+adv
+v
+o
+o
+v
+o
+o
+adv
+v
+adv
+v
+v
+o
+v
+adv
+v
+o
+v
+o
+s
+v
+s
+vc
+p
+adv
+v
+s
+v
+v
+v
+v
+adv
+adv
+v
+v
+o
+o
+v
+o
+v
+p
+vc
+s
+o
+v
+s
+p
+adv
+vc
+s
+v
+adv
+v
+o
+p
+vc
+s
+v
+o
+p
+p
+vc
+v
+o
+adv
+v
+s
+vc
+p
+p
+vc
+v
+adv
+p
+adv
+adv
+adv
+p
+vc
+v
+s
+vc
+p
+p
+vc
+v
+p
+s
+p
+vc
+o
+v
+s
+p
+vc
+p
+vc
+s
+v
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+o
+o2
+v
+o
+adv
+v
+adv
+o
+v
+s
+adv
+p
+vc
+s
+o
+v
+io
+s
+s
+p
+vc
+v
+o
+v
+o
+adv
+v
+o
+o
+adv
+v
+o
+v
+io
+v
+o
+v
+v
+adv
+p
+vc
+s
+o
+v
+adv
+o
+v
+adv
+v
+o
+v
+v
+o
+o
+v
+v
+v
+o
+o
+v
+adv
+s
+v
+s
+v
+o
+v
+v
+io
+o
+v
+o
+v
+s
+adv
+adv
+v
+v
+s
+p
+vc
+v
+s
+v
+s
+v
+adv
+adv
+v
+v
+adv
+v
+o
+s
+adv
+v
+o
+v
+p
+vc
+s
+adv
+v
+v
+s
+v
+v
+io
+o
+v
+o
+vc
+p
+s
+vc
+p
+v
+o
+adv
+s
+o
+s
+v
+adv
+v
+o
+adv
+v
+adv
+p
+vc
+adv
+vc
+p
+s
+adv
+v
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+o
+adv
+o
+v
+io
+o
+v
+adv
+v
+o
+p
+vc
+s
+v
+adv
+p
+s
+vc
+v
+adv
+adv
+v
+s
+v
+adv
+adv
+v
+s
+v
+adv
+s
+vc
+p
+v
+o
+v
+o
+v
+o
+v
+s
+v
+adv
+v
+adv
+o
+adv
+v
+v
+adv
+s
+o
+v
+s
+v
+adv
+o
+adv
+v
+adv
+v
+o
+adv
+v
+io
+adv
+v
+v
+io
+v
+v
+adv
+o
+v
+io
+v
+adv
+v
+adv
+v
+vc
+p
+adv
+v
+s
+v
+o
+s
+s
+o
+s
+v
+adv
+adv
+v
+s
+v
+s
+v
+adv
+v
+s
+v
+adv
+s
+adv
+v
+o
+adv
+adv
+v
+v
+s
+adv
+v
+o
+v
+o
+v
+adv
+o
+s
+v
+adv
+adv
+adv
+adv
+v
+v
+adv
+adv
+adv
+v
+o
+v
+adv
+s
+v
+v
+o
+p
+vc
+adv
+v
+o
+io
+s
+v
+adv
+adv
+v
+o
+adv
+v
+v
+o
+v
+adv
+v
+o
+adv
+v
+adv
+s
+v
+o
+v
+v
+adv
+v
+v
+o
+o
+v
+p
+vc
+v
+adv
+v
+o
+adv
+v
+adv
+s
+v
+v
+s
+p
+vc
+o
+v
+v
+io
+adv
+v
+adv
+io
+v
+v
+adv
+o
+v
+adv
+v
+s
+io
+v
+o
+s
+v
+o
+adv
+s
+io
+adv
+v
+adv
+v
+s
+io
+v
+o
+v
+v
+io
+adv
+o
+v
+v
+io
+v
+v
+adv
+adv
+v
+io
+v
+s
+adv
+v
+adv
+o
+v
+adv
+o
+v
+v
+o
+v
+v
+adv
+o
+s
+o
+adv
+v
+adv
+adv
+v
+v
+o
+adv
+v
+o
+v
+o
+adv
+adv
+adv
+v
+s
+o
+adv
+v
+v
+adv
+v
+o
+o
+v
+adv
+s
+v
+o
+v
+o
+v
+o
+v
+s
+adv
+v
+v
+adv
+v
+o
+v
+v
+v
+o
+s
+s
+o
+adv
+v
+v
+o
+adv
+s
+v
+adv
+v
+s
+io
+adv
+v
+adv
+v
+adv
+v
+s
+vc
+p
+v
+adv
+o
+v
+p
+adv
+v
+adv
+v
+v
+v
+o
+io
+s
+adv
+v
+v
+io
+s
+v
+v
+s
+adv
+v
+o
+adv
+v
+o
+adv
+adv
+v
+o
+v
+adv
+s
+s
+vc
+p
+adv
+v
+s
+v
+o
+v
+o
+adv
+s
+v
+o
+v
+adv
+v
+io
+p
+vc
+s
+adv
+v
+s
+vc
+p
+v
+o
+adv
+v
+s
+v
+o
+adv
+adv
+v
+o
+adv
+v
+v
+o
+adv
+o
+v
+v
+v
+adv
+v
+o
+v
+adv
+v
+o
+adv
+v
+io
+v
+v
+o
+o2
+v
+adv
+o2
+adv
+adv
+s
+adv
+o
+v
+io
+s
+v
+io
+s
+v
+v
+adv
+v
+v
+adv
+s
+v
+o
+v
+p
+s
+v
+v
+o
+v
+adv
+v
+s
+p
+s
+io
+s
+io
+adv
+v
+v
+v
+s
+p
+v
+o
+v
+o
+adv
+adv
+v
+o
+o2
+io
+s
+adv
+v
+adv
+v
+o
+s
+s
+o
+v
+v
+adv
+s
+s
+vc
+p
+v
+s
+p
+v
+v
+v
+s
+v
+adv
+vc
+p
+adv
+v
+adv
+adv
+v
+adv
+o
+adv
+v
+o
+v
+v
+adv
+v
+io
+v
+v
+o
+s
+v
+adv
+v
+v
+o
+adv
+o
+v
+o
+v
+adv
+o
+s
+p
+s
+p
+s
+s
+p
+s
+p
+adv
+adv
+v
+s
+s
+v
+adv
+o
+adv
+s
+v
+s
+s
+v
+adv
+v
+o
+v
+adv
+adv
+v
+o
+adv
+v
+adv
+v
+s
+vc
+p
+v
+vc
+p
+adv
+v
+o
+v
+o
+o
+v
+s
+v
+s
+v
+v
+adv
+o
+v
+adv
+s
+p
+vc
+s
+p
+vc
+io
+v
+o
+v
+s
+v
+o
+adv
+v
+adv
+v
+o
+adv
+v
+v
+o
+v
+v
+o
+o2
+adv
+vc
+v
+s
+p
+o
+v
+v
+adv
+adv
+v
+v
+adv
+o
+v
+v
+adv
+v
+v
+o
+v
+adv
+v
+adv
+v
+o
+adv
+adv
+v
+o
+v
+v
+o
+s
+v
+v
+o
+v
+o
+s
+v
+io
+v
+v
+io
+v
+adv
+s
+vc
+p
+io
+v
+o
+v
+s
+vc
+p
+v
+v
+o
+p
+vc
+o
+v
+p
+vc
+s
+v
+p
+adv
+v
+o
+v
+v
+v
+v
+s
+o
+adv
+v
+v
+o
+vc
+p
+adv
+v
+io
+o
+v
+o
+v
+o
+s
+v
+io
+v
+adv
+v
+adv
+io
+v
+o
+v
+v
+o
+v
+adv
+v
+p
+s
+v
+o
+adv
+v
+o
+adv
+s
+v
+adv
+adv
+s
+v
+v
+adv
+o
+v
+adv
+v
+o
+s
+v
+io
+v
+o
+adv
+v
+o
+v
+adv
+v
+s
+v
+o
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+v
+o
+s
+v
+io
+v
+v
+io
+o
+v
+v
+io
+o
+adv
+v
+o
+s
+v
+adv
+v
+io
+v
+o
+v
+s
+v
+o
+o2
+s
+p
+adv
+v
+o
+s
+p
+adv
+v
+adv
+v
+o
+v
+o
+o2
+s
+v
+v
+o
+v
+io
+o
+v
+adv
+v
+v
+adv
+v
+o
+adv
+v
+adv
+adv
+adv
+v
+adv
+o
+v
+adv
+v
+s
+s
+vc
+v
+o
+v
+io
+adv
+v
+s
+adv
+v
+o
+s
+adv
+v
+o
+v
+adv
+v
+adv
+o
+o
+v
+v
+adv
+adv
+v
+v
+v
+adv
+o
+v
+io
+o
+v
+o
+adv
+s
+v
+s
+v
+adv
+v
+io
+o
+v
+o
+v
+o
+s
+v
+io
+io
+v
+o
+v
+v
+o
+v
+o
+o
+v
+v
+p
+vc
+v
+s
+v
+v
+adv
+v
+s
+v
+adv
+v
+adv
+v
+v
+adv
+v
+v
+adv
+adv
+v
+adv
+v
+adv
+v
+o
+adv
+s
+adv
+v
+o
+v
+adv
+adv
+p
+vc
+v
+adv
+v
+adv
+adv
+v
+o
+adv
+v
+o
+adv
+v
+o
+v
+o
+s
+v
+io
+io
+v
+o
+v
+s
+v
+o
+v
+s
+v
+v
+s
+v
+v
+o
+v
+adv
+v
+o
+s
+v
+v
+o
+v
+v
+o
+adv
+v
+o
+v
+o
+v
+s
+p
+vc
+v
+v
+v
+v
+o
+v
+v
+adv
+v
+s
+v
+o
+v
+o
+s
+o
+v
+adv
+v
+v
+adv
+v
+v
+adv
+v
+adv
+v
+o
+v
+s
+v
+o
+v
+v
+o
+o2
+adv
+adv
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+o
+v
+o
+s
+v
+io
+io
+v
+o
+v
+s
+v
+o
+p
+vc
+v
+p
+vc
+adv
+p
+vc
+p
+v
+o
+v
+adv
+v
+p
+vc
+v
+o
+v
+adv
+v
+s
+vc
+p
+v
+io
+o
+v
+adv
+o
+v
+adv
+v
+o
+v
+adv
+v
+s
+o
+v
+o
+v
+s
+o
+v
+v
+v
+v
+adv
+v
+s
+v
+o
+v
+o
+v
+adv
+v
+adv
+s
+adv
+v
+v
+io
+v
+adv
+adv
+s
+v
+v
+adv
+adv
+v
+o
+v
+o
+s
+v
+io
+adv
+v
+s
+v
+adv
+s
+o
+v
+adv
+v
+adv
+v
+v
+adv
+v
+io
+s
+v
+v
+adv
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+v
+p
+adv
+adv
+s
+p
+adv
+adv
+p
+s
+adv
+s
+v
+v
+adv
+p
+s
+adv
+v
+s
+s
+v
+adv
+s
+vc
+p
+p
+s
+p
+adv
+p
+s
+v
+o
+adv
+s
+p
+adv
+s
+p
+adv
+s
+v
+o
+s
+p
+adv
+v
+s
+adv
+v
+adv
+o
+adv
+v
+o
+o
+adv
+v
+adv
+v
+p
+s
+v
+v
+v
+v
+s
+o
+io
+v
+adv
+v
+adv
+v
+s
+adv
+v
+adv
+v
+v
+adv
+v
+o
+adv
+v
+p
+vc
+v
+o
+s
+v
+o
+adv
+v
+adv
+v
+adv
+o
+v
+adv
+v
+adv
+v
+s
+v
+adv
+s
+p
+v
+o
+v
+o
+s
+v
+v
+o
+v
+o
+v
+adv
+s
+v
+v
+o
+v
+o
+s
+v
+io
+adv
+v
+v
+s
+v
+o
+v
+adv
+s
+v
+v
+v
+o
+s
+vc
+p
+v
+adv
+v
+v
+adv
+v
+adv
+v
+o
+s
+v
+adv
+v
+adv
+o
+v
+s
+vc
+p
+v
+o
+v
+p
+vc
+v
+o
+v
+o
+v
+v
+io
+adv
+o
+v
+o
+io
+o2
+v
+adv
+v
+v
+o
+adv
+vc
+s
+p
+v
+adv
+p
+vc
+s
+v
+v
+o
+s
+s
+p
+264281	v
+v
+io
+v
+adv
+s
+adv
+s
+v
+s
+v
+v
+v
+v
+s
+o
+v
+s
+v
+adv
+v
+v
+v
+s
+v
+adv
+v
+o
+v
+io
+s
+v
+v
+v
+v
+o
+v
+s
+v
+v
+v
+s
+v
+adv
+v
+io
+v
+o
+adv
+o
+v
+v
+io
+s
+v
+o
+v
+s
+v
+v
+v
+v
+s
+v
+adv
+v
+o
+adv
+v
+s
+adv
+v
+s
+p
+s
+p
+o
+adv
+v
+v
+o
+v
+s
+v
+v
+v
+v
+s
+v
+adv
+p
+adv
+s
+s
+v
+adv
+v
+io
+s
+adv
+v
+adv
+v
+o
+v
+adv
+o
+v
+adv
+o
+v
+v
+adv
+v
+adv
+adv
+v
+v
+o
+adv
+v
+adv
+v
+io
+s
+v
+io
+v
+adv
+adv
+v
+s
+v
+v
+s
+v
+v
+o
+s
+v
+s
+vc
+p
+adv
+s
+v
+adv
+s
+v
+adv
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+s
+adv
+v
+s
+v
+o
+adv
+v
+io
+v
+adv
+v
+o
+adv
+v
+adv
+v
+s
+s
+v
+v
+adv
+v
+s
+v
+adv
+v
+o
+adv
+v
+s
+adv
+v
+s
+v
+adv
+v
+o
+v
+v
+adv
+io
+io
+v
+v
+o
+v
+adv
+v
+o
+v
+o
+adv
+v
+o
+v
+v
+adv
+adv
+s
+v
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+adv
+s
+v
+adv
+v
+s
+o
+v
+s
+v
+v
+adv
+v
+o
+s
+p
+v
+adv
+v
+s
+io
+v
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+o
+v
+s
+io
+adv
+v
+s
+v
+io
+s
+v
+o
+p
+vc
+adv
+v
+v
+io
+s
+v
+v
+io
+s
+vc
+v
+adv
+v
+o
+v
+o
+adv
+adv
+vc
+p
+v
+o
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+v
+adv
+adv
+v
+adv
+s
+s
+v
+o
+v
+o
+adv
+v
+s
+o
+adv
+v
+o
+v
+s
+adv
+adv
+v
+o
+s
+adv
+v
+v
+io
+s
+s
+v
+v
+adv
+v
+o
+v
+io
+s
+v
+adv
+adv
+v
+s
+adv
+adv
+adv
+v
+s
+o
+v
+o
+adv
+v
+adv
+v
+s
+s
+v
+o
+v
+o
+v
+s
+v
+v
+s
+v
+adv
+v
+adv
+s
+v
+s
+v
+s
+v
+s
+v
+s
+adv
+v
+v
+adv
+vc
+s
+p
+v
+s
+v
+o
+s
+v
+s
+v
+v
+adv
+s
+v
+s
+v
+adv
+s
+vc
+p
+vc
+s
+p
+s
+v
+adv
+v
+s
+v
+v
+s
+v
+s
+s
+adv
+v
+adv
+s
+adv
+v
+v
+s
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+v
+s
+v
+v
+s
+adv
+v
+adv
+v
+io
+s
+v
+o
+v
+s
+adv
+s
+v
+s
+adv
+adv
+v
+s
+adv
+v
+io
+s
+v
+o
+s
+v
+io
+adv
+v
+o
+adv
+o
+s
+adv
+v
+o
+adv
+v
+io
+v
+o
+v
+adv
+s
+p
+v
+o
+adv
+v
+s
+o
+adv
+v
+o
+v
+v
+v
+s
+adv
+s
+p
+adv
+v
+adv
+p
+s
+p
+adv
+s
+p
+v
+o
+s
+p
+vc
+v
+o
+s
+p
+v
+adv
+v
+o
+p
+adv
+p
+s
+v
+o
+adv
+v
+adv
+o
+s
+adv
+p
+adv
+o
+v
+o2
+s
+v
+v
+adv
+s
+adv
+s
+v
+v
+o
+adv
+v
+io
+v
+o
+v
+o
+v
+adv
+v
+s
+v
+adv
+v
+o
+s
+p
+v
+o
+adv
+v
+o
+adv
+v
+adv
+v
+o
+s
+p
+adv
+v
+s
+adv
+v
+s
+v
+adv
+s
+p
+vc
+s
+p
+adv
+v
+o
+adv
+v
+s
+s
+adv
+v
+adv
+adv
+v
+adv
+adv
+v
+o
+s
+v
+adv
+v
+adv
+v
+s
+v
+adv
+v
+o
+s
+p
+s
+p
+s
+p
+v
+adv
+o
+v
+v
+o
+adv
+o
+adv
+v
+adv
+s
+v
+v
+v
+s
+o
+v
+s
+v
+v
+v
+s
+adv
+v
+v
+o
+v
+s
+adv
+o
+v
+s
+s
+v
+v
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+s
+v
+o
+s
+adv
+v
+adv
+v
+v
+adv
+v
+s
+v
+o
+s
+o
+v
+adv
+adv
+v
+adv
+v
+v
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+io
+v
+io
+o
+v
+io
+v
+v
+o
+v
+o
+adv
+vc
+p
+s
+v
+o
+adv
+v
+o
+vc
+adv
+adv
+p
+v
+o
+v
+s
+v
+io
+v
+s
+adv
+v
+adv
+v
+io
+p
+adv
+v
+v
+v
+o
+v
+adv
+o
+v
+adv
+adv
+o
+v
+v
+io
+o
+v
+adv
+v
+io
+v
+adv
+v
+o
+s
+vc
+p
+adv
+v
+s
+o
+v
+v
+s
+v
+adv
+v
+o
+s
+v
+o
+v
+adv
+v
+s
+v
+s
+v
+o
+v
+o
+adv
+s
+v
+adv
+o
+v
+adv
+v
+o
+adv
+v
+o
+adv
+v
+v
+o
+s
+v
+adv
+v
+adv
+o
+v
+o
+v
+o
+s
+p
+s
+vc
+adv
+p
+adv
+s
+v
+v
+s
+o
+adv
+s
+adv
+v
+v
+adv
+v
+adv
+v
+adv
+v
+o
+v
+io
+s
+v
+v
+adv
+adv
+s
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+v
+o
+v
+s
+adv
+v
+io
+v
+adv
+v
+adv
+adv
+v
+o
+s
+adv
+v
+s
+s
+v
+v
+adv
+s
+s
+p
+vc
+v
+o
+io
+s
+v
+s
+v
+adv
+s
+v
+v
+s
+adv
+v
+vc
+s
+p
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+v
+o
+v
+v
+o
+v
+v
+v
+o
+v
+s
+v
+v
+s
+s
+v
+v
+o
+io
+v
+o
+adv
+v
+v
+o
+v
+s
+v
+s
+adv
+v
+s
+s
+v
+adv
+s
+v
+o
+s
+p
+p
+s
+adv
+v
+v
+v
+v
+v
+v
+s
+adv
+s
+v
+o
+p
+s
+s
+v
+o
+v
+o
+adv
+s
+v
+adv
+v
+v
+v
+o
+v
+v
+s
+v
+v
+o
+adv
+v
+s
+adv
+s
+v
+adv
+adv
+v
+adv
+o
+v
+adv
+adv
+v
+o
+adv
+v
+s
+adv
+s
+v
+adv
+s
+v
+adv
+v
+adv
+s
+v
+adv
+adv
+v
+s
+vc
+p
+v
+o
+v
+adv
+s
+adv
+v
+v
+s
+adv
+v
+adv
+v
+s
+v
+s
+v
+o
+adv
+adv
+s
+v
+o
+adv
+adv
+v
+o
+adv
+adv
+v
+adv
+v
+s
+adv
+v
+s
+adv
+v
+o
+v
+o
+v
+v
+s
+v
+adv
+v
+o
+s
+v
+o
+v
+io
+s
+v
+adv
+adv
+adv
+v
+adv
+adv
+adv
+v
+s
+adv
+adv
+o
+o
+o
+o2
+v
+v
+s
+o
+v
+s
+o
+v
+o
+o
+v
+s
+adv
+v
+s
+adv
+v
+v
+o
+adv
+v
+o
+v
+o
+v
+adv
+v
+adv
+s
+v
+v
+o
+p
+s
+p
+s
+s
+o
+v
+vc
+p
+adv
+s
+p
+s
+p
+v
+io
+s
+o
+o
+v
+adv
+s
+v
+v
+s
+adv
+v
+o
+v
+o
+io
+v
+o
+v
+s
+p
+adv
+s
+v
+v
+adv
+v
+io
+s
+v
+o
+v
+io
+s
+v
+adv
+v
+o
+adv
+v
+o
+adv
+v
+v
+io
+v
+o
+adv
+v
+o
+v
+io
+s
+adv
+v
+o
+s
+v
+adv
+s
+adv
+v
+adv
+v
+adv
+s
+v
+o
+v
+s
+adv
+adv
+v
+s
+adv
+v
+s
+adv
+v
+p
+vc
+s
+v
+s
+v
+adv
+v
+o
+o2
+v
+s
+o
+v
+adv
+v
+o
+adv
+v
+v
+adv
+v
+s
+v
+o
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+v
+adv
+adv
+s
+v
+io
+v
+adv
+v
+v
+adv
+v
+o
+io
+s
+v
+o
+v
+v
+io
+v
+o
+io
+adv
+v
+s
+v
+s
+adv
+v
+o
+v
+v
+o
+v
+io
+o
+adv
+adv
+s
+v
+v
+v
+adv
+v
+o
+p
+s
+vc
+v
+o
+v
+o
+p
+vc
+s
+p
+v
+s
+v
+adv
+p
+s
+v
+s
+v
+adv
+v
+o
+adv
+o
+o
+s
+o
+v
+p
+s
+v
+adv
+v
+o
+adv
+s
+v
+v
+o
+adv
+s
+v
+adv
+s
+vc
+s
+adv
+adv
+v
+p
+vc
+s
+v
+o
+adv
+v
+s
+v
+adv
+adv
+adv
+adv
+v
+s
+p
+vc
+v
+s
+v
+adv
+v
+o
+v
+adv
+v
+adv
+v
+adv
+v
+o
+v
+io
+o
+v
+s
+v
+v
+o
+s
+v
+v
+v
+v
+s
+adv
+v
+o
+s
+v
+o
+v
+adv
+s
+v
+o
+v
+o
+adv
+s
+v
+adv
+v
+adv
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+v
+o
+adv
+s
+v
+o
+s
+v
+o
+p
+s
+vc
+v
+o
+v
+s
+adv
+v
+v
+p
+s
+adv
+v
+adv
+v
+s
+v
+adv
+s
+v
+adv
+v
+s
+adv
+v
+s
+v
+adv
+o
+adv
+o
+s
+v
+adv
+v
+adv
+v
+adv
+v
+o
+v
+v
+s
+v
+v
+s
+v
+v
+adv
+o
+adv
+v
+s
+s
+v
+adv
+v
+s
+o
+s
+v
+adv
+v
+o
+adv
+v
+adv
+v
+o
+v
+v
+o
+v
+o
+v
+s
+v
+s
+o
+adv
+v
+o
+v
+adv
+v
+s
+adv
+v
+s
+adv
+adv
+adv
+v
+o
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+adv
+v
+adv
+v
+adv
+v
+o
+v
+o
+v
+p
+s
+p
+s
+s
+adv
+v
+v
+o
+adv
+p
+s
+v
+v
+adv
+s
+v
+adv
+v
+v
+s
+v
+s
+v
+o
+adv
+v
+o
+v
+adv
+o
+s
+v
+io
+o
+v
+o
+v
+adv
+v
+s
+adv
+adv
+s
+v
+v
+adv
+v
+s
+v
+s
+adv
+v
+io
+v
+v
+o
+adv
+v
+s
+v
+o
+adv
+v
+s
+adv
+v
+o
+v
+o
+s
+v
+o
+adv
+vc
+p
+s
+v
+s
+v
+o
+adv
+vc
+p
+v
+s
+v
+p
+vc
+v
+v
+o
+v
+o
+v
+o
+io
+v
+v
+p
+vc
+v
+s
+v
+p
+s
+s
+v
+o
+adv
+v
+io
+v
+o
+adv
+v
+s
+adv
+v
+o
+v
+o
+adv
+adv
+v
+v
+io
+o
+s
+v
+o
+adv
+vc
+s
+v
+v
+o
+adv
+v
+o
+adv
+adv
+v
+adv
+s
+v
+o
+adv
+v
+s
+v
+s
+v
+adv
+s
+vc
+v
+o
+s
+v
+adv
+v
+o
+adv
+v
+s
+p
+v
+v
+o
+adv
+adv
+v
+v
+o
+v
+o
+adv
+vc
+adv
+p
+s
+v
+o
+adv
+v
+s
+adv
+adv
+v
+v
+v
+s
+s
+v
+s
+adv
+v
+adv
+adv
+s
+v
+adv
+s
+adv
+p
+v
+s
+adv
+s
+v
+s
+v
+adv
+v
+io
+o
+s
+v
+s
+adv
+v
+s
+v
+adv
+adv
+v
+s
+o
+adv
+p
+vc
+s
+adv
+v
+s
+v
+o
+v
+adv
+v
+v
+v
+io
+o
+v
+adv
+adv
+v
+s
+v
+v
+adv
+adv
+v
+o
+adv
+adv
+v
+s
+v
+adv
+v
+o
+v
+o
+s
+vc
+v
+o
+v
+adv
+v
+o
+adv
+v
+o
+adv
+s
+v
+v
+s
+v
+adv
+v
+v
+o
+o
+v
+io
+s
+adv
+v
+s
+v
+io
+o
+v
+o
+v
+o
+s
+o
+v
+v
+adv
+v
+v
+v
+adv
+adv
+v
+v
+v
+adv
+s
+adv
+v
+adv
+adv
+v
+o
+v
+adv
+v
+v
+p
+s
+v
+o
+s
+p
+vc
+adv
+s
+v
+adv
+p
+vc
+s
+v
+s
+v
+s
+adv
+v
+v
+adv
+s
+v
+v
+s
+v
+adv
+v
+s
+p
+vc
+p
+vc
+adv
+v
+s
+o
+v
+vc
+s
+o
+adv
+v
+o
+adv
+adv
+v
+adv
+s
+o
+v
+o
+io
+v
+s
+adv
+v
+s
+v
+o
+p
+vc
+s
+p
+v
+io
+s
+o
+v
+adv
+s
+v
+p
+vc
+o
+v
+s
+v
+o
+o2
+v
+v
+o
+o
+v
+o
+v
+adv
+s
+v
+adv
+o
+v
+o
+v
+o
+v
+o
+io
+v
+s
+s
+o
+v
+vc
+p
+v
+o
+adv
+adv
+v
+s
+v
+adv
+v
+o
+s
+v
+adv
+v
+adv
+v
+v
+v
+s
+vc
+p
+v
+adv
+v
+s
+s
+adv
+v
+s
+adv
+v
+v
+s
+adv
+v
+v
+adv
+adv
+v
+adv
+adv
+adv
+v
+v
+s
+adv
+v
+s
+o
+v
+io
+s
+v
+v
+o
+adv
+adv
+adv
+v
+v
+io
+o
+adv
+v
+o
+v
+o
+v
+io
+adv
+v
+v
+adv
+p
+adv
+vc
+o
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+p
+s
+v
+o
+adv
+s
+adv
+v
+o
+adv
+v
+adv
+v
+adv
+v
+s
+s
+adv
+o
+s
+v
+adv
+s
+v
+adv
+s
+v
+adv
+adv
+adv
+o
+v
+s
+v
+adv
+adv
+v
+adv
+v
+v
+v
+v
+o
+v
+adv
+adv
+v
+s
+s
+adv
+v
+s
+adv
+v
+adv
+v
+v
+v
+o
+v
+s
+p
+adv
+v
+o
+adv
+v
+v
+v
+v
+adv
+v
+s
+v
+o
+adv
+adv
+adv
+v
+v
+adv
+v
+s
+o
+adv
+v
+s
+o
+v
+adv
+v
+adv
+adv
+v
+s
+adv
+v
+adv
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+adv
+s
+adv
+v
+adv
+adv
+s
+vc
+p
+adv
+v
+s
+adv
+s
+v
+v
+adv
+adv
+v
+s
+adv
+v
+s
+p
+p
+s
+v
+o
+s
+v
+o
+adv
+v
+o
+adv
+adv
+v
+s
+v
+adv
+v
+s
+v
+o
+v
+adv
+v
+s
+adv
+v
+v
+v
+o
+v
+o
+v
+s
+v
+v
+s
+v
+v
+v
+o
+io
+v
+s
+s
+v
+o
+v
+io
+v
+o
+s
+p
+vc
+v
+io
+v
+p
+adv
+v
+v
+io
+s
+p
+vc
+v
+adv
+v
+o
+v
+io
+v
+adv
+p
+vc
+v
+o
+o
+v
+s
+vc
+p
+v
+s
+v
+v
+s
+v
+adv
+vc
+p
+adv
+s
+p
+p
+s
+v
+v
+o
+s
+v
+adv
+s
+v
+o
+v
+adv
+vc
+s
+p
+s
+v
+o
+adv
+v
+o
+adv
+v
+s
+adv
+v
+o
+s
+v
+o
+adv
+s
+v
+o
+v
+adv
+o
+v
+v
+s
+v
+adv
+v
+adv
+v
+io
+v
+adv
+v
+v
+adv
+v
+o
+v
+adv
+v
+s
+v
+v
+o
+adv
+v
+adv
+v
+s
+adv
+s
+v
+o
+adv
+adv
+v
+o
+v
+o
+v
+o
+v
+v
+s
+adv
+v
+adv
+s
+v
+adv
+v
+adv
+v
+adv
+s
+v
+adv
+v
+s
+v
+adv
+v
+o
+adv
+v
+s
+vc
+p
+v
+o
+adv
+v
+o
+adv
+v
+v
+adv
+adv
+v
+adv
+o
+v
+s
+adv
+v
+v
+s
+adv
+v
+o
+v
+adv
+s
+v
+io
+o
+v
+adv
+s
+adv
+v
+o
+adv
+v
+o
+adv
+v
+v
+adv
+adv
+s
+adv
+v
+v
+s
+s
+p
+p
+v
+o
+adv
+adv
+s
+adv
+v
+o
+vc
+p
+v
+adv
+adv
+v
+s
+v
+s
+adv
+v
+v
+o
+v
+o
+adv
+s
+p
+v
+adv
+v
+o
+v
+v
+s
+adv
+v
+o
+s
+v
+o
+v
+adv
+p
+s
+v
+adv
+adv
+v
+o
+v
+adv
+adv
+v
+s
+s
+adv
+v
+io
+v
+s
+v
+adv
+s
+v
+s
+v
+s
+vc
+p
+v
+s
+adv
+v
+adv
+adv
+v
+s
+o
+s
+v
+o
+v
+s
+adv
+s
+v
+adv
+s
+p
+vc
+s
+adv
+v
+adv
+v
+v
+adv
+v
+o
+s
+v
+s
+adv
+v
+adv
+s
+v
+v
+adv
+adv
+v
+adv
+v
+io
+v
+s
+adv
+v
+s
+p
+v
+adv
+s
+p
+vc
+s
+p
+vc
+v
+o
+adv
+s
+adv
+v
+adv
+s
+adv
+v
+adv
+s
+v
+v
+v
+adv
+o2
+v
+o
+v
+v
+s
+p
+vc
+v
+io
+v
+s
+p
+s
+v
+v
+adv
+adv
+v
+v
+o
+vc
+adv
+p
+s
+vc
+adv
+p
+v
+s
+p
+v
+adv
+s
+vc
+p
+v
+s
+v
+o
+v
+o
+v
+adv
+v
+v
+v
+io
+o
+v
+o
+adv
+adv
+v
+io
+s
+v
+adv
+adv
+v
+o
+s
+p
+adv
+adv
+v
+v
+o
+v
+o
+p
+s
+v
+s
+vc
+p
+p
+s
+p
+s
+p
+s
+p
+s
+s
+v
+o
+p
+s
+v
+adv
+v
+o
+v
+o
+s
+p
+vc
+s
+p
+s
+v
+o
+adv
+adv
+s
+p
+vc
+v
+o
+adv
+s
+vc
+p
+s
+p
+s
+p
+p
+adv
+s
+adv
+v
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+s
+p
+adv
+s
+vc
+p
+s
+p
+adv
+o
+adv
+v
+adv
+s
+p
+vc
+s
+adv
+o
+v
+v
+adv
+s
+v
+o
+s
+p
+v
+s
+adv
+s
+v
+o
+adv
+s
+adv
+v
+adv
+s
+adv
+vc
+p
+v
+o
+adv
+adv
+v
+adv
+s
+v
+o
+adv
+v
+adv
+v
+io
+s
+v
+adv
+p
+adv
+s
+v
+o
+adv
+v
+o
+s
+p
+s
+adv
+v
+adv
+s
+p
+vc
+s
+v
+o
+v
+o
+s
+p
+s
+adv
+v
+adv
+adv
+v
+o
+s
+v
+adv
+v
+adv
+v
+io
+s
+p
+s
+v
+o
+v
+io
+s
+v
+v
+adv
+v
+adv
+p
+v
+o
+s
+o
+v
+v
+v
+v
+adv
+v
+io
+o
+v
+io
+v
+adv
+p
+vc
+v
+o
+o
+v
+v
+io
+adv
+v
+o
+s
+p
+vc
+v
+v
+adv
+s
+v
+adv
+s
+o
+v
+adv
+s
+v
+adv
+v
+adv
+s
+p
+v
+io
+s
+v
+s
+p
+p
+v
+o
+vc
+s
+p
+adv
+v
+adv
+p
+s
+o
+s
+v
+o
+v
+io
+o
+adv
+s
+vc
+p
+s
+v
+v
+v
+v
+v
+v
+v
+v
+v
+o
+adv
+v
+s
+io
+v
+o
+s
+v
+adv
+v
+s
+adv
+o
+v
+adv
+s
+v
+adv
+v
+s
+o
+adv
+v
+adv
+v
+v
+o
+v
+adv
+v
+s
+p
+275281	apposition
+275284	apposition
+275350	apposition
+275459	apposition
+275539	apposition
+275546	aux
+275552	apposition
+275595	aux
+275651	apposition
+275654	aux
+275716	apposition
+275733	apposition
+275761	aux
+275790	apposition
+275802	apposition
+275824	aux
+275897	apposition
+275932	apposition
+275938	apposition
+275953	aux
+276041	apposition
+276064	apposition
+276157	aux
+276293	aux
+276304	aux
+276314	apposition
+276414	apposition
+276449	aux
+276452	apposition
+276463	aux
+276477	apposition
+276494	apposition
+276515	apposition
+276561	apposition
+276568	apposition
+276593	apposition
+276596	apposition
+276604	apposition
+276616	apposition
+276683	apposition
+276811	apposition
+276884	apposition
+277007	aux
+277012	aux
+277056	v
+277321	apposition
+277399	apposition
+277511	apposition
+277555	apposition
+277681	apposition
+277769	apposition
+277889	aux
+277953	apposition
+277991	aux
+278000	aux
+278082	apposition
+278090	aux
+278208	aux
+aux
+278229	apposition
+278242	aux
+aux
+278368	v
+278388	aux
+aux
+278416	aux
+278429	aux
+278581	apposition
+278603	aux
+278631	aux
+278657	aux
+278673	aux
+278675	aux
+278729	aux
+278733	aux
+278767	aux
+278798	aux
+278828	aux
+278841	aux
+278847	aux
+278936	aux
+279068	aux
+279093	aux
+279117	aux
+279185	aux
+279199	aux
+aux
+279229	aux
+279295	v
+279361	apposition
+279371	apposition
+279379	apposition
+279393	apposition
+279399	apposition
+279409	apposition
+279416	apposition
+279564	aux
+279647	v
+279797	v
+279821	apposition
+279841	apposition
+280032	aux
+280045	aux
+280051	aux
+280099	apposition
+280145	v
+280161	apposition
+280191	aux
+aux
+280222	aux
+280261	apposition
+280278	aux
+aux
+280310	aux
+280368	aux
+280399	v
+280514	apposition
+280522	apposition
+280597	apposition
+280769	aux
+280806	aux
+280840	aux
+280856	apposition
+280918	aux
+280948	aux
+281010	aux
+281021	aux
+281077	apposition
+281123	aux
+281426	aux
+281600	aux
+281823	aux
+281905	aux
+281952	apposition
+281965	apposition
+281990	apposition
+281996	apposition
+282046	apposition
+282191	apposition
+282280	aux
+282307	aux
+282314	aux
+282458	aux
+282595	aux
+282605	apposition
+282634	aux
+282646	aux
+aux
+282671	aux
+282815	apposition
+282922	aux
+283014	apposition
+283033	apposition
+283057	apposition
+283097	v
+283110	v
+283153	aux
+283161	aux
+283290	apposition
+283324	aux
+283335	aux
+283342	aux
+283346	aux
+283356	apposition
+283434	apposition
+283443	aux
+283469	aux
+283567	aux
+283575	aux
+283837	apposition
+283885	apposition
+283961	v
+283972	v
+284000	apposition
+284006	v
+284024	aux
+284062	apposition
+284148	aux
+284383	aux
+aux
+284441	v
+284492	aux
+284711	aux
+284756	aux
+284912	aux
+284922	apposition
+284931	apposition
+284938	aux
+284975	apposition
+285003	aux
+285018	apposition
+285071	apposition
+285101	apposition
+285103	apposition
+285193	aux
+285312	apposition
+285354	aux
+285365	aux
+285510	aux
+285568	aux
+285624	aux
+285721	apposition
+285737	aux
+285785	aux
+285814	aux
+285852	aux
+285930	v
+286008	aux
+286019	apposition
+286260	apposition
+286267	apposition
+286365	apposition
+286370	aux
+286459	apposition
+286504	aux
+286604	apposition
+286617	aux
+286665	apposition
+286676	apposition
+286697	aux
+aux
+286721	aux
+286841	v
+286916	apposition
+287017	aux
+287037	aux
+287040	aux
+287277	v
+287286	apposition
+287365	apposition
+287591	aux
+aux
+287681	aux
+287684	aux
+287693	aux
+287719	aux
+287722	aux
+287731	aux
+287758	aux
+287773	aux
+287781	aux
+287914	aux
+287941	aux
+288018	aux
+288130	apposition
+288282	aux
+288326	aux
+288502	aux
+288543	aux
+288553	v
+288574	aux
+288588	aux
+288591	aux
+288593	apposition
+288629	aux
+288634	aux
+288645	aux
+288749	apposition
+288829	apposition
+288870	aux
+288882	aux
+288899	apposition
+288916	apposition
+288980	apposition
+289050	apposition
+289059	apposition
+289289	aux
+289359	apposition
+289464	aux
+aux
+aux
+289469	aux
+289496	aux
+289581	apposition
+289587	apposition
+289616	apposition
+289663	v
+289668	apposition
+289699	aux
+289758	apposition
+289770	aux
+289833	aux
+289838	aux
+289856	aux
+289875	aux
+289984	aux
+290008	apposition
+290017	apposition
+290020	aux
+290171	apposition
+290248	apposition
+290273	apposition
+290281	apposition
+290328	v
+290458	v
+290624	aux
+290643	apposition
+290727	apposition
+290801	v
+290888	apposition
+290939	aux
+291185	apposition
+291193	apposition
+291217	apposition
+291227	apposition
+291374	aux
+291473	aux
+291478	apposition
+291812	apposition
+291910	aux
+292015	v
+292032	apposition
+292038	apposition
+292044	aux
+292353	aux
+292397	apposition
+292453	aux
+292456	aux
+292511	apposition
+292630	apposition
+292688	apposition
+292702	apposition
+292708	apposition
+292828	apposition
+293029	apposition
+293140	v
+293295	apposition
+293569	aux
+293784	apposition
+293998	apposition
+294061	aux
+294145	apposition
+294240	v
+294250	aux
+294270	apposition
+294357	aux
+294382	aux
+294456	aux
+294596	aux
+294894	aux
+294905	apposition
+294920	aux
+294943	v
+294981	aux
+295027	aux
+295062	apposition
+295099	v
+295113	aux
+295149	apposition
+295154	aux
+295281	apposition
+295291	apposition
+295304	aux
+295328	aux
+295372	apposition
+295445	aux
+295605	aux
+aux
+295639	aux
+295659	apposition
+295716	apposition
+295879	aux
+295940	aux
+296073	aux
+296075	apposition
+296084	apposition
+296138	aux
+296332	apposition
+296353	apposition
+296371	aux
+296514	v
+296627	aux
+296670	v
+296681	apposition
+296885	apposition
+296902	v
+296974	apposition
+297290	apposition
+297308	aux
+297327	v
+297345	aux
+297360	aux
+297364	apposition
+297397	aux
+297405	apposition
+297494	v
+297539	apposition
+297569	apposition
+297651	apposition
+297738	aux
+297751	v
+297839	aux
+297870	apposition
+297875	apposition
+297915	v
+297926	aux
+297952	aux
+297978	apposition
+298015	aux
+aux
+298019	aux
+298024	aux
+298034	aux
+298086	apposition
+298092	apposition
+298126	apposition
+298131	apposition
+298135	apposition
+298138	v
+298182	v
+298201	apposition
+298207	apposition
+298215	apposition
+298221	apposition
+298279	apposition
+298358	apposition
+298487	aux
+298493	apposition
+298504	apposition
+298552	v
+298601	v
+298635	aux
+298696	apposition
+298754	aux
+298772	v
+298794	v
+298822	apposition
+298896	aux
+298903	aux
+298917	apposition
+298925	apposition
+298971	aux
+298973	apposition
+299091	aux
+299141	apposition
+299157	aux
+299200	apposition
+299376	apposition
+299385	apposition
+299407	apposition
+299454	apposition
+299480	aux
+299647	apposition
+299673	aux
+299886	aux
+299907	v
+299966	aux
+299993	apposition
+300010	v
+300031	apposition
+300036	aux
+300076	apposition
+300194	apposition
+300264	aux
+aux
+300296	v
+300353	apposition
+300371	apposition
+300380	apposition
+300416	apposition
+300467	aux
+300538	aux
+300636	apposition
+300645	apposition
+300703	apposition
+300710	v
+300722	apposition
+300726	apposition
+300730	apposition
+300734	apposition
+300738	apposition
+300742	apposition
+300746	apposition
+300750	apposition
+300754	apposition
+300758	apposition
+300762	apposition
+300766	apposition
+300770	apposition
+300774	apposition
+300778	apposition
+300782	apposition
+300786	apposition
+300790	apposition
+300794	apposition
+300798	apposition
+300802	apposition
+300806	apposition
+300810	apposition
+300814	apposition
+300818	apposition
+300822	apposition
+300826	apposition
+300830	apposition
+300834	apposition
+300838	apposition
+300842	apposition
+300846	apposition
+300850	apposition
+300854	apposition
+300858	apposition
+300862	apposition
+300866	apposition
+300870	apposition
+300874	apposition
+300878	apposition
+300882	apposition
+300886	apposition
+300890	apposition
+300894	apposition
+300898	apposition
+300902	apposition
+300906	apposition
+300910	apposition
+300914	apposition
+300918	apposition
+300922	apposition
+300926	apposition
+300930	apposition
+300934	apposition
+300938	apposition
+300942	apposition
+300946	apposition
+300950	apposition
+300954	apposition
+300958	apposition
+300962	apposition
+300966	apposition
+300970	apposition
+300974	apposition
+300978	apposition
+300982	apposition
+300986	apposition
+300990	apposition
+300994	apposition
+300998	apposition
+301002	apposition
+301006	apposition
+301010	apposition
+301014	apposition
+301018	apposition
+301022	apposition
+301122	apposition
+301172	apposition
+301222	v
+301253	v
+301285	v
+301331	aux
+301415	apposition
+301423	apposition
+301461	apposition
+301467	v
+301501	aux
+301578	v
+301660	v
+301684	v
+301743	aux
+301798	aux
+301824	apposition
+301840	v
+301869	aux
+301913	v
+301929	v
+301933	v
+301940	v
+301962	aux
+301966	v
+302003	aux
+302115	v
+302238	apposition
+302444	v
+302467	apposition
+302472	apposition
+302622	aux
+302645	apposition
+302655	aux
+302659	aux
+302823	apposition
+302840	apposition
+302853	aux
+302857	apposition
+302876	aux
+302889	apposition
+302903	v
+302965	aux
+aux
+302968	aux
+303085	aux
+303170	aux
+303202	aux
+303283	apposition
+303341	aux
+303355	aux
+303361	aux
+303447	apposition
+303462	apposition
+303569	aux
+303571	aux
+303701	v
+303711	apposition
+303722	apposition
+303726	apposition
+303901	aux
+304038	aux
+aux
+304121	apposition
+304127	apposition
+304313	v
+304318	aux
+304390	aux
+304417	aux
+304479	aux
+304525	apposition
+304574	apposition
+304594	apposition
+304721	apposition
+304729	v
+304741	apposition
+304909	aux
+304934	v
+304962	aux
+305015	aux
+305022	aux
+305031	aux
+305049	aux
+305133	v
+305189	aux
+305242	v
+305251	apposition
+305255	aux
+305321	aux
+305395	aux
+305531	aux
+aux
+305562	aux
+305581	aux
+305600	aux
+305655	apposition
+305672	aux
+aux
+305724	aux
+305727	aux
+305739	apposition
+305927	aux
+305940	aux
+aux
+305958	v
+305974	aux
+305984	aux
+306028	aux
+306081	apposition
+306103	apposition
+306112	v
+306132	apposition
+306380	aux
+306404	aux
+306459	apposition
+306505	apposition
+306527	aux
+306539	aux
+306542	apposition
+306571	apposition
+306613	aux
+306620	apposition
+306726	aux
+306734	apposition
+306812	apposition
+306834	aux
+306845	v
+306868	aux
+306910	aux
+306963	aux
+306973	aux
+307040	aux
+307051	aux
+307154	aux
+307180	aux
+307292	aux
+307367	v
+307429	aux
+307452	v
+307508	aux
+307634	aux
+307673	aux
+307690	v
+307705	aux
+307722	aux
+307763	aux
+307882	aux
+307907	aux
+307922	aux
+307983	aux
+308004	aux
+308021	aux
+aux
+308045	aux
+308076	v
+308080	aux
+308144	v
+308172	aux
+308313	aux
+308487	v
+308518	aux
+308592	aux
+308642	aux
+308728	aux
+308772	aux
+308827	v
+308884	aux
+308919	aux
+309063	apposition
+309322	aux
+309360	aux
+309396	aux
+309554	aux
+aux
+309626	aux
+309628	aux
+309813	v
+309826	aux
+309970	aux
+310009	aux
+310013	apposition
+310071	aux
+310081	apposition
+310160	aux
+310203	aux
+310262	apposition
+310267	apposition
+310276	aux
+310286	aux
+310310	aux
+310344	aux
+310365	aux
+310372	aux
+310464	aux
+310472	aux
+310489	aux
+310504	aux
+310523	aux
+310556	aux
+310696	apposition
+310698	apposition
+310723	aux
+310811	v
+310912	v
+310977	apposition
+311080	aux
+311145	aux
+311224	apposition
+311229	v
+311275	aux
+311389	apposition
+311432	aux
+311552	v
+311659	v
+311838	v
+311935	aux
+312077	aux
+312204	aux
+aux
+aux
+312227	aux
+312240	aux
+312285	aux
+aux
+312323	aux
+312379	apposition
+312388	aux
+312401	aux
+312407	apposition
+312524	aux
+312535	aux
+312555	aux
+312623	v
+312760	v
+312849	aux
+312866	aux
+312871	v
+312879	v
+312977	aux
+312993	aux
+313054	aux
+313077	apposition
+313137	aux
+313183	aux
+313237	aux
+313249	v
+313265	apposition
+313290	v
+313300	v
+313341	apposition
+313364	aux
+313443	apposition
+313483	aux
+313494	v
+313559	apposition
+313563	apposition
+313660	aux
+313753	v
+313814	v
+313940	aux
+313987	v
+314067	v
+314148	apposition
+314201	aux
+314261	apposition
+314306	v
+314424	aux
+314438	apposition
+314476	apposition
+314520	apposition
+314525	apposition
+314545	aux
+314556	aux
+314650	aux
+314663	v
+314861	v
+314985	apposition
+314993	aux
+315113	apposition
+315254	v
+315278	v
+315294	v
+315318	aux
+315325	aux
+315331	v
+315345	v
+315516	apposition
+315561	apposition
+315568	apposition
+315586	aux
+315657	aux
+315683	aux
+315703	aux
+315812	aux
+315839	aux
+316038	aux
+316149	apposition
+316174	aux
+316249	aux
+316546	aux
+316620	apposition
+316667	apposition
+316694	apposition
+316735	apposition
+316737	apposition
+316808	apposition
+316815	apposition
+316972	aux
+317014	apposition
+317053	v
+317111	aux
+317176	aux
+317231	apposition
+317264	v
+317451	aux
+317544	v
+317576	aux
+317596	apposition
+317643	apposition
+317666	o
+317905	aux
+317913	aux
+317954	aux
+318021	apposition
+318098	apposition
+318243	aux
+318301	aux
+318664	apposition
+318707	apposition
+318742	aux
+318863	apposition
+318910	aux
+319244	aux
+319256	aux
+319588	aux
+319640	aux
+319692	v
+319769	v
+319811	apposition
+319840	aux
+aux
+319890	apposition
+319903	aux
+319941	apposition
+319951	aux
+320047	aux
+320104	aux
+aux
+320111	apposition
+320126	apposition
+320187	aux
+320194	aux
+320205	aux
+320212	aux
+320251	aux
+320273	aux
+320289	aux
+320576	apposition
+320579	apposition
+320699	aux
+320719	v
+320722	aux
+320725	aux
+320743	v
+320780	aux
+320797	apposition
+320807	aux
+320889	aux
+320905	aux
+321033	apposition
+321036	aux
+321157	aux
+321170	aux
+321217	apposition
+321277	v
+321285	aux
+321309	aux
+321366	apposition
+321445	v
+321479	aux
+321554	aux
+321581	aux
+321583	aux
+321643	aux
+321674	aux
+321685	aux
+321854	aux
+321895	apposition
+321979	aux
+321988	aux
+322269	v
+322303	apposition
+322425	apposition
+322487	apposition
+322587	v
+322652	aux
+322664	aux
+322696	aux
+322710	aux
+322722	apposition
+322731	apposition
+322742	aux
+322818	aux
+322932	v
+322957	aux
+322981	v
+322992	aux
+323008	aux
+323104	apposition
+323124	apposition
+323171	aux
+323266	apposition
+323285	apposition
+323311	v
+323363	aux
+323387	apposition
+323390	v
+323470	v
+323655	aux
+323667	aux
+323747	v
+323845	v
+323851	apposition
+323854	apposition
+323880	v
+323896	aux
+323992	apposition
+324000	apposition
+324013	aux
+324255	v
+324280	apposition
+324367	aux
+324446	aux
+324462	aux
+324466	aux
+324468	aux
+324470	aux
+324506	apposition
+324521	apposition
+324579	apposition
+324719	v
+324734	apposition
+324772	apposition
+324827	aux
+324972	aux
+324977	aux
+aux
+324984	aux
+324987	aux
+aux
+324996	aux
+325005	aux
+325046	aux
+325053	aux
+325089	apposition
+325126	aux
+325131	v
+325194	aux
+325264	v
+325272	aux
+325279	aux
+aux
+325319	v
+325348	apposition
+325357	v
+325369	apposition
+325408	aux
+aux
+325428	v
+325494	aux
+325535	apposition
+325543	apposition
+325552	apposition
+325614	v
+325635	v
+325642	apposition
+325652	apposition
+325677	aux
+325730	apposition
+325769	v
+325930	aux
+aux
+325938	apposition
+325941	apposition
+326048	aux
+aux
+326061	v
+326147	v
+326191	apposition
+326211	aux
+aux
+326263	apposition
+326302	v
+326414	apposition
+326479	apposition
+326568	aux
+aux
+326590	apposition
+326655	apposition
+326669	aux
+326748	apposition
+326878	apposition
+326931	apposition
+327002	apposition
+327021	apposition
+327197	aux
+327230	apposition
+327304	aux
+327354	v
+327452	apposition
+327475	apposition
+327503	aux
+327588	aux
+327599	aux
+327878	aux
+327885	v
+327922	aux
+328002	apposition
+328004	apposition
+328018	aux
+aux
+328047	apposition
+328181	aux
+328229	apposition
+328391	apposition
+328423	aux
+328590	apposition
+328649	apposition
+328788	apposition
+328816	aux
+328883	apposition
+328921	apposition
+329104	aux
+329126	apposition
+329308	aux
+329368	aux
+329375	v
+329396	apposition
+329470	aux
+329557	aux
+329564	v
+329603	v
+329611	v
+329784	aux
+329791	apposition
+329795	apposition
+329808	v
+329839	apposition
+330021	apposition
+330043	aux
+aux
+330046	aux
+330080	v
+330102	aux
+330104	aux
+330122	aux
+330129	aux
+330206	apposition
+330348	v
+330366	v
+330443	aux
+330529	aux
+330581	apposition
+330630	aux
+330633	aux
+330746	aux
+330753	aux
+330786	aux
+330818	aux
+330831	aux
+330840	apposition
+330883	apposition
+330898	v
+330966	v
+330978	aux
+330986	aux
+331078	apposition
+331297	v
+331349	aux
+331354	aux
+331383	aux
+331497	apposition
+331547	apposition
+331603	apposition
+331689	aux
+331724	apposition
+331739	apposition
+331797	v
+331816	aux
+331940	apposition
+331947	v
+332038	v
+332050	apposition
+332131	apposition
+332144	apposition
+332151	apposition
+332154	apposition
+332230	apposition
+332239	apposition
+332242	apposition
+332257	apposition
+332273	apposition
+332282	aux
+aux
+332293	aux
+332296	aux
+332308	apposition
+332312	aux
+332400	aux
+aux
+332419	aux
+aux
+332502	apposition
+332505	apposition
+332522	apposition
+332527	apposition
+332578	aux
+332587	aux
+aux
+332715	apposition
+332751	aux
+aux
+332777	aux
+332878	aux
+332910	v
+333105	apposition
+333113	v
+333194	apposition
+333207	aux
+333368	v
+333416	apposition
+333547	aux
+aux
+333657	aux
+aux
+333795	apposition
+333828	apposition
+333853	apposition
+333857	apposition
+333874	apposition
+334054	aux
+334060	apposition
+334122	apposition
+334183	apposition
+334186	v
+334226	v
+334261	apposition
+334324	apposition
+334493	aux
+334675	apposition
+334997	apposition
+335038	aux
+335139	v
+335172	apposition
+335233	apposition
+335269	apposition
+335365	v
+335372	apposition
+335475	aux
+335493	apposition
+335507	apposition
+335598	apposition
+335607	v
+335822	apposition
+335887	v
+335894	apposition
+336032	apposition
+336082	aux
+336179	apposition
+336207	v
+336253	aux
+336275	v
+336287	apposition
+336401	apposition
+336457	v
+336522	v
+336654	aux
+336710	aux
+336935	v
+337013	apposition
+337038	apposition
+337142	apposition
+337145	apposition
+337148	apposition
+337189	aux
+337327	aux
+aux
+337362	v
+337367	apposition
+337435	v
+337525	apposition
+337559	aux
+337676	aux
+aux
+337679	aux
+337685	apposition
+337702	aux
+337733	apposition
+337753	aux
+aux
+337828	aux
+337830	v
+337850	apposition
+337857	v
+337942	aux
+337968	v
+338002	aux
+aux
+338032	aux
+338052	aux
+338077	aux
+aux
+338177	v
+338309	v
+338367	apposition
+338554	aux
+338581	apposition
+338745	aux
+338776	apposition
+338799	apposition
+338827	apposition
+338871	apposition
+339021	v
+339052	apposition
+339134	apposition
+339222	apposition
+339411	aux
+339426	apposition
+339469	err_clause-complex-met-no-conditionsClCl2
+339482	apposition
+339493	aux
+339520	aux
+aux
+339525	aux
+339596	apposition
+339702	aux
+339713	aux
+339731	v
+339861	apposition
+339888	apposition
+339957	aux
+340015	apposition
+340106	aux
+340144	aux
+340146	aux
+340154	aux
+340632	aux
+aux
+340791	apposition
+340881	apposition
+340891	apposition
+340896	apposition
+340942	apposition
+340946	apposition
+340985	apposition
+340989	apposition
+340999	apposition
+341005	apposition
+341101	aux
+341145	apposition
+341161	apposition
+341229	apposition
+341332	aux
+341447	aux
+341451	apposition
+341477	aux
+341592	apposition
+341610	apposition
+341818	apposition
+342143	apposition
+342267	apposition
+342384	apposition
+342394	apposition
+342497	apposition
+342529	apposition
+342608	apposition
+342642	apposition
+342790	apposition
+342894	apposition
+342902	apposition
+342974	apposition
+343062	apposition
+343262	apposition
+343342	apposition
+343366	apposition
+343372	aux
+343421	aux
+343458	apposition
+343537	apposition
+343723	apposition
+343956	aux
+343993	apposition
+344126	apposition
+344132	apposition
+344338	apposition
+344346	apposition
+344383	apposition
+344424	apposition
+344438	aux
+344450	aux
+344466	aux
+344509	apposition
+344511	apposition
+344615	aux
+344777	apposition
+344805	aux
+344819	aux
+344880	apposition
+345014	aux
+345127	aux
+345269	apposition
+345428	aux
+345526	aux
+345574	aux
+345576	aux
+345770	apposition
+345796	aux
+345839	v
+346040	apposition
+346124	apposition
+346269	apposition
+346320	apposition
+346415	apposition
+346463	aux
+346471	aux
+346491	apposition
+346523	aux
+346592	apposition
+346713	apposition
+346753	aux
+346762	apposition
+346800	apposition
+346827	aux
+346830	apposition
+346840	apposition
+346855	apposition
+346871	apposition
+346920	apposition
+346941	apposition
+346962	apposition
+346973	apposition
+346985	apposition
+346991	apposition
+347005	apposition
+347029	apposition
+347036	apposition
+347105	aux
+347200	apposition
+347212	apposition
+347218	apposition
+347226	apposition
+347240	apposition
+347250	apposition
+347301	apposition
+347316	aux
+347319	apposition
+347335	apposition
+347354	apposition
+347372	apposition
+347389	apposition
+347395	apposition
+347469	apposition
+347485	apposition
+347489	apposition
+347495	aux
+347507	apposition
+347516	v
+347538	aux
+347612	apposition
+347693	apposition
+347696	apposition
+347702	apposition
+347733	aux
+347808	aux
+348001	apposition
+348032	apposition
+348089	aux
+348373	v
+348396	aux
+348424	v
+348438	apposition
+348464	v
+348487	apposition
+348539	apposition
+348615	v
+348920	apposition
+348974	v
+349269	aux
+349274	aux
+349331	aux
+349370	aux
+349373	v
+349429	apposition
+349597	apposition
+349610	apposition
+349679	apposition
+349718	apposition
+350013	aux
+350155	v
+350169	aux
+350313	apposition
+350652	apposition
+350774	aux
+350795	aux
+351024	apposition
+351291	apposition
+351335	aux
+351356	aux
+351389	v
+351417	aux
+351505	aux
+351603	aux
+351718	aux
+351731	aux
+351819	apposition
+351923	v
+351932	apposition
+352010	apposition
+352067	aux
+352073	apposition
+352104	aux
+352282	aux
+352346	aux
+352351	aux
+352387	apposition
+352391	aux
+352419	apposition
+352527	apposition
+352550	aux
+352647	aux
+352672	apposition
+352686	apposition
+352720	apposition
+352726	apposition
+352736	apposition
+352742	apposition
+352853	aux
+352886	v
+353065	apposition
+353082	apposition
+353247	apposition
+353325	apposition
+353394	v
+353471	apposition
+353751	v
+353760	v
+354039	apposition
+354058	apposition
+354073	v
+354129	v
+354239	aux
+354260	v
+354315	aux
+354318	aux
+354447	aux
+354469	v
+354533	aux
+354594	apposition
+354694	aux
+354741	apposition
+354823	aux
+354900	apposition
+354997	apposition
+355202	apposition
+355220	aux
+355262	apposition
+355296	apposition
+355309	v
+355439	v
+355829	apposition
+356096	apposition
+356139	apposition
+356169	aux
+356195	aux
+356356	aux
+356421	aux
+356579	apposition
+356602	aux
+356633	apposition
+356660	apposition
+356710	apposition
+356717	apposition
+356759	aux
+356807	aux
+356906	v
+356945	apposition
+356971	v
+356984	apposition
+356990	v
+357036	apposition
+357143	v
+357264	apposition
+357288	aux
+357341	aux
+357462	aux
+357699	v
+357747	apposition
+357794	aux
+357883	apposition
+357973	aux
+358017	aux
+358032	aux
+358062	v
+358094	aux
+358107	aux
+358254	aux
+358261	apposition
+358404	apposition
+358464	apposition
+358473	aux
+aux
+358476	apposition
+358509	apposition
+358515	apposition
+358531	apposition
+358604	apposition
+358722	apposition
+358786	apposition
+358814	apposition
+358817	apposition
+358967	apposition
+359011	apposition
+359076	v
+359122	v
+359157	apposition
+359238	apposition
+359287	apposition
+359310	v
+359382	apposition
+359491	apposition
+359572	apposition
+359748	aux
+359751	apposition
+359821	apposition
+360034	apposition
+360078	v
+360235	apposition
+360400	apposition
+360488	apposition
+360500	aux
+360542	aux
+360570	v
+360668	apposition
+360684	aux
+360716	aux
+360719	v
+360733	aux
+360791	aux
+361052	apposition
+361097	apposition
+361111	apposition
+361120	apposition
+361151	apposition
+361157	apposition
+361312	apposition
+361327	aux
+361596	apposition
+361708	apposition
+361744	aux
+361797	apposition
+361911	apposition
+361937	v
+362003	aux
+362064	apposition
+362087	apposition
+362106	apposition
+362120	apposition
+362162	apposition
+362178	aux
+362221	aux
+362270	apposition
+362272	apposition
+362310	apposition
+362318	aux
+362324	aux
+362327	aux
+362390	apposition
+362414	aux
+362418	v
+362477	aux
+362537	apposition
+362592	aux
+362625	apposition
+362636	apposition
+362650	apposition
+362674	apposition
+362680	apposition
+362688	apposition
+362733	apposition
+362749	v
+362778	apposition
+362926	apposition
+362942	apposition
+362966	apposition
+362975	apposition
+363011	apposition
+363015	apposition
+363123	apposition
+363187	apposition
+363433	v
+363631	v
+363686	v
+363721	apposition
+363737	apposition
+363775	apposition
+363922	aux
+363945	aux
+363953	aux
+363961	aux
+363971	aux
+363979	aux
+363990	apposition
+364030	aux
+364099	apposition
+364134	apposition
+364151	apposition
+364159	apposition
+364188	apposition
+364193	apposition
+364235	apposition
+364327	apposition
+364377	apposition
+364389	aux
+364497	apposition
+364539	apposition
+364549	aux
+364555	apposition
+364684	aux
+364732	v
+364777	apposition
+364786	aux
+364856	aux
+364931	apposition
+365029	aux
+365179	aux
+365317	aux
+365337	aux
+365370	apposition
+365413	apposition
+365450	aux
+365474	aux
+365539	apposition
+365557	aux
+365577	aux
+365586	apposition
+365658	apposition
+365662	aux
+365690	apposition
+365710	apposition
+365716	apposition
+365730	apposition
+365737	aux
+365868	apposition
+365968	apposition
+365972	aux
+365985	apposition
+366048	apposition
+366189	aux
+366226	apposition
+366231	aux
+366254	apposition
+366263	apposition
+366295	aux
+366340	v
+366372	aux
+366380	apposition
+366444	apposition
+366455	aux
+366519	apposition
+366527	apposition
+366540	apposition
+366548	apposition
+366554	apposition
+366574	apposition
+366596	apposition
+366684	apposition
+366688	apposition
+366722	apposition
+366779	apposition
+366796	aux
+366895	apposition
+366898	apposition
+366914	apposition
+366965	apposition
+367011	apposition
+367128	apposition
+367148	apposition
+367399	apposition
+367678	apposition
+367686	apposition
+367782	aux
+367856	apposition
+367871	apposition
+367881	apposition
+367895	aux
+367933	aux
+367960	apposition
+367978	apposition
+367986	apposition
+368002	apposition
+368121	apposition
+368177	apposition
+368231	apposition
+368295	aux
+368303	apposition
+368352	apposition
+368392	apposition
+368429	apposition
+368786	apposition
+368813	apposition
+368942	apposition
+369002	apposition
+369079	aux
+369122	apposition
+369144	apposition
+369183	apposition
+369205	apposition
+369319	apposition
+369474	apposition
+369540	apposition
+369554	apposition
+369619	apposition
+369650	apposition
+369724	apposition
+369761	apposition
+369769	apposition
+369774	apposition
+369785	apposition
+369791	apposition
+369813	apposition
+369819	apposition
+369875	apposition
+369905	aux
+369942	apposition
+370043	aux
+aux
+370074	apposition
+370091	apposition
+370103	apposition
+370235	aux
+370265	apposition
+370281	aux
+370500	v
+370587	apposition
+370604	apposition
+370751	aux
+370859	v
+370987	apposition
+371084	apposition
+371086	apposition
+371355	apposition
+371445	aux
+371613	apposition
+371616	apposition
+371622	apposition
+371679	apposition
+371992	apposition
+372025	apposition
+372421	apposition
+372675	apposition
+372823	aux
+372831	aux
+372848	v
+372855	aux
+372870	v
+372990	aux
+373357	apposition
+373420	apposition
+373635	apposition
+373829	aux
+374026	apposition
+374371	apposition
+374408	aux
+374410	aux
+374456	apposition
+374462	apposition
+374471	apposition
+374480	aux
+374639	aux
+374682	aux
+374752	apposition
+374811	aux
+374826	apposition
+374883	aux
+374976	aux
+375043	aux
+375056	apposition
+375065	apposition
+375112	apposition
+375134	aux
+375176	aux
+375201	aux
+375301	aux
+375321	aux
+375445	aux
+375497	aux
+375499	aux
+375516	aux
+375595	aux
+375642	aux
+375685	v
+375691	aux
+375700	aux
+375730	aux
+375734	aux
+375742	aux
+375760	aux
+375780	aux
+375843	v
+375884	aux
+375913	apposition
+375972	apposition
+376079	apposition
+376244	apposition
+376261	apposition
+376393	apposition
+376426	aux
+376499	aux
+376545	apposition
+376601	aux
+376611	apposition
+376710	aux
+376812	aux
+376905	apposition
+377003	apposition
+377005	apposition
+377190	aux
+aux
+377399	aux
+377483	aux
+377487	apposition
+377514	apposition
+377524	apposition
+377534	apposition
+377557	apposition
+377573	apposition
+377586	apposition
+377710	apposition
+377728	aux
+377760	apposition
+377802	apposition
+377830	apposition
+377865	apposition
+377987	apposition
+377989	apposition
+378118	apposition
+378190	apposition
+378231	aux
+378342	v
+378361	aux
+378451	aux
+378517	aux
+378545	apposition
+378629	apposition
+378638	v
+378685	apposition
+378726	aux
+378737	apposition
+378814	aux
+378904	aux
+378914	aux
+378920	aux
+378924	aux
+378928	aux
+378934	aux
+378982	apposition
+379038	aux
+379120	aux
+379155	aux
+379179	aux
+379217	aux
+379263	aux
+379373	aux
+379455	aux
+379498	aux
+379535	apposition
+379561	aux
+379624	aux
+379679	aux
+379735	apposition
+379755	aux
+379773	v
+380283	apposition
+380295	aux
+380363	apposition
+380390	aux
+380506	v
+380530	aux
+380559	aux
+380619	aux
+380673	apposition
+380698	aux
+380748	apposition
+380811	v
+380820	apposition
+380924	aux
+380976	aux
+380992	apposition
+381014	aux
+381038	apposition
+381075	apposition
+381079	apposition
+381087	apposition
+381114	aux
+381179	apposition
+381219	apposition
+381226	apposition
+381287	aux
+aux
+381309	aux
+aux
+381319	apposition
+381328	apposition
+381334	apposition
+381563	aux
+v
+381810	aux
+381895	apposition
+381901	apposition
+382072	aux
+382119	apposition
+382123	apposition
+382227	v
+382336	apposition
+382352	aux
+382373	aux
+382475	apposition
+382521	apposition
+382531	apposition
+382617	aux
+382670	aux
+382692	aux
+382705	apposition
+382860	apposition
+382864	apposition
+382867	apposition
+382927	aux
+383030	aux
+383035	apposition
+383044	apposition
+383321	aux
+383539	aux
+383838	apposition
+383928	aux
+384020	aux
+384060	aux
+384078	aux
+384148	apposition
+384232	apposition
+384368	apposition
+384757	apposition
+384777	aux
+384805	apposition
+385038	v
+385270	apposition
+385391	apposition
+385660	apposition
+385679	aux
+385754	apposition
+385758	apposition
+385761	apposition
+385798	apposition
+385831	apposition
+385908	aux
+386058	apposition
+386669	apposition
+386724	apposition
+386764	aux
+387127	aux
+387146	aux
+387231	apposition
+387433	apposition
+387456	apposition
+387460	apposition
+387470	aux
+387479	aux
+387666	apposition
+387702	apposition
+387741	apposition
+387755	aux
+387757	apposition
+387761	apposition
+387880	apposition
+387898	apposition
+387975	apposition
+387978	aux
+388238	apposition
+388244	apposition
+388383	aux
+388638	aux
+388719	apposition
+388731	apposition
+388775	aux
+aux
+388784	apposition
+388786	apposition
+388818	apposition
+388955	aux
+aux
+389028	aux
+aux
+389098	apposition
+389208	aux
+389261	aux
+389300	aux
+aux
+389320	apposition
+389352	aux
+389356	apposition
+389361	apposition
+389509	apposition
+389563	apposition
+389582	apposition
+389796	apposition
+389964	apposition
+389977	apposition
+390094	apposition
+390133	apposition
+390149	apposition
+390184	apposition
+390240	apposition
+390265	aux
+390316	aux
+390335	apposition
+390430	apposition
+390552	apposition
+390589	apposition
+390714	apposition
+390718	apposition
+390943	apposition
+390969	apposition
+390991	aux
+391035	apposition
+391076	aux
+391290	aux
+aux
