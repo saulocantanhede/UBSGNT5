@@ -1,6 +1,6 @@
 @node
 @author=Evangelists and apostles
-@converterVersion=0.0.14 (November 10, 2026)
+@converterVersion=0.0.14 (November 25, 2026)
 @converters=Saulo de Oliveira Cantanhêde, Tony Jurg, Dirk Roorda
 @dataSource=MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/tree/main/Nestle1904/lowfat
 @dataSourceFormat=XML lowfat tree data
@@ -13,7 +13,7 @@
 @valueType=str
 @version=0.0.14
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-10T20:05:11Z
+@dateWritten=2026-11-25T17:06:43Z
 
 147110	coordinate
 coordinate
@@ -17796,126 +17796,3 @@ subordinate
 262922	subordinate
 263996	subordinate
 266253	subordinate
-276788	subordinate
-277671	subordinate
-277778	subordinate
-277822	coordinate
-278045	subordinate
-278454	coordinate
-279148	subordinate
-280974	coordinate
-281244	coordinate
-281371	coordinate
-283165	subordinate
-283415	coordinate
-287893	coordinate
-288009	coordinate
-288513	coordinate
-289521	coordinate
-292997	coordinate
-293132	subordinate
-293439	subordinate
-293952	coordinate
-294063	subordinate
-295135	coordinate
-295627	coordinate
-295884	subordinate
-295943	subordinate
-296012	coordinate
-296494	subordinate
-297051	coordinate
-297105	subordinate
-298637	subordinate
-299168	subordinate
-302599	subordinate
-303112	coordinate
-303507	coordinate
-304228	coordinate
-306067	subordinate
-306268	coordinate
-306660	subordinate
-309126	subordinate
-310219	coordinate
-310761	coordinate
-311086	coordinate
-312089	subordinate
-312332	subordinate
-313129	coordinate
-314817	coordinate
-316283	subordinate
-316464	subordinate
-316552	coordinate
-317860	subordinate
-318919	coordinate
-319407	subordinate
-320406	coordinate
-321060	coordinate
-321140	subordinate
-321339	subordinate
-322438	coordinate
-322776	coordinate
-322794	subordinate
-324107	coordinate
-324599	subordinate
-324684	coordinate
-324888	subordinate
-325177	subordinate
-325835	coordinate
-327382	coordinate
-331861	coordinate
-332728	coordinate
-333063	coordinate
-334954	coordinate
-335400	coordinate
-337859	subordinate
-339434	coordinate
-340340	coordinate
-340832	coordinate
-341700	subordinate
-343222	subordinate
-343232	subordinate
-344790	subordinate
-346648	subordinate
-347683	subordinate
-348120	subordinate
-348138	coordinate
-348373	subordinate
-348572	subordinate
-348974	subordinate
-350609	coordinate
-351061	coordinate
-351233	coordinate
-351506	coordinate
-352143	coordinate
-352884	subordinate
-355105	subordinate
-356368	subordinate
-357806	coordinate
-361748	subordinate
-361824	subordinate
-364626	coordinate
-366397	subordinate
-367502	coordinate
-367906	coordinate
-368271	coordinate
-368514	coordinate
-368871	coordinate
-368886	coordinate
-369987	subordinate
-371889	subordinate
-374741	subordinate
-375555	coordinate
-376582	coordinate
-378936	subordinate
-378972	subordinate
-380438	subordinate
-380811	subordinate
-380848	subordinate
-381803	coordinate
-382360	subordinate
-382385	coordinate
-383163	subordinate
-383597	coordinate
-385087	coordinate
-385872	coordinate
-388586	subordinate

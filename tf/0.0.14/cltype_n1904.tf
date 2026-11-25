@@ -1,6 +1,6 @@
 @node
 @author=Evangelists and apostles
-@converterVersion=0.0.14 (November 10, 2026)
+@converterVersion=0.0.14 (November 25, 2026)
 @converters=Saulo de Oliveira Cantanhêde, Tony Jurg, Dirk Roorda
 @dataSource=MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/tree/main/Nestle1904/lowfat
 @dataSourceFormat=XML lowfat tree data
@@ -13,7 +13,7 @@
 @valueType=str
 @version=0.0.14
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-10T20:05:10Z
+@dateWritten=2026-11-25T17:06:42Z
 
 147152	Verbless
 Verbless
@@ -2731,128 +2731,3 @@ Verbless
 189386	Minor
 Minor
 Minor
-267261	Verbless
-267437	Verbless
-267908	VerbElided
-268091	VerbElided
-268132	Minor
-268136	Verbless
-268189	Verbless
-268394	Verbless
-268782	Verbless
-268932	Verbless
-269710	Verbless
-269730	Verbless
-269737	Verbless
-269879	Verbless
-270077	VerbElided
-270271	Verbless
-271294	Verbless
-271421	Verbless
-272198	VerbElided
-VerbElided
-272205	Verbless
-272241	Verbless
-272283	Verbless
-272356	Verbless
-272380	Verbless
-272382	VerbElided
-272419	Verbless
-Verbless
-Verbless
-272533	Verbless
-272602	Verbless
-272604	Verbless
-272657	Verbless
-272664	VerbElided
-272666	Verbless
-272678	Verbless
-Verbless
-Verbless
-272709	Verbless
-272762	Verbless
-273140	VerbElided
-273182	VerbElided
-273185	Verbless
-Verbless
-VerbElided
-VerbElided
-273331	VerbElided
-273381	Verbless
-273439	Verbless
-VerbElided
-VerbElided
-273551	Verbless
-273590	VerbElided
-VerbElided
-Verbless
-273618	Verbless
-273666	VerbElided
-Verbless
-VerbElided
-VerbElided
-273705	Verbless
-273727	Verbless
-273748	Verbless
-VerbElided
-VerbElided
-273804	VerbElided
-273806	Verbless
-VerbElided
-VerbElided
-273864	Verbless
-273868	Verbless
-VerbElided
-VerbElided
-273899	Verbless
-273902	Verbless
-VerbElided
-VerbElided
-273915	Verbless
-273923	Verbless
-273929	VerbElided
-273931	VerbElided
-273943	Verbless
-273991	Verbless
-VerbElided
-VerbElided
-274014	Verbless
-274064	Verbless
-Verbless
-VerbElided
-VerbElided
-274074	Verbless
-274089	Verbless
-274099	Verbless
-VerbElided
-VerbElided
-274116	Verbless
-274262	Verbless
-274335	Verbless
-274357	VerbElided
-VerbElided
-274428	Verbless
-274491	VerbElided
-274493	Verbless
-274544	Verbless
-274564	VerbElided
-VerbElided
-274608	VerbElided
-Verbless
-274768	VerbElided
-274786	VerbElided
-274789	VerbElided
-274807	Verbless
-274809	VerbElided
-VerbElided
-275075	Verbless
-275140	Verbless
-275196	Verbless
-Verbless
-275218	Verbless
-275252	Verbless
-Verbless
-275259	Verbless
-Verbless
-Verbless
-275272	Verbless

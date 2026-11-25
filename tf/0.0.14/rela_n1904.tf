@@ -1,6 +1,6 @@
 @node
 @author=Evangelists and apostles
-@converterVersion=0.0.14 (November 10, 2026)
+@converterVersion=0.0.14 (November 25, 2026)
 @converters=Saulo de Oliveira Cantanhêde, Tony Jurg, Dirk Roorda
 @dataSource=MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/tree/main/Nestle1904/lowfat
 @dataSourceFormat=XML lowfat tree data
@@ -13,7 +13,7 @@
 @valueType=str
 @version=0.0.14
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-10T20:05:15Z
+@dateWritten=2026-11-25T17:06:45Z
 
 275281	Appo
 275284	Appo
