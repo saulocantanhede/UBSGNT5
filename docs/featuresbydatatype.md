@@ -1,4 +1,4 @@
-Doc4TF pages for UBSGNT5 (converted from Emdros) (version 0.0.12)
+Doc4TF pages for UBSGNT5 (converted from Emdros) (version 0.0.15)
 # Overview features by data type
 Overview by [name](featuresbyname.md), [node type](featuresbynodetype.md), or [feature type](featuresbytype.md).
 ## Integer
@@ -6,6 +6,7 @@ Overview by [name](featuresbyname.md), [node type](featuresbynodetype.md), or [f
 Feature|Featuretype|Available on nodes|Description|Examples
 ---|---|---|---|---
 [`chapter`](chapter.md#readme)|[`Node`](featuresbytype.md#node)|[`chapter`](featuresbynodetype.md#chapter) [`verse`](featuresbynodetype.md#verse) [`word`](featuresbynodetype.md#word) |chapter number|`1` `2` `3` `4`
+[`discontinuous_n1904`](discontinuous_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`phrase`](featuresbynodetype.md#phrase) [`subphrase`](featuresbynodetype.md#subphrase) |1 if the word is out of sequence in the xml (imported from N1904)|`1`
 [`id`](id.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |unique identifier for each word|`40001001001` `40001001002` `40001001003` `40001001004`
 [`monad_num`](monad_num.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |assigned number for each word in accordance with the canonical order|`1` `2` `3` `4`
 [`strong`](strong.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |Strong number|`3588` `2532` `846` `1161`
@@ -23,14 +24,18 @@ Feature|Featuretype|Available on nodes|Description|Examples
 [`book`](book.md#readme)|[`Node`](featuresbytype.md#node)|[`book`](featuresbynodetype.md#book) [`chapter`](featuresbynodetype.md#chapter) [`verse`](featuresbynodetype.md#verse) [`word`](featuresbynodetype.md#word) |book name (full name)|`Acts` `Colossians` `Ephesians` `Galatians`
 [`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#node)|[`book`](featuresbynodetype.md#book) [`word`](featuresbynodetype.md#word) |book name (abbreviated) from Emdros dataset|`1CO` `1JN` `1PE` `1TH`
 [`case`](case.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |grammatical case|`nominative` `accusative` `genitive` `dative`
+[`cltype_n1904`](cltype_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) |classification for different types of clauses (imported from N1904)|`VerbElided` `Verbless` `Minor`
 [`conjunctiontype`](conjunctiontype.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |No feature description|`NA` `Adverbial` `Logical`
 [`criticalsign`](criticalsign.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |critical signs|`[]` `[` `]`
+[`crule_n1904`](crule_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) |clause rule (from xml attribute Rule) (imported from N1904)|`ClCl` `ClCl2`
 [`degree`](degree.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |grammatical degree|`comparative` `superlative`
 [`frame`](frame.md#readme)|[`Edge`](featuresbytype.md#edge)|[`word`](featuresbynodetype.md#word) |verbal frame|`A0` `A1` `A2` `AA2`
 [`frame_translation_english`](frame_translation_english.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |English translation of verbal frame|`A0:Unspecified` `A0:Jesus` `A0:Paul` `A0:disciples`
 [`framespec`](framespec.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |id word number of verbal frame|`A0:00000000000` `A1:00000000000` `A0:46003022002` `A0:47010001004`
+[`function_n1904`](function_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) [`phrase`](featuresbynodetype.md#phrase) [`subphrase`](featuresbynodetype.md#subphrase) |syntactic function (imported from N1904)|`Pred-Obj` `Pred-Cmpl` `Cmpl-Pred` `Obj-Pred`
 [`functionalmorph`](functionalmorph.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |functional morphological tag according to Sandborg-Petersen morphology|`CONJ` `PREP` `ADV` `N-NSM`
 [`gender`](gender.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |grammatical gender|`masculine` `feminine` `neuter`
+[`junction_n1904`](junction_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) [`phrase`](featuresbynodetype.md#phrase) [`subphrase`](featuresbynodetype.md#subphrase) |type of junction (imported from N1904)|`coordinate` `subordinate`
 [`label`](label.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |label values that appear 'inconsistenly' and sporadically|`` `OC` `COMP` `IO`
 [`lemma`](lemma.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |lexical lemma according to the Bible Dictionary of Ancient Greek (BDAG)|`ὁ` `καί` `αὐτός` `σύ`
 [`lemma_BarclayNewman`](lemma_BarclayNewman.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |lexical lemma according to A Concise Greek-English Dictionary of the New Testament by Barclay M. Newman, Jr.|`ὁ` `καί` `αὐτός` `σύ`
@@ -51,6 +56,7 @@ Feature|Featuretype|Available on nodes|Description|Examples
 [`prepositiontype`](prepositiontype.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |types of preposition according to their semantic functions|`` `Located inside` `Directed into` `Directed out of`
 [`pronountype`](pronountype.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |types of pronouns|`NA` `Personal` `Demonstrative` `Relative`
 [`punctuation`](punctuation.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |punctuation found after a word|`,` `.` `·` `;`
+[`range`](range.md#readme)|[`Node`](featuresbytype.md#node)|[`section`](featuresbynodetype.md#section) |range of verses in the section|`Acts 10:1-33` `Acts 10:34-43` `Acts 10:44-48` `Acts 11:1-18`
 [`referent`](referent.md#readme)|[`Edge`](featuresbytype.md#edge)|[`word`](featuresbynodetype.md#word) |textual participant a word is referring to (excluding subject)|`Link`
 [`referent_index`](referent_index.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |index number for textual participant a word is referring to (excluding subject)|`1` `2` `3` `4`
 [`referent_lemma`](referent_lemma.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |lexical lemma of textual participant a word is referring to (excluding subject)|`Ἰησοῦς` `ἀδελφός` `Παῦλος` `μαθητής`
@@ -58,6 +64,9 @@ Feature|Featuretype|Available on nodes|Description|Examples
 [`referent_translation_english`](referent_translation_english.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |English translation of textual participant a word is referring to (excluding subject)|`Jesus` `brothers` `Paul` `disciples`
 [`referentspec`](referentspec.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |id word number of textual participant a word is referring to (excluding subject)|`40005001015` `46003022002` `43014023002` `45001001001`
 [`refid`](refid.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |reference to the structure of a range of words in the dataset (e.g., phrase, subphrase) of the textual participant a word is referring to (excluding subject)|`04000100100002` `04000100100004` `04000100100006` `04000100100008`
+[`rela_n1904`](rela_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`subphrase`](featuresbynodetype.md#subphrase) |apposition details of a node (imported from N1904)|`Appo`
+[`role_n1904`](role_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) [`group`](featuresbynodetype.md#group) |syntactic role (imported from N1904)|`adv` `o` `apposition` `s`
+[`rule_n1904`](rule_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) [`group`](featuresbynodetype.md#group) |syntactic rule (imported from N1904)|`CLaCL` `sub-CL` `V2CL` `V-O`
 [`section`](section.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |UBS5 title of textual section|`Stephen’s Speech` `The Crucifixion of Jesus` `Jesus Sentenced to Die` `The Feeding of the Five Thousand`
 [`semantic_role_LouwNida`](semantic_role_LouwNida.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |semantic role by Louw-Nida lexical classification|`event` `goal` `state` `source`
 [`semantic_role_embedded_LouwNida`](semantic_role_embedded_LouwNida.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |embedded semantic role by Louw-Nida lexical classification|`event` `state` `direction` `modal`
@@ -70,9 +79,12 @@ Feature|Featuretype|Available on nodes|Description|Examples
 [`subjrefspec`](subjrefspec.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |id word of textual subject a word is referring to|`46003022002` `66001009002` `45001001001` `47010001004`
 [`tense`](tense.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |verbal tense|`aorist` `present` `imperfect` `future`
 [`text`](text.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |word text|`καὶ` `ὁ` `ἐν` `δὲ`
+[`title`](title.md#readme)|[`Node`](featuresbytype.md#node)|[`section`](featuresbynodetype.md#section) |title of section according to the UBS5 online version (https://www.die-bibel.de/en/bible/UBS5/)|`Salutation` `Final Greetings` `The Burial of Jesus` `The Plot to Kill Jesus`
 [`trailer`](trailer.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |material after a word (excluding critical signs)|` ` `, ` `. ` `· `
 [`translation_chinese`](translation_chinese.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |Chinese translation of the word surface text|`他` `在` `和` `而`
 [`translation_english`](translation_english.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |English translation of the word surface text|`the` `and` `-` ``
+[`typ_n1904`](typ_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) [`group`](featuresbynodetype.md#group) [`phrase`](featuresbynodetype.md#phrase) [`subphrase`](featuresbynodetype.md#subphrase) |syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`Voct`
+[`typems_n1904`](typems_n1904.md#readme)|[`Node`](featuresbytype.md#node)|[`clause`](featuresbynodetype.md#clause) [`group`](featuresbynodetype.md#group) [`subphrase`](featuresbynodetype.md#subphrase) |morphological type (on word), syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`wrapper-clause-scope` `group` `apposition-group`
 [`ubsprontype`](ubsprontype.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |types of pronouns (UBS5 version)|`prs` `dem` `rel` `irg`
 [`unicode`](unicode.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |surface text with Unicode presentation|`καὶ` `ὁ` `ἐν` `δὲ`
 [`variant`](variant.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |lexical lemma variant|`2` `1`
@@ -80,4 +92,4 @@ Feature|Featuretype|Available on nodes|Description|Examples
 [`voice`](voice.md#readme)|[`Node`](featuresbytype.md#node)|[`word`](featuresbynodetype.md#word) |verbal voice|`active` `passive` `middle` `middlepassive`
 
 
-Created on Oct. 01, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb)
+Created on Dec. 01, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb)

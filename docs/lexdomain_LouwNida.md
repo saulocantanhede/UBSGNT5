@@ -1,4 +1,4 @@
-Doc4TF pages for UBSGNT5 (converted from Emdros) (version 0.0.12)
+Doc4TF pages for UBSGNT5 (converted from Emdros) (version 0.0.15)
 # Feature: lexdomain_LouwNida
 Data type|Feature type|Available for nodes
 ---|---|---
@@ -23,4 +23,4 @@ Affirmation, Negation|2427
 Total frequency of feature: 127904. Note: table truncated.
   
 
-Created on Oct. 01, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 01, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

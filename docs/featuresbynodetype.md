@@ -1,4 +1,4 @@
-Doc4TF pages for UBSGNT5 (converted from Emdros) (version 0.0.12)
+Doc4TF pages for UBSGNT5 (converted from Emdros) (version 0.0.15)
 # Overview features by node type
 Overview by [name](featuresbyname.md), [data type](featuresbydatatype.md), or [feature type](featuresbytype.md).
 ## book
@@ -17,6 +17,8 @@ Feature|Feature type|Data type|Description|Examples
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
+[`range`](range.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|range of verses in the section|`Acts 10:1-33` `Acts 10:34-43` `Acts 10:44-48` `Acts 11:1-18`
+[`title`](title.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|title of section according to the UBS5 online version (https://www.die-bibel.de/en/bible/UBS5/)|`Salutation` `Final Greetings` `The Burial of Jesus` `The Plot to Kill Jesus`
 ## verse
 
 Feature|Feature type|Data type|Description|Examples
@@ -32,18 +34,40 @@ Feature|Feature type|Data type|Description|Examples
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
+[`cltype_n1904`](cltype_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|classification for different types of clauses (imported from N1904)|`VerbElided` `Verbless` `Minor`
+[`crule_n1904`](crule_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|clause rule (from xml attribute Rule) (imported from N1904)|`ClCl` `ClCl2`
+[`function_n1904`](function_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactic function (imported from N1904)|`Pred-Obj` `Pred-Cmpl` `Cmpl-Pred` `Obj-Pred`
+[`junction_n1904`](junction_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|type of junction (imported from N1904)|`coordinate` `subordinate`
+[`role_n1904`](role_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactic role (imported from N1904)|`adv` `o` `apposition` `s`
+[`rule_n1904`](rule_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactic rule (imported from N1904)|`CLaCL` `sub-CL` `V2CL` `V-O`
+[`typ_n1904`](typ_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`Voct`
+[`typems_n1904`](typems_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|morphological type (on word), syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`wrapper-clause-scope` `group` `apposition-group`
 ## group
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
+[`role_n1904`](role_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactic role (imported from N1904)|`adv` `o` `apposition` `s`
+[`rule_n1904`](rule_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactic rule (imported from N1904)|`CLaCL` `sub-CL` `V2CL` `V-O`
+[`typ_n1904`](typ_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`Voct`
+[`typems_n1904`](typems_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|morphological type (on word), syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`wrapper-clause-scope` `group` `apposition-group`
 ## phrase
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
+[`discontinuous_n1904`](discontinuous_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|1 if the word is out of sequence in the xml (imported from N1904)|`1`
+[`function_n1904`](function_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactic function (imported from N1904)|`Pred-Obj` `Pred-Cmpl` `Cmpl-Pred` `Obj-Pred`
+[`junction_n1904`](junction_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|type of junction (imported from N1904)|`coordinate` `subordinate`
+[`typ_n1904`](typ_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`Voct`
 ## subphrase
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
+[`discontinuous_n1904`](discontinuous_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|1 if the word is out of sequence in the xml (imported from N1904)|`1`
+[`function_n1904`](function_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactic function (imported from N1904)|`Pred-Obj` `Pred-Cmpl` `Cmpl-Pred` `Obj-Pred`
+[`junction_n1904`](junction_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|type of junction (imported from N1904)|`coordinate` `subordinate`
+[`rela_n1904`](rela_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|apposition details of a node (imported from N1904)|`Appo`
+[`typ_n1904`](typ_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`Voct`
+[`typems_n1904`](typems_n1904.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|morphological type (on word), syntactical type (on sentence, group, clause or phrase) (imported from N1904)|`wrapper-clause-scope` `group` `apposition-group`
 ## word
 
 Feature|Feature type|Data type|Description|Examples
@@ -117,4 +141,4 @@ Feature|Feature type|Data type|Description|Examples
 [`voice`](voice.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|verbal voice|`active` `passive` `middle` `middlepassive`
 
 
-Created on Oct. 01, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb)
+Created on Dec. 01, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb)
